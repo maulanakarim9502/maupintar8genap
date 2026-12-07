@@ -1,7 +1,7 @@
 import React, { useState } from 'react';
 import { Eye, EyeOff, KeyRound, Printer, PenLine, CheckCircle2, Lock } from 'lucide-react';
 import type { SubBabData } from '../types';
-import { getTeacherPin } from '../utils/storage';
+import { verifyTeacherSecret } from '../utils/storage';
 
 interface UraianViewProps {
   data: SubBabData;
@@ -21,14 +21,15 @@ export const UraianView: React.FC<UraianViewProps> = ({ data, onOpenPrint }) => 
 
   const handleUnlock = (e: React.FormEvent) => {
     e.preventDefault();
-    if (pinInput.trim() === getTeacherPin()) {
+    const res = verifyTeacherSecret(pinInput);
+    if (res.ok) {
       setTeacherUnlocked(true);
       setShowKeys(true);
       setShowPinForm(false);
       setPinInput('');
       setPinError('');
     } else {
-      setPinError('PIN Guru tidak cocok. Coba periksa kembali di menu Pengaturan.');
+      setPinError(res.error || 'Sandi guru tidak sesuai.');
     }
   };
 
@@ -83,8 +84,8 @@ export const UraianView: React.FC<UraianViewProps> = ({ data, onOpenPrint }) => 
                 onClick={() => setShowPinForm((prev) => !prev)}
                 className="btn-block btn-block-stone text-sm"
               >
-                <KeyRound className="w-4 h-4" />
-                Kunci Guru (PIN)
+                <Lock className="w-4 h-4" />
+                Kunci Guru (Tersegel)
               </button>
             )}
           </div>
@@ -100,18 +101,18 @@ export const UraianView: React.FC<UraianViewProps> = ({ data, onOpenPrint }) => 
                 htmlFor="uraian-teacher-pin"
                 className="block text-xs font-semibold text-slate-700 dark:text-slate-300 mb-1"
               >
-                Masukkan PIN Guru untuk membuka kunci jawaban &amp; rubrik penskoran
+                Masukkan Sandi Guru untuk membuka segel kunci jawaban &amp; rubrik penskoran
               </label>
               <input
                 id="uraian-teacher-pin"
                 type="password"
-                inputMode="numeric"
+                autoComplete="off"
                 value={pinInput}
                 onChange={(e) => {
                   setPinInput(e.target.value);
                   setPinError('');
                 }}
-                placeholder="PIN Guru (bawaan: 1234)"
+                placeholder="Masukkan sandi guru"
                 className="w-full px-3 py-2 text-sm border-2 border-slate-300 dark:border-slate-600 rounded bg-white dark:bg-slate-900 text-slate-900 dark:text-white focus:outline-none focus:border-emerald-600"
               />
               {pinError && (

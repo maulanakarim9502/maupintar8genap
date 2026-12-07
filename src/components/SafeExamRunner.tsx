@@ -5,6 +5,7 @@ import {
   ChevronRight,
   Clock,
   KeyRound,
+  Lock,
   Maximize2,
   RotateCcw,
   ShieldAlert,
@@ -25,9 +26,9 @@ import {
   addExamReport,
   calculateStars,
   getActiveExam,
-  getTeacherPin,
   recordExamScore,
   saveActiveExam,
+  verifyTeacherSecret,
 } from '../utils/storage';
 import { playSfx } from '../utils/sfx';
 import { voiceEngine } from '../utils/voice';
@@ -95,12 +96,16 @@ export const SafeExamRunner: React.FC<SafeExamRunnerProps> = ({
   const [studentName, setStudentName] = useState(defaultStudentName);
   const [studentClass, setStudentClass] = useState(defaultStudentClass || 'VIII-A');
   const [useTimer, setUseTimer] = useState(true);
+  const [integrityAgreed, setIntegrityAgreed] = useState(false);
   const [remainingSec, setRemainingSec] = useState(examMinutes * 60);
   const [warningModal, setWarningModal] = useState<string | null>(null);
   const [confirmFinish, setConfirmFinish] = useState(false);
   const [pinModal, setPinModal] = useState<'unlock' | 'abort' | null>(null);
   const [pinInput, setPinInput] = useState('');
   const [pinError, setPinError] = useState('');
+  const [reviewUnlocked, setReviewUnlocked] = useState(false);
+  const [reviewPinInput, setReviewPinInput] = useState('');
+  const [reviewPinError, setReviewPinError] = useState('');
 
   // Loaded ONLY after submission (Bagian 15.1g)
   const [gradedReport, setGradedReport] = useState<ExamReport | null>(null);
@@ -108,15 +113,24 @@ export const SafeExamRunner: React.FC<SafeExamRunnerProps> = ({
   const [reviewQuestions, setReviewQuestions] = useState<SoalPilgan[]>([]);
 
   const lastViolationAtRef = useRef<number>(0);
+  const graceUntilRef = useRef<number>(0);
   const baselineSizeRef = useRef<{ w: number; h: number }>({ w: 0, h: 0 });
   const containerRef = useRef<HTMLDivElement | null>(null);
   const sessionRef = useRef<ActiveExamSession | null>(null);
   sessionRef.current = session;
 
+  // Keep callback in ref to avoid Maximum update depth exceeded when parent passes inline arrows
+  const onExamStateChangeRef = useRef(onExamStateChange);
+  onExamStateChangeRef.current = onExamStateChange;
+
   // Load stripped questions (NO keys in active memory)
   useEffect(() => {
     let alive = true;
     setPhase('loading');
+    setReviewUnlocked(false);
+    setReviewPinInput('');
+    setReviewPinError('');
+
     loadSubBabWithoutKeys(subBabId).then((res) => {
       if (!alive || !res) return;
       setMeta(res.meta);
@@ -124,37 +138,35 @@ export const SafeExamRunner: React.FC<SafeExamRunnerProps> = ({
 
       const existing = getActiveExam();
       if (existing && existing.subBabId === subBabId) {
-        // Refresh resistance: log reload violation if not locked yet
+        // Refresh resistance: ALWAYS lock immediately on reload and require teacher password!
         const reloadLog: ViolationLog = {
           timestamp: new Date().toISOString(),
           jenis: 'muat-ulang',
-          keterangan: 'Halaman dimuat ulang saat sesi ujian masih berlangsung.',
+          keterangan: 'Halaman dimuat ulang atau dibuka kembali saat sesi ujian belum selesai.',
         };
         const updated: ActiveExamSession = {
           ...existing,
+          locked: true,
           violations: [...existing.violations, reloadLog],
           lastQuestionShownAt: Date.now(),
         };
-        if (updated.violations.length >= updated.maxViolations) {
-          updated.locked = true;
-        }
         saveActiveExam(updated);
         setSession(updated);
         setPhase('active');
-        onExamStateChange(true);
+        onExamStateChangeRef.current(true);
         setWarningModal(
-          'Sesi ujian dipulihkan setelah muat ulang halaman. Kejadian ini tercatat sebagai pelanggaran. Tekan tombol di bawah untuk kembali ke layar penuh.'
+          'Mode ujian TERKUNCI otomatis karena halaman dimuat ulang sebelum selesai. Panggil guru untuk membuka kunci dengan sandi rahasia.'
         );
       } else {
         setPhase('intro');
-        onExamStateChange(false);
+        onExamStateChangeRef.current(false);
         voiceEngine.speakQueue(suaraData.ujian.aturan, true);
       }
     });
     return () => {
       alive = false;
     };
-  }, [subBabId, onExamStateChange]);
+  }, [subBabId]);
 
   const finalizeExam = useCallback(
     async (targetSession: ActiveExamSession, terminatedByViolation: boolean) => {
@@ -241,8 +253,10 @@ export const SafeExamRunner: React.FC<SafeExamRunnerProps> = ({
       setSession(null);
       setWarningModal(null);
       setConfirmFinish(false);
+      setPinModal(null);
+      setReviewUnlocked(false);
       setPhase('result');
-      onExamStateChange(false);
+      onExamStateChangeRef.current(false);
 
       if (terminatedByViolation) {
         playSfx('warn', sfxEnabled);
@@ -257,7 +271,7 @@ export const SafeExamRunner: React.FC<SafeExamRunnerProps> = ({
         voiceEngine.speakQueue(suaraData.ujian.hasilRendah, true);
       }
     },
-    [onExamStateChange, sfxEnabled]
+    [sfxEnabled]
   );
 
   const registerViolation = useCallback(
@@ -265,9 +279,12 @@ export const SafeExamRunner: React.FC<SafeExamRunnerProps> = ({
       const current = sessionRef.current;
       if (!current || current.locked) return;
 
-      // Debounce rapid duplicate events (e.g. blur + visibilitychange + fullscreenchange simultaneously)
       const now = Date.now();
-      if (now - lastViolationAtRef.current < 1600) return;
+      // Short startup/unlock grace period so browser fullscreen transition doesn't cause false lock
+      if (now < graceUntilRef.current) return;
+
+      // Debounce rapid duplicate events (e.g. blur + visibilitychange + fullscreenchange simultaneously)
+      if (now - lastViolationAtRef.current < 1200) return;
       lastViolationAtRef.current = now;
 
       const log: ViolationLog = {
@@ -275,39 +292,25 @@ export const SafeExamRunner: React.FC<SafeExamRunnerProps> = ({
         jenis,
         keterangan,
       };
+      // STRICT SECURITY: Any violation IMMEDIATELY LOCKS the exam until unlocked by teacher secret!
       const updated: ActiveExamSession = {
         ...current,
+        locked: true,
         violations: [...current.violations, log],
       };
 
-      const count = updated.violations.length;
       playSfx('warn', sfxEnabled);
-
-      if (count >= updated.maxViolations) {
-        updated.locked = true;
-        saveActiveExam(updated);
-        setSession(updated);
-        setWarningModal(
-          `Batas pelanggaran tercapai (${count}/${updated.maxViolations}). Ujian dikunci dan dapat dikumpulkan otomatis atau dibuka kunci oleh guru dengan PIN.`
-        );
-        voiceEngine.speakQueue(suaraData.ujian.terkunci, true);
-        // Auto-submit after short pause so student sees status? No, keep immediate auto-collect per Bagian 15.1c
-        finalizeExam(updated, true);
-      } else {
-        saveActiveExam(updated);
-        setSession(updated);
-        const sisa = updated.maxViolations - count;
-        setWarningModal(
-          `Pelanggaran ${count} dari ${updated.maxViolations}: ${keterangan} (${sisa} kesempatan tersisa sebelum ujian dihentikan otomatis).`
-        );
-        if (count === 1) {
-          voiceEngine.speakQueue(suaraData.ujian.pelanggaran1, true);
-        } else {
-          voiceEngine.speakQueue(suaraData.ujian.pelanggaran2, true);
-        }
-      }
+      saveActiveExam(updated);
+      setSession(updated);
+      setConfirmFinish(false);
+      setPinError('');
+      setPinInput('');
+      setWarningModal(
+        `Pelanggaran ke-${updated.violations.length} terdeteksi: ${keterangan} Mode ujian langsung DIKUNCI dan tidak dapat ditutup maupun dilanjutkan tanpa sandi rahasia guru.`
+      );
+      voiceEngine.speakQueue(suaraData.ujian.terkunci, true);
     },
-    [finalizeExam, sfxEnabled]
+    [sfxEnabled]
   );
 
   const enterFullscreen = async () => {
@@ -325,7 +328,7 @@ export const SafeExamRunner: React.FC<SafeExamRunnerProps> = ({
   const startNewExam = async () => {
     if (!meta || !questions.length) return;
     const cleanName = studentName.trim();
-    if (!cleanName) return;
+    if (!cleanName || !integrityAgreed) return;
 
     onUpdateStudentIdentity(cleanName, studentClass.trim() || 'VIII-A');
     voiceEngine.unlock();
@@ -358,20 +361,24 @@ export const SafeExamRunner: React.FC<SafeExamRunnerProps> = ({
       answerTimesMs: {},
       currentIndex: 0,
       violations: [],
-      maxViolations,
+      maxViolations: Math.max(1, maxViolations),
       locked: false,
       lastQuestionShownAt: Date.now(),
     };
 
+    // 2.5s grace window for browser fullscreen permission transition
+    graceUntilRef.current = Date.now() + 2500;
     saveActiveExam(newSession);
     setSession(newSession);
     setGradedReport(null);
     setReviewQuestions([]);
+    setReviewUnlocked(false);
     setRemainingSec(newSession.durationSec);
     setPhase('active');
-    onExamStateChange(true);
+    onExamStateChangeRef.current(true);
 
-    // Push trap history entry for Back button lock
+    // Push trap history entries for Back button lock
+    window.history.pushState({ examLock: true }, '', window.location.href);
     window.history.pushState({ examLock: true }, '', window.location.href);
     await enterFullscreen();
   };
@@ -416,10 +423,10 @@ export const SafeExamRunner: React.FC<SafeExamRunnerProps> = ({
       if (base.w > 0 && base.h > 0) {
         const ratioW = window.innerWidth / base.w;
         const ratioH = window.innerHeight / base.h;
-        if (ratioW < 0.72 || ratioH < 0.72) {
+        if (ratioW < 0.82 || ratioH < 0.80) {
           registerViolation(
             'split-screen',
-            'Ukuran jendela menyusut drastis (indikasi split-screen/jendela mengambang).'
+            'Ukuran jendela menyusut drastis (indikasi split-screen, sidebar AI, atau jendela mengambang).'
           );
         }
       }
@@ -430,7 +437,7 @@ export const SafeExamRunner: React.FC<SafeExamRunnerProps> = ({
     };
     const onPopState = () => {
       window.history.pushState({ examLock: true }, '', window.location.href);
-      registerViolation('tombol-back', 'Mencoba menekan tombol Kembali (Back) saat ujian.');
+      registerViolation('tombol-back', 'Mencoba menekan tombol Kembali (Back) sebelum ujian selesai.');
     };
     const onContextMenu = (e: MouseEvent) => {
       e.preventDefault();
@@ -438,19 +445,65 @@ export const SafeExamRunner: React.FC<SafeExamRunnerProps> = ({
     };
     const onClipboard = (e: ClipboardEvent) => {
       e.preventDefault();
-      registerViolation('salin-tempel', 'Aksi salin/potong/tempel diblokir selama ujian.');
+      registerViolation('salin-tempel', 'Aksi salin/potong/tempel diblokir selama ujian (anti-AI/asisten).');
+    };
+    const onSelectStart = (e: Event) => {
+      const target = e.target as HTMLElement | null;
+      if (target && (target.tagName === 'INPUT' || target.tagName === 'TEXTAREA')) return;
+      e.preventDefault();
     };
     const onKeyDown = (e: KeyboardEvent) => {
+      const target = e.target as HTMLElement | null;
+      const isTeacherInput = target?.dataset?.teacherSecretInput === 'true';
+      if (isTeacherInput) return;
+
       const key = e.key.toLowerCase();
       const mod = e.ctrlKey || e.metaKey;
-      const blockedMod = mod && ['c', 'v', 'x', 'a', 'p', 's', 'u', 'f'].includes(key);
-      const blockedDev = e.key === 'F12' || (mod && e.shiftKey && ['i', 'j', 'c'].includes(key));
-      if (blockedMod || blockedDev) {
+      const blockedMod =
+        mod &&
+        ['c', 'v', 'x', 'a', 'p', 's', 'u', 'f', 'r', 'w', 't', 'n', 'h', 'j', 'k', 'l'].includes(
+          key
+        );
+      const blockedDev =
+        /^f([1-9]|1[0-2])$/i.test(e.key) ||
+        e.key === 'PrintScreen' ||
+        e.key === 'Escape' ||
+        (mod && e.shiftKey && ['i', 'j', 'c', 'k', 's'].includes(key));
+      const blockedAlt = e.altKey && ['tab', 'f4', 'arrowleft', 'arrowright'].includes(key);
+
+      if (blockedMod || blockedDev || blockedAlt) {
         e.preventDefault();
-        registerViolation('pintasan-terlarang', `Pintasan keyboard terlarang (${e.key.toUpperCase()}).`);
+        e.stopPropagation();
+        registerViolation(
+          'pintasan-terlarang',
+          `Pintasan keyboard terlarang (${mod ? 'Ctrl/Cmd+' : ''}${e.altKey ? 'Alt+' : ''}${e.key.toUpperCase()}).`
+        );
       }
     };
     const onDragStart = (e: DragEvent) => e.preventDefault();
+    const onDrop = (e: DragEvent) => e.preventDefault();
+
+    // Periodic check for sudden docked DevTools / browser AI sidebar (outside embedded iframe mismatch)
+    const isTopWindow = (() => {
+      try {
+        return window.self === window.top;
+      } catch {
+        return false;
+      }
+    })();
+    const devCheckId = window.setInterval(() => {
+      if (!isTopWindow) return;
+      const cur = sessionRef.current;
+      if (!cur || cur.locked || Date.now() < graceUntilRef.current) return;
+      const dw = window.outerWidth - window.innerWidth;
+      const dh = window.outerHeight - window.innerHeight;
+      if (dw > 220 || dh > 240) {
+        registerViolation(
+          'split-screen',
+          'Panel samping browser / DevTools / ekstensi AI terdeteksi terbuka.'
+        );
+      }
+    }, 2000);
 
     document.addEventListener('visibilitychange', onVisibility);
     window.addEventListener('blur', onBlur);
@@ -462,10 +515,13 @@ export const SafeExamRunner: React.FC<SafeExamRunnerProps> = ({
     document.addEventListener('copy', onClipboard);
     document.addEventListener('cut', onClipboard);
     document.addEventListener('paste', onClipboard);
-    document.addEventListener('keydown', onKeyDown);
+    document.addEventListener('selectstart', onSelectStart);
+    document.addEventListener('keydown', onKeyDown, true);
     document.addEventListener('dragstart', onDragStart);
+    document.addEventListener('drop', onDrop);
 
     return () => {
+      window.clearInterval(devCheckId);
       document.removeEventListener('visibilitychange', onVisibility);
       window.removeEventListener('blur', onBlur);
       document.removeEventListener('fullscreenchange', onFullscreen);
@@ -476,8 +532,10 @@ export const SafeExamRunner: React.FC<SafeExamRunnerProps> = ({
       document.removeEventListener('copy', onClipboard);
       document.removeEventListener('cut', onClipboard);
       document.removeEventListener('paste', onClipboard);
-      document.removeEventListener('keydown', onKeyDown);
+      document.removeEventListener('selectstart', onSelectStart);
+      document.removeEventListener('keydown', onKeyDown, true);
       document.removeEventListener('dragstart', onDragStart);
+      document.removeEventListener('drop', onDrop);
     };
   }, [phase, registerViolation]);
 
@@ -516,32 +574,52 @@ export const SafeExamRunner: React.FC<SafeExamRunnerProps> = ({
     setSession(updated);
   };
 
-  const handlePinConfirm = () => {
-    if (pinInput.trim() !== getTeacherPin()) {
-      setPinError('PIN guru tidak sesuai.');
+  const handlePinConfirm = (actionOverride?: 'unlock' | 'force-submit' | 'abort') => {
+    const check = verifyTeacherSecret(pinInput);
+    if (!check.ok) {
+      setPinError(check.error || 'Sandi guru tidak sesuai.');
       return;
     }
     setPinError('');
     setPinInput('');
-    if (pinModal === 'abort') {
+    const action = actionOverride || pinModal;
+
+    if (action === 'abort') {
       saveActiveExam(null);
       if (document.fullscreenElement) document.exitFullscreen().catch(() => {});
       setSession(null);
       setWarningModal(null);
       setPinModal(null);
       setPhase('intro');
-      onExamStateChange(false);
-    } else if (pinModal === 'unlock' && session) {
+      onExamStateChangeRef.current(false);
+    } else if (action === 'force-submit' && session) {
+      setPinModal(null);
+      setWarningModal(null);
+      finalizeExam(session, true);
+    } else if (action === 'unlock' && session) {
+      graceUntilRef.current = Date.now() + 2500;
       const updated: ActiveExamSession = {
         ...session,
         locked: false,
-        violations: [],
+        lastQuestionShownAt: Date.now(),
       };
       saveActiveExam(updated);
       setSession(updated);
       setWarningModal(null);
       setPinModal(null);
       enterFullscreen();
+    }
+  };
+
+  const handleUnlockReviewKeys = (e: React.FormEvent) => {
+    e.preventDefault();
+    const check = verifyTeacherSecret(reviewPinInput);
+    if (check.ok) {
+      setReviewUnlocked(true);
+      setReviewPinInput('');
+      setReviewPinError('');
+    } else {
+      setReviewPinError(check.error || 'Sandi guru tidak sesuai.');
     }
   };
 
@@ -569,16 +647,26 @@ export const SafeExamRunner: React.FC<SafeExamRunnerProps> = ({
           </div>
         </div>
 
-        <div className="rounded-sm border border-amber-300 dark:border-amber-700 bg-amber-50/70 dark:bg-amber-950/30 p-4 text-sm space-y-2">
-          <p className="font-bold text-amber-950 dark:text-amber-200">
-            Aturan Mode Ujian Aman (Harap Dibaca Bersama Orang Tua/Guru):
+        <div className="rounded-sm border-2 border-red-300 dark:border-red-800 bg-red-50/70 dark:bg-red-950/30 p-4 text-sm space-y-2">
+          <p className="font-bold text-red-900 dark:text-red-200">
+            Aturan Keamanan Ketat Mode Ujian Aman:
           </p>
           <ul className="list-disc pl-5 space-y-1 text-slate-800 dark:text-slate-200">
-            <li>Ujian berjalan dalam <strong>layar penuh (fullscreen)</strong>, satu soal per layar, urutan soal &amp; pilihan diacak.</li>
-            <li>Keluar layar penuh, pindah tab, split-screen, refresh, menekan Back, klik kanan, atau salin-tempel otomatis <strong>tercatat sebagai pelanggaran</strong>.</li>
-            <li>Batas pelanggaran saat ini: <strong>{maxViolations} kali</strong>. Pada pelanggaran ke-{maxViolations}, ujian dikunci dan dikumpulkan otomatis.</li>
-            <li>Sesi tahan muat ulang (refresh): jika browser ditutup, kamu akan dikembalikan ke ujian yang belum selesai.</li>
-            <li>Kunci jawaban <strong>tidak dimuat</strong> selama ujian berlangsung dan pemandu suara tidak membacakan soal/pilihan.</li>
+            <li>
+              <strong>Dilarang keras menggunakan AI, asisten virtual, mesin pencari, ekstensi browser, catatan, atau bantuan orang lain</strong> dalam bentuk apa pun.
+            </li>
+            <li>
+              <strong>Wajib mengerjakan sampai selesai (20/20 soal terjawab).</strong> Sistem tidak dapat ditutup atau ditinggalkan sebelum seluruh soal diselesaikan.
+            </li>
+            <li>
+              <strong>Kunci Seketika:</strong> Keluar layar penuh, pindah tab/aplikasi, split-screen, sidebar browser/DevTools, refresh, tombol Back, klik kanan, salin-tempel, atau pintasan keyboard terlarang <strong>langsung mengunci layar ujian</strong> dan hanya dapat dibuka oleh guru menggunakan sandi rahasia.
+            </li>
+            <li>
+              Tahan muat ulang &amp; tutup browser: sesi yang belum selesai akan otomatis terkunci saat dibuka kembali.
+            </li>
+            <li>
+              Kunci jawaban &amp; pembahasan <strong>tersegel khusus guru</strong> dan tidak dimuat selama ujian berlangsung.
+            </li>
           </ul>
         </div>
 
@@ -616,14 +704,28 @@ export const SafeExamRunner: React.FC<SafeExamRunnerProps> = ({
             className="w-4 h-4 accent-emerald-700"
           />
           <span>
-            Aktifkan timer ujian ({examMinutes} menit · dapat diubah di Pengaturan)
+            Aktifkan timer ujian ({examMinutes} menit · dapat diubah di Panel Guru)
+          </span>
+        </label>
+
+        <label className="flex items-start gap-2.5 text-sm cursor-pointer select-none p-3 rounded-sm border border-emerald-300 dark:border-emerald-700 bg-emerald-50/70 dark:bg-emerald-950/30">
+          <input
+            type="checkbox"
+            checked={integrityAgreed}
+            onChange={(e) => setIntegrityAgreed(e.target.checked)}
+            className="w-4 h-4 mt-0.5 accent-emerald-700 shrink-0"
+          />
+          <span className="text-slate-800 dark:text-slate-100">
+            <strong>Pakta Integritas:</strong> Saya berjanji mengerjakan seluruh 20 soal dengan
+            jujur sampai selesai, <strong>tanpa menggunakan AI, asisten, atau bantuan apa pun</strong>,
+            dan siap menerima penguncian otomatis jika melanggar aturan.
           </span>
         </label>
 
         <div className="flex flex-wrap items-center gap-3 pt-2">
           <button
             type="button"
-            disabled={!studentName.trim()}
+            disabled={!studentName.trim() || !integrityAgreed}
             onClick={startNewExam}
             className="btn-block btn-block-primary px-6 py-3 text-sm sm:text-base"
           >
@@ -631,7 +733,7 @@ export const SafeExamRunner: React.FC<SafeExamRunnerProps> = ({
             Saya Siap — Mulai Ujian Aman
           </button>
           <span className="text-xs text-slate-500 dark:text-slate-400">
-            *Isi nama terlebih dahulu untuk watermark &amp; laporan guru.
+            *Isi nama &amp; centang pakta integritas untuk memulai.
           </span>
         </div>
       </div>
@@ -714,7 +816,7 @@ export const SafeExamRunner: React.FC<SafeExamRunnerProps> = ({
               }}
               className="text-xs text-slate-300 hover:text-white underline whitespace-nowrap cursor-pointer"
             >
-              PIN Guru
+              Akses Guru
             </button>
           </div>
         </header>
@@ -839,97 +941,173 @@ export const SafeExamRunner: React.FC<SafeExamRunnerProps> = ({
           </div>
         </main>
 
-        {/* Violation Pause Overlay */}
-        {warningModal && (
-          <div className="fixed inset-0 z-50 bg-slate-950/95 flex items-center justify-center p-4">
-            <div className="block-panel max-w-md w-full p-6 text-center space-y-4">
-              <ShieldAlert className="w-12 h-12 text-red-600 mx-auto" />
+        {/* HARD LOCK Overlay on ANY Violation — ONLY Teacher Password can unlock */}
+        {(session.locked || warningModal) && (
+          <div className="fixed inset-0 z-50 bg-slate-950 flex items-center justify-center p-4">
+            <div className="block-panel max-w-md w-full p-6 text-center space-y-4 border-red-600">
+              <div className="w-14 h-14 mx-auto rounded-full bg-red-100 dark:bg-red-950 flex items-center justify-center border-2 border-red-600">
+                <ShieldAlert className="w-8 h-8 text-red-600" />
+              </div>
               <h3 className="font-pixel text-base text-red-700 dark:text-red-400">
-                Ujian Dijeda · Peringatan!
+                MODE UJIAN TERKUNCI!
               </h3>
               <p className="text-sm text-slate-700 dark:text-slate-200 leading-relaxed">
-                {warningModal}
+                {warningModal ||
+                  'Terjadi pelanggaran aturan ujian. Sesi ini terkunci otomatis hingga dibuka oleh guru.'}
               </p>
-              <div className="flex flex-col gap-2">
-                {!session.locked && (
+              <div className="text-xs text-left rounded-sm border border-red-200 dark:border-red-800 bg-red-50/70 dark:bg-red-950/40 p-2.5 space-y-1 text-red-900 dark:text-red-200">
+                <p className="font-bold">
+                  Total pelanggaran tercatat: {session.violations.length} kali
+                </p>
+                {session.violations.slice(-3).map((v, i) => (
+                  <p key={i} className="truncate">
+                    • [{v.timestamp.slice(11, 19)}] {v.jenis}
+                  </p>
+                ))}
+              </div>
+              <form
+                onSubmit={(e) => {
+                  e.preventDefault();
+                  handlePinConfirm('unlock');
+                }}
+                className="space-y-3 pt-1 text-left"
+              >
+                <label className="block text-xs font-bold text-slate-700 dark:text-slate-300">
+                  Khusus Guru — Masukkan Sandi Rahasia untuk Membuka Kunci:
+                </label>
+                <input
+                  type="password"
+                  autoComplete="off"
+                  data-teacher-secret-input="true"
+                  value={pinInput}
+                  onChange={(e) => {
+                    setPinInput(e.target.value);
+                    setPinError('');
+                  }}
+                  placeholder="Masukkan sandi guru"
+                  className="w-full min-h-[44px] px-3 rounded-sm border-2 border-slate-300 dark:border-slate-600 bg-white dark:bg-slate-900 text-slate-900 dark:text-white"
+                />
+                {pinError && <p className="text-xs text-red-600 font-semibold">{pinError}</p>}
+                <div className="flex flex-col gap-2">
+                  <button type="submit" className="btn-block btn-block-primary w-full text-sm">
+                    <KeyRound className="w-4 h-4" />
+                    Buka Kunci &amp; Lanjutkan Ujian
+                  </button>
                   <button
                     type="button"
-                    onClick={async () => {
-                      await enterFullscreen();
-                      setWarningModal(null);
-                    }}
-                    className="btn-block btn-block-primary w-full text-sm"
+                    onClick={() => handlePinConfirm('force-submit')}
+                    className="btn-block btn-block-danger w-full text-xs"
                   >
-                    <Maximize2 className="w-4 h-4" />
-                    Kembali ke Layar Penuh &amp; Lanjutkan
+                    Kumpulkan &amp; Akhiri Paksa (Sandi Guru)
                   </button>
-                )}
-                <button
-                  type="button"
-                  onClick={() => {
-                    setPinModal('unlock');
-                    setPinError('');
-                    setPinInput('');
-                  }}
-                  className="btn-block btn-block-stone w-full text-xs"
-                >
-                  <KeyRound className="w-4 h-4" />
-                  Buka Kunci / Reset Pelanggaran (PIN Guru)
-                </button>
-              </div>
+                </div>
+              </form>
             </div>
           </div>
         )}
 
-        {/* Confirm Submit Modal */}
-        {confirmFinish && (
-          <div className="fixed inset-0 z-50 bg-slate-950/80 flex items-center justify-center p-4">
-            <div className="block-panel max-w-md w-full p-6 space-y-4">
-              <h3 className="text-lg font-bold text-slate-900 dark:text-white">
-                Kumpulkan Ujian Sekarang?
-              </h3>
-              <p className="text-sm text-slate-600 dark:text-slate-300">
-                Kamu telah menjawab <strong>{answeredCount}</strong> dari{' '}
-                <strong>{totalCount}</strong> soal.
-                {answeredCount < totalCount &&
-                  ' Masih ada soal yang belum dijawab dan akan bernilai salah jika dikumpulkan sekarang.'}
-              </p>
-              <div className="flex justify-end gap-2">
-                <button
-                  type="button"
-                  onClick={() => setConfirmFinish(false)}
-                  className="btn-block btn-block-stone text-sm"
-                >
-                  Cek Lagi
-                </button>
-                <button
-                  type="button"
-                  onClick={() => finalizeExam(session, false)}
-                  className="btn-block btn-block-primary text-sm"
-                >
-                  Ya, Kumpulkan
-                </button>
-              </div>
-            </div>
-          </div>
-        )}
-
-        {/* Teacher PIN Modal */}
-        {pinModal && (
+        {/* Confirm Submit Modal — MUST answer ALL 20 questions! */}
+        {confirmFinish && !session.locked && (
           <div className="fixed inset-0 z-50 bg-slate-950/85 flex items-center justify-center p-4">
-            <div className="block-panel max-w-sm w-full p-6 space-y-4">
+            <div className="block-panel max-w-md w-full p-6 space-y-4">
+              {answeredCount < totalCount ? (
+                <>
+                  <h3 className="text-lg font-bold text-amber-800 dark:text-amber-300 flex items-center gap-2">
+                    <Lock className="w-5 h-5" />
+                    Belum Bisa Keluar / Kumpulkan
+                  </h3>
+                  <p className="text-sm text-slate-700 dark:text-slate-200 leading-relaxed">
+                    Kamu baru menjawab <strong>{answeredCount}</strong> dari{' '}
+                    <strong>{totalCount}</strong> soal. Sistem mewajibkan{' '}
+                    <strong>seluruh soal dijawab sampai selesai</strong> sebelum ujian dapat
+                    dikumpulkan.
+                  </p>
+                  <div className="flex flex-wrap gap-1.5">
+                    {session.questionOrder.map((id, i) =>
+                      !session.answers[id] ? (
+                        <button
+                          key={id}
+                          type="button"
+                          onClick={() => {
+                            goToIndex(i);
+                            setConfirmFinish(false);
+                          }}
+                          className="px-2.5 py-1 text-xs font-mono font-bold rounded-sm border border-amber-500 bg-amber-50 dark:bg-amber-950/50 text-amber-900 dark:text-amber-200 hover:bg-amber-100 cursor-pointer"
+                        >
+                          No. {i + 1}
+                        </button>
+                      ) : null
+                    )}
+                  </div>
+                  <div className="flex justify-end">
+                    <button
+                      type="button"
+                      onClick={() => setConfirmFinish(false)}
+                      className="btn-block btn-block-primary text-sm"
+                    >
+                      Lanjutkan Mengerjakan
+                    </button>
+                  </div>
+                </>
+              ) : (
+                <>
+                  <h3 className="text-lg font-bold text-slate-900 dark:text-white">
+                    Kumpulkan Ujian Sekarang?
+                  </h3>
+                  <p className="text-sm text-slate-600 dark:text-slate-300">
+                    Seluruh <strong>{totalCount}</strong> soal sudah terjawab. Pastikan kamu sudah
+                    memeriksa kembali semua jawaban sebelum mengumpulkan.
+                  </p>
+                  <div className="flex justify-end gap-2">
+                    <button
+                      type="button"
+                      onClick={() => setConfirmFinish(false)}
+                      className="btn-block btn-block-stone text-sm"
+                    >
+                      Cek Lagi
+                    </button>
+                    <button
+                      type="button"
+                      onClick={() => finalizeExam(session, false)}
+                      className="btn-block btn-block-primary text-sm"
+                    >
+                      Ya, Kumpulkan &amp; Selesai
+                    </button>
+                  </div>
+                </>
+              )}
+            </div>
+          </div>
+        )}
+
+        {/* Teacher Emergency Abort Modal (when not locked) */}
+        {pinModal === 'abort' && !session.locked && (
+          <div className="fixed inset-0 z-50 bg-slate-950/90 flex items-center justify-center p-4">
+            <form
+              onSubmit={(e) => {
+                e.preventDefault();
+                handlePinConfirm('abort');
+              }}
+              className="block-panel max-w-sm w-full p-6 space-y-4"
+            >
               <h3 className="text-base font-bold text-slate-900 dark:text-white">
-                {pinModal === 'abort'
-                  ? 'Hentikan Ujian (PIN Guru)'
-                  : 'Buka Kunci Ujian (PIN Guru)'}
+                Keluar / Batalkan Ujian (Khusus Guru)
               </h3>
+              <p className="text-xs text-slate-600 dark:text-slate-300">
+                Siswa wajib menyelesaikan seluruh soal. Hanya guru dengan sandi rahasia yang dapat
+                menghentikan sesi sebelum selesai.
+              </p>
               <input
                 type="password"
-                inputMode="numeric"
+                autoComplete="off"
+                data-teacher-secret-input="true"
                 value={pinInput}
-                onChange={(e) => setPinInput(e.target.value)}
-                placeholder="Masukkan PIN Guru (default: 1234)"
-                className="w-full min-h-[44px] px-3 rounded-sm border-2 border-slate-300 dark:border-slate-600 bg-white dark:bg-slate-900"
+                onChange={(e) => {
+                  setPinInput(e.target.value);
+                  setPinError('');
+                }}
+                placeholder="Masukkan sandi guru"
+                className="w-full min-h-[44px] px-3 rounded-sm border-2 border-slate-300 dark:border-slate-600 bg-white dark:bg-slate-900 text-slate-900 dark:text-white"
               />
               {pinError && <p className="text-xs text-red-600 font-semibold">{pinError}</p>}
               <div className="flex justify-end gap-2">
@@ -940,15 +1118,11 @@ export const SafeExamRunner: React.FC<SafeExamRunnerProps> = ({
                 >
                   Batal
                 </button>
-                <button
-                  type="button"
-                  onClick={handlePinConfirm}
-                  className="btn-block btn-block-danger text-sm"
-                >
+                <button type="submit" className="btn-block btn-block-danger text-sm">
                   Konfirmasi
                 </button>
               </div>
-            </div>
+            </form>
           </div>
         )}
       </div>
@@ -1034,56 +1208,108 @@ export const SafeExamRunner: React.FC<SafeExamRunnerProps> = ({
           </div>
         </div>
 
-        {/* Full Discussion / Pembahasan (Unlocked ONLY after submit) */}
+        {/* Full Discussion / Pembahasan (SEALED behind Teacher Password!) */}
         <section className="space-y-3">
-          <h3 className="text-lg font-bold text-slate-900 dark:text-white">
-            Pembahasan 20 Soal Pilihan Ganda
-          </h3>
-          {reviewQuestions.map((q, idx) => {
-            const ans = gradedAnswers[q.id];
-            const isCorrect = ans === q.kunci;
-            return (
-              <div
-                key={q.id}
-                className="rounded-sm border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-900 p-4 space-y-2 text-sm"
-              >
-                <div className="flex items-start justify-between gap-3">
-                  <p className="font-semibold text-slate-900 dark:text-white">
-                    {idx + 1}. {q.soal}
-                  </p>
-                  <span
-                    className={`inline-flex items-center gap-1 text-xs font-bold shrink-0 ${
-                      isCorrect
-                        ? 'text-emerald-700 dark:text-emerald-400'
-                        : 'text-red-700 dark:text-red-400'
-                    }`}
-                  >
-                    {isCorrect ? (
-                      <>
-                        <CheckCircle2 className="w-4 h-4" /> Benar
-                      </>
-                    ) : (
-                      <>
-                        <XCircle className="w-4 h-4" /> Salah
-                      </>
-                    )}
-                  </span>
-                </div>
-                <p className="text-xs text-slate-600 dark:text-slate-300">
-                  Jawabanmu:{' '}
-                  <strong>{ans ? `${ans}. ${q.pilihan[ans]}` : 'Tidak dijawab'}</strong>
-                  <span className="mx-2" aria-hidden="true">·</span>
-                  Kunci:{' '}
-                  <strong className="text-emerald-700 dark:text-emerald-400">
-                    {q.kunci}. {q.pilihan[q.kunci]}
-                  </strong>
-                </p>
-                <p className="text-xs sm:text-sm text-slate-700 dark:text-slate-200 bg-slate-50 dark:bg-slate-800 p-2.5 rounded-sm">
-                  <strong>Pembahasan:</strong> {q.pembahasan}
-                </p>
+          {!reviewUnlocked ? (
+            <div className="block-panel p-5 sm:p-6 space-y-3">
+              <div className="flex items-center gap-2 text-slate-900 dark:text-white">
+                <Lock className="w-5 h-5 text-amber-600 dark:text-amber-400 shrink-0" />
+                <h3 className="text-base sm:text-lg font-bold">
+                  Kunci Jawaban &amp; Pembahasan Tersegel (Khusus Guru)
+                </h3>
               </div>
-            );
-          })}
+              <p className="text-sm text-slate-600 dark:text-slate-300">
+                Untuk menjaga kerahasiaan soal, kunci jawaban dan pembahasan 20 soal Pilihan Ganda
+                hanya dapat dibuka oleh guru menggunakan sandi rahasia.
+              </p>
+              <form
+                onSubmit={handleUnlockReviewKeys}
+                className="flex flex-col sm:flex-row sm:items-center gap-2 max-w-md pt-1"
+              >
+                <input
+                  type="password"
+                  autoComplete="off"
+                  value={reviewPinInput}
+                  onChange={(e) => {
+                    setReviewPinInput(e.target.value);
+                    setReviewPinError('');
+                  }}
+                  placeholder="Masukkan sandi guru"
+                  className="flex-1 min-h-[42px] px-3 rounded-sm border-2 border-slate-300 dark:border-slate-600 bg-white dark:bg-slate-900 text-slate-900 dark:text-white text-sm"
+                />
+                <button type="submit" className="btn-block btn-block-gold text-sm">
+                  <KeyRound className="w-4 h-4" />
+                  Buka Segel Kunci
+                </button>
+              </form>
+              {reviewPinError && (
+                <p className="text-xs text-red-600 dark:text-red-400 font-semibold">
+                  {reviewPinError}
+                </p>
+              )}
+            </div>
+          ) : (
+            <>
+              <div className="flex items-center justify-between gap-2">
+                <h3 className="text-lg font-bold text-slate-900 dark:text-white">
+                  Kunci Jawaban &amp; Pembahasan 20 Soal (Mode Guru)
+                </h3>
+                <button
+                  type="button"
+                  onClick={() => setReviewUnlocked(false)}
+                  className="btn-block btn-block-stone text-xs"
+                >
+                  <Lock className="w-3.5 h-3.5" />
+                  Kunci Kembali
+                </button>
+              </div>
+              {reviewQuestions.map((q, idx) => {
+                const ans = gradedAnswers[q.id];
+                const isCorrect = ans === q.kunci;
+                return (
+                  <div
+                    key={q.id}
+                    className="rounded-sm border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-900 p-4 space-y-2 text-sm"
+                  >
+                    <div className="flex items-start justify-between gap-3">
+                      <p className="font-semibold text-slate-900 dark:text-white">
+                        {idx + 1}. {q.soal}
+                      </p>
+                      <span
+                        className={`inline-flex items-center gap-1 text-xs font-bold shrink-0 ${
+                          isCorrect
+                            ? 'text-emerald-700 dark:text-emerald-400'
+                            : 'text-red-700 dark:text-red-400'
+                        }`}
+                      >
+                        {isCorrect ? (
+                          <>
+                            <CheckCircle2 className="w-4 h-4" /> Benar
+                          </>
+                        ) : (
+                          <>
+                            <XCircle className="w-4 h-4" /> Salah
+                          </>
+                        )}
+                      </span>
+                    </div>
+                    <p className="text-xs text-slate-600 dark:text-slate-300">
+                      Jawabanmu:{' '}
+                      <strong>{ans ? `${ans}. ${q.pilihan[ans]}` : 'Tidak dijawab'}</strong>
+                      <span className="mx-2" aria-hidden="true">·</span>
+                      Kunci:{' '}
+                      <strong className="text-emerald-700 dark:text-emerald-400">
+                        {q.kunci}. {q.pilihan[q.kunci]}
+                      </strong>
+                    </p>
+                    <p className="text-xs sm:text-sm text-slate-700 dark:text-slate-200 bg-slate-50 dark:bg-slate-800 p-2.5 rounded-sm">
+                      <strong>Pembahasan:</strong> {q.pembahasan}
+                    </p>
+                  </div>
+                );
+              })}
+            </>
+          )}
         </section>
       </div>
     );

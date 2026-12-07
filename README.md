@@ -9,8 +9,8 @@ Aplikasi web belajar interaktif bertema dunia balok/piksel orisinal untuk siswa 
 - **900 Soal Pilihan Ganda (20/sub-bab) dengan Mode Ujian Aman**:
   - Layar penuh otomatis, acak soal & opsi, kunci jawaban hanya dimuat saat dikumpulkan.
   - Deteksi pindah tab, blur jendela, split-screen, refresh, tombol back, anti-salin/klik kanan, watermark identitas siswa, dan batas pelanggaran dengan auto-kumpul.
-  - Tahan refresh browser via `localStorage` dan dapat dibuka oleh guru menggunakan PIN (bawaan: **`1234`**).
-- **450 Soal Uraian (10/sub-bab, total skor 100)**: Minimal 6 soal *tulis kembali materi* per sub-bab untuk latihan hafalan aktif, plus kunci & rubrik penskoran yang dilindungi PIN Guru.
+  - Wajib menyelesaikan seluruh 20 soal sebelum keluar; setiap pelanggaran langsung mengunci mode ujian dan hanya dapat dibuka kembali oleh guru dengan sandi rahasia.
+- **450 Soal Uraian (10/sub-bab, total skor 100)**: Minimal 6 soal *tulis kembali materi* per sub-bab untuk latihan hafalan aktif, plus kunci & rubrik penskoran yang tersegel sandi rahasia guru.
 - **Pusat Cetak A4 (`/cetak`)**: Format resmi hitam-putih hemat tinta (**A4 portrait, Times New Roman 11 pt**, margin 20/15/20/20 mm) untuk Materi Lengkap, Soal PG, Soal Uraian, **Paket Belajar Hafalan** (termasuk lembar *Tulis Ulang Materi* bergaris kosong), dan Laporan Ujian Guru.
 - **Pemandu Suara MauPintar**: Memprioritaskan audio statis di `/public/audio/` dengan fallback otomatis `speechSynthesis` Bahasa Indonesia, dilengkapi subtitle & kontrol Play/Pause/Ulang/Lewati/Lambat/Bisu. Tidak aktif membacakan soal selama ujian berlangsung.
 - **Panel Guru (`/pengaturan`)**: Ubah PIN, atur durasi & batas pelanggaran ujian, lihat rekap laporan siswa, ekspor **CSV**, dan cetak laporan A4.
@@ -18,8 +18,8 @@ Aplikasi web belajar interaktif bertema dunia balok/piksel orisinal untuk siswa 
 ## Asumsi Bawaan
 
 - Agama aktif bawaan: Pendidikan Agama Islam & Budi Pekerti (slot agama lain tercatat pada struktur data).
-- PIN Guru bawaan: `1234` (dapat diubah di menu **Pengaturan & Guru**).
-- Durasi ujian bawaan: `30 menit` | Batas pelanggaran bawaan: `3 kali`.
+- Panel Guru & seluruh kunci jawaban tersegel dengan **sandi rahasia guru** (tidak ditampilkan di antarmuka maupun dokumentasi).
+- Durasi ujian bawaan: `30 menit` | Mode pelanggaran: **Kunci seketika** (wajib buka segel dengan sandi guru).
 - Model offline/build-time: Gambar `gemini-3.1-flash-lite-image`, TTS `gemini-3.8-flash-lite-tts` (tidak ada panggilan API Gemini dari browser siswa).
 
 ## Menjalankan & Memvalidasi

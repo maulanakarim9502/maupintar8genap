@@ -33,8 +33,8 @@ import {
   clearExamReports,
   exportReportsToCsv,
   getExamReports,
-  getTeacherPin,
   setTeacherPin,
+  verifyTeacherSecret,
 } from '../utils/storage';
 import { voiceEngine } from '../utils/voice';
 import { PixelIcon } from './PixelIcons';
@@ -217,25 +217,26 @@ export const SettingsAndTeacherPage: React.FC<SettingsAndTeacherPageProps> = ({
 
   const handleUnlock = (e: React.FormEvent) => {
     e.preventDefault();
-    if (pinInput.trim() === getTeacherPin()) {
+    const res = verifyTeacherSecret(pinInput);
+    if (res.ok) {
       setUnlocked(true);
       setPinError('');
       setPinInput('');
       setReports(getExamReports());
     } else {
-      setPinError('PIN Guru tidak cocok.');
+      setPinError(res.error || 'Sandi guru tidak sesuai.');
     }
   };
 
   const handleChangePin = (e: React.FormEvent) => {
     e.preventDefault();
-    if (newPin.trim().length < 4) {
-      setPinSavedMsg('PIN minimal 4 karakter.');
+    if (newPin.trim().length < 6) {
+      setPinSavedMsg('Sandi baru minimal 6 karakter.');
       return;
     }
     setTeacherPin(newPin.trim());
     setNewPin('');
-    setPinSavedMsg('PIN Guru berhasil diperbarui.');
+    setPinSavedMsg('Sandi Guru berhasil diperbarui.');
     window.setTimeout(() => setPinSavedMsg(''), 3000);
   };
 
@@ -401,30 +402,30 @@ export const SettingsAndTeacherPage: React.FC<SettingsAndTeacherPageProps> = ({
         <div className="flex items-center gap-2">
           <KeyRound className="w-5 h-5 text-amber-600 dark:text-amber-400" />
           <h2 className="text-xl font-bold text-slate-900 dark:text-white">
-            Panel Guru (Dilindungi PIN)
+            Panel Guru (Tersegel Sandi)
           </h2>
         </div>
 
         {!unlocked ? (
           <form onSubmit={handleUnlock} className="max-w-sm space-y-3">
             <p className="text-sm text-slate-600 dark:text-slate-300">
-              Masukkan PIN Guru untuk mengatur batas pelanggaran ujian, durasi ujian, melihat
-              laporan siswa, dan mengekspor CSV. PIN bawaan adalah <strong>1234</strong>.
+              Area ini tersegel khusus untuk guru. Masukkan sandi rahasia guru untuk mengatur
+              ujian, melihat laporan siswa, dan mengekspor CSV.
             </p>
             <input
               type="password"
-              inputMode="numeric"
+              autoComplete="off"
               value={pinInput}
               onChange={(e) => {
                 setPinInput(e.target.value);
                 setPinError('');
               }}
-              placeholder="Masukkan PIN Guru"
+              placeholder="Masukkan sandi guru"
               className="w-full px-3 py-2 text-sm border-2 border-slate-300 dark:border-slate-600 rounded bg-white dark:bg-slate-900 text-slate-900 dark:text-white"
             />
             {pinError && <p className="text-xs text-red-600 dark:text-red-400">{pinError}</p>}
             <button type="submit" className="btn-block btn-block-gold text-sm">
-              Masuk Panel Guru
+              Buka Segel Panel Guru
             </button>
           </form>
         ) : (
@@ -473,15 +474,15 @@ export const SettingsAndTeacherPage: React.FC<SettingsAndTeacherPageProps> = ({
                 className="border border-slate-200 dark:border-slate-700 rounded p-4 space-y-2"
               >
                 <label className="block text-xs font-bold text-slate-700 dark:text-slate-300">
-                  Ubah PIN Guru
+                  Ubah Sandi Guru
                 </label>
                 <div className="flex gap-2">
                   <input
                     type="password"
-                    inputMode="numeric"
+                    autoComplete="off"
                     value={newPin}
                     onChange={(e) => setNewPin(e.target.value)}
-                    placeholder="PIN baru (min 4)"
+                    placeholder="Sandi baru (min 6)"
                     className="flex-1 min-w-0 px-2.5 py-1.5 text-sm border border-slate-300 dark:border-slate-600 rounded bg-white dark:bg-slate-900 text-slate-900 dark:text-white"
                   />
                   <button type="submit" className="btn-block btn-block-primary text-xs !min-h-[36px] !px-3">

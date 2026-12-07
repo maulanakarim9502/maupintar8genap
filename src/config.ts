@@ -5,8 +5,10 @@ export const FASE_LABEL = 'Kurikulum Merdeka (Fase D)';
 export const WILAYAH_LABEL = 'Kecamatan Porong, Kabupaten Sidoarjo';
 export const LOGO_URL = '/assets/aistudio/logo_maupintar_282e2273.png';
 
-export const DEFAULT_TEACHER_PIN = '1234';
-export const DEFAULT_MAX_VIOLATIONS = 3;
+export const TEACHER_AUTH_SALT = 'dbk8-porong-salt::';
+export const DEFAULT_TEACHER_HASH =
+  'a8aca57597045e557ee1898fb1837bc79379037cc67322a7e2f67d6d5a0856e0';
+export const DEFAULT_MAX_VIOLATIONS = 1;
 export const DEFAULT_EXAM_MINUTES = 30;
 
 export const STORAGE_KEYS = {
@@ -14,7 +16,8 @@ export const STORAGE_KEYS = {
   PROGRESS: 'dbk8_progress_v1',
   EXAM_ACTIVE: 'dbk8_exam_active_v1',
   EXAM_REPORTS: 'dbk8_exam_reports_v1',
-  TEACHER_PIN: 'dbk8_teacher_pin_v1',
+  TEACHER_PIN: 'dbk8_teacher_secret_v2',
+  TEACHER_FAIL: 'dbk8_teacher_fail_v1',
   WELCOME_SEEN: 'dbk8_welcome_seen_v1',
 } as const;
 

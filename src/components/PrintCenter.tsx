@@ -4,7 +4,7 @@ import { Printer, CheckSquare, Square, KeyRound, FileText, BookOpen, ShieldCheck
 import { APP_NAME, FASE_LABEL, JENJANG_LABEL, WILAYAH_LABEL } from '../config';
 import { getAllSubBabRefs, kurikulum, loadSubBabById } from '../data/loader';
 import type { ExamReport, MateriBlock, PilihanKey, SubBabData } from '../types';
-import { getExamReports, getTeacherPin } from '../utils/storage';
+import { getExamReports, verifyTeacherSecret } from '../utils/storage';
 
 type PrintDocType = 'materi' | 'pilgan' | 'uraian' | 'paket-hafalan' | 'laporan-ujian';
 
@@ -100,13 +100,14 @@ export const PrintCenter: React.FC<PrintCenterProps> = ({
 
   const handleUnlockTeacher = (e: React.FormEvent) => {
     e.preventDefault();
-    if (pinInput.trim() === getTeacherPin()) {
+    const res = verifyTeacherSecret(pinInput);
+    if (res.ok) {
       setTeacherUnlocked(true);
       setIncludeKeys(true);
       setPinError('');
       setPinInput('');
     } else {
-      setPinError('PIN Guru salah.');
+      setPinError(res.error || 'Sandi guru tidak sesuai.');
     }
   };
 
@@ -658,17 +659,17 @@ export const PrintCenter: React.FC<PrintCenterProps> = ({
                     <KeyRound className="w-4 h-4 text-slate-500" />
                     <input
                       type="password"
-                      inputMode="numeric"
+                      autoComplete="off"
                       value={pinInput}
                       onChange={(e) => {
                         setPinInput(e.target.value);
                         setPinError('');
                       }}
-                      placeholder="PIN Guru u/ kunci"
-                      className="w-36 px-2.5 py-1.5 text-xs border border-slate-300 dark:border-slate-600 rounded bg-white dark:bg-slate-900 text-slate-900 dark:text-white"
+                      placeholder="Sandi guru u/ kunci"
+                      className="w-40 px-2.5 py-1.5 text-xs border border-slate-300 dark:border-slate-600 rounded bg-white dark:bg-slate-900 text-slate-900 dark:text-white"
                     />
                     <button type="submit" className="btn-block btn-block-stone text-xs !min-h-[34px] !py-1 !px-3">
-                      Buka Kunci
+                      Buka Segel
                     </button>
                     {pinError && <span className="text-xs text-red-600">{pinError}</span>}
                   </form>
