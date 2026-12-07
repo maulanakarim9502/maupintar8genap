@@ -1,0 +1,146 @@
+{
+  "id": "informatika-5-1",
+  "mapel": "informatika",
+  "mapelNama": "Informatika",
+  "babNo": 5,
+  "babJudul": "Jaringan Komputer dan Internet",
+  "subBabNo": 1,
+  "subBabJudul": "Jaringan Lokal, Internet, Komunikasi Data, dan Keamanan",
+  "verifikasi": false,
+  "modulPorong": "Modul pendamping Porong: belum tersedia",
+  "cp": [
+    "Memahami konektivitas jaringan lokal dan internet, komunikasi data via ponsel, konsep routing sederhana, serta proteksi data saat berselancar di internet."
+  ],
+  "atp": [
+    "Membedakan jaringan lokal (LAN) dan internet beserta perangkat utamanya (router, switch, modem, access point).",
+    "Menjelaskan konsep alamat IP, paket data, dan routing sederhana secara aman.",
+    "Mengidentifikasi ancaman phishing dan cara mengamankan akun/data pribadi (HTTPS, kata sandi kuat, 2FA)."
+  ],
+  "kataKunci": [
+    { "istilah": "LAN (Local Area Network)", "arti": "Jaringan komputer yang menghubungkan perangkat dalam area terbatas, seperti satu lab sekolah atau rumah.", "contohKalimat": "Komputer di lab SMP Porong terhubung melalui jaringan LAN." },
+    { "istilah": "Internet", "arti": "Interconnected Network; jaringan global raksasa yang menghubungkan jutaan jaringan komputer di seluruh dunia.", "contohKalimat": "Internet memudahkan siswa mengakses buku SIBI Kemendikbud." },
+    { "istilah": "Router", "arti": "Perangkat jaringan yang bertugas meneruskan dan menentukan jalur (routing) paket data antarjaringan.", "contohKalimat": "Router Wi-Fi menghubungkan perangkat di sekolah ke internet." },
+    { "istilah": "Alamat IP", "arti": "Nomor identitas unik yang diberikan ke setiap perangkat dalam jaringan agar data sampai ke tujuan tepat.", "contohKalimat": "Seperti alamat rumah, alamat IP memastikan paket data tidak salah kirim." },
+    { "istilah": "HTTPS", "arti": "Hypertext Transfer Protocol Secure; protokol web aman yang mengenkripsi (menyandikan) data.", "contohKalimat": "Pastikan alamat situs diawali https:// dan ikon gembok sebelum login." },
+    { "istilah": "Phishing", "arti": "Upaya penipuan digital yang menyamar sebagai pihak resmi untuk mencuri kata sandi, OTP, atau data pribadi.", "contohKalimat": "Jangan mengeklik tautan hadiah mencurigakan karena bisa berupa phishing." }
+  ],
+  "pemantik": [
+    "Ketika kamu mengirim pesan dari HP di Porong ke saudaramu di luar pulau, bagaimana pesan itu tahu harus sampai ke HP yang tepat?",
+    "Mengapa kita tidak boleh membagikan kode OTP atau kata sandi kepada siapa pun?"
+  ],
+  "pengertian": {
+    "istilah": "Jaringan Komputer dan Keamanan Data",
+    "definisi": "Jaringan komputer adalah sekumpulan dua atau lebih perangkat komputasi (komputer, laptop, ponsel, printer) yang saling terhubung melalui kabel atau nirkabel (Wi-Fi/seluler) untuk bertukar data dan berbagi sumber daya secara efisien dan aman.",
+    "contoh": [
+      "Di sekolah (Porong): komputer-komputer di laboratorium saling berbagi satu printer melalui jaringan lokal (LAN).",
+      "Di rumah: laptop, tablet, dan ponsel terhubung ke satu router Wi-Fi untuk mengakses sumber belajar daring.",
+      "Di ponsel: komunikasi data melalui BTS (Base Transceiver Station) jaringan seluler 4G/5G saat berada di luar rumah."
+    ],
+    "penerapan": "Memahami jaringan dan proteksi data melindungi siswa dari pencurian akun, tautan phishing, malware, dan kebocoran data pribadi.",
+    "kaitanKonsep": "Pengiriman data melalui internet menggunakan konsep enkripsi (pengkodean pesan) yang juga berkaitan dengan logika algoritma pada bab pemrograman."
+  },
+  "materi": [
+    { "tipe": "gambarRef", "gambarIndex": 0 },
+    { "tipe": "subjudul", "isi": "1. Perbandingan LAN, MAN, WAN, dan Internet" },
+    {
+      "tipe": "tabel",
+      "header": ["Jenis Jaringan", "Cakupan Wilayah", "Contoh"],
+      "rows": [
+        ["PAN (Personal Area Network)", "Sangat dekat (1–10 meter)", "Koneksi Bluetooth HP ke earphone atau smartwatch."],
+        ["LAN (Local Area Network)", "Satu ruangan/gedung (sekolah, rumah)", "Lab komputer SMP, Wi-Fi rumah."],
+        ["MAN (Metropolitan Area Network)", "Satu kota/kabupaten", "Jaringan antarkantor dinas di Kabupaten Sidoarjo."],
+        ["WAN / Internet", "Antarnegara hingga seluruh dunia", "Akses laman web global, surel, e-learning."]
+      ]
+    },
+    { "tipe": "subjudul", "isi": "2. Bagaimana Data Dikirim? (Paket Data & Routing)" },
+    {
+      "tipe": "paragraf",
+      "isi": "Saat kita mengirim foto atau membuka situs web, data besar tidak dikirim utuh sekaligus, melainkan dipecah menjadi potongan-potongan kecil yang disebut paket data. Setiap paket dilengkapi alamat IP pengirim dan tujuan. Perangkat router kemudian memilih rute (routing) tercepat yang sedang lancar. Setibanya di tujuan, seluruh paket disusun kembali menjadi file utuh."
+    },
+    {
+      "tipe": "rumus",
+      "judul": "Pseudokode Sederhana: Pemeriksaan Keamanan Tautan (Aman)",
+      "simbol": "JIKA alamat diawali 'https://' DAN domain resmi MAKA buka_situs\nSELAIN ITU tampilkan 'Waspada! Periksa ulang tautan sebelum klik.'",
+      "keterangan": "Contoh logika percabangan sederhana untuk membiasakan kewaspadaan sebelum mengeklik tautan asing."
+    },
+    { "tipe": "subjudul", "isi": "3. Lima Aturan Emas Keamanan Berselancar di Internet" },
+    {
+      "tipe": "daftar",
+      "items": [
+        "Gunakan situs berprotokol HTTPS (terenkripsi) terutama saat memasukkan data.",
+        "Buat kata sandi (password) kuat: minimal 8–12 karakter, campuran huruf besar, kecil, angka, dan simbol; jangan pakai tanggal lahir!",
+        "Aktifkan verifikasi dua langkah (2FA) dan JANGAN pernah membagikan kode OTP kepada siapa pun.",
+        "Waspadai phishing: abaikan tautan undian gratis atau pesan panik yang meminta login ulang dari pengirim tidak dikenal.",
+        "Hindari memasukkan kata sandi akun penting ketika memakai Wi-Fi publik yang tidak terpercaya."
+      ]
+    }
+  ],
+  "hafalkan": [
+    "LAN = jaringan area lokal (1 gedung/sekolah); Internet = jaringan global antarjaringan di seluruh dunia.",
+    "Router berfungsi menentukan jalur (routing) dan meneruskan paket data antarjaringan.",
+    "Alamat IP adalah nomor identitas unik perangkat dalam jaringan.",
+    "Data dikirim di internet dalam potongan kecil bernama paket data, lalu disusun ulang di tujuan.",
+    "Komunikasi data ponsel terhubung melalui menara pemancar BTS (Base Transceiver Station).",
+    "HTTPS mengenkripsi data agar tidak mudah disadap pihak lain saat melintasi jaringan.",
+    "Phishing adalah penipuan menyamar sebagai pihak resmi untuk mencuri password/OTP/data pribadi."
+  ],
+  "tahukahKamu": "Sebagian besar lalu lintas internet antarbenua di dunia (lebih dari 95%) ternyata tidak lewat satelit, melainkan melalui kabel serat optik (fiber optic) yang terbentang di dasar samudra!",
+  "rangkuman": [
+    "Jaringan komputer memudahkan berbagi data dan perangkat mulai dari skala PAN, LAN, MAN, hingga WAN/Internet.",
+    "Pengiriman data memanfaatkan pemecahan paket data, alamat IP, dan mekanisme routing oleh router.",
+    "Keamanan daring dijaga melalui HTTPS, kata sandi kuat, 2FA, menjaga kerahasiaan OTP, dan waspada phishing."
+  ],
+  "sumber": [
+    { "jenis": "buku", "judul": "Informatika untuk SMP Kelas VIII", "penulis": "Vania Natali, Mewati Ayub, Maresha Caroline Wijanto, dkk.", "penerbit": "Pusat Perbukuan, BSKAP, Kemendikbudristek", "tahun": 2021, "halaman": "111–134 (estimasi)", "url": "https://buku.kemdikbud.go.id" },
+    { "jenis": "regulasi", "judul": "Capaian Pembelajaran Fase D — Keputusan Kepala BSKAP No. 046/H/KR/2025", "penerbit": "Kemendikdasmen", "tahun": 2025, "halaman": "Lampiran Informatika" },
+    { "jenis": "modul-lokal", "judul": "Modul pendamping Porong: belum tersedia", "penerbit": "Belum diunggah", "tahun": "-", "halaman": "-" }
+  ],
+  "gambar": [
+    {
+      "file": "/src/assets/images/informatika_jaringan_data_1796569067084.jpg",
+      "caption": "Ilustrasi jaringan lokal (LAN) sekolah: satu router pusat menghubungkan komputer meja, laptop, tablet, printer bersama, dan koneksi server awan (cloud/internet).",
+      "alt": "Diagram isometrik router Wi-Fi terhubung ke komputer, laptop, tablet, printer, dan cloud",
+      "prompt": "Clean semi-realistic educational isometric illustration of a simple school local area network showing a central Wi-Fi router connected with neat lines to a desktop computer, laptop, tablet, printer, and a cloud server icon, on a pure white background, crisp friendly colors, no text, no labels, no letters, no logos.",
+      "model": "gemini-3.1-flash-lite-image",
+      "dibuatAI": true,
+      "statusCek": "ok",
+      "catatanCek": "Bebas teks, latar putih bersih, komponen router/PC/laptop/tablet/printer/cloud sangat jelas untuk cetak A4.",
+      "tersedia": true
+    }
+  ],
+  "pilgan": [
+    { "id": "inf-5-1-pg1", "indikator": "Memahami kepanjangan LAN", "soal": "Jaringan komputer yang hanya mencakup area terbatas seperti satu laboratorium sekolah atau rumah disebut ....", "pilihan": { "A": "LAN (Local Area Network)", "B": "WAN (Wide Area Network)", "C": "Internet global", "D": "Satelit orbit" }, "kunci": "A", "pembahasan": "LAN melayani area terbatas seperti rumah, kelas, atau satu gedung sekolah.", "level": "mudah" },
+    { "id": "inf-5-1-pg2", "indikator": "Mengenal fungsi router", "soal": "Perangkat jaringan yang bertugas menentukan jalur terbaik (routing) dan meneruskan paket data antarjaringan adalah ....", "pilihan": { "A": "printer", "B": "router", "C": "scanner", "D": "speaker" }, "kunci": "B", "pembahasan": "Router mengarahkan paket data antara jaringan lokal dan internet.", "level": "mudah" },
+    { "id": "inf-5-1-pg3", "indikator": "Memahami arti alamat IP", "soal": "Nomor identitas unik pada setiap perangkat dalam jaringan agar data tidak salah tujuan disebut ....", "pilihan": { "A": "kode pos", "B": "nomor seri monitor", "C": "alamat IP (IP Address)", "D": "ukuran layar" }, "kunci": "C", "pembahasan": "IP Address berfungsi seperti alamat rumah digital bagi setiap perangkat di jaringan.", "level": "mudah" },
+    { "id": "inf-5-1-pg4", "indikator": "Mengenal protokol web aman", "soal": "Awalan alamat situs web yang menandakan komunikasi data terenkripsi lebih aman adalah ....", "pilihan": { "A": "http://", "B": "file://", "C": "ftp://", "D": "https://" }, "kunci": "D", "pembahasan": "Huruf 'S' pada HTTPS berarti Secure (terenkripsi dengan SSL/TLS).", "level": "mudah" },
+    { "id": "inf-5-1-pg5", "indikator": "Mengenal contoh jaringan PAN", "soal": "Menghubungkan ponsel ke earphone nirkabel menggunakan Bluetooth jarak 2 meter termasuk contoh ....", "pilihan": { "A": "PAN (Personal Area Network)", "B": "MAN (Metropolitan Area Network)", "C": "WAN (Wide Area Network)", "D": "jaringan antarbenua" }, "kunci": "A", "pembahasan": "PAN menjangkau jarak sangat dekat untuk perangkat pribadi (sekitar 1–10 meter).", "level": "mudah" },
+    { "id": "inf-5-1-pg6", "indikator": "Memahami arti phishing", "soal": "Tindakan penipuan daring yang menyamar sebagai lembaga resmi untuk mencuri password atau kode OTP disebut ....", "pilihan": { "A": "routing", "B": "phishing", "C": "tethering", "D": "buffering" }, "kunci": "B", "pembahasan": "Phishing memancing korban menyerahkan data rahasia lewat pesan atau situs palsu.", "level": "sedang" },
+    { "id": "inf-5-1-pg7", "indikator": "Memahami fungsi BTS pada ponsel", "soal": "Saat berada di luar jangkauan Wi-Fi, ponsel terhubung ke jaringan seluler melalui menara pemancar yang disebut ....", "pilihan": { "A": "CPU", "B": "RAM", "C": "BTS (Base Transceiver Station)", "D": "BIOS" }, "kunci": "C", "pembahasan": "BTS menerima dan meneruskan sinyal radio komunikasi data seluler ponsel.", "level": "sedang" },
+    { "id": "inf-5-1-pg8", "indikator": "Memahami konsep paket data", "soal": "Mengapa file besar yang dikirim melalui internet dipecah menjadi potongan kecil (paket data)?", "pilihan": { "A": "agar file otomatis terhapus di tengah jalan", "B": "supaya komputer cepat panas", "C": "karena internet hanya menerima teks 1 huruf", "D": "agar pengiriman lebih efisien, bisa memilih jalur lancar, dan mudah dikirim ulang bila ada yang rusak" }, "kunci": "D", "pembahasan": "Packet switching membuat jaringan efisien dan andal: jika 1 paket hilang, hanya paket itu yang dikirim ulang.", "level": "sedang" },
+    { "id": "inf-5-1-pg9", "indikator": "Mengenal arti enkripsi", "soal": "Proses menyandikan data asli menjadi kode rahasia agar tidak bisa dibaca pihak yang tidak berwenang disebut ....", "pilihan": { "A": "enkripsi", "B": "unduhan", "C": "pencetakan", "D": "pemformatan" }, "kunci": "A", "pembahasan": "Enkripsi melindungi kerahasiaan data; proses mengembalikannya disebut dekripsi.", "level": "sedang" },
+    { "id": "inf-5-1-pg10", "indikator": "Memilih kata sandi yang kuat", "soal": "Di antara pilihan berikut, manakah contoh kata sandi (password) yang PALING kuat dan aman?", "pilihan": { "A": "12345678", "B": "P0r0ng#B3lajar!26", "C": "bima2012", "D": "password" }, "kunci": "B", "pembahasan": "Kombinasi panjang, huruf besar, huruf kecil, angka, dan simbol sulit ditebak.", "level": "sedang" },
+    { "id": "inf-5-1-pg11", "indikator": "Mengenal media transmisi kabel cepat", "soal": "Kabel jaringan yang mengirimkan data menggunakan pulsa cahaya berkecepatan sangat tinggi adalah ....", "pilihan": { "A": "kabel listrik biasa", "B": "tali rafia", "C": "kabel serat optik (fiber optic)", "D": "kawat jemuran" }, "kunci": "C", "pembahasan": "Fiber optic menghantarkan sinyal cahaya dengan kecepatan tinggi dan minim gangguan.", "level": "sedang" },
+    { "id": "inf-5-1-pg12", "indikator": "Memahami fungsi tethering", "soal": "Membagikan koneksi internet data seluler dari satu ponsel ke laptop agar bisa mengerjakan tugas sekolah disebut ....", "pilihan": { "A": "phishing", "B": "hacking", "C": "formatting", "D": "tethering / hotspot" }, "kunci": "D", "pembahasan": "Tethering menjadikan ponsel sebagai titik akses (hotspot) sementara bagi perangkat lain.", "level": "sedang" },
+    { "id": "inf-5-1-pg13", "indikator": "Mengenal manfaat berbagi printer di LAN", "soal": "Sebuah lab komputer SMP memiliki 20 PC dan 1 printer yang terhubung dalam jaringan LAN. Manfaat utama konfigurasi tersebut adalah ....", "pilihan": { "A": "menghemat biaya perangkat keras karena 20 PC bisa mencetak ke 1 printer bersama", "B": "membuat 19 PC tidak bisa dinyalakan", "C": "menghapus semua file dokumen siswa", "D": "memperberat beban listrik 20 kali lipat" }, "kunci": "A", "pembahasan": "Resource sharing (berbagi printer/file) adalah keunggulan utama jaringan LAN.", "level": "sedang" },
+    { "id": "inf-5-1-pg14", "indikator": "Memahami jaringan MAN", "soal": "Jaringan yang menghubungkan kantor-kantor pemerintahan di berbagai kecamatan dalam satu Kabupaten Sidoarjo termasuk skala ....", "pilihan": { "A": "PAN", "B": "MAN (Metropolitan Area Network)", "C": "Bluetooth", "D": "USB" }, "kunci": "B", "pembahasan": "MAN mencakup satu kota atau kabupaten.", "level": "sedang" },
+    { "id": "inf-5-1-pg15", "indikator": "Menganalisis pesan phishing (HOTS)", "soal": "Kamu menerima SMS dari nomor tidak dikenal: 'Selamat! Anda menang laptop, klik bit.ly/hadiah-palsu dan masukkan kode OTP yang masuk.' Tindakan paling tepat adalah ....", "pilihan": { "A": "segera mengeklik dan mengirim kode OTP", "B": "meneruskan SMS itu ke grup kelas", "C": "mengabaikan, tidak mengeklik tautan, tidak membagikan OTP, dan memblokir nomornya", "D": "mengirim foto kartu pelajar dan alamat rumah" }, "kunci": "C", "pembahasan": "Ciri khas phishing adalah iming-iming hadiah, tautan mencurigakan, dan permintaan kode OTP.", "level": "sulit" },
+    { "id": "inf-5-1-pg16", "indikator": "Menganalisis rute jaringan / routing (HOTS)", "soal": "Paket data dari Router A ke D dapat lewat jalur A–B–D (waktu 15 ms) atau A–C–D (waktu 8 ms). Jika jalur C sedang macet total/putus, apa yang dilakukan router?", "pilihan": { "A": "mematikan internet seluruh dunia", "B": "menghapus akun pengirim", "C": "memaksa lewat C tanpa henti selamanya", "D": "mengalihkan paket data melalui jalur alternatif A–B–D" }, "kunci": "D", "pembahasan": "Routing dinamis secara otomatis memilih jalur alternatif ketika jalur utama terputus.", "level": "sulit" },
+    { "id": "inf-5-1-pg17", "indikator": "Mengevaluasi keamanan Wi-Fi publik (HOTS)", "soal": "Saat berada di kafe yang menyediakan Wi-Fi gratis tanpa kata sandi, aktivitas mana yang PALING BERISIKO dilakukan?", "pilihan": { "A": "login ke akun perbankan atau email utama pada situs tanpa HTTPS", "B": "membaca jadwal kereta api di situs resmi HTTPS", "C": "melihat prakiraan cuaca Sidoarjo", "D": "membaca berita pendidikan nasional" }, "kunci": "A", "pembahasan": "Pada Wi-Fi terbuka, lalu lintas tanpa enkripsi HTTPS rentan disadap pihak lain di jaringan yang sama.", "level": "sulit" },
+    { "id": "inf-5-1-pg18", "indikator": "Menyelesaikan gangguan koneksi dasar (HOTS)", "soal": "Laptop di lab tidak bisa membuka situs web, padahal teman di sebelah lancar memakai Wi-Fi yang sama. Langkah pemeriksaan logis pertama adalah ....", "pilihan": { "A": "membeli laptop baru saat itu juga", "B": "mengecek apakah mode pesawat aktif, status Wi-Fi tersambung, dan alamat situs benar", "C": "memukul keyboard dengan keras", "D": "mencabut listrik seluruh sekolah" }, "kunci": "B", "pembahasan": "Troubleshooting dasar dimulai dari pemeriksaan paling sederhana pada perangkat lokal (Wi-Fi/airplane mode/URL).", "level": "sulit" },
+    { "id": "inf-5-1-pg19", "indikator": "Memahami manfaat 2FA (HOTS)", "soal": "Mengapa mengaktifkan verifikasi dua langkah (2FA) membuat akun belajar lebih aman meskipun seseorang tak sengaja mengetahui password-mu?", "pilihan": { "A": "karena 2FA menghapus password sepenuhnya", "B": "karena 2FA mempercepat kuota internet", "C": "karena pelaku tetap memerlukan faktor kedua (seperti kode OTP/aplikasi autentikator) di perangkat pemilik asli", "D": "karena 2FA mematikan layar semua komputer di dunia" }, "kunci": "C", "pembahasan": "2FA menambah lapisan pengaman kedua selain password.", "level": "sulit" },
+    { "id": "inf-5-1-pg20", "indikator": "Menganalisis hasil pseudokode keamanan (HOTS)", "soal": "Perhatikan pseudokode: JIKA alamat diawali 'https://' DAN domain resmi MAKA buka_situs SELAIN ITU tampilkan 'Waspada!'. Jika tautan adalah 'http://situs-palsu.xyz', keluarannya adalah ....", "pilihan": { "A": "buka_situs", "B": "halaman tidak menampilkan apa pun", "C": "password otomatis terkirim", "D": "Waspada!" }, "kunci": "D", "pembahasan": "Operator logika DAN mengharuskan kedua syarat benar; karena keduanya salah, cabang SELAIN ITU ('Waspada!') dijalankan.", "level": "sulit" }
+  ],
+  "uraian": [
+    { "id": "inf-5-1-u1", "indikator": "Menuliskan pengertian jaringan komputer & contoh", "soal": "Tuliskan kembali pengertian jaringan komputer beserta 3 contohnya di sekolah, rumah, dan ponsel!", "skor": 10, "tulisKembali": true, "jumlahGaris": 4, "kunci": "Jaringan komputer adalah dua atau lebih perangkat komputasi yang saling terhubung (kabel/nirkabel) untuk bertukar data dan berbagi sumber daya. Contoh: LAN lab sekolah berbagi printer, Wi-Fi rumah, dan jaringan seluler BTS di ponsel.", "pedoman": "Pengertian (4) + 3 contoh (6)." },
+    { "id": "inf-5-1-u2", "indikator": "Membedakan PAN, LAN, MAN, WAN/Internet", "soal": "Tuliskan kembali perbedaan cakupan wilayah dari PAN, LAN, MAN, dan WAN/Internet!", "skor": 12, "tulisKembali": true, "jumlahGaris": 4, "kunci": "PAN: sangat dekat (1–10 m, Bluetooth). LAN: 1 ruangan/gedung (sekolah/rumah). MAN: 1 kota/kabupaten. WAN/Internet: antarnegara hingga seluruh dunia.", "pedoman": "Masing-masing 3 poin." },
+    { "id": "inf-5-1-u3", "indikator": "Menjelaskan router & alamat IP", "soal": "Tuliskan kembali fungsi router dan fungsi alamat IP dalam jaringan komputer!", "skor": 10, "tulisKembali": true, "jumlahGaris": 3, "kunci": "Router menentukan jalur terbaik (routing) dan meneruskan paket data antarjaringan. Alamat IP adalah nomor identitas unik perangkat agar data sampai ke tujuan tepat.", "pedoman": "Router (5) + IP Address (5)." },
+    { "id": "inf-5-1-u4", "indikator": "Menjelaskan konsep paket data", "soal": "Tuliskan kembali bagaimana sebuah foto besar dikirimkan dari HP-mu menuju HP temanmu melalui internet (konsep paket data)!", "skor": 10, "tulisKembali": true, "jumlahGaris": 4, "kunci": "File besar dipecah menjadi paket-paket data kecil berisi alamat IP pengirim dan tujuan, diarahkan oleh router melalui rute tercepat, lalu disusun kembali menjadi foto utuh di perangkat penerima.", "pedoman": "Alur lengkap: pecah paket (4), routing/IP (3), susun ulang (3)." },
+    { "id": "inf-5-1-u5", "indikator": "Menjelaskan HTTPS dan enkripsi", "soal": "Tuliskan kembali apa itu HTTPS dan mengapa enkripsi penting saat berselancar di internet!", "skor": 9, "tulisKembali": true, "jumlahGaris": 3, "kunci": "HTTPS (Hypertext Transfer Protocol Secure) adalah protokol web aman yang mengenkripsi (menyandikan) data sehingga tidak mudah dibaca atau disadap pihak tak berwenang.", "pedoman": "HTTPS (4) + manfaat enkripsi (5)." },
+    { "id": "inf-5-1-u6", "indikator": "Menjelaskan phishing & 4 aturan aman", "soal": "Tuliskan kembali pengertian phishing serta 4 aturan emas keamanan berselancar di internet!", "skor": 11, "tulisKembali": true, "jumlahGaris": 4, "kunci": "Phishing adalah penipuan menyamar sebagai pihak resmi untuk mencuri password/OTP/data pribadi. Aturan: pakai HTTPS, password kuat, aktifkan 2FA & jaga OTP, jangan klik tautan mencurigakan, hati-hati Wi-Fi publik.", "pedoman": "Phishing (3) + 4 aturan × 2 poin (8)." },
+    { "id": "inf-5-1-u7", "indikator": "Menganalisis ciri password kuat", "soal": "Mengapa kata sandi '12345678' atau tanggal lahir sangat berbahaya? Berikan 1 contoh pola kata sandi yang jauh lebih kuat!", "skor": 9, "tulisKembali": false, "jumlahGaris": 3, "kunci": "Karena sangat mudah ditebak oleh manusia maupun program otomatis. Contoh kuat: campuran huruf besar, kecil, angka, dan simbol minimal 8–12 karakter (misalnya S!d0arj0#2026).", "pedoman": "Alasan (5) + contoh valid bukan data pribadi (4)." },
+    { "id": "inf-5-1-u8", "indikator": "Menyelesaikan soal routing jalur tercepat", "soal": "Terdapat 2 rute dari A ke D: rute 1 (A→B→D) butuh 6 ms + 9 ms; rute 2 (A→C→D) butuh 4 ms + 7 ms. Rute mana yang lebih cepat dan berapa selisih waktunya?", "skor": 9, "tulisKembali": false, "jumlahGaris": 3, "kunci": "Rute 1 = 15 ms. Rute 2 = 11 ms. Rute 2 (A→C→D) lebih cepat dengan selisih 4 ms.", "pedoman": "Hitung rute 1 & 2 (6) + simpulan & selisih 4 ms (3)." },
+    { "id": "inf-5-1-u9", "indikator": "Menangani pesan mencurigakan", "soal": "Temanmu hampir memberikan kode OTP akun belajarnya kepada penelepon yang mengaku petugas lomba daring. Apa yang harus kamu sarankan kepadanya?", "skor": 10, "tulisKembali": false, "jumlahGaris": 3, "kunci": "Melarang membagikan kode OTP karena petugas resmi tidak pernah meminta OTP, memutus telepon/memblokir nomor, lalu melapor kepada orang tua atau guru.", "pedoman": "Tindakan tegas & aman (6) + alasan edukatif (4)." },
+    { "id": "inf-5-1-u10", "indikator": "Menulis pseudokode sederhana aman", "soal": "Tuliskan 2–3 baris pseudokode (JIKA ... MAKA ... SELAIN ITU ...) untuk mengecek apakah panjang password siswa minimal 8 karakter!", "skor": 10, "tulisKembali": false, "jumlahGaris": 4, "kunci": "JIKA panjang(password) >= 8 MAKA tampilkan 'Panjang cukup' SELAIN ITU tampilkan 'Password terlalu pendek, minimal 8 karakter.'", "pedoman": "Struktur JIKA-MAKA-SELAIN ITU tepat (5) + kondisi >= 8 benar (5)." }
+  ],
+  "suaraPengantar": "Bagaimana pesan bisa melesat dari HP-mu ke seluruh dunia? Di bab Informatika ini kita belajar LAN, internet, routing paket data, HTTPS, dan cara aman menghindari phishing."
+}

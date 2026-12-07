@@ -1,0 +1,163 @@
+{
+  "id": "pjok-8-1",
+  "mapel": "pjok",
+  "mapelNama": "Pendidikan Jasmani, Olahraga, dan Kesehatan",
+  "babNo": 8,
+  "babJudul": "Pencegahan Pergaulan Bebas dan Keselamatan di Jalan Raya",
+  "subBabNo": 1,
+  "subBabJudul": "Mencegah Pergaulan Bebas Remaja, Bahaya Napza/Rokok, & Tertib Lalu Lintas",
+  "verifikasi": false,
+  "modulPorong": "Modul pendamping Porong: belum tersedia (mengacu Buku PJOK VIII Kemendikbudristek 2021 + contoh lokal Sidoarjo/Porong)",
+  "cp": [
+    "Memahami hakikat pencegahan pergaulan bebas, bahaya merokok/minuman keras/NAPZA, serta menerapkan prinsip keselamatan diri di jalan raya bagi remaja."
+  ],
+  "atp": [
+    "Menjelaskan pengertian, ciri, faktor penyebab, dan dampak pergaulan bebas serta cara membangun pergaulan sehat.",
+    "Mengidentifikasi bahaya rokok, alkohol, dan NAPZA bagi kesehatan remaja.",
+    "Mengenali jenis rambu lalu lintas (larangan, peringatan, perintah, petunjuk) dan etika aman berkendara/berjalan kaki di jalan raya."
+  ],
+  "kataKunci": [
+    { "istilah": "Pergaulan Bebas", "arti": "Perilaku menyimpang dalam berinteraksi yang melanggar norma agama, kesusilaan, hukum, dan membahayakan masa depan remaja.", "contohKalimat": "Aktif di ekstrakurikuler membantu remaja terhindar dari pergaulan bebas." },
+    { "istilah": "Pergaulan Sehat", "arti": "Interaksi antarteman yang saling menghormati, positif, mendukung prestasi, dan sesuai norma agama serta sosial.", "contohKalimat": "Belajar kelompok dan berolahraga bersama adalah contoh pergaulan sehat." },
+    { "istilah": "Asertif", "arti": "Kemampuan menolak ajakan negatif dengan tegas, jelas, namun tetap sopan tanpa rasa takut.", "contohKalimat": "Bersikap asertif sangat penting ketika ditawari rokok oleh teman." },
+    { "istilah": "Zebra Cross", "arti": "Marka jalan bergaris putih sejajar sebagai tempat aman penyeberangan pejalan kaki.", "contohKalimat": "Siswa menyeberang Jalan Raya Porong menggunakan zebra cross." }
+  ],
+  "pemantik": [
+    "Bagaimana cara menolak ajakan teman yang mengajak membolos atau mencoba rokok tanpa menimbulkan perkelahian?",
+    "Mengapa pelajar SMP berusia 13–14 tahun belum diperbolehkan mengendarai sepeda motor sendiri di jalan raya?"
+  ],
+  "pengertian": {
+    "istilah": "Pencegahan Pergaulan Bebas & Keselamatan Jalan Raya",
+    "definisi": "Keterampilan hidup (life skills) bagi remaja untuk melindungi kesehatan fisik, mental, dan masa depan dari perilaku berisiko (pergaulan bebas, rokok, miras, NAPZA, tawuran) serta melindungi keselamatan jiwa melalui disiplin berlalu lintas.",
+    "contoh": [
+      "Siswa SMP di Porong berangkat sekolah berjalan kaki di trotoar, bersepeda memakai helm, atau diantar orang tua memakai helm SNI (belum cukup umur untuk SIM C).",
+      "Mengisi waktu luang dengan kegiatan positif seperti Pramuka, futsal, PMR, tari tradisional, atau remaja masjid di Sidoarjo.",
+      "Berani berkata 'Tidak, terima kasih' secara tegas (asertif) saat ditawari rokok/vape atau minuman keras.",
+      "Menyeberang jalan raya dengan menengok kanan–kiri–kanan di zebra cross dan mematuhi lampu lalu lintas."
+    ],
+    "penerapan": "Memilih lingkungan pertemanan sehat, menjaga komunikasi terbuka dengan orang tua/guru, serta disiplin mematuhi rambu dan aturan jalan raya.",
+    "kaitanKonsep": "Berhubungan dengan materi PJOK Bab 5 (pola hidup sehat), PAI (menjauhi perilaku tercela), dan Informatika Bab 8 (keamanan digital)."
+  },
+  "materi": [
+    {
+      "tipe": "subjudul",
+      "judul": "A. Pergaulan Sehat vs Pencegahan Pergaulan Bebas"
+    },
+    {
+      "tipe": "daftar",
+      "judul": "Faktor Penyebab Pergaulan Bebas",
+      "items": [
+        "Kurangnya pemahaman dan pengamalan nilai agama serta budi pekerti.",
+        "Salah memilih lingkungan pertemanan dan mudah terpengaruh tekanan teman sebaya (peer pressure).",
+        "Kurangnya komunikasi harmonis dengan orang tua/keluarga.",
+        "Penyalahgunaan internet dan tontonan yang tidak sesuai usia."
+      ]
+    },
+    {
+      "tipe": "daftar",
+      "judul": "Cara Mencegah Pergaulan Bebas",
+      "items": [
+        "Memperkuat iman, ibadah, dan sopan santun.",
+        "Memilih teman yang suportif dan aktif dalam kegiatan positif (ekstrakurikuler, olahraga, seni, sosial).",
+        "Melatih sikap ASERTIF (berani menolak ajakan negatif secara tegas dan sopan).",
+        "Mengisi waktu luang dengan hobi bermanfaat dan terbuka bercerita kepada orang tua/guru BK."
+      ]
+    },
+    {
+      "tipe": "kotakFakta",
+      "judul": "Bahaya Rokok (termasuk Vape), Miras, & NAPZA",
+      "isi": "Rokok mengandung nikotin (penyebab kecanduan), tar (pemicu kanker paru), dan karbon monoksida (mengganggu pengikatan oksigen darah). Alkohol dan NAPZA merusak sel saraf otak, menurunkan prestasi, merusak organ hati/jantung, serta berisiko pidana hukum."
+    },
+    {
+      "tipe": "subjudul",
+      "judul": "B. Empat Jenis Rambu Lalu Lintas & Keselamatan Jalan Raya"
+    },
+    {
+      "tipe": "tabel",
+      "header": ["Jenis Rambu", "Warna Khas", "Fungsi & Contoh"],
+      "rows": [
+        ["Rambu Peringatan", "Dasar KUNING, simbol/tepi hitam", "Peringatan bahaya: tikungan tajam, banyak anak sekolah, jalan licin"],
+        ["Rambu Larangan", "Dasar putih, garis/lingkaran MERAH", "Melarang tindakan: dilarang parkir (P dicoret), dilarang berhenti (S dicoret), dilarang masuk"],
+        ["Rambu Perintah", "Dasar BIRU, simbol putih", "Kewajiban: wajib pakai helm, lajur khusus sepeda, ikuti arah panah"],
+        ["Rambu Petunjuk", "Dasar HIJAU / biru, tulisan putih", "Penunjuk arah/lokasi: Porong ← 2 km, Surabaya →, rumah sakit, masjid"]
+      ]
+    },
+    {
+      "tipe": "daftar",
+      "judul": "Aturan Penting UU No. 22 Tahun 2009 tentang LLAJ",
+      "items": [
+        "Syarat usia minimal memiliki SIM C (sepeda motor) dan SIM A (mobil) di Indonesia adalah 17 tahun — siswa SMP belum boleh mengendarai motor sendiri di jalan raya.",
+        "Pengendara dan pembonceng sepeda motor WAJIB memakai helm berstandar SNI dengan tali terkunci ('klik').",
+        "Pejalan kaki berjalan di trotoar dan menyeberang di zebra cross atau jembatan penyeberangan orang (JPO).",
+        "Dilarang menggunakan ponsel saat berkendara atau menyeberang jalan."
+      ]
+    }
+  ],
+  "hafalkan": [
+    "Pergaulan sehat saling menghormati, positif, mendukung prestasi, dan taat norma agama/hukum.",
+    "Sikap asertif: berani berkata TIDAK secara tegas namun sopan terhadap ajakan negatif.",
+    "3 zat berbahaya utama rokok: Nikotin (candu), Tar (kanker), Karbon Monoksida (CO — ganggu oksigen darah).",
+    "Warna rambu: Kuning = Peringatan, Merah = Larangan, Biru = Perintah, Hijau = Petunjuk arah.",
+    "Syarat usia minimal SIM C di Indonesia = 17 tahun (UU No. 22 Tahun 2009); selalu pakai helm SNI saat dibonceng!"
+  ],
+  "tahukahKamu": "Sebagian besar kecelakaan lalu lintas di jalan raya melibatkan kelompok usia produktif dan pelajar yang belum memiliki SIM atau tidak mengunci tali helm SNI-nya hingga berbunyi 'klik'!",
+  "rangkuman": [
+    "Pergaulan bebas dapat dicegah dengan iman kuat, pertemanan sehat, kegiatan positif, dan keberanian bersikap asertif.",
+    "Rokok/vape, minuman keras, dan NAPZA merusak kesehatan organ tubuh, otak, dan masa depan remaja.",
+    "Keselamatan di jalan raya merupakan tanggung jawab bersama melalui kepatuhan rambu lalu lintas, helm SNI, dan batas usia SIM."
+  ],
+  "sumber": [
+    {
+      "jenis": "buku",
+      "judul": "Buku Panduan Guru PJOK untuk SMP Kelas VIII",
+      "penulis": "Ebta Heri Susanto dan Muhajir",
+      "penerbit": "Pusat Perbukuan, BSKAP, Kemendikbudristek",
+      "tahun": 2021,
+      "halaman": "Unit 8 (Kesehatan & Keselamatan Jalan Raya, estimasi)",
+      "url": "https://buku.kemdikbud.go.id"
+    },
+    {
+      "jenis": "regulasi",
+      "judul": "UU RI No. 22 Tahun 2009 tentang Lalu Lintas dan Angkutan Jalan (LLAJ)",
+      "penerbit": "Republik Indonesia",
+      "tahun": 2009,
+      "halaman": "Ketentuan SIM, Helm SNI, & Pejalan Kaki"
+    }
+  ],
+  "gambar": [],
+  "pilgan": [
+    { "id": "pjok-8-1-pg1", "indikator": "Mengidentifikasi contoh pergaulan sehat", "soal": "Manakah di bawah ini yang merupakan contoh pergaulan SEHAT bagi remaja SMP?", "pilihan": { "A": "mengikuti ekstrakurikuler futsal dan belajar kelompok bersama", "B": "membolos sekolah untuk bermain gim di warnet", "C": "mencoba merokok agar dianggap keren", "D": "ikut balap liar di jalan raya malam hari" }, "kunci": "A", "pembahasan": "Pergaulan sehat mendorong prestasi, kesehatan, dan akhlak baik.", "level": "mudah" },
+    { "id": "pjok-8-1-pg2", "indikator": "Mengenal sikap asertif", "soal": "Kemampuan menolak ajakan negatif teman secara tegas, jelas, namun tetap sopan disebut sikap ....", "pilihan": { "A": "agresif", "B": "asertif", "C": "pasif", "D": "egois" }, "kunci": "B", "pembahasan": "Asertif berarti tegas mempertahankan prinsip baik tanpa kasar atau menyinggung.", "level": "mudah" },
+    { "id": "pjok-8-1-pg3", "indikator": "Mengenal zat penyebab kecanduan rokok", "soal": "Zat berbahaya dalam rokok dan vape yang menyebabkan efek kecanduan (adiksi) adalah ....", "pilihan": { "A": "vitamin C", "B": "kalsium", "C": "nikotin", "D": "oksigen" }, "kunci": "C", "pembahasan": "Nikotin bersifat adiktif dan mengganggu perkembangan otak remaja.", "level": "mudah" },
+    { "id": "pjok-8-1-pg4", "indikator": "Mengenal zat pemicu kanker pada rokok", "soal": "Zat lengket berwarna cokelat kehitaman pada asap rokok yang merusak paru-paru dan memicu kanker adalah ....", "pilihan": { "A": "glukosa", "B": "protein", "C": "mineral", "D": "tar" }, "kunci": "D", "pembahasan": "Tar menempel pada alveolus paru-paru dan bersifat karsinogenik (pemicu kanker).", "level": "mudah" },
+    { "id": "pjok-8-1-pg5", "indikator": "Mengenal warna rambu peringatan", "soal": "Rambu lalu lintas dengan warna dasar KUNING dan simbol hitam (misalnya peringatan banyak anak sekolah) adalah rambu ....", "pilihan": { "A": "peringatan", "B": "larangan", "C": "perintah", "D": "petunjuk arah" }, "kunci": "A", "pembahasan": "Kuning = Peringatan; Merah = Larangan; Biru = Perintah; Hijau = Petunjuk.", "level": "mudah" },
+    { "id": "pjok-8-1-pg6", "indikator": "Mengenal arti rambu huruf S dicoret", "soal": "Rambu lalu lintas lingkaran merah bergambar huruf 'S' dicoret memiliki arti ....", "pilihan": { "A": "dilarang masuk", "B": "dilarang berhenti", "C": "dilarang belok kanan", "D": "jalan satu arah" }, "kunci": "B", "pembahasan": "S dicoret = dilarang berhenti (stop); P dicoret = dilarang parkir.", "level": "mudah" },
+    { "id": "pjok-8-1-pg7", "indikator": "Mengenal warna rambu perintah", "soal": "Rambu lalu lintas dengan warna dasar BIRU dan simbol putih (seperti lajur khusus sepeda) termasuk rambu ....", "pilihan": { "A": "peringatan", "B": "larangan", "C": "perintah", "D": "iklan" }, "kunci": "C", "pembahasan": "Rambu biru berisi perintah/kewajiban yang harus diikuti pengguna jalan.", "level": "mudah" },
+    { "id": "pjok-8-1-pg8", "indikator": "Mengetahui usia minimal SIM C", "soal": "Berdasarkan UU No. 22 Tahun 2009 tentang LLAJ, batas usia minimal untuk memiliki SIM C (sepeda motor) adalah ....", "pilihan": { "A": "12 tahun", "B": "14 tahun", "C": "15 tahun", "D": "17 tahun" }, "kunci": "D", "pembahasan": "Usia minimal SIM C dan SIM A adalah 17 tahun sehingga siswa SMP belum boleh membawa motor sendiri.", "level": "mudah" },
+    { "id": "pjok-8-1-pg9", "indikator": "Mengenal dampak karbon monoksida", "soal": "Gas karbon monoksida (CO) dalam asap rokok dan knalpot berbahaya karena ....", "pilihan": { "A": "menghambat kemampuan sel darah merah mengikat oksigen", "B": "menambah nafsu makan sehat", "C": "memperkuat tulang kaki", "D": "menjernihkan udara" }, "kunci": "A", "pembahasan": "Hemoglobin jauh lebih mudah mengikat CO dibanding O₂ sehingga tubuh kekurangan oksigen.", "level": "sedang" },
+    { "id": "pjok-8-1-pg10", "indikator": "Mengenal kepanjangan NAPZA", "soal": "Singkatan NAPZA adalah Narkotika, Psikotropika, dan ....", "pilihan": { "A": "Zat Alamiah", "B": "Zat Adiktif lainnya", "C": "Zat Air Murni", "D": "Zat Antioksidan" }, "kunci": "B", "pembahasan": "NAPZA = Narkotika, Psikotropika, dan Zat Adiktif lainnya (seperti alkohol, nikotin, inhalansia).", "level": "sedang" },
+    { "id": "pjok-8-1-pg11", "indikator": "Mengenal perokok pasif", "soal": "Orang yang tidak merokok tetapi ikut menghirup asap rokok dari orang lain di sekitarnya disebut ....", "pilihan": { "A": "perokok aktif", "B": "atlet kebugaran", "C": "perokok pasif", "D": "penjual obat" }, "kunci": "C", "pembahasan": "Perokok pasif juga berisiko tinggi terkena penyakit saluran pernapasan dan jantung.", "level": "sedang" },
+    { "id": "pjok-8-1-pg12", "indikator": "Mengenal fasilitas penyeberangan aman", "soal": "Tempat yang paling aman bagi pejalan kaki untuk menyeberangi jalan raya yang ramai adalah ....", "pilihan": { "A": "di tikungan tajam yang tertutup pohon", "B": "di tengah jalan tol", "C": "di belakang truk besar yang mundur", "D": "di zebra cross atau Jembatan Penyeberangan Orang (JPO)" }, "kunci": "D", "pembahasan": "Zebra cross dan JPO dirancang resmi untuk melindungi pejalan kaki.", "level": "sedang" },
+    { "id": "pjok-8-1-pg13", "indikator": "Mengenal faktor internal pencegahan", "soal": "Benteng utama dari dalam diri remaja agar tidak terjerumus pergaulan bebas adalah ....", "pilihan": { "A": "keimanan yang kuat, penguasaan diri, dan kesadaran akan cita-cita masa depan", "B": "banyaknya uang saku harian", "C": "mengikuti semua tren tanpa berpikir", "D": "memiliki banyak ponsel" }, "kunci": "A", "pembahasan": "Faktor internal (iman, kontrol diri, tujuan hidup) adalah pertahanan paling kokoh.", "level": "sedang" },
+    { "id": "pjok-8-1-pg14", "indikator": "Mengenal cara pakai helm SNI benar", "soal": "Helm SNI berfungsi maksimal melindungi kepala saat dibonceng sepeda motor apabila ....", "pilihan": { "A": "diletakkan di atas setang motor", "B": "dipasang pas di kepala dan tali penguncinya dikaitkan hingga berbunyi 'klik'", "C": "dipakai tanpa mengunci tali dagu", "D": "diganti dengan topi kain" }, "kunci": "B", "pembahasan": "Tanpa dikunci 'klik', helm mudah terlepas saat terjadi benturan.", "level": "sedang" },
+    { "id": "pjok-8-1-pg15", "indikator": "Menerapkan penolakan asertif (HOTS)", "soal": "Sepulang sekolah, seorang teman menawarimu mencoba rokok elektrik (vape) sambil berkata 'Coba saja, cuma rasa buah, tidak bahaya!' Jawaban asertif terbaik adalah ....", "pilihan": { "A": "Baiklah, satu hisapan saja biar kita tetap berteman.", "B": "Memukul teman tersebut di tempat.", "C": "Tidak, terima kasih. Aku jaga kesehatan paruku buat latihan olahraga; ayo kita beli jus buah saja!", "D": "Mengambilnya lalu menyimpannya di tas." }, "kunci": "C", "pembahasan": "Menolak tegas dan sopan, memberi alasan sehat, dan menawarkan alternatif positif adalah teknik asertif ideal. Vape tetap mengandung nikotin/bahan kimia berbahaya.", "level": "sulit" },
+    { "id": "pjok-8-1-pg16", "indikator": "Menganalisis alasan larangan motor bagi SMP (HOTS)", "soal": "Mengapa undang-undang melarang anak usia SMP (13–14 tahun) mengendarai sepeda motor di jalan raya meskipun sudah bisa menyalakan dan menjalankannya?", "pilihan": { "A": "karena harga bensin mahal", "B": "karena jalan raya hanya untuk mobil", "C": "karena seragam SMP mudah kotor", "D": "karena kematangan emosi, konsentrasi, pengambilan keputusan darurat, dan pemahaman aturan lalu lintas belum cukup matang" }, "kunci": "D", "pembahasan": "Berkendara aman bukan sekadar bisa memutar gas, melainkan butuh kematangan mental, emosi, dan tanggung jawab hukum.", "level": "sulit" },
+    { "id": "pjok-8-1-pg17", "indikator": "Menganalisis etika menyeberang jalan (HOTS)", "soal": "Saat menyeberang di zebra cross Jalan Raya Porong, langkah paling aman adalah ....", "pilihan": { "A": "berhenti di tepi, simpan ponsel, tengok kanan–kiri–kanan, pastikan kendaraan berhenti/aman, lalu menyeberang mantap", "B": "berlari mendadak sambil memakai earphone volume penuh", "C": "menyeberang sambil menunduk membalas chat", "D": "menyeberang saat lampu lalu lintas kendaraan menyala hijau" }, "kunci": "A", "pembahasan": "Fokus penuh tanpa distraksi ponsel/earphone dan teknik tengok kanan–kiri–kanan sangat krusial.", "level": "sulit" },
+    { "id": "pjok-8-1-pg18", "indikator": "Mengevaluasi bahaya rokok elektrik (HOTS)", "soal": "Pernyataan ilmiah yang BENAR tentang rokok elektrik (vape) adalah ....", "pilihan": { "A": "100% hanya berisi uap air murni yang menyehatkan", "B": "tetap berisiko merusak paru-paru dan menimbulkan kecanduan karena umumnya mengandung nikotin dan aerosol kimia", "C": "dianjurkan untuk meningkatkan stamina atlet", "D": "aman dikonsumsi anak sekolah dasar" }, "kunci": "B", "pembahasan": "WHO dan Kemenkes RI menegaskan vape berbahaya bagi saluran pernapasan dan otak remaja.", "level": "sulit" },
+    { "id": "pjok-8-1-pg19", "indikator": "Memilih tindakan saat melihat jalan tanpa trotoar (HOTS)", "soal": "Jika terpaksa berjalan kaki di tepi jalan raya desa yang TIDAK memiliki trotoar, posisi berjalan paling aman adalah ....", "pilihan": { "A": "di tengah garis jalan sambil berjajar 4 orang", "B": "searah laju kendaraan (membelakangi mobil yang datang)", "C": "di pinggir sebelah kanan (berlawanan arah kendaraan datang) agar dapat melihat kendaraan di depan", "D": "berlari zig-zag" }, "kunci": "C", "pembahasan": "Berjalan di sisi kanan (menghadap arus datang) membuat pejalan kaki bisa langsung melihat kendaraan dan menghindar jika perlu.", "level": "sulit" },
+    { "id": "pjok-8-1-pg20", "indikator": "Merancang strategi hindari pengaruh buruk (HOTS)", "soal": "Ketika tahu sahabatmu mulai bergaul dengan kelompok yang sering membolos dan merokok, sikap peduli yang bijak adalah ....", "pilihan": { "A": "ikut bergabung agar tidak kehilangan sahabat", "B": "menyebarkan aibnya di media sosial", "C": "mengejeknya di depan kelas", "D": "mengajaknya kembali ke kegiatan positif, mengingatkan secara baik-baik, dan berkonsultasi ke guru BK jika perlu" }, "kunci": "D", "pembahasan": "Teman sejati saling menjaga dari bahaya, bukan menjerumuskan.", "level": "sulit" }
+  ],
+  "uraian": [
+    { "id": "pjok-8-1-u1", "indikator": "Membedakan pergaulan sehat & bebas", "soal": "Tuliskan kembali pengertian pergaulan sehat dan pergaulan bebas!", "skor": 10, "tulisKembali": true, "jumlahGaris": 3, "kunci": "Pergaulan sehat = interaksi positif yang saling menghormati, mendukung prestasi, dan sesuai norma. Pergaulan bebas = perilaku menyimpang yang melanggar norma agama, susila, dan hukum serta merusak masa depan.", "pedoman": "Masing-masing 5 poin." },
+    { "id": "pjok-8-1-u2", "indikator": "Menyebutkan 4 faktor penyebab pergaulan bebas", "soal": "Tuliskan kembali 4 faktor penyebab remaja terjerumus dalam pergaulan bebas!", "skor": 12, "tulisKembali": true, "jumlahGaris": 4, "kunci": "1. Lemahnya pemahaman/pengamalan agama; 2. Salah pilih teman (tekanan teman sebaya); 3. Kurangnya komunikasi harmonis dengan orang tua; 4. Penyalahgunaan internet/tontonan tidak sesuai usia.", "pedoman": "Masing-masing 3 poin." },
+    { "id": "pjok-8-1-u3", "indikator": "Menyebutkan 4 cara mencegah pergaulan bebas", "soal": "Tuliskan kembali 4 cara mencegah pergaulan bebas bagi pelajar SMP!", "skor": 12, "tulisKembali": true, "jumlahGaris": 4, "kunci": "1. Memperkuat iman dan ibadah; 2. Memilih teman positif & ikut ekstrakurikuler; 3. Bersikap asertif (berani menolak ajakan buruk); 4. Terbuka bercerita kepada orang tua/guru BK.", "pedoman": "Masing-masing 3 poin." },
+    { "id": "pjok-8-1-u4", "indikator": "Menyebutkan 3 zat berbahaya rokok", "soal": "Tuliskan kembali 3 zat berbahaya utama dalam rokok beserta dampaknya bagi tubuh!", "skor": 12, "tulisKembali": true, "jumlahGaris": 3, "kunci": "1. Nikotin (kecanduan/ganggu otak); 2. Tar (merusak paru/pemicu kanker); 3. Karbon Monoksida/CO (menghambat pengikatan oksigen oleh darah).", "pedoman": "Masing-masing 4 poin." },
+    { "id": "pjok-8-1-u5", "indikator": "Menyebutkan 4 jenis rambu lalu lintas", "soal": "Tuliskan kembali 4 jenis rambu lalu lintas beserta warna khasnya!", "skor": 12, "tulisKembali": true, "jumlahGaris": 4, "kunci": "1. Peringatan (dasar kuning); 2. Larangan (putih garis/lingkaran merah); 3. Perintah (dasar biru); 4. Petunjuk (dasar hijau/biru).", "pedoman": "Masing-masing 3 poin." },
+    { "id": "pjok-8-1-u6", "indikator": "Menjelaskan arti asertif & perokok pasif", "soal": "Tuliskan kembali arti istilah 'sikap asertif' dan 'perokok pasif'!", "skor": 8, "tulisKembali": true, "jumlahGaris": 2, "kunci": "Asertif = kemampuan menolak ajakan negatif secara tegas dan sopan. Perokok pasif = orang yang tidak merokok tetapi ikut menghirup asap rokok di sekitarnya.", "pedoman": "Masing-masing 4 poin." },
+    { "id": "pjok-8-1-u7", "indikator": "Membuat contoh penolakan asertif", "soal": "Tuliskan 1 contoh kalimat penolakan asertif jika seorang teman mengajakmu membolos sekolah!", "skor": 8, "tulisKembali": false, "jumlahGaris": 2, "kunci": "Contoh: 'Maaf, aku tidak ikut membolos. Aku mau mengikuti pelajaran hari ini supaya tidak ketinggalan materi. Ayo kita masuk kelas bareng!'", "pedoman": "Tegas + sopan + tanpa kasar (8)." },
+    { "id": "pjok-8-1-u8", "indikator": "Menjelaskan bahaya SIM di bawah umur", "soal": "Mengapa siswa SMP belum diperbolehkan mengendarai sepeda motor sendiri di jalan raya?", "skor": 9, "tulisKembali": false, "jumlahGaris": 3, "kunci": "Karena belum memenuhi batas usia minimal SIM C (17 tahun sesuai UU No. 22/2009) serta emosi, konsentrasi, dan pengalaman mengambil keputusan darurat belum matang.", "pedoman": "Aturan 17 thn (4) + alasan keselamatan (5)." },
+    { "id": "pjok-8-1-u9", "indikator": "Menjelaskan 4 langkah aman menyeberang", "soal": "Tuliskan urutan cara aman menyeberangi jalan raya di zebra cross!", "skor": 8, "tulisKembali": false, "jumlahGaris": 3, "kunci": "1. Berhenti di tepi dan simpan ponsel; 2. Tengok kanan–kiri–kanan; 3. Pastikan kendaraan melambat/berhenti; 4. Menyeberang mantap dengan pandangan tetap waspada.", "pedoman": "4 langkah × 2 poin." },
+    { "id": "pjok-8-1-u10", "indikator": "Menyebutkan manfaat helm SNI", "soal": "Jelaskan 2 syarat pemakaian helm yang benar saat dibonceng orang tua ke sekolah!", "skor": 9, "tulisKembali": false, "jumlahGaris": 2, "kunci": "1. Menggunakan helm berstandar SNI dengan ukuran pas di kepala; 2. Mengunci tali pengikat dagu hingga berbunyi 'klik' (serta memakai kaca/visor jika berdebu/hujan).", "pedoman": "SNI/pas (4) + kunci klik (5)." }
+  ],
+  "suaraPengantar": "Halo generasi hebat! Di Bab 8 PJOK kita belajar menjaga diri dari pergaulan bebas, bahaya rokok dan NAPZA, serta menjadi pelajar yang disiplin dan selamat di jalan raya."
+}

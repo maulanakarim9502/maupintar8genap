@@ -1,0 +1,148 @@
+{
+  "id": "seni-5-1",
+  "mapel": "seni",
+  "mapelNama": "Seni Budaya (Seni Rupa)",
+  "babNo": 5,
+  "babJudul": "Apresiasi Karya Seni Rupa Nusantara dan Lokal",
+  "subBabNo": 1,
+  "subBabJudul": "Konsep Apresiasi, Ragam Hias, Seni Murni vs Terapan, dan Kritik Seni Sederhana",
+  "verifikasi": false,
+  "modulPorong": "Modul pendamping Porong: belum tersedia (mengacu Buku Seni Rupa VIII Kemendikbudristek 2021 + contoh lokal Sidoarjo/Porong)",
+  "cp": [
+    "Mengamati, memahami, menghargai, dan memberikan tanggapan/apresiasi terhadap karya seni rupa Nusantara dan lokal secara santun dan objektif."
+  ],
+  "atp": [
+    "Menjelaskan pengertian, tujuan, dan 3 tingkatan apresiasi seni rupa (empatik, estetis, kritis).",
+    "Membedakan seni rupa murni (fine art) dan seni rupa terapan (applied art) serta karya 2D dan 3D.",
+    "Mengidentifikasi keunikan karya seni rupa lokal Sidoarjo (Batik Jetis, relief Candi Pari, kerajinan kulit Tanggulangin).",
+    "Menerapkan 4 tahap kritik seni sederhana (deskripsi, analisis, interpretasi, evaluasi)."
+  ],
+  "kataKunci": [
+    { "istilah": "Apresiasi Seni", "arti": "Kegiatan mengamati, menghayati, menilai, dan menghargai nilai keindahan serta pesan suatu karya seni.", "contohKalimat": "Kunjungan ke pameran lukisan melatih kemampuan apresiasi seni siswa." },
+    { "istilah": "Seni Murni", "arti": "Karya seni rupa yang diciptakan terutama untuk dinikmati keindahannya (ekspresi estetis).", "contohKalimat": "Lukisan pemandangan dan patung monumen termasuk seni rupa murni." },
+    { "istilah": "Seni Terapan", "arti": "Karya seni rupa yang memadukan keindahan sekaligus memiliki fungsi pakai sehari-hari.", "contohKalimat": "Kain Batik Jetis Sidoarjo dan tas kulit Tanggulangin termasuk seni terapan." },
+    { "istilah": "Estetika", "arti": "Ilmu atau nilai yang berkaitan dengan keindahan dalam seni dan alam.", "contohKalimat": "Keseimbangan warna menambah nilai estetika sebuah poster." }
+  ],
+  "pemantik": [
+    "Apa perbedaan antara sekadar melihat sebuah lukisan dan benar-benar mengapresiasinya?",
+    "Bagaimana cara memberi kritik pada karya teman agar ia tetap semangat berkarya?"
+  ],
+  "pengertian": {
+    "istilah": "Apresiasi Karya Seni Rupa",
+    "definisi": "Proses menyadari, memahami, merasakan, menilai, dan menghargai karya seni rupa secara sadar — mencakup unsur visual, teknik pembuatan, fungsi, makna budaya, serta jerih payah senimannya.",
+    "contoh": [
+      "Mengapresiasi motif khas Batik Jetis Sidoarjo (seperti motif beras wutah, udang-bandeng, kembang tebu, dan burung merak) dengan warna cerah berani.",
+      "Mengamati keindahan arsitektur bata merah dan ornamen Candi Pari serta Candi Sumur di Kecamatan Porong.",
+      "Menghargai karya kerajinan tas dan sepatu kulit pengrajin Tanggulangin, Sidoarjo.",
+      "Memberikan tanggapan santun saat pameran gambar perspektif kelas VIII di sekolah."
+    ],
+    "penerapan": "Membangun rasa bangga terhadap warisan budaya daerah, bersikap objektif saat menilai karya, dan mendukung karya orisinal seniman lokal.",
+    "kaitanKonsep": "Sejalan dengan Pendidikan Pancasila Bab 4 (Melestarikan Budaya Bangsaku) dan Seni Rupa Bab 4 (Perspektif)."
+  },
+  "materi": [
+    {
+      "tipe": "subjudul",
+      "judul": "A. Tiga Tingkatan Apresiasi Seni Rupa"
+    },
+    {
+      "tipe": "tabel",
+      "header": ["Tingkatan", "Fokus Penilaian", "Contoh Ungkapan"],
+      "rows": [
+        ["1. Empatik", "Tanggapan indrawi & perasaan awal (suka/tidak suka, kagum)", "'Wah, warna batik ini cerah dan menarik perhatian!'"],
+        ["2. Estetis", "Mengamati keindahan unsur & prinsip rupa (garis, warna, komposisi, keseimbangan)", "'Komposisi motif udang dan daunnya seimbang, gradasi warnanya harmonis.'"],
+        ["3. Kritis", "Analisis mendalam: teknik, makna simbolis, konteks budaya, kelebihan & saran", "'Batik Jetis ini mencerminkan identitas maritim Sidoarjo; detail isen-isennya halus, bisa diperkuat kontras tepinya.'"]
+      ]
+    },
+    {
+      "tipe": "subjudul",
+      "judul": "B. Klasifikasi Karya Seni Rupa (Fungsi & Dimensi)"
+    },
+    {
+      "tipe": "daftar",
+      "items": [
+        "Berdasarkan Fungsi: Seni Rupa Murni (lukisan, patung hias, kaligrafi pajangan) vs Seni Rupa Terapan (batik, keramik/gerabah, tas kulit, ukiran mebel, poster).",
+        "Berdasarkan Dimensi: Dua Dimensi / 2D (memiliki panjang & lebar, dilihat dari depan: lukisan, gambar, batik, poster) vs Tiga Dimensi / 3D (memiliki panjang, lebar, tinggi/volume, dapat dilihat dari berbagai arah: patung, candi, guci, tas)."
+      ]
+    },
+    {
+      "tipe": "subjudul",
+      "judul": "C. Empat Tahap Kritik Seni Sederhana (Feldman)"
+    },
+    {
+      "tipe": "daftar",
+      "items": [
+        "1. Deskripsi: mencatat apa saja yang terlihat secara faktual (judul, ukuran, media, objek, warna) tanpa menilai dulu.",
+        "2. Analisis Formal: menelaah penerapan unsur rupa (garis, bentuk, tekstur, warna) dan prinsip (keseimbangan, irama, kesatuan, penekanan).",
+        "3. Interpretasi: menafsirkan pesan, suasana, emosi, atau makna simbolis yang ingin disampaikan seniman.",
+        "4. Evaluasi (Penilaian): menilai kelebihan dan memberi saran perbaikan secara santun dan membangun."
+      ]
+    }
+  ],
+  "hafalkan": [
+    "3 tingkatan apresiasi: (1) Empatik (rasa awal), (2) Estetis (keindahan unsur/prinsip), (3) Kritis (analisis mendalam).",
+    "Seni Murni = untuk dinikmati keindahannya; Seni Terapan = indah sekaligus punya fungsi pakai.",
+    "Karya 2D = panjang × lebar (lukisan, batik); Karya 3D = panjang × lebar × tinggi/volume (patung, guci, candi).",
+    "4 tahap kritik seni (Feldman): Deskripsi → Analisis → Interpretasi → Evaluasi.",
+    "Ikon seni rupa lokal Sidoarjo: Batik Jetis (motif udang-bandeng, beras wutah), Candi Pari (Porong), kerajinan kulit Tanggulangin."
+  ],
+  "tahukahKamu": "Kampung Batik Jetis di Sidoarjo sudah berkembang sejak abad ke-17! Ciri khasnya adalah warna-warna cerah dan kontras seperti merah, hijau, kuning, serta motif flora-fauna pesisir khas Delta Brantas.",
+  "rangkuman": [
+    "Apresiasi seni bukan hanya memuji, melainkan memahami, menghayati, dan menghargai karya beserta maknanya.",
+    "Karya seni rupa dibedakan menurut fungsi (murni vs terapan) dan dimensi (2D vs 3D).",
+    "Kritik seni yang baik mengikuti 4 langkah (deskripsi, analisis, interpretasi, evaluasi) dengan bahasa santun dan membangun."
+  ],
+  "sumber": [
+    {
+      "jenis": "buku",
+      "judul": "Buku Panduan Guru Seni Rupa untuk SMP Kelas VIII",
+      "penulis": "Ardhana Riswarie dan Ratih Ayu Apsari (Tim Kemendikbudristek)",
+      "penerbit": "Pusat Perbukuan, BSKAP, Kemendikbudristek",
+      "tahun": 2021,
+      "halaman": "Unit 3 (Apresiasi Seni Rupa, estimasi)",
+      "url": "https://buku.kemdikbud.go.id"
+    },
+    {
+      "jenis": "regulasi",
+      "judul": "Keputusan Kepala BSKAP No. 046/H/KR/2025 tentang Capaian Pembelajaran Fase D",
+      "penerbit": "Kemendikdasmen RI",
+      "tahun": 2025,
+      "halaman": "Seni Rupa Fase D"
+    }
+  ],
+  "gambar": [],
+  "pilgan": [
+    { "id": "sr-5-1-pg1", "indikator": "Memahami pengertian apresiasi seni", "soal": "Kegiatan mengamati, menghayati, menilai, dan menghargai nilai keindahan serta pesan suatu karya seni disebut ....", "pilihan": { "A": "apresiasi seni", "B": "plagiasi seni", "C": "destruksi seni", "D": "manipulasi data" }, "kunci": "A", "pembahasan": "Apresiasi menumbuhkan kepekaan rasa dan penghargaan terhadap karya dan penciptanya.", "level": "mudah" },
+    { "id": "sr-5-1-pg2", "indikator": "Mengenal seni rupa murni", "soal": "Karya seni rupa yang diciptakan terutama untuk dinikmati keindahannya (ekspresi estetis) tanpa mengutamakan fungsi pakai disebut ....", "pilihan": { "A": "seni terapan", "B": "seni rupa murni (fine art)", "C": "seni kriya pakai", "D": "desain industri" }, "kunci": "B", "pembahasan": "Contoh seni murni: lukisan, patung hias, dan seni grafis pajangan.", "level": "mudah" },
+    { "id": "sr-5-1-pg3", "indikator": "Mengidentifikasi contoh seni terapan", "soal": "Berikut ini yang merupakan contoh karya seni rupa TERAPAN khas Kabupaten Sidoarjo adalah ....", "pilihan": { "A": "lukisan abstrak di galeri", "B": "patung tugu kota", "C": "kain Batik Jetis dan tas kulit Tanggulangin", "D": "sketsa pensil di dinding" }, "kunci": "C", "pembahasan": "Batik Jetis dipakai sebagai pakaian dan tas kulit digunakan membawa barang — indah sekaligus fungsional.", "level": "mudah" },
+    { "id": "sr-5-1-pg4", "indikator": "Membedakan karya 2D dan 3D", "soal": "Karya seni rupa yang memiliki ukuran panjang, lebar, tinggi (volume) dan dapat dilihat dari berbagai arah disebut karya ....", "pilihan": { "A": "satu dimensi", "B": "dua dimensi", "C": "tanpa dimensi", "D": "tiga dimensi (3D)" }, "kunci": "D", "pembahasan": "Patung, guci keramik, candi, dan anyaman bakul adalah karya 3D.", "level": "mudah" },
+    { "id": "sr-5-1-pg5", "indikator": "Mengenal contoh karya 2D", "soal": "Pasangan karya seni rupa DUA dimensi (2D) adalah ....", "pilihan": { "A": "lukisan, poster, dan kain batik", "B": "patung, guci, dan kursi ukir", "C": "candi, vas bunga, dan tas kulit", "D": "topeng kayu, keris, dan wayang golek" }, "kunci": "A", "pembahasan": "Lukisan, poster, dan kain batik berbentuk bidang datar (panjang × lebar).", "level": "mudah" },
+    { "id": "sr-5-1-pg6", "indikator": "Mengenal arti estetika", "soal": "Istilah yang berkaitan dengan nilai keindahan dalam karya seni dan alam adalah ....", "pilihan": { "A": "etika", "B": "estetika", "C": "statistika", "D": "logika" }, "kunci": "B", "pembahasan": "Estetika = cabang filsafat/nilai tentang keindahan.", "level": "mudah" },
+    { "id": "sr-5-1-pg7", "indikator": "Mengenal situs budaya lokal Porong", "soal": "Situs cagar budaya berbahan bata merah peninggalan Majapahit yang berada di Kecamatan Porong, Sidoarjo adalah ....", "pilihan": { "A": "Candi Borobudur", "B": "Candi Prambanan", "C": "Candi Pari dan Candi Sumur", "D": "Candi Mendut" }, "kunci": "C", "pembahasan": "Candi Pari (1371 M) dan Candi Sumur terletak di Desa Candipari, Kecamatan Porong.", "level": "mudah" },
+    { "id": "sr-5-1-pg8", "indikator": "Mengenal ciri khas Batik Jetis", "soal": "Salah satu motif khas yang mencerminkan kekayaan alam Sidoarjo pada Batik Jetis adalah ....", "pilihan": { "A": "menara Eiffel", "B": "pohon kaktus gurun", "C": "beruang kutub", "D": "udang, bandeng, beras wutah, dan kembang tebu" }, "kunci": "D", "pembahasan": "Motif batik daerah selalu terinspirasi lingkungan lokal; Sidoarjo terkenal dengan udang, bandeng, dan perkebunan tebu.", "level": "mudah" },
+    { "id": "sr-5-1-pg9", "indikator": "Mengidentifikasi apresiasi empatik", "soal": "Saat melihat lukisan, Rina berkata 'Wah, indah sekali! Aku suka warnanya yang ceria.' Tanggapan Rina termasuk apresiasi tingkat ....", "pilihan": { "A": "empatik", "B": "estetis", "C": "kritis", "D": "kuratorial" }, "kunci": "A", "pembahasan": "Apresiasi empatik adalah respons awal berdasarkan panca indra dan perasaan suka/kagum.", "level": "sedang" },
+    { "id": "sr-5-1-pg10", "indikator": "Mengidentifikasi apresiasi estetis", "soal": "Tanggapan yang mulai menelaah keselarasan warna, proporsi objek, dan keseimbangan komposisi termasuk apresiasi tingkat ....", "pilihan": { "A": "empatik", "B": "estetis", "C": "pasif", "D": "spontan" }, "kunci": "B", "pembahasan": "Apresiasi estetis menilai keindahan berdasarkan pengamatan unsur & prinsip seni rupa.", "level": "sedang" },
+    { "id": "sr-5-1-pg11", "indikator": "Mengurutkan 4 tahap kritik seni", "soal": "Urutan 4 tahap kritik seni rupa menurut Edmund Feldman yang benar adalah ....", "pilihan": { "A": "Evaluasi – Deskripsi – Analisis – Interpretasi", "B": "Interpretasi – Evaluasi – Deskripsi – Analisis", "C": "Deskripsi – Analisis – Interpretasi – Evaluasi", "D": "Analisis – Evaluasi – Interpretasi – Deskripsi" }, "kunci": "C", "pembahasan": "Amati fakta dulu (deskripsi) → telaah unsur (analisis) → tafsir makna (interpretasi) → nilai (evaluasi).", "level": "sedang" },
+    { "id": "sr-5-1-pg12", "indikator": "Memahami tahap deskripsi kritik", "soal": "Pada tahap DESKRIPSI dalam kritik seni, kegiatan yang dilakukan adalah ....", "pilihan": { "A": "langsung memberi nilai angka 1–100", "B": "mengejek kekurangan pelukis", "C": "menebak harga jual lukisan", "D": "mencatat fakta visual apa adanya (judul, media, objek, warna, ukuran) tanpa menilai" }, "kunci": "D", "pembahasan": "Deskripsi harus objektif dan faktual sesuai apa yang tampak mata.", "level": "sedang" },
+    { "id": "sr-5-1-pg13", "indikator": "Memahami tahap interpretasi kritik", "soal": "Menafsirkan pesan moral, suasana hati, atau makna simbolis yang ingin disampaikan seniman termasuk tahap ....", "pilihan": { "A": "interpretasi", "B": "deskripsi", "C": "sketsa awal", "D": "pameran" }, "kunci": "A", "pembahasan": "Interpretasi menjawab pertanyaan 'Apa makna/pesan di balik karya ini?'.", "level": "sedang" },
+    { "id": "sr-5-1-pg14", "indikator": "Mengenal prinsip seni rupa", "soal": "Unsur utama yang diolah dalam seni rupa meliputi titik, garis, bidang, bentuk, ruang, warna, tekstur, dan ....", "pilihan": { "A": "tempo musik", "B": "gelap-terang (value)", "C": "guru wilangan", "D": "berat jenis" }, "kunci": "B", "pembahasan": "8 unsur rupa: titik, garis, bidang, bentuk, ruang, warna, tekstur, dan gelap-terang.", "level": "sedang" },
+    { "id": "sr-5-1-pg15", "indikator": "Menyusun kritik seni santun (HOTS)", "soal": "Saat pameran kelas, gambar perspektif milik temanmu garis jalannya sudah menuju titik hilang, tetapi arsirannya masih kurang rapi. Kalimat evaluasi yang paling membangun adalah ....", "pilihan": { "A": "Gambarmu jelek sekali dan berantakan!", "B": "Sebaiknya kamu tidak usah ikut pameran lagi.", "C": "Perspektif garis jalanmu sudah tepat menuju titik hilang; akan makin bagus jika arsirannya dirapikan searah agar kesan ruang lebih kuat.", "D": "Aku tidak mau melihat gambarmu." }, "kunci": "C", "pembahasan": "Kritik konstruktif menyebutkan kelebihan dulu, lalu memberi saran spesifik yang santun.", "level": "sulit" },
+    { "id": "sr-5-1-pg16", "indikator": "Mengklasifikasi etika di ruang pameran (HOTS)", "soal": "Sikap apresiator yang baik ketika mengunjungi pameran seni rupa atau museum adalah ....", "pilihan": { "A": "menyentuh langsung permukaan cat lukisan agar terasa teksturnya", "B": "makan dan minum di dekat karya", "C": "berlari dan berteriak di dalam galeri", "D": "menjaga jarak aman, tidak menyentuh karya, mematuhi aturan foto tanpa flash, dan mengisi buku tamu dengan sopan" }, "kunci": "D", "pembahasan": "Minyak jari dan lampu flash kamera dapat merusak pigmen karya seni/cagar budaya.", "level": "sulit" },
+    { "id": "sr-5-1-pg17", "indikator": "Menghubungkan warna dengan suasana (HOTS)", "soal": "Sebuah lukisan pasar pagi di Porong didominasi warna kuning keemasan, jingga, dan merah hangat. Interpretasi suasana yang paling sesuai adalah ....", "pilihan": { "A": "suasana hidup, ceria, hangat, dan penuh semangat aktivitas warga", "B": "suasana sunyi, dingin, dan mencekam", "C": "suasana badai salju di kutub", "D": "suasana tidur di tengah malam" }, "kunci": "A", "pembahasan": "Warna hangat (merah, jingga, kuning) secara psikologis memberi kesan energi, keceriaan, dan kehangatan.", "level": "sulit" },
+    { "id": "sr-5-1-pg18", "indikator": "Membedakan batik tulis & printing (HOTS)", "soal": "Mengapa karya batik tulis asli umumnya dihargai lebih mahal daripada kain bermotif batik cetak pabrik (printing)?", "pilihan": { "A": "karena warnanya selalu hitam putih", "B": "karena dibuat manual dengan canting dan malam (lilin), butuh waktu lama, ketelitian tinggi, dan setiap helainya unik", "C": "karena bahannya terbuat dari plastik", "D": "karena tidak dapat dicuci" }, "kunci": "B", "pembahasan": "Proses kriya manual (canting + malam) menghasilkan nilai seni, budaya, dan ketekunan yang tinggi.", "level": "sulit" },
+    { "id": "sr-5-1-pg19", "indikator": "Menentukan fungsi sosial seni rupa (HOTS)", "soal": "Poster mural bertema 'Jaga Sungai Kita' di tembok fasilitas umum Sidoarjo menunjukkan bahwa karya seni rupa juga memiliki fungsi ....", "pilihan": { "A": "hanya untuk disimpan di lemari pribadi", "B": "merusak pemandangan kota", "C": "komunikasi sosial, edukasi, dan kampanye kepedulian lingkungan", "D": "menggantikan rambu lalu lintas" }, "kunci": "C", "pembahasan": "Seni rupa berperan sebagai media komunikasi visual yang efektif menyampaikan pesan sosial.", "level": "sulit" },
+    { "id": "sr-5-1-pg20", "indikator": "Memahami tujuan apresiasi bagi pelajar (HOTS)", "soal": "Pelajar yang terbiasa mengapresiasi karya seni rupa Nusantara akan memperoleh manfaat berupa ....", "pilihan": { "A": "menganggap remeh budaya daerah sendiri", "B": "mudah menjiplak karya orang lain", "C": "hanya menyukai produk luar negeri", "D": "kepekaan estetis, rasa bangga budaya lokal, sikap toleran, dan inspirasi untuk berkarya orisinal" }, "kunci": "D", "pembahasan": "Apresiasi memperkaya wawasan visual sekaligus menumbuhkan karakter cinta tanah air.", "level": "sulit" }
+  ],
+  "uraian": [
+    { "id": "sr-5-1-u1", "indikator": "Menuliskan pengertian apresiasi seni", "soal": "Tuliskan kembali pengertian apresiasi karya seni rupa!", "skor": 10, "tulisKembali": true, "jumlahGaris": 3, "kunci": "Apresiasi seni rupa adalah kegiatan mengamati, memahami, menghayati, menilai, dan menghargai nilai keindahan, teknik, serta makna suatu karya seni rupa.", "pedoman": "Penjelasan lengkap & tepat (10)." },
+    { "id": "sr-5-1-u2", "indikator": "Menyebutkan 3 tingkatan apresiasi", "soal": "Tuliskan kembali 3 tingkatan apresiasi seni rupa beserta penjelasannya!", "skor": 12, "tulisKembali": true, "jumlahGaris": 4, "kunci": "1. Empatik (tanggapan rasa/indra awal); 2. Estetis (mengamati keindahan unsur & prinsip rupa); 3. Kritis (analisis mendalam teknik, makna, kelebihan & saran).", "pedoman": "Masing-masing 4 poin." },
+    { "id": "sr-5-1-u3", "indikator": "Membedakan seni murni & terapan", "soal": "Tuliskan kembali perbedaan seni rupa murni dan seni rupa terapan beserta masing-masing 2 contohnya!", "skor": 12, "tulisKembali": true, "jumlahGaris": 3, "kunci": "Seni murni: mengutamakan keindahan (lukisan, patung hias). Seni terapan: memadukan keindahan dan fungsi pakai (kain batik, tas kulit, guci/keramik, mebel ukir).", "pedoman": "Seni murni (6) + seni terapan (6)." },
+    { "id": "sr-5-1-u4", "indikator": "Membedakan karya 2D & 3D", "soal": "Tuliskan kembali perbedaan karya seni rupa 2 dimensi (2D) dan 3 dimensi (3D) beserta contohnya!", "skor": 10, "tulisKembali": true, "jumlahGaris": 3, "kunci": "2D memiliki panjang dan lebar (bidang datar, dilihat dari depan: lukisan, poster, batik). 3D memiliki panjang, lebar, tinggi/volume (dilihat dari berbagai arah: patung, candi, guci).", "pedoman": "2D (5) + 3D (5)." },
+    { "id": "sr-5-1-u5", "indikator": "Menuliskan 4 tahap kritik seni", "soal": "Tuliskan kembali 4 tahap kritik seni rupa (Feldman) secara berurutan!", "skor": 12, "tulisKembali": true, "jumlahGaris": 4, "kunci": "1. Deskripsi (mencatat fakta visual); 2. Analisis formal (menelaah unsur & prinsip rupa); 3. Interpretasi (menafsirkan makna/pesan); 4. Evaluasi (menilai kelebihan & saran).", "pedoman": "Masing-masing 3 poin." },
+    { "id": "sr-5-1-u6", "indikator": "Menyebutkan 8 unsur seni rupa", "soal": "Tuliskan kembali 6 dari 8 unsur seni rupa!", "skor": 6, "tulisKembali": true, "jumlahGaris": 2, "kunci": "Titik, garis, bidang, bentuk, ruang, warna, tekstur, dan gelap-terang (pilih 6).", "pedoman": "6 × 1 poin = 6." },
+    { "id": "sr-5-1-u7", "indikator": "Menyebutkan karya seni lokal Sidoarjo", "soal": "Sebutkan 3 karya seni rupa atau warisan budaya visual khas Kabupaten Sidoarjo / Porong beserta ciri khasnya!", "skor": 12, "tulisKembali": false, "jumlahGaris": 3, "kunci": "1. Batik Jetis (warna cerah, motif udang-bandeng/beras wutah); 2. Candi Pari & Candi Sumur Porong (arsitektur bata merah Majapahit); 3. Kerajinan kulit Tanggulangin (tas, sepatu, dompet).", "pedoman": "Masing-masing 4 poin." },
+    { "id": "sr-5-1-u8", "indikator": "Menulis kalimat evaluasi santun", "soal": "Tuliskan 1 contoh kalimat kritik/evaluasi yang santun dan membangun untuk gambar temanmu yang warnanya sudah bagus tetapi garisnya masih kurang rapi!", "skor": 8, "tulisKembali": false, "jumlahGaris": 2, "kunci": "Contoh: 'Pilihan dan perpaduan warnamu sudah sangat cerah dan harmonis. Akan makin rapi jika garis tepinya ditebalkan pelan menggunakan penggaris.'", "pedoman": "Memuji kelebihan (4) + saran santun (4)." },
+    { "id": "sr-5-1-u9", "indikator": "Menjelaskan etika di pameran/museum", "soal": "Sebutkan 3 aturan etika yang wajib dipatuhi pengunjung saat berada di pameran seni rupa atau museum!", "skor": 9, "tulisKembali": false, "jumlahGaris": 3, "kunci": "1. Tidak menyentuh karya seni; 2. Tidak memakai flash kamera bila dilarang; 3. Tidak makan/minum/berlari di ruang pameran dan menjaga ketenangan.", "pedoman": "Masing-masing 3 poin." },
+    { "id": "sr-5-1-u10", "indikator": "Menjelaskan upaya pelestarian batik lokal", "soal": "Bagaimana cara pelajar SMP ikut mendukung dan melestarikan karya pengrajin lokal Sidoarjo?", "skor": 9, "tulisKembali": false, "jumlahGaris": 3, "kunci": "Bangga memakai seragam batik lokal, mempelajari filosofi motifnya, mempromosikan karya lokal secara positif di media sosial, serta tidak membeli produk jiplakan/bajakan.", "pedoman": "Minimal 3 upaya nyata (9)." }
+  ],
+  "suaraPengantar": "Halo pecinta seni! Di Bab 5 Seni Rupa ini kita belajar cara mengapresiasi karya seni rupa Nusantara dan kebanggaan lokal Sidoarjo seperti Batik Jetis dan Candi Pari!"
+}

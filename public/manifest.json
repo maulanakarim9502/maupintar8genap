@@ -1,0 +1,17 @@
+{
+  "name": "Dunia Belajar Kotak — SMP Kelas 8 Semester Genap",
+  "short_name": "Belajar Kotak 8",
+  "description": "Aplikasi belajar Kurikulum Merdeka Fase D Kelas VIII Semester Genap — Konteks Kecamatan Porong, Kabupaten Sidoarjo.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#EAF5FC",
+  "theme_color": "#2E7D32",
+  "lang": "id",
+  "icons": [
+    {
+      "src": "/assets/aistudio/logo_maupintar_282e2273.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}

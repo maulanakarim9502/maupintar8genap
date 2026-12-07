@@ -1,0 +1,148 @@
+{
+  "id": "pjok-7-1",
+  "mapel": "pjok",
+  "mapelNama": "Pendidikan Jasmani, Olahraga, dan Kesehatan",
+  "babNo": 7,
+  "babJudul": "Aktivitas Permainan dan Olahraga Air (Renang Gaya Dada)",
+  "subBabNo": 1,
+  "subBabJudul": "Teknik Dasar Renang Gaya Dada dan Keselamatan di Air",
+  "verifikasi": false,
+  "modulPorong": "Modul pendamping Porong: belum tersedia (mengacu Buku PJOK VIII Kemendikbudristek 2021 + contoh lokal Sidoarjo/Porong)",
+  "cp": [
+    "Memahami dan mempraktikkan gerak spesifik renang gaya dada (posisi tubuh, tungkai, lengan, pernapasan, koordinasi) serta prosedur keselamatan penyelamatan di air."
+  ],
+  "atp": [
+    "Menjelaskan posisi tubuh streamline, gerakan tungkai (kaki katak), ayunan lengan, dan teknik pernapasan renang gaya dada.",
+    "Menguraikan urutan koordinasi gerak renang gaya dada yang efisien.",
+    "Menerapkan aturan keselamatan di kolam renang dan perairan terbuka."
+  ],
+  "kataKunci": [
+    { "istilah": "Gaya Dada (Breaststroke)", "arti": "Gaya renang dengan posisi dada menghadap air dan gerakan kaki-tangan simetris menyerupai katak.", "contohKalimat": "Renang gaya dada paling populer bagi pemula karena kepala mudah naik mengambil napas." },
+    { "istilah": "Streamline", "arti": "Posisi tubuh lurus, rapat, dan sejajar permukaan air untuk mengurangi hambatan (gesekan) air.", "contohKalimat": "Posisi streamline membuat luncuran di kolam menjadi lebih jauh." },
+    { "istilah": "PRSI / Akuatik Indonesia", "arti": "Organisasi induk olahraga renang nasional di Indonesia (dulu PRSI).", "contohKalimat": "Atlet renang Sidoarjo berlomba di bawah naungan Akuatik Indonesia." },
+    { "istilah": "Kram Otot", "arti": "Kontraksi otot mendadak dan menyakitkan, sering terjadi jika berenang tanpa pemanasan atau kelelahan.", "contohKalimat": "Pemanasan sebelum masuk kolam membantu mencegah kram otot." }
+  ],
+  "pemantik": [
+    "Mengapa renang gaya dada sering disebut 'gaya katak'?",
+    "Bagaimana cara mengambil dan membuang napas yang benar saat berenang gaya dada?"
+  ],
+  "pengertian": {
+    "istilah": "Renang Gaya Dada & Keselamatan Air",
+    "definisi": "Salah satu dari 4 gaya renang resmi (bebas, dada, punggung, kupu-kupu) di mana tubuh meluncur telungkup (streamline), tungkai mendorong simetris seperti katak, kedua lengan mendayung ke samping-bawah di depan dada, dan pernapasan dilakukan lewat mulut di atas air lalu diembuskan di dalam air.",
+    "contoh": [
+      "Praktik renang gaya dada siswa SMP Kecamatan Porong di kolam renang dangkal dengan pengawasan guru & penjaga kolam.",
+      "Mematuhi rambu kedalaman kolam di GOR Delta Sidoarjo atau kolam renang umum setempat.",
+      "Tidak bermain atau berenang sendirian di Sungai Porong / saluran irigasi yang arusnya deras.",
+      "Melakukan pemanasan dan pembilasan tubuh sebelum turun ke kolam renang."
+    ],
+    "penerapan": "Meningkatkan kebugaran jantung-paru, melatih hampir seluruh otot tubuh, serta membekali keterampilan bertahan hidup dan keselamatan diri di air.",
+    "kaitanKonsep": "Berhubungan dengan kebugaran kardiorespirasi di PJOK Bab 5 dan prinsip gaya/hambatan air di IPA."
+  },
+  "materi": [
+    {
+      "tipe": "subjudul",
+      "judul": "A. Empat Gerak Spesifik Renang Gaya Dada"
+    },
+    {
+      "tipe": "tabel",
+      "header": ["Komponen", "Teknik Pelaksanaan yang Benar"],
+      "rows": [
+        ["1. Posisi Tubuh", "Telungkup sejajar permukaan air (streamline), kepala masuk di antara dua lengan lurus saat meluncur."],
+        ["2. Gerakan Tungkai (Kaki)", "1) Tekuk lutut & tarik tumit ke pantat; 2) Putar telapak kaki ke luar; 3) Tendang/dorong kuat ke samping-belakang melingkar; 4) Rapatkan kedua kaki lurus (meluncur)."],
+        ["3. Gerakan Lengan", "Dari lurus ke depan → buka kedua lengan ke samping luar → tarik melingkar ke bawah dada (siku tinggi) → rapatkan telapak tangan di depan dada → dorong lurus ke depan kembali."],
+        ["4. Pernapasan", "Tarik napas CEPAT lewat MULUT saat kepala terangkat (ketika tangan menarik ke bawah dada). Buang napas perlahan lewat mulut/hidung SAAT wajah kembali masuk ke dalam air."]
+      ]
+    },
+    {
+      "tipe": "subjudul",
+      "judul": "B. Koordinasi Renang Gaya Dada"
+    },
+    {
+      "tipe": "rumus",
+      "judul": "Irama Koordinasi (Rumus Mudah)",
+      "simbol": "TARIK (Tangan) → NAPAS → TENDANG (Kaki) → LUNCUR!",
+      "keterangan": "Fase meluncur (glide) selama 1–2 detik sangat penting agar tubuh hemat tenaga dan jarak luncuran maksimal."
+    },
+    {
+      "tipe": "subjudul",
+      "judul": "C. Aturan Keselamatan di Kolam Renang & Pertolongan"
+    },
+    {
+      "tipe": "daftar",
+      "items": [
+        "Lakukan pemanasan & peregangan sebelum berenang untuk mencegah kram.",
+        "Jangan berlari-lari di tepi kolam yang licin dan jangan mendorong teman ke air.",
+        "Perhatikan papan kedalaman kolam; pemula wajib di kolam dangkal dan gunakan papan pelampung (kickboard).",
+        "Jangan langsung berenang segera setelah makan terlalu kenyang (beri jeda ±30–60 menit).",
+        "Prinsip menolong orang tenggelam jika BUKAN penyelamat terlatih: 'Reach or Throw, Don't Go' — ulurkan tongkat/galah atau lemparkan pelampung/ban dari tepi, jangan asal melompat jika tidak terlatih!"
+      ]
+    }
+  ],
+  "hafalkan": [
+    "4 gaya renang resmi: Bebas (crawl), Dada (breaststroke), Punggung (backstroke), Kupu-kupu (butterfly).",
+    "Irama koordinasi gaya dada: Tarik (lengan) → Napas (mulut) → Tendang (kaki) → Luncur (streamline).",
+    "Pengambilan napas lewat MULUT di atas air; buang napas perlahan di DALAM air.",
+    "Posisi streamline (lurus rapat) mengurangi hambatan air agar luncuran jauh.",
+    "Prinsip pertolongan air bagi pemula: ulurkan alat / lempar pelampung dari tepi ('Reach or Throw, Don't Go') dan panggil penjaga kolam."
+  ],
+  "tahukahKamu": "Pada renang gaya dada, sumber daya dorong terbesar (sekitar 70%) berasal dari lecutan/tendangan tungkai kaki yang rapat saat menutup, bukan dari lengan!",
+  "rangkuman": [
+    "Renang gaya dada memiliki gerak simetris, stabil, dan cocok untuk pemula maupun rekreasi/keselamatan.",
+    "Empat komponen utama gaya dada: posisi tubuh streamline, gerak tungkai, gerak lengan, dan pernapasan.",
+    "Keselamatan di air wajib diutamakan melalui pemanasan, mematuhi rambu kedalaman, dan tidak berenang di sungai berarus deras."
+  ],
+  "sumber": [
+    {
+      "jenis": "buku",
+      "judul": "Buku Panduan Guru PJOK untuk SMP Kelas VIII",
+      "penulis": "Ebta Heri Susanto dan Muhajir",
+      "penerbit": "Pusat Perbukuan, BSKAP, Kemendikbudristek",
+      "tahun": 2021,
+      "halaman": "Unit 7 / Aktivitas Air (estimasi)",
+      "url": "https://buku.kemdikbud.go.id"
+    },
+    {
+      "jenis": "regulasi",
+      "judul": "Keputusan Kepala BSKAP No. 046/H/KR/2025 tentang Capaian Pembelajaran Fase D",
+      "penerbit": "Kemendikdasmen RI",
+      "tahun": 2025,
+      "halaman": "PJOK Fase D"
+    }
+  ],
+  "gambar": [],
+  "pilgan": [
+    { "id": "pjok-7-1-pg1", "indikator": "Mengenal nama Inggris gaya dada", "soal": "Dalam istilah internasional, renang gaya dada disebut ....", "pilihan": { "A": "breaststroke", "B": "freestyle", "C": "backstroke", "D": "butterfly" }, "kunci": "A", "pembahasan": "Breaststroke = gaya dada; freestyle = gaya bebas; backstroke = gaya punggung; butterfly = gaya kupu-kupu.", "level": "mudah" },
+    { "id": "pjok-7-1-pg2", "indikator": "Mengenal julukan gaya dada", "soal": "Renang gaya dada sering disebut 'gaya katak' karena ....", "pilihan": { "A": "dilakukan di darat", "B": "gerakan tungkai dan lengannya simetris menyerupai katak berenang", "C": "berenang dengan posisi telentang", "D": "tidak perlu bernapas" }, "kunci": "B", "pembahasan": "Gerakan menarik, membuka, menendang, dan merapatkan kedua kaki meniru katak.", "level": "mudah" },
+    { "id": "pjok-7-1-pg3", "indikator": "Memahami posisi streamline", "soal": "Posisi tubuh lurus, rapat, dan sejajar permukaan air saat meluncur disebut ....", "pilihan": { "A": "zig-zag", "B": "jongkok", "C": "streamline", "D": "vertikal" }, "kunci": "C", "pembahasan": "Streamline memperkecil luas penampang tubuh yang menabrak air sehingga hambatan berkurang.", "level": "mudah" },
+    { "id": "pjok-7-1-pg4", "indikator": "Menentukan cara mengambil napas", "soal": "Saat berenang gaya dada, pengambilan udara (menarik napas) di atas permukaan air dilakukan melalui ....", "pilihan": { "A": "telinga", "B": "hidung dengan mulut terkunci", "C": "kulit", "D": "mulut secara cepat dan rileks" }, "kunci": "D", "pembahasan": "Menarik napas lewat mulut lebih cepat memasukkan udara dan mencegah air terhirup ke hidung.", "level": "mudah" },
+    { "id": "pjok-7-1-pg5", "indikator": "Mengenal waktu membuang napas", "soal": "Kapan perenang gaya dada membuang napas?", "pilihan": { "A": "secara perlahan saat wajah/kepala berada di dalam air", "B": "hanya setelah keluar dari kolam", "C": "ditahan terus sepanjang kolam", "D": "saat melompat dari balok start" }, "kunci": "A", "pembahasan": "Membuang napas di dalam air membuat paru-paru siap langsung menarik udara segar begitu kepala naik.", "level": "mudah" },
+    { "id": "pjok-7-1-pg6", "indikator": "Mengenal alat bantu pemula", "soal": "Alat bantu pelampung berbentuk papan datar untuk melatih gerakan tungkai renang adalah ....", "pilihan": { "A": "matras", "B": "kickboard (papan luncur)", "C": "barbel besi", "D": "tongkat estafet" }, "kunci": "B", "pembahasan": "Kickboard dipegang kedua tangan agar siswa fokus melatih tendangan kaki.", "level": "mudah" },
+    { "id": "pjok-7-1-pg7", "indikator": "Mengenal posisi tubuh gaya dada", "soal": "Saat berenang gaya dada, posisi dada perenang menghadap ke ....", "pilihan": { "A": "langit / atas", "B": "samping kiri terus", "C": "permukaan air / bawah (telungkup)", "D": "dinding belakang" }, "kunci": "C", "pembahasan": "Renang gaya dada dilakukan dalam posisi telungkup (dada menghadap dasar kolam).", "level": "mudah" },
+    { "id": "pjok-7-1-pg8", "indikator": "Mengenal aturan tepi kolam", "soal": "Tindakan yang DILARANG dilakukan di tepi kolam renang demi keselamatan adalah ....", "pilihan": { "A": "melakukan pemanasan", "B": "membaca papan kedalaman", "C": "memakai kacamata renang", "D": "berlari-lari dan saling mendorong teman ke kolam" }, "kunci": "D", "pembahasan": "Lantai tepi kolam licin sehingga berlari atau mendorong dapat menyebabkan terpeleset dan cedera kepala.", "level": "mudah" },
+    { "id": "pjok-7-1-pg9", "indikator": "Menentukan irama koordinasi gaya dada", "soal": "Urutan koordinasi gerak renang gaya dada yang benar dan efisien adalah ....", "pilihan": { "A": "tarik lengan → ambil napas → tendang kaki → meluncur", "B": "tendang kaki → berhenti → berjalan → napas", "C": "napas terus → kaki diam → tangan di belakang", "D": "meluncur → duduk → tarik lengan" }, "kunci": "A", "pembahasan": "Tarik–Napas–Tendang–Luncur menjaga momentum laju tetap halus dan hemat energi.", "level": "sedang" },
+    { "id": "pjok-7-1-pg10", "indikator": "Menentukan sumber dorongan utama", "soal": "Pada renang gaya dada, bagian tubuh yang menghasilkan daya dorong terbesar ke depan adalah ....", "pilihan": { "A": "anggukan kepala", "B": "tendangan dan rapatan kedua tungkai kaki", "C": "kedipan mata", "D": "ayunan bahu saja" }, "kunci": "B", "pembahasan": "Sekitar 70% gaya dorong gaya dada berasal dari lecutan simetris kedua tungkai kaki.", "level": "sedang" },
+    { "id": "pjok-7-1-pg11", "indikator": "Mengenal pencegahan kram", "soal": "Cara paling efektif untuk mencegah terjadinya kram otot betis saat berenang adalah ....", "pilihan": { "A": "langsung melompat ke kolam dalam tanpa pemanasan", "B": "berenang saat perut sangat lapar atau terlalu kenyang", "C": "melakukan pemanasan/peregangan cukup serta minum air yang cukup", "D": "menahan napas selama mungkin" }, "kunci": "C", "pembahasan": "Pemanasan meningkatkan aliran darah ke otot dan kelenturan sehingga risiko kram menurun.", "level": "sedang" },
+    { "id": "pjok-7-1-pg12", "indikator": "Mengenal tujuan fase meluncur (glide)", "soal": "Mengapa pada akhir setiap siklus gaya dada perenang perlu meluncur (glide) 1–2 detik?", "pilihan": { "A": "agar tubuh cepat tenggelam", "B": "supaya napas terengah-engah", "C": "untuk memperlambat laju", "D": "memanfaatkan gaya dorong tendangan kaki agar laju jauh dan hemat tenaga" }, "kunci": "D", "pembahasan": "Tanpa fase meluncur, perenang cepat lelah karena gerakan tangan-kaki terburu-buru.", "level": "sedang" },
+    { "id": "pjok-7-1-pg13", "indikator": "Mengetahui cara memutar telapak kaki", "soal": "Sebelum menendang ke belakang pada gaya dada, posisi kedua telapak kaki yang benar adalah ....", "pilihan": { "A": "diputar menghadap ke luar (dorsifleksi) agar mendorong lebih banyak air", "B": "diluruskan ke depan seperti balet saat mendorong", "C": "disilangkan satu sama lain", "D": "diangkat tinggi keluar dari air" }, "kunci": "A", "pembahasan": "Telapak kaki terbuka ke luar bekerja seperti dayung lebar yang mendorong air ke belakang.", "level": "sedang" },
+    { "id": "pjok-7-1-pg14", "indikator": "Mengenal induk renang Indonesia", "soal": "Organisasi induk olahraga renang di Indonesia adalah Akuatik Indonesia yang sebelumnya dikenal dengan singkatan ....", "pilihan": { "A": "PASI", "B": "PRSI", "C": "PBVSI", "D": "PTMSI" }, "kunci": "B", "pembahasan": "PRSI = Persatuan Renang Seluruh Indonesia (kini Akuatik Indonesia).", "level": "sedang" },
+    { "id": "pjok-7-1-pg15", "indikator": "Menerapkan pertolongan aman di air (HOTS)", "soal": "Kamu melihat seorang anak kesulitan berenang 2 meter dari tepi kolam, sedangkan kamu BUKAN penyelamat terlatih. Tindakan paling aman sesuai prinsip 'Reach or Throw, Don't Go' adalah ....", "pilihan": { "A": "langsung melompat memeluk korban dari depan", "B": "diam saja dan merekam dengan ponsel", "C": "berteriak memanggil penjaga kolam/orang dewasa sambil mengulurkan galah atau melempar pelampung dari tepi", "D": "ikut melompat bersama semua teman" }, "kunci": "C", "pembahasan": "Korban panik dapat menarik penolong hingga ikut tenggelam; prioritaskan mengulurkan alat/lempar pelampung dan panggil petugas.", "level": "sulit" },
+    { "id": "pjok-7-1-pg16", "indikator": "Menganalisis bahaya perairan terbuka (HOTS)", "soal": "Mengapa berenang di Sungai Porong atau saluran irigasi jauh lebih berbahaya dibanding kolam renang sekolah?", "pilihan": { "A": "karena air sungai terlalu jernih", "B": "karena sungai memiliki penjaga kolam di setiap meter", "C": "karena sungai terlalu dangkal semua", "D": "karena arus deras tidak terduga, kedalaman tidak rata, air keruh, dan terdapat pusaran/benda tajam di dasar" }, "kunci": "D", "pembahasan": "Perairan terbuka memiliki risiko arus bawah, palung, dan minim pengawasan penyelamat.", "level": "sulit" },
+    { "id": "pjok-7-1-pg17", "indikator": "Mendiagnosis kesalahan teknik gaya dada (HOTS)", "soal": "Saat berenang gaya dada, kepala Dika terus-menerus berada di atas air sejak awal sampai akhir. Akibat biomekanis yang terjadi adalah ....", "pilihan": { "A": "pinggul dan kaki turun/tenggelam, hambatan air membesar, serta leher cepat pegal", "B": "luncuran menjadi dua kali lebih cepat", "C": "posisi tubuh semakin streamline", "D": "tenaga menjadi sangat hemat" }, "kunci": "A", "pembahasan": "Kepala yang terus mendongak merusak kesejajaran streamline sehingga pinggul turun dan hambatan besar.", "level": "sulit" },
+    { "id": "pjok-7-1-pg18", "indikator": "Menangani kram betis saat di kolam (HOTS)", "soal": "Jika tiba-tiba mengalami kram betis di tengah kolam dangkal, tindakan pertama yang paling tepat adalah ....", "pilihan": { "A": "panik dan berteriak sambil meronta keras", "B": "tetap tenang, menepi/mengapung, luruskan lutut dan tarik ujung jari kaki ke arah tubuh perlahan, lalu minta bantuan guru", "C": "terus berenang cepat agar kram hilang", "D": "menyelam ke dasar kolam" }, "kunci": "B", "pembahasan": "Tetap tenang mencegah tersedak; peregangan lembut betis meredakan kontraksi kram.", "level": "sulit" },
+    { "id": "pjok-7-1-pg19", "indikator": "Memahami jeda makan sebelum renang (HOTS)", "soal": "Sebaiknya kita tidak langsung berenang sesaat setelah makan porsi sangat besar karena ....", "pilihan": { "A": "air kolam menjadi kotor", "B": "tubuh menjadi tidak bisa mengapung sama sekali", "C": "dapat memicu rasa mual, tidak nyaman, atau kram perut saat beraktivitas intens di air", "D": "pakaian renang menjadi longgar" }, "kunci": "C", "pembahasan": "Beri jeda ±30–60 menit setelah makan berat agar pencernaan nyaman saat berolahraga.", "level": "sulit" },
+    { "id": "pjok-7-1-pg20", "indikator": "Menganalisis kesalahan gerakan lengan (HOTS)", "soal": "Dalam aturan lomba renang gaya dada resmi, tarikan kedua lengan TIDAK boleh melewati ....", "pilihan": { "A": "permukaan air", "B": "dagu", "C": "samping bahu", "D": "garis pinggul (kecuali pada satu tarikan bawah air setelah start/pembalikan)" }, "kunci": "D", "pembahasan": "Tarikan lengan gaya dada berakhir di depan dada lalu segera didorong lurus ke depan, bukan sampai ke paha.", "level": "sulit" }
+  ],
+  "uraian": [
+    { "id": "pjok-7-1-u1", "indikator": "Menyebutkan 4 gaya renang resmi", "soal": "Tuliskan kembali 4 gaya renang resmi beserta istilah Bahasa Inggrisnya!", "skor": 12, "tulisKembali": true, "jumlahGaris": 3, "kunci": "1. Gaya bebas (freestyle/crawl); 2. Gaya dada (breaststroke); 3. Gaya punggung (backstroke); 4. Gaya kupu-kupu (butterfly).", "pedoman": "Masing-masing 3 poin." },
+    { "id": "pjok-7-1-u2", "indikator": "Menjelaskan posisi streamline", "soal": "Tuliskan kembali pengertian posisi streamline dan manfaatnya saat berenang!", "skor": 10, "tulisKembali": true, "jumlahGaris": 3, "kunci": "Streamline adalah posisi tubuh lurus, rapat, dan sejajar permukaan air (kepala di antara dua lengan lurus). Manfaatnya memperkecil hambatan air agar luncuran jauh dan hemat tenaga.", "pedoman": "Pengertian (5) + manfaat (5)." },
+    { "id": "pjok-7-1-u3", "indikator": "Menuliskan 4 tahap gerak tungkai gaya dada", "soal": "Tuliskan kembali 4 tahap gerakan tungkai (kaki) pada renang gaya dada secara berurutan!", "skor": 12, "tulisKembali": true, "jumlahGaris": 4, "kunci": "1. Tekuk lutut dan tarik tumit mendekati pantat; 2. Putar telapak kaki ke luar; 3. Tendang/dorong kuat melingkar ke samping-belakang; 4. Rapatkan kedua kaki lurus untuk meluncur.", "pedoman": "4 tahap × 3 poin." },
+    { "id": "pjok-7-1-u4", "indikator": "Menjelaskan teknik pernapasan gaya dada", "soal": "Tuliskan kembali cara mengambil dan membuang napas yang benar pada renang gaya dada!", "skor": 10, "tulisKembali": true, "jumlahGaris": 3, "kunci": "Ambil napas cepat melalui MULUT saat kepala terangkat (ketika tangan menarik ke bawah dada). Buang napas perlahan melalui mulut/hidung saat wajah kembali masuk ke dalam air.", "pedoman": "Ambil napas (5) + buang napas (5)." },
+    { "id": "pjok-7-1-u5", "indikator": "Menuliskan rumus koordinasi gaya dada", "soal": "Tuliskan kembali urutan koordinasi renang gaya dada (4 langkah utama)!", "skor": 8, "tulisKembali": true, "jumlahGaris": 2, "kunci": "Tarik (lengan) → Napas (mulut) → Tendang (kaki) → Luncur (glide/streamline).", "pedoman": "4 langkah × 2 poin." },
+    { "id": "pjok-7-1-u6", "indikator": "Menuliskan 4 aturan keselamatan kolam", "soal": "Tuliskan kembali 4 aturan keselamatan yang wajib dipatuhi saat berada di kolam renang!", "skor": 12, "tulisKembali": true, "jumlahGaris": 3, "kunci": "1. Pemanasan sebelum masuk air; 2. Tidak berlari/mendorong teman di tepi kolam; 3. Mematuhi rambu kedalaman kolam; 4. Tidak berenang sendirian tanpa pengawasan (atau jeda setelah makan berat).", "pedoman": "Masing-masing 3 poin." },
+    { "id": "pjok-7-1-u7", "indikator": "Menjelaskan prinsip Reach or Throw", "soal": "Jelaskan makna prinsip pertolongan 'Reach or Throw, Don't Go' jika melihat orang hampir tenggelam!", "skor": 10, "tulisKembali": false, "jumlahGaris": 3, "kunci": "Bagi yang bukan penyelamat terlatih, tolong korban dari tepi dengan mengulurkan galah/handuk (reach) atau melempar pelampung/ban (throw) serta memanggil petugas—jangan langsung melompat agar tidak ikut ditarik tenggelam.", "pedoman": "Penjelasan tepat & jelas (10)." },
+    { "id": "pjok-7-1-u8", "indikator": "Menjelaskan akibat kepala selalu di atas air", "soal": "Mengapa perenang gaya dada tidak dianjurkan membiarkan kepalanya terus-menerus mendongak di atas air?", "skor": 8, "tulisKembali": false, "jumlahGaris": 2, "kunci": "Karena membuat pinggul dan kaki turun/tenggelam, hambatan air meningkat, leher cepat pegal, dan tenaga cepat habis.", "pedoman": "Minimal 2 alasan benar (8)." },
+    { "id": "pjok-7-1-u9", "indikator": "Menjelaskan penanganan kram di air", "soal": "Apa yang harus kamu lakukan jika tiba-tiba mengalami kram betis saat berenang di kolam?", "skor": 9, "tulisKembali": false, "jumlahGaris": 3, "kunci": "Tetap tenang (jangan panik), segera menepi/pegangan pinggir kolam, luruskan lutut dan tarik ujung jari kaki ke arah tubuh perlahan, serta beri tanda minta bantuan guru/petugas.", "pedoman": "3 tindakan benar × 3 poin." },
+    { "id": "pjok-7-1-u10", "indikator": "Menjelaskan bahaya berenang di sungai deras", "soal": "Sebutkan 3 bahaya berenang di Sungai Porong atau saluran irigasi tanpa pengawasan!", "skor": 9, "tulisKembali": false, "jumlahGaris": 3, "kunci": "1. Arus deras/pusaran air tak terduga; 2. Kedalaman tidak merata/ada palung; 3. Air keruh dan kemungkinan benda tajam/sampah di dasar serta tidak ada penjaga.", "pedoman": "Masing-masing 3 poin." }
+  ],
+  "suaraPengantar": "Halo perenang hebat! Di Bab 7 PJOK kita mempelajari teknik dasar renang gaya dada—mulai dari streamline, kaki katak, ayunan lengan, pernapasan—serta aturan wajib keselamatan di air."
+}

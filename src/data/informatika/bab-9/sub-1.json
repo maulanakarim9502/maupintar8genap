@@ -1,0 +1,158 @@
+{
+  "id": "informatika-9-1",
+  "mapel": "informatika",
+  "mapelNama": "Informatika",
+  "babNo": 9,
+  "babJudul": "Praktik Lintas Bidang (PLB)",
+  "subBabNo": 1,
+  "subBabJudul": "Kolaborasi Tim, Abstraksi, Pengembangan & Pengujian Artefak Komputasional",
+  "verifikasi": false,
+  "modulPorong": "Modul pendamping Porong: belum tersedia (mengacu SIBI Kemendikbudristek 2021 + contoh lokal Sidoarjo/Porong)",
+  "cp": [
+    "Berkolaborasi melaksanakan tugas dengan tema komputasi, mengenali dan mendefinisikan persoalan, serta mengembangkan, menguji, dan mempresentasikan artefak komputasional sederhana."
+  ],
+  "atp": [
+    "Menjelaskan peran kolaborasi tim dan pembagian tugas yang adil dalam proyek informatika.",
+    "Mengidentifikasi tahapan pengembangan artefak komputasional (identifikasi masalah, desain, implementasi, pengujian, presentasi).",
+    "Menerapkan berpikir komputasional (dekomposisi, pola, abstraksi, algoritma) pada proyek lintas mata pelajaran.",
+    "Membuat rencana pengujian sederhana dan dokumentasi karya."
+  ],
+  "kataKunci": [
+    { "istilah": "Artefak Komputasional", "arti": "Produk nyata yang dibuat dengan bantuan komputer/komputasi (program, aplikasi, game, poster data, simulasi, atau alat mikrokontroler).", "contohKalimat": "Kuis interaktif budaya Sidoarjo di Scratch adalah contoh artefak komputasional." },
+    { "istilah": "Kolaborasi", "arti": "Kerja sama tim secara terencana dengan pembagian peran jelas untuk mencapai tujuan bersama.", "contohKalimat": "Tim proyek membagi peran: perancang, pemrogram, penguji, dan penyaji." },
+    { "istilah": "Dekomposisi", "arti": "Memecah masalah besar dan rumit menjadi bagian-bagian kecil yang lebih mudah dikerjakan.", "contohKalimat": "Pembuatan game dipecah menjadi desain karakter, kode gerak, skor, dan suara." },
+    { "istilah": "Prototipe", "arti": "Model awal/purwarupa produk yang dibuat untuk diuji coba dan disempurnakan sebelum versi akhir.", "contohKalimat": "Kelompok menguji prototipe alat pengukur suhu ruang kelas." }
+  ],
+  "pemantik": [
+    "Mengapa proyek besar jarang berhasil jika dikerjakan sendirian tanpa pembagian tugas?",
+    "Bagaimana ilmu Informatika bisa membantu menyelesaikan masalah nyata di mata pelajaran IPA, IPS, atau lingkungan sekolahmu?"
+  ],
+  "pengertian": {
+    "istilah": "Praktik Lintas Bidang (PLB)",
+    "definisi": "Kegiatan proyek kolaboratif yang menggabungkan seluruh elemen Informatika (berpikir komputasional, data, jaringan, pemrograman, etika digital) untuk memecahkan masalah nyata di bidang pelajaran lain maupun kehidupan masyarakat.",
+    "contoh": [
+      "Proyek Scratch + IPS/Pancasila: Gim kuis pengenalan situs sejarah Candi Pari & UMKM khas Kecamatan Porong.",
+      "Proyek Spreadsheet + IPA: Mengolah dan membuat grafik data curah hujan atau tinggi kecambah di kebun sekolah.",
+      "Proyek Poster Infografis + B. Inggris/B. Indonesia: Kampanye pilah sampah dan hemat air di SMP Sidoarjo.",
+      "Proyek Sensor Sederhana (Makey-Makey / Micro:bit): Piano buah atau pengingat cuci tangan otomatis."
+    ],
+    "penerapan": "Merancang proyek kelompok yang terstruktur, terdokumentasi rapi, diuji sebelum dipresentasikan, serta menghargai hak cipta karya orang lain.",
+    "kaitanKonsep": "Merupakan integrasi puncak dari seluruh bab Informatika (Bab 5 Jaringan, Bab 6 Analisis Data, Bab 7 Pemrograman, Bab 8 Dampak Sosial)."
+  },
+  "materi": [
+    {
+      "tipe": "subjudul",
+      "judul": "A. Lima Tahap Pengembangan Proyek (Artefak Komputasional)"
+    },
+    {
+      "tipe": "tabel",
+      "header": ["Tahap", "Kegiatan Utama", "Hasil (Output)"],
+      "rows": [
+        ["1. Identifikasi Masalah", "Mengamati lingkungan, menentukan masalah nyata & target pengguna", "Rumusan masalah & tujuan proyek"],
+        ["2. Perancangan (Desain)", "Brainstorming, membagi tugas tim, membuat sketsa/storyboard/flowchart", "Rancangan desain & jadwal kerja"],
+        ["3. Implementasi (Build)", "Membuat produk (kode Scratch, tabel/grafik, alat, atau infografis)", "Prototipe awal artefak"],
+        ["4. Pengujian & Perbaikan", "Mencoba semua fitur, mencatat bug, meminta umpan balik (feedback)", "Daftar uji (test log) & produk revisi"],
+        ["5. Dokumentasi & Presentasi", "Menulis panduan singkat, sumber rujukan, memaparkan karya di kelas", "Laporan singkat & presentasi tim"]
+      ]
+    },
+    {
+      "tipe": "subjudul",
+      "judul": "B. Pembagian Peran dalam Tim Proyek"
+    },
+    {
+      "tipe": "daftar",
+      "items": [
+        "Ketua Tim (Project Manager): mengoordinasikan jadwal, memastikan semua anggota terlibat, memantau target.",
+        "Periset & Konten: mengumpulkan data/materi valid (misalnya data IPA/IPS) serta mencatat sumber rujukan.",
+        "Desainer (UI/Visual): merancang tampilan, warna, ikon, tata letak, dan storyboard agar nyaman digunakan.",
+        "Pemrogram / Pembuat (Builder): menyusun kode blok/rumus/rangkaian alat sesuai rancangan.",
+        "Penguji (Tester) & Dokumentasi: mencoba kemungkinan error, mencatat hasil uji, dan menyusun laporan."
+      ]
+    },
+    {
+      "tipe": "subjudul",
+      "judul": "C. Empat Pilar Berpikir Komputasional dalam Proyek"
+    },
+    {
+      "tipe": "daftar",
+      "items": [
+        "Dekomposisi: memecah proyek besar menjadi tugas-tugas kecil yang dapat dikerjakan paralel.",
+        "Pengenalan Pola: menemukan kemiripan (misalnya struktur 10 soal kuis semuanya sama: tanya → cek → tambah skor).",
+        "Abstraksi: fokus pada informasi penting dan menyederhanakan detail yang tidak perlu.",
+        "Algoritma: menyusun langkah kerja/program secara runtut dan jelas."
+      ]
+    },
+    {
+      "tipe": "kotakFakta",
+      "judul": "Hak Cipta & Lisensi Karya",
+      "isi": "Saat mengambil gambar, ikon, musik, atau data dari internet untuk proyek, selalu cantumkan sumbernya dan gunakan bahan berlisensi bebas (Creative Commons / bebas royalti) agar terhindar dari plagiarisme!"
+    }
+  ],
+  "hafalkan": [
+    "Artefak komputasional adalah karya nyata hasil proses komputasi (game, aplikasi, grafik data, simulasi, alat).",
+    "5 tahap proyek PLB: Identifikasi Masalah → Desain → Implementasi → Pengujian/Revisi → Dokumentasi & Presentasi.",
+    "4 pilar berpikir komputasional: Dekomposisi, Pengenalan Pola, Abstraksi, dan Algoritma.",
+    "Kolaborasi efektif membutuhkan pembagian peran jelas, komunikasi terbuka, dan saling menghargai.",
+    "Selalu cantumkan sumber referensi dan hindari plagiarisme saat membuat proyek."
+  ],
+  "tahukahKamu": "Sebagian besar aplikasi besar yang kamu pakai setiap hari (peta digital, aplikasi belajar, hingga permainan daring) dibuat oleh tim lintas bidang yang terdiri dari programmer, desainer, guru/ahli materi, peneliti, dan penguji!",
+  "rangkuman": [
+    "Praktik Lintas Bidang memadukan Informatika dengan mata pelajaran lain untuk menghasilkan solusi nyata.",
+    "Tahapan sistematis dari identifikasi masalah hingga pengujian menghasilkan karya yang berkualitas dan tepat guna.",
+    "Kerja sama tim, dokumentasi jujur, dan penghormatan terhadap hak cipta adalah ciri kreator digital profesional."
+  ],
+  "sumber": [
+    {
+      "jenis": "buku",
+      "judul": "Informatika untuk SMP Kelas VIII",
+      "penulis": "Vania Natali, Mewati Ayub, Maresha Caroline Wijanto, dkk.",
+      "penerbit": "Pusat Perbukuan, BSKAP, Kemendikbudristek",
+      "tahun": 2021,
+      "halaman": "Bab 9, hlm. 249–272 (estimasi)",
+      "url": "https://buku.kemdikbud.go.id"
+    },
+    {
+      "jenis": "regulasi",
+      "judul": "Keputusan Kepala BSKAP No. 046/H/KR/2025 tentang Capaian Pembelajaran Fase D",
+      "penerbit": "Kemendikdasmen RI",
+      "tahun": 2025,
+      "halaman": "Elemen Praktik Lintas Bidang"
+    }
+  ],
+  "gambar": [],
+  "pilgan": [
+    { "id": "inf-9-1-pg1", "indikator": "Memahami arti artefak komputasional", "soal": "Produk nyata yang dirancang dan dibuat menggunakan proses komputasi (seperti program Scratch, simulasi, atau dasbor data) disebut ....", "pilihan": { "A": "artefak komputasional", "B": "fosil purba", "C": "batuan beku", "D": "berita hoaks" }, "kunci": "A", "pembahasan": "Artefak komputasional adalah segala benda/program/karya hasil kreasi komputasi.", "level": "mudah" },
+    { "id": "inf-9-1-pg2", "indikator": "Mengenal tahap pertama proyek PLB", "soal": "Tahap pertama sebelum mulai menulis kode atau mendesain produk dalam proyek PLB adalah ....", "pilihan": { "A": "langsung presentasi", "B": "mengidentifikasi masalah dan kebutuhan pengguna", "C": "menghapus data", "D": "mencetak sertifikat" }, "kunci": "B", "pembahasan": "Solusi yang baik selalu berawal dari pemahaman masalah yang tepat.", "level": "mudah" },
+    { "id": "inf-9-1-pg3", "indikator": "Mengenal konsep dekomposisi", "soal": "Memecah proyek besar (membuat gim edukasi) menjadi bagian-bagian kecil (desain karakter, kode gerak, sistem skor, suara) disebut ....", "pilihan": { "A": "abstraksi", "B": "plagiarisme", "C": "dekomposisi", "D": "enkripsi" }, "kunci": "C", "pembahasan": "Dekomposisi memudahkan tim membagi tugas dan mengerjakan bagian secara terfokus.", "level": "mudah" },
+    { "id": "inf-9-1-pg4", "indikator": "Mengenal konsep abstraksi", "soal": "Fokus hanya pada informasi yang penting dan mengabaikan detail yang tidak relevan dalam merancang model disebut ....", "pilihan": { "A": "spamming", "B": "doxing", "C": "perulangan", "D": "abstraksi" }, "kunci": "D", "pembahasan": "Seperti peta jalan yang hanya menampilkan jalan dan nama tempat penting, bukan setiap pohon.", "level": "mudah" },
+    { "id": "inf-9-1-pg5", "indikator": "Mengenal pengertian prototipe", "soal": "Model awal atau purwarupa karya yang dibuat untuk diuji coba dan diperbaiki sebelum versi akhir disebut ....", "pilihan": { "A": "prototipe", "B": "arsip lama", "C": "virus komputer", "D": "kata sandi" }, "kunci": "A", "pembahasan": "Prototipe memungkinkan tim menemukan kekurangan lebih cepat sebelum peluncuran final.", "level": "mudah" },
+    { "id": "inf-9-1-pg6", "indikator": "Mengenal tugas tester", "soal": "Anggota tim yang bertugas mencoba semua tombol/fitur program untuk menemukan error dan mencatat masukan pengguna disebut ....", "pilihan": { "A": "bendahara", "B": "penguji (tester)", "C": "penonton", "D": "kurir" }, "kunci": "B", "pembahasan": "Tester memastikan kualitas dan keandalan produk sebelum dipresentasikan.", "level": "mudah" },
+    { "id": "inf-9-1-pg7", "indikator": "Mengenal arti kolaborasi", "soal": "Kerja sama antaranggota tim dengan pembagian peran yang jelas untuk mencapai satu tujuan proyek disebut ....", "pilihan": { "A": "individualisme", "B": "persaingan bebas", "C": "kolaborasi", "D": "monopoli" }, "kunci": "C", "pembahasan": "Kolaborasi menggabungkan kekuatan tiap anggota (riset, desain, kode, presentasi).", "level": "mudah" },
+    { "id": "inf-9-1-pg8", "indikator": "Mengenal etika hak cipta", "soal": "Mengakui karya gambar atau kode buatan orang lain di internet sebagai buatan sendiri tanpa mencantumkan sumber disebut ....", "pilihan": { "A": "kreativitas", "B": "testing", "C": "debugging", "D": "plagiarisme" }, "kunci": "D", "pembahasan": "Plagiarisme melanggar etika akademik dan hak cipta.", "level": "mudah" },
+    { "id": "inf-9-1-pg9", "indikator": "Mengurutkan tahap proyek PLB", "soal": "Urutan tahapan pengembangan proyek komputasional yang tepat adalah ....", "pilihan": { "A": "Identifikasi masalah → Desain → Implementasi → Pengujian & revisi → Presentasi", "B": "Presentasi → Pengujian → Desain → Masalah", "C": "Implementasi → Masalah → Presentasi → Desain", "D": "Pengujian → Masalah → Presentasi → Implementasi" }, "kunci": "A", "pembahasan": "Siklus pengembangan berjalan sistematis dari masalah hingga evaluasi dan presentasi.", "level": "sedang" },
+    { "id": "inf-9-1-pg10", "indikator": "Mengenal fungsi storyboard", "soal": "Sketsa urutan tampilan layar demi layar sebelum membuat animasi atau gim di Scratch disebut ....", "pilihan": { "A": "spreadsheet", "B": "storyboard", "C": "pivot table", "D": "keyboard" }, "kunci": "B", "pembahasan": "Storyboard membantu desainer dan programmer menyamakan visi alur cerita/layar.", "level": "sedang" },
+    { "id": "inf-9-1-pg11", "indikator": "Menghubungkan PLB dengan mapel lain", "soal": "Kelompok VIII-A mengolah data tinggi tanaman kacang hijau di spreadsheet, membuat grafik garis, lalu mempresentasikan kesimpulannya. Ini adalah contoh PLB antara Informatika dan ....", "pilihan": { "A": "Seni Tari", "B": "PJOK", "C": "IPA", "D": "Bahasa Jawa" }, "kunci": "C", "pembahasan": "Pengamatan pertumbuhan tanaman merupakan materi IPA yang dianalisis menggunakan alat Informatika.", "level": "sedang" },
+    { "id": "inf-9-1-pg12", "indikator": "Mengenal lisensi Creative Commons", "soal": "Untuk menggunakan ikon atau musik latar secara legal dalam proyek sekolah, kita sebaiknya mencari aset berlisensi ....", "pilihan": { "A": "bajakan (cracked)", "B": "rahasia negara", "C": "tanpa izin pemilik", "D": "Creative Commons / bebas royalti (dengan tetap mencantumkan kredit bila diminta)" }, "kunci": "D", "pembahasan": "Lisensi Creative Commons (CC) menjelaskan secara jelas bagaimana karya boleh dipakai ulang.", "level": "sedang" },
+    { "id": "inf-9-1-pg13", "indikator": "Memahami tujuan dokumentasi proyek", "soal": "Mengapa tim proyek tetap perlu menulis dokumentasi/panduan singkat setelah program selesai dibuat?", "pilihan": { "A": "agar pengguna mudah memahami cara memakai program dan tim lain bisa mengembangkannya di masa depan", "B": "sekadar menghabiskan kertas", "C": "agar kode tidak bisa dijalankan", "D": "supaya orang lain bingung" }, "kunci": "A", "pembahasan": "Dokumentasi mencatat tujuan, cara pakai, alur logika, serta sumber daya proyek.", "level": "sedang" },
+    { "id": "inf-9-1-pg14", "indikator": "Mengenal pengenalan pola", "soal": "Saat membuat kuis 10 soal, Rina menyadari semua soal memiliki alur sama (tampilkan pertanyaan → terima jawaban → cek benar/salah → ubah skor). Pilar berpikir komputasional yang diterapkan Rina adalah ....", "pilihan": { "A": "doxing", "B": "pengenalan pola (pattern recognition)", "C": "netiket", "D": "kompilasi hardware" }, "kunci": "B", "pembahasan": "Mengenali pola yang berulang memungkinkan kode diringkas memakai fungsi/perulangan.", "level": "sedang" },
+    { "id": "inf-9-1-pg15", "indikator": "Menyelesaikan konflik kerja tim (HOTS)", "soal": "Dalam proyek kelompok beranggotakan 4 siswa, satu anggota tidak aktif karena bingung cara membuat kode Scratch. Tindakan ketua tim yang paling bijak adalah ....", "pilihan": { "A": "langsung memarahinya dan mengeluarkannya tanpa bicara", "B": "membiarkan saja lalu semua pekerjaan dikerjakan ketua sendirian", "C": "berdiskusi, membimbingnya atau memberi peran sesuai kelebihannya (mis. riset materi/desain/pengujian)", "D": "menyerah dan tidak mengumpulkan tugas" }, "kunci": "C", "pembahasan": "Kolaborasi menghargai keberagaman bakat; setiap peran (riset, desain, kode, uji) sama pentingnya.", "level": "sulit" },
+    { "id": "inf-9-1-pg16", "indikator": "Merancang kasus uji (test case) (HOTS)", "soal": "Saat menguji kalkulator luas persegi panjang buatan tim, kasus uji yang PALING baik untuk mengecek ketangguhan program adalah ....", "pilihan": { "A": "hanya mencoba 1 kali dengan angka 2 dan 3", "B": "tidak perlu diuji karena sudah yakin benar", "C": "hanya melihat warna tombolnya", "D": "mencoba angka normal, angka desimal, angka 0, serta input tidak valid (seperti angka negatif/huruf)" }, "kunci": "D", "pembahasan": "Pengujian mencakup kasus normal dan kasus batas (edge cases) agar bug cepat terdeteksi.", "level": "sulit" },
+    { "id": "inf-9-1-pg17", "indikator": "Menerima umpan balik (feedback) (HOTS)", "soal": "Saat uji coba prototipe gim budaya Porong, teman sekelas memberi masukan bahwa ukuran huruf terlalu kecil dan sulit dibaca. Sikap tim yang profesional adalah ....", "pilihan": { "A": "berterima kasih, mencatat masukan, lalu memperbesar ukuran huruf pada tahap revisi", "B": "tersinggung dan menolak menerima masukan", "C": "menyalahkan mata teman yang membaca", "D": "menghapus seluruh gim" }, "kunci": "A", "pembahasan": "Umpan balik pengguna sangat berharga untuk meningkatkan kenyamanan (usability) karya.", "level": "sulit" },
+    { "id": "inf-9-1-pg18", "indikator": "Menentukan alat kolaborasi daring (HOTS)", "soal": "Tim perlu menulis laporan proyek bersama dari rumah masing-masing secara real-time agar tidak ada file versi ganda yang tertukar. Alat yang paling tepat adalah ....", "pilihan": { "A": "Notepad luring tanpa dikirim", "B": "dokumen kolaboratif berbasis cloud (seperti Google Docs / Microsoft 365 Online)", "C": "kalkulator saku", "D": "aplikasi kamera saja" }, "kunci": "B", "pembahasan": "Dokumen cloud memungkinkan suntingan bersamaan, komentar, dan riwayat revisi otomatis.", "level": "sulit" },
+    { "id": "inf-9-1-pg19", "indikator": "Memilih solusi berbasis masalah lokal (HOTS)", "soal": "Siswa SMP di Porong sering lupa jadwal piket kebersihan dan jadwal pemilahan sampah mingguan. Ide artefak komputasional yang paling relevan dan realistis adalah ....", "pilihan": { "A": "membangun roket luar angkasa", "B": "membuat game balap mobil tanpa tema lingkungan", "C": "membuat tabel jadwal digital otomatis + poster infografis kode QR / aplikasi pengingat piket sederhana", "D": "menghapus jadwal piket" }, "kunci": "C", "pembahasan": "Solusi harus relevan dengan masalah, mudah dipakai warga kelas, dan realistis diselesaikan siswa.", "level": "sulit" },
+    { "id": "inf-9-1-pg20", "indikator": "Melakukan refleksi akhir proyek (HOTS)", "soal": "Setelah presentasi proyek selesai, kegiatan refleksi kelompok bertujuan untuk ....", "pilihan": { "A": "mencari siapa yang paling bersalah", "B": "melupakan seluruh materi pelajaran", "C": "menghapus dokumentasi proyek", "D": "mengevaluasi apa yang sudah berjalan baik, kendala yang dihadapi, dan perbaikan untuk proyek berikutnya" }, "kunci": "D", "pembahasan": "Refleksi menumbuhkan pola pikir bertumbuh (growth mindset) dan meningkatkan kualitas kerja tim berikutnya.", "level": "sulit" }
+  ],
+  "uraian": [
+    { "id": "inf-9-1-u1", "indikator": "Menuliskan pengertian PLB & artefak", "soal": "Tuliskan kembali pengertian Praktik Lintas Bidang (PLB) dan artefak komputasional!", "skor": 12, "tulisKembali": true, "jumlahGaris": 3, "kunci": "PLB adalah proyek kolaboratif yang memadukan ilmu Informatika dengan bidang lain untuk memecahkan masalah nyata. Artefak komputasional adalah produk nyata hasil proses komputasi (program, game, grafik, simulasi, alat).", "pedoman": "PLB (6) + artefak (6)." },
+    { "id": "inf-9-1-u2", "indikator": "Menyebutkan 5 tahap proyek PLB", "soal": "Tuliskan kembali 5 tahapan pengembangan proyek artefak komputasional secara berurutan!", "skor": 10, "tulisKembali": true, "jumlahGaris": 3, "kunci": "1. Identifikasi masalah; 2. Perancangan (desain); 3. Implementasi (pembuatan); 4. Pengujian dan perbaikan (revisi); 5. Dokumentasi dan presentasi.", "pedoman": "5 tahap × 2 poin = 10." },
+    { "id": "inf-9-1-u3", "indikator": "Menyebutkan 4 pilar berpikir komputasional", "soal": "Tuliskan kembali 4 pilar berpikir komputasional beserta arti singkatnya!", "skor": 12, "tulisKembali": true, "jumlahGaris": 4, "kunci": "1. Dekomposisi (memecah masalah besar); 2. Pengenalan pola (mencari kesamaan); 3. Abstraksi (fokus hal penting); 4. Algoritma (langkah logis terurut).", "pedoman": "Masing-masing 3 poin." },
+    { "id": "inf-9-1-u4", "indikator": "Menyebutkan peran dalam tim proyek", "soal": "Tuliskan kembali 4 peran dalam tim proyek komputasi beserta tugas singkatnya!", "skor": 12, "tulisKembali": true, "jumlahGaris": 4, "kunci": "1. Ketua tim (koordinasi & jadwal); 2. Periset/konten (data valid & sumber); 3. Desainer (tampilan & storyboard); 4. Pemrogram/builder (kode/produk); 5. Penguji/tester (cek bug) — pilih 4.", "pedoman": "Masing-masing 3 poin." },
+    { "id": "inf-9-1-u5", "indikator": "Menjelaskan prototipe & storyboard", "soal": "Tuliskan kembali pengertian prototipe dan storyboard!", "skor": 8, "tulisKembali": true, "jumlahGaris": 2, "kunci": "Prototipe = model awal/purwarupa produk untuk diuji coba. Storyboard = sketsa urutan tampilan layar/alur cerita sebelum pembuatan program.", "pedoman": "Masing-masing 4 poin." },
+    { "id": "inf-9-1-u6", "indikator": "Menjelaskan etika hak cipta proyek", "soal": "Tuliskan kembali apa itu plagiarisme dan bagaimana cara menghindarinya saat memakai gambar/musik dari internet!", "skor": 8, "tulisKembali": true, "jumlahGaris": 3, "kunci": "Plagiarisme adalah mengakui karya orang lain sebagai buatan sendiri. Cara menghindarinya: memakai aset berlisensi bebas (Creative Commons) dan selalu mencantumkan sumber/kredit pembuatnya.", "pedoman": "Arti (4) + cara (4)." },
+    { "id": "inf-9-1-u7", "indikator": "Memberi contoh proyek lintas bidang", "soal": "Berikan 2 ide proyek lintas bidang antara Informatika dengan mata pelajaran lain (mis. IPA, IPS, atau Bahasa Jawa)!", "skor": 10, "tulisKembali": false, "jumlahGaris": 3, "kunci": "Contoh: (1) Gim kuis tembang macapat di Scratch (Informatika + B. Jawa); (2) Grafik pengamatan curah hujan/tanaman di spreadsheet (Informatika + IPA).", "pedoman": "Masing-masing 5 poin." },
+    { "id": "inf-9-1-u8", "indikator": "Menerapkan dekomposisi pada proyek", "soal": "Pecahlah proyek 'Membuat Kuis Interaktif Budaya Sidoarjo di Scratch' menjadi 4 subtugas kecil (dekomposisi)!", "skor": 8, "tulisKembali": false, "jumlahGaris": 3, "kunci": "1. Menyusun soal & kunci jawaban; 2. Menggambar/menyiapkan sprite & latar; 3. Menyusun kode tanya-jawab & skor; 4. Menguji coba & memperbaiki bug.", "pedoman": "4 subtugas × 2 poin." },
+    { "id": "inf-9-1-u9", "indikator": "Menjelaskan pentingnya pengujian", "soal": "Mengapa tahap pengujian (testing) wajib dilakukan sebelum artefak dipresentasikan di depan kelas?", "skor": 10, "tulisKembali": false, "jumlahGaris": 3, "kunci": "Untuk menemukan dan memperbaiki kesalahan (bug) lebih awal, memastikan semua fitur bekerja sesuai tujuan, dan meningkatkan kenyamanan pengguna.", "pedoman": "Penjelasan tepat & jelas (10)." },
+    { "id": "inf-9-1-u10", "indikator": "Menjelaskan pentingnya refleksi tim", "soal": "Tuliskan 2 pertanyaan refleksi yang baik untuk dibahas tim setelah menyelesaikan sebuah proyek!", "skor": 10, "tulisKembali": false, "jumlahGaris": 3, "kunci": "Contoh: (1) Bagian apa dari proyek kita yang sudah berjalan sangat baik? (2) Kendala apa yang kita hadapi dan bagaimana cara memperbaikinya di proyek selanjutnya?", "pedoman": "Masing-masing 5 poin." }
+  ],
+  "suaraPengantar": "Selamat datang di Bab 9 Informatika, Praktik Lintas Bidang! Di sini kamu menggabungkan semua ilmu informatika dalam proyek kolaboratif yang seru dan bermanfaat bagi sekolahmu."
+}

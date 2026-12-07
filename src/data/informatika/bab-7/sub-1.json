@@ -1,0 +1,151 @@
+{
+  "id": "informatika-7-1",
+  "mapel": "informatika",
+  "mapelNama": "Informatika",
+  "babNo": 7,
+  "babJudul": "Algoritma dan Pemrograman (AP)",
+  "subBabNo": 1,
+  "subBabJudul": "Pemrograman Visual Scratch & Blockly, Variabel, Percabangan, dan Perulangan",
+  "verifikasi": false,
+  "modulPorong": "Modul pendamping Porong: belum tersedia (mengacu SIBI Kemendikbudristek 2021 + contoh lokal Sidoarjo/Porong)",
+  "cp": [
+    "Memahami konsep algoritma dan pemrograman visual (Scratch/Blockly) serta prosedural sederhana meliputi variabel, input-output, percabangan, perulangan, dan modularisasi (fungsi/custom block)."
+  ],
+  "atp": [
+    "Menjelaskan konsep variabel, tipe data dasar (bilangan, teks/string, boolean), dan ekspresi logika.",
+    "Menggunakan blok percabangan (if, if-else) dan perulangan (repeat, forever, repeat until) di Scratch/Blockly.",
+    "Memahami pemrograman modular menggunakan custom block / fungsi untuk menghindari pengulangan kode.",
+    "Melakukan penelusuran (tracing) dan perbaikan kesalahan program (debugging)."
+  ],
+  "kataKunci": [
+    { "istilah": "Algoritma", "arti": "Urutan langkah-langkah logis, jelas, dan terbatas untuk menyelesaikan suatu masalah.", "contohKalimat": "Resep memasak nasi goreng adalah analogi algoritma dalam kehidupan sehari-hari." },
+    { "istilah": "Variabel", "arti": "Wadah bernama di memori komputer untuk menyimpan nilai data yang dapat berubah selama program berjalan.", "contohKalimat": "Kita membuat variabel 'skor' untuk menghitung poin pemain di Scratch." },
+    { "istilah": "Percabangan (If-Else)", "arti": "Struktur kontrol yang membuat program memilih tindakan berbeda berdasarkan suatu kondisi (benar/salah).", "contohKalimat": "Jika skor >= 75 maka tampilkan 'Lulus', selain itu tampilkan 'Ulangi'." },
+    { "istilah": "Debugging", "arti": "Proses mencari, menganalisis, dan memperbaiki kesalahan (bug) dalam program.", "contohKalimat": "Siswa melakukan debugging karena karakter Scratch tidak mau melompat." }
+  ],
+  "pemantik": [
+    "Bagaimana gim tahu kapan menambah skor dan kapan memunculkan layar 'Game Over'?",
+    "Mengapa kita perlu memakai blok perulangan (repeat) alih-alih menyalin blok 'maju 10 langkah' sebanyak 100 kali?"
+  ],
+  "pengertian": {
+    "istilah": "Pemrograman Visual & Prosedural",
+    "definisi": "Proses menerjemahkan algoritma menjadi instruksi yang dapat dijalankan komputer. Pada Scratch dan Blockly, instruksi disusun menggunakan blok-blok warna seperti puzzle sehingga bebas dari kesalahan ketik tanda baca (syntax error).",
+    "contoh": [
+      "Membuat kuis interaktif pengenalan budaya Sidoarjo (Candi Pari, Tari Remo, Bandeng) di Scratch menggunakan variabel 'skor'.",
+      "Menyelesaikan labirin Blockly Games menggunakan blok repeat-until dan if-else.",
+      "Membuat kalkulator sederhana luas segitiga atau konversi suhu Celsius ke Fahrenheit.",
+      "Membuat animasi kampanye buang sampah pada tempatnya untuk proyek sekolah di Porong."
+    ],
+    "penerapan": "Membangun gim edukasi, animasi, simulasi matematika/IPA, dan melatih cara berpikir logis serta sistematis.",
+    "kaitanKonsep": "Berhubungan dengan ilmuwan al-Khawarizmi (PAI Bab 10), variabel & fungsi (Matematika Bab 4), dan proyek artefak di Bab 9 (PLB)."
+  },
+  "materi": [
+    {
+      "tipe": "subjudul",
+      "judul": "A. Tiga Struktur Dasar Algoritma"
+    },
+    {
+      "tipe": "tabel",
+      "header": ["Struktur", "Makna", "Contoh Blok di Scratch / Blockly"],
+      "rows": [
+        ["Runtunan (Sequence)", "Instruksi dijalankan satu per satu dari atas ke bawah", "move 10 steps → turn 90° → say 'Halo!'"],
+        ["Percabangan (Selection)", "Memilih jalur eksekusi berdasarkan syarat logika (Boolean)", "if <menyentuh bintang?> then [ubah skor +1] else [...]"],
+        ["Perulangan (Looping)", "Mengulang sekumpulan instruksi secara otomatis", "repeat (4), forever, repeat until <nyawa = 0>"]
+      ]
+    },
+    {
+      "tipe": "subjudul",
+      "judul": "B. Variabel, Tipe Data, dan Operator"
+    },
+    {
+      "tipe": "daftar",
+      "items": [
+        "Tipe Data Dasar: Bilangan (number: 10, 3.14), Teks/String ('Porong', 'Halo'), dan Boolean (true/false — benar/salah).",
+        "Operator Aritmatika: + (tambah), − (kurang), * (kali), / (bagi), mod (sisa bagi, mis. 7 mod 3 = 1).",
+        "Operator Perbandingan: = (sama dengan), > (lebih dari), < (kurang dari).",
+        "Operator Logika: AND (benar jika KEDUANYA benar), OR (benar jika SALAH SATU benar), NOT (membalik benar ↔ salah)."
+      ]
+    },
+    {
+      "tipe": "subjudul",
+      "judul": "C. Scratch vs Blockly & Modularisasi (My Blocks / Fungsi)"
+    },
+    {
+      "tipe": "paragraf",
+      "isi": "Baik Scratch maupun Blockly menggunakan blok visual. Keunggulan Blockly adalah ia dapat menampilkan padanan kode teks (JavaScript/Python) di samping blok sehingga menjembatani siswa menuju pemrograman teks. Agar program panjang tetap rapi dan mudah diperbaiki, sekumpulan blok yang sering dipakai dibungkus ke dalam Fungsi / Prosedur (di Scratch disebut 'My Blocks')."
+    },
+    {
+      "tipe": "kotakFakta",
+      "judul": "Koordinat Panggung Scratch",
+      "isi": "Titik tengah panggung adalah (x = 0, y = 0). Sumbu x bergerak horizontal dari −240 (kiri) sampai +240 (kanan). Sumbu y bergerak vertikal dari −180 (bawah) sampai +180 (atas)."
+    }
+  ],
+  "hafalkan": [
+    "3 struktur dasar algoritma: Runtunan (sequence), Percabangan (if/if-else), Perulangan (looping).",
+    "Variabel adalah tempat menyimpan nilai yang dapat berubah selama program berjalan.",
+    "Operator AND benar jika KEDUA syarat benar; OR benar jika MINIMAL SATU benar; NOT membalik nilai.",
+    "Tengah panggung Scratch (0, 0): x dari −240..+240 (kiri-kanan), y dari −180..+180 (bawah-atas).",
+    "Debugging adalah proses menemukan dan memperbaiki bug (kesalahan) pada program."
+  ],
+  "tahukahKamu": "Istilah 'bug' pada komputer populer tahun 1947 ketika tim Grace Hopper menemukan seekor ngengat (serangga sungguhan!) yang tersangkut di dalam relai komputer raksasa Harvard Mark II hingga menyebabkan program error!",
+  "rangkuman": [
+    "Algoritma dapat diwujudkan melalui pemrograman blok visual (Scratch, Blockly) maupun bahasa teks.",
+    "Program interaktif memanfaatkan variabel, input-output, operator, percabangan, dan perulangan.",
+    "Modularisasi (fungsi / custom block) membuat kode lebih ringkas, rapi, dan dapat dipakai ulang.",
+    "Setiap program perlu diuji (testing) dan diperbaiki (debugging) jika hasilnya belum sesuai."
+  ],
+  "sumber": [
+    {
+      "jenis": "buku",
+      "judul": "Informatika untuk SMP Kelas VIII",
+      "penulis": "Vania Natali, Mewati Ayub, Maresha Caroline Wijanto, dkk.",
+      "penerbit": "Pusat Perbukuan, BSKAP, Kemendikbudristek",
+      "tahun": 2021,
+      "halaman": "Bab 7, hlm. 177–220 (estimasi)",
+      "url": "https://buku.kemdikbud.go.id"
+    },
+    {
+      "jenis": "regulasi",
+      "judul": "Keputusan Kepala BSKAP No. 046/H/KR/2025 tentang Capaian Pembelajaran Fase D",
+      "penerbit": "Kemendikdasmen RI",
+      "tahun": 2025,
+      "halaman": "Elemen Algoritma dan Pemrograman"
+    }
+  ],
+  "gambar": [],
+  "pilgan": [
+    { "id": "inf-7-1-pg1", "indikator": "Memahami pengertian algoritma", "soal": "Urutan langkah-langkah logis, jelas, dan terbatas untuk menyelesaikan suatu permasalahan disebut ....", "pilihan": { "A": "algoritma", "B": "perangkat keras", "C": "browser", "D": "spreadsheet" }, "kunci": "A", "pembahasan": "Algoritma adalah rancangan langkah sistematis sebelum ditulis menjadi kode program.", "level": "mudah" },
+    { "id": "inf-7-1-pg2", "indikator": "Memahami pengertian variabel", "soal": "Untuk menyimpan nilai 'skor' atau 'nyawa' pemain yang terus berubah saat gim Scratch dijalankan, kita membuat ....", "pilihan": { "A": "backdrop", "B": "variabel", "C": "suara latar", "D": "folder baru" }, "kunci": "B", "pembahasan": "Variabel adalah wadah bernama di memori untuk menyimpan nilai yang bisa berubah.", "level": "mudah" },
+    { "id": "inf-7-1-pg3", "indikator": "Mengenal istilah karakter di Scratch", "soal": "Objek atau karakter yang dapat diberi kode perintah gerak di Scratch disebut ....", "pilihan": { "A": "stage", "B": "pivot", "C": "sprite", "D": "scriptless" }, "kunci": "C", "pembahasan": "Sprite = karakter/objek; Stage/Backdrop = latar panggung.", "level": "mudah" },
+    { "id": "inf-7-1-pg4", "indikator": "Mengenal blok perulangan", "soal": "Blok perintah yang digunakan untuk mengulang serangkaian kode sebanyak 4 kali adalah ....", "pilihan": { "A": "if ... then", "B": "stop all", "C": "when green flag clicked", "D": "repeat (4)" }, "kunci": "D", "pembahasan": "repeat (4) menjalankan blok di dalamnya tepat 4 kali.", "level": "mudah" },
+    { "id": "inf-7-1-pg5", "indikator": "Mengenal blok percabangan", "soal": "Struktur kontrol yang membuat program memilih salah satu dari dua tindakan berdasarkan syarat benar/salah adalah ....", "pilihan": { "A": "if ... then ... else (percabangan)", "B": "forever (perulangan tanpa henti)", "C": "wait 1 second", "D": "next costume" }, "kunci": "A", "pembahasan": "If-else menjalankan cabang pertama jika kondisi TRUE, dan cabang else jika FALSE.", "level": "mudah" },
+    { "id": "inf-7-1-pg6", "indikator": "Mengenal tipe data Boolean", "soal": "Tipe data yang hanya memiliki dua kemungkinan nilai, yaitu TRUE (benar) atau FALSE (salah), disebut ....", "pilihan": { "A": "string", "B": "boolean", "C": "integer", "D": "float" }, "kunci": "B", "pembahasan": "Boolean bernilai true/false, digunakan pada syarat percabangan dan perulangan.", "level": "mudah" },
+    { "id": "inf-7-1-pg7", "indikator": "Mengenal istilah debugging", "soal": "Proses mencari dan memperbaiki kesalahan (bug) dalam kode program disebut ....", "pilihan": { "A": "uploading", "B": "downloading", "C": "debugging", "D": "streaming" }, "kunci": "C", "pembahasan": "Bug = kesalahan program; debugging = proses memperbaikinya.", "level": "mudah" },
+    { "id": "inf-7-1-pg8", "indikator": "Mengenal keunggulan Blockly", "soal": "Salah satu keunggulan pemrograman visual Blockly adalah ....", "pilihan": { "A": "hanya bisa dipakai untuk menggambar foto", "B": "menghapus semua variabel otomatis", "C": "tidak memerlukan logika", "D": "dapat menerjemahkan blok visual menjadi padanan kode teks (seperti JavaScript/Python)" }, "kunci": "D", "pembahasan": "Blockly membantu transisi dari pemrograman blok menuju pemrograman berbasis teks.", "level": "mudah" },
+    { "id": "inf-7-1-pg9", "indikator": "Menghitung sudut menggambar persegi", "soal": "Agar sprite menggambar sebuah PERSEGI sama sisi menggunakan repeat (4), perintah 'move 100 steps' diikuti dengan 'turn right' sebesar ....", "pilihan": { "A": "90 derajat", "B": "45 derajat", "C": "60 derajat", "D": "120 derajat" }, "kunci": "A", "pembahasan": "Total sudut putar luar bangun tertutup 360°. Untuk 4 sisi: 360° ÷ 4 = 90°.", "level": "sedang" },
+    { "id": "inf-7-1-pg10", "indikator": "Memahami koordinat panggung Scratch", "soal": "Jika sebuah sprite berada di (0, 0) lalu dijalankan blok 'change x by 30' dan 'change y by -20', posisi barunya adalah ....", "pilihan": { "A": "(-30, 20)", "B": "(30, -20)", "C": "(20, -30)", "D": "(0, 10)" }, "kunci": "B", "pembahasan": "x = 0 + 30 = 30 (ke kanan); y = 0 − 20 = −20 (ke bawah).", "level": "sedang" },
+    { "id": "inf-7-1-pg11", "indikator": "Menghitung operator modulo (mod)", "soal": "Hasil dari operasi aritmatika (17 mod 5) adalah ....", "pilihan": { "A": "3", "B": "5", "C": "2", "D": "0" }, "kunci": "C", "pembahasan": "17 dibagi 5 hasilnya 3 dengan sisa bagi 2 (karena 5 × 3 = 15, 17 − 15 = 2).", "level": "sedang" },
+    { "id": "inf-7-1-pg12", "indikator": "Mengevaluasi operator logika AND", "soal": "Nilai kebenaran dari ekspresi logika: (8 > 5) AND (3 > 10) adalah ....", "pilihan": { "A": "TRUE", "B": "8", "C": "10", "D": "FALSE" }, "kunci": "D", "pembahasan": "8 > 5 (TRUE) AND 3 > 10 (FALSE) → FALSE, karena AND mewajibkan kedua syarat benar.", "level": "sedang" },
+    { "id": "inf-7-1-pg13", "indikator": "Mengevaluasi operator logika OR", "soal": "Nilai kebenaran dari ekspresi logika: (4 = 9) OR (7 < 12) adalah ....", "pilihan": { "A": "TRUE", "B": "FALSE", "C": "4", "D": "ERROR" }, "kunci": "A", "pembahasan": "OR bernilai TRUE jika minimal salah satu syarat benar (7 < 12 adalah TRUE).", "level": "sedang" },
+    { "id": "inf-7-1-pg14", "indikator": "Memahami modularisasi (My Blocks)", "soal": "Manfaat utama membuat blok buatan sendiri (My Blocks / fungsi) dalam program besar adalah ....", "pilihan": { "A": "membuat file menjadi rusak", "B": "menghindari penulisan kode berulang sehingga program lebih rapi dan mudah diperbaiki", "C": "menghilangkan semua sprite", "D": "memperlambat komputer" }, "kunci": "B", "pembahasan": "Prinsip modularisasi/abstraksi: tulis sekali, panggil berkali-kali.", "level": "sedang" },
+    { "id": "inf-7-1-pg15", "indikator": "Melakukan tracing nilai variabel (HOTS)", "soal": "Perhatikan kode: set [x] to 2; repeat (3) { change [x] by 4 }. Berapakah nilai akhir variabel x?", "pilihan": { "A": "6", "B": "10", "C": "14", "D": "24" }, "kunci": "C", "pembahasan": "Awal x=2. Putaran 1: 6; Putaran 2: 10; Putaran 3: 14.", "level": "sulit" },
+    { "id": "inf-7-1-pg16", "indikator": "Melakukan tracing percabangan (HOTS)", "soal": "Kode: set [nilai] to 72; if <nilai >= 75> then say 'Lulus' else say 'Belajar Lagi'. Apa yang ditampilkan sprite?", "pilihan": { "A": "Lulus", "B": "75", "C": "Tidak ada output", "D": "Belajar Lagi" }, "kunci": "D", "pembahasan": "Karena 72 >= 75 bernilai FALSE, program menjalankan bagian else ('Belajar Lagi').", "level": "sulit" },
+    { "id": "inf-7-1-pg17", "indikator": "Menggunakan mod untuk cek genap/ganjil (HOTS)", "soal": "Syarat logika yang benar untuk mengecek apakah suatu bilangan bulat 'n' adalah bilangan GENAP adalah ....", "pilihan": { "A": "(n mod 2) = 0", "B": "(n mod 2) = 1", "C": "(n + 2) = 0", "D": "(n * 2) = 1" }, "kunci": "A", "pembahasan": "Bilangan genap selalu habis dibagi 2 (sisa baginya 0).", "level": "sulit" },
+    { "id": "inf-7-1-pg18", "indikator": "Menghitung sudut segitiga sama sisi (HOTS)", "soal": "Untuk menggambar SEGITIGA sama sisi memakai repeat (3) di Scratch, besar sudut 'turn right' (sudut luar) adalah ....", "pilihan": { "A": "60 derajat", "B": "120 derajat", "C": "90 derajat", "D": "180 derajat" }, "kunci": "B", "pembahasan": "Sudut putar luar = 360° ÷ 3 = 120° (bukan 60°!).", "level": "sulit" },
+    { "id": "inf-7-1-pg19", "indikator": "Menemukan bug inisialisasi skor (HOTS)", "soal": "Pada gim kuis Scratch buatan Andi, setiap kali tombol bendera hijau diklik ulang untuk main lagi, skor lama (misalnya 80) tidak kembali ke 0. Perbaikan (debugging) yang tepat adalah ....", "pilihan": { "A": "menghapus variabel skor", "B": "mengubah warna latar", "C": "menambahkan blok 'set [skor] to 0' tepat di bawah 'when green flag clicked'", "D": "mengganti semua blok menjadi forever" }, "kunci": "C", "pembahasan": "Inisialisasi variabel ke nilai awal (0) saat mulai program adalah praktik pemrograman yang wajib.", "level": "sulit" },
+    { "id": "inf-7-1-pg20", "indikator": "Membedakan repeat vs repeat until (HOTS)", "soal": "Kapan sebaiknya kita memakai 'repeat until <syarat>' daripada 'repeat (10)'?", "pilihan": { "A": "saat kita tidak punya syarat berhenti", "B": "saat program hanya berjalan 1 kali", "C": "saat kita sudah pasti tahu harus mengulang tepat 10 kali", "D": "saat jumlah pengulangan belum pasti dan harus berhenti ketika suatu kondisi tercapai (mis. menyentuh garis finis)" }, "kunci": "D", "pembahasan": "repeat until cocok untuk perulangan berbasis kondisi (uncounted loop).", "level": "sulit" }
+  ],
+  "uraian": [
+    { "id": "inf-7-1-u1", "indikator": "Menuliskan pengertian algoritma", "soal": "Tuliskan kembali pengertian algoritma dan 1 contohnya dalam kehidupan sehari-hari!", "skor": 10, "tulisKembali": true, "jumlahGaris": 3, "kunci": "Algoritma adalah urutan langkah-langkah logis, jelas, dan terbatas untuk menyelesaikan masalah. Contoh: langkah memasak mi instan / cara menyalakan komputer / rute ke sekolah.", "pedoman": "Pengertian (6) + contoh (4)." },
+    { "id": "inf-7-1-u2", "indikator": "Menyebutkan 3 struktur dasar algoritma", "soal": "Tuliskan kembali 3 struktur dasar algoritma beserta penjelasannya!", "skor": 12, "tulisKembali": true, "jumlahGaris": 4, "kunci": "1. Runtunan (sequence): dieksekusi berurutan. 2. Percabangan (selection/if-else): memilih berdasarkan syarat benar/salah. 3. Perulangan (looping): mengulang blok instruksi.", "pedoman": "Masing-masing 4 poin." },
+    { "id": "inf-7-1-u3", "indikator": "Menjelaskan variabel & 3 tipe data", "soal": "Tuliskan kembali pengertian variabel dan 3 tipe data dasar (bilangan, string, boolean)!", "skor": 12, "tulisKembali": true, "jumlahGaris": 4, "kunci": "Variabel = wadah bernama di memori untuk menyimpan nilai yang bisa berubah. Tipe data: bilangan (angka: 10, 2.5), string (teks: 'Porong'), boolean (true/false).", "pedoman": "Variabel (6) + 3 tipe data (6)." },
+    { "id": "inf-7-1-u4", "indikator": "Menjelaskan operator logika AND, OR, NOT", "soal": "Tuliskan kembali aturan kebenaran operator logika AND, OR, dan NOT!", "skor": 9, "tulisKembali": true, "jumlahGaris": 3, "kunci": "AND: benar jika kedua syarat benar. OR: benar jika minimal satu syarat benar. NOT: membalik nilai benar menjadi salah dan sebaliknya.", "pedoman": "Masing-masing 3 poin." },
+    { "id": "inf-7-1-u5", "indikator": "Menjelaskan koordinat Scratch", "soal": "Tuliskan kembali batas koordinat sumbu x dan sumbu y serta titik tengah panggung Scratch!", "skor": 9, "tulisKembali": true, "jumlahGaris": 2, "kunci": "Titik tengah (0, 0). Sumbu x dari −240 (kiri) sampai +240 (kanan). Sumbu y dari −180 (bawah) sampai +180 (atas).", "pedoman": "Tengah (3) + x (3) + y (3)." },
+    { "id": "inf-7-1-u6", "indikator": "Menjelaskan arti debugging & modularisasi", "soal": "Tuliskan kembali arti dari istilah debugging dan modularisasi (fungsi / My Blocks)!", "skor": 8, "tulisKembali": true, "jumlahGaris": 3, "kunci": "Debugging = mencari dan memperbaiki kesalahan (bug) program. Modularisasi = memecah/membungkus blok kode yang sering dipakai ke dalam fungsi agar rapi dan dapat digunakan ulang.", "pedoman": "Masing-masing 4 poin." },
+    { "id": "inf-7-1-u7", "indikator": "Menghitung tracing perulangan", "soal": "Hitung nilai akhir 'total': set [total] to 5; repeat (4) { change [total] by 3 }. Tuliskan langkah tiap putaran!", "skor": 10, "tulisKembali": false, "jumlahGaris": 3, "kunci": "Awal = 5. Putaran 1: 8; Putaran 2: 11; Putaran 3: 14; Putaran 4: 17. Nilai akhir = 17.", "pedoman": "Langkah benar (6) + hasil 17 (4)." },
+    { "id": "inf-7-1-u8", "indikator": "Mengevaluasi ekspresi logika", "soal": "Tentukan hasil TRUE atau FALSE: (a) (10 > 6) AND (5 = 5); (b) NOT (4 < 9)!", "skor": 8, "tulisKembali": false, "jumlahGaris": 2, "kunci": "(a) TRUE AND TRUE = TRUE. (b) NOT (TRUE) = FALSE.", "pedoman": "Masing-masing 4 poin." },
+    { "id": "inf-7-1-u9", "indikator": "Menentukan sudut poligon di Scratch", "soal": "Berapa derajat 'turn right' agar sprite menggambar segi enam beraturan (repeat 6)? Jelaskan perhitungannya!", "skor": 10, "tulisKembali": false, "jumlahGaris": 2, "kunci": "360° ÷ 6 = 60°.", "pedoman": "Rumus 360°/n (5) + hasil 60° (5)." },
+    { "id": "inf-7-1-u10", "indikator": "Menulis pseudocode percabangan sederhana", "soal": "Tuliskan langkah logika (if-else) sederhana untuk menentukan apakah siswa mendapat predikat 'Tuntas' (nilai >= 75) atau 'Remedial' (nilai < 75)!", "skor": 12, "tulisKembali": false, "jumlahGaris": 4, "kunci": "Input nilai. JIKA nilai >= 75 MAKA tampilkan 'Tuntas', SELAIN ITU tampilkan 'Remedial'. Selesai.", "pedoman": "Input (3) + syarat if (4) + else (3) + alur jelas (2)." }
+  ],
+  "suaraPengantar": "Asyik! Di Bab 7 Informatika kita masuk ke dunia Algoritma dan Pemrograman dengan Scratch dan Blockly—belajar variabel, percabangan if-else, perulangan, dan debugging!"
+}

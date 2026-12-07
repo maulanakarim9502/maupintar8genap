@@ -1,0 +1,8 @@
+{
+  "name": "Dunia Belajar Kotak — Kelas 8 Semester Genap",
+  "description": "Aplikasi belajar interaktif bertema blok pixel untuk SMP/MTs Kelas VIII Semester Genap Kurikulum Merdeka (Fase D), konteks Kabupaten Sidoarjo & Kecamatan Porong, lengkap dengan materi hafalan, 20 soal PG mode ujian aman, 10 soal uraian, pemandu suara MauPintar, dan cetak A4 Times New Roman 11pt.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

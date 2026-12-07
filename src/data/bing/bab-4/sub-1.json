@@ -1,0 +1,143 @@
+{
+  "id": "bing-4-1",
+  "mapel": "bing",
+  "mapelNama": "Bahasa Inggris (English for Nusantara)",
+  "babNo": 4,
+  "babJudul": "Chapter 4: No Littering",
+  "subBabNo": 1,
+  "subBabJudul": "Simple Past Tense & Recount Text: Keeping Our Rivers Clean",
+  "verifikasi": false,
+  "modulPorong": "Modul pendamping Porong: belum tersedia",
+  "cp": [
+    "Memahami dan memproduksi teks recount lisan maupun tertulis sederhana tentang pengalaman atau peristiwa masa lampau terkait kepedulian lingkungan (menggunakan Simple Past Tense)."
+  ],
+  "atp": [
+    "Menggunakan kata kerja bentuk lampau (V2: regular & irregular verbs) serta was/were dalam kalimat positif, negatif, dan tanya.",
+    "Mengidentifikasi struktur Recount Text (Orientation, Series of Events, Reorientation).",
+    "Memahami isi bacaan pendek bertema menjaga kebersihan sungai dan lingkungan sekitar."
+  ],
+  "kataKunci": [
+    { "istilah": "Litter / Littering", "arti": "Sampah berserakan / membuang sampah sembarangan.", "contohKalimat": "No littering near the river bank!" },
+    { "istilah": "Simple Past Tense", "arti": "Bentuk waktu (tense) untuk menceritakan kejadian yang sudah selesai di masa lampau.", "contohKalimat": "We cleaned the school garden yesterday." },
+    { "istilah": "Regular Verb", "arti": "Kata kerja beraturan yang bentuk lampaunya (V2) ditambah -d atau -ed.", "contohKalimat": "clean → cleaned, collect → collected, recycle → recycled." },
+    { "istilah": "Irregular Verb", "arti": "Kata kerja tak beraturan yang bentuk V2-nya berubah tidak mengikuti pola -ed.", "contohKalimat": "go → went, see → saw, take → took, throw → threw." },
+    { "istilah": "Recount Text", "arti": "Teks yang menceritakan kembali peristiwa atau pengalaman di masa lalu secara berurutan.", "contohKalimat": "My class wrote a recount text about our river clean-up event." }
+  ],
+  "pemantik": [
+    "What did you do last Sunday to help keep your house or neighborhood clean?",
+    "Why is throwing plastic waste into the river harmful to fish and people?"
+  ],
+  "pengertian": {
+    "istilah": "Simple Past Tense & Recount Text",
+    "definisi": "Simple Past Tense adalah pola kalimat Bahasa Inggris untuk menyatakan kejadian yang terjadi dan telah selesai di masa lalu (ditandai keterangan seperti yesterday, last week, two days ago). Recount Text adalah teks yang menceritakan kembali pengalaman masa lalu secara kronologis.",
+    "contoh": [
+      "Positif: 'Last Saturday, our class visited the Porong River embankment.' (Sabtu lalu, kelas kami mengunjungi tanggul Sungai Porong.)",
+      "Negatif: 'We did not throw plastic bottles into the water.' (Kami tidak membuang botol plastik ke air.)",
+      "Tanya: 'Did you sort the organic and plastic trash yesterday?' (Apakah kamu memilah sampah organik dan plastik kemarin?)"
+    ],
+    "penerapan": "Pola ini sangat berguna saat menceritakan kegiatan kerja bakti di sekolah, pengalaman liburan ke Candi Pari, atau membuat laporan kegiatan OSIS dalam Bahasa Inggris.",
+    "kaitanKonsep": "Dalam Bahasa Indonesia, Recount Text mirip dengan teks cerita pengalaman/kronologi; perhatikan perubahan kata kerja V1 menjadi V2 (dan kembali ke V1 setelah 'did')."
+  },
+  "materi": [
+    { "tipe": "subjudul", "isi": "1. Pola Kalimat Simple Past Tense" },
+    {
+      "tipe": "tabel",
+      "header": ["Jenis Kalimat", "Kalimat Verbal (pakai kata kerja)", "Kalimat Nominal (pakai was/were)"],
+      "rows": [
+        ["Positif (+)", "S + V2 + O (We collected the trash.)", "S + was/were + Adj/Noun (The river was clean.)"],
+        ["Negatif (−)", "S + did not (didn't) + V1 + O", "S + was/were + not + Adj/Noun"],
+        ["Tanya (?)", "Did + S + V1 + O?", "Was/Were + S + Adj/Noun?"]
+      ]
+    },
+    { "tipe": "subjudul", "isi": "2. Daftar Kata Kerja Lampau Penting (Tema Lingkungan)" },
+    {
+      "tipe": "tabel",
+      "header": ["V1 (Dasar)", "V2 (Past)", "Jenis", "Arti"],
+      "rows": [
+        ["clean", "cleaned", "Regular", "membersihkan"],
+        ["collect", "collected", "Regular", "mengumpulkan"],
+        ["pick up", "picked up", "Regular", "memungut"],
+        ["sort", "sorted", "Regular", "memilah"],
+        ["go", "went", "Irregular", "pergi"],
+        ["see", "saw", "Irregular", "melihat"],
+        ["throw", "threw", "Irregular", "membuang / melempar"],
+        ["bring", "brought", "Irregular", "membawa"],
+        ["make", "made", "Irregular", "membuat"],
+        ["take", "took", "Irregular", "mengambil"]
+      ]
+    },
+    { "tipe": "subjudul", "isi": "3. Contoh Recount Text Pendek: 'Our Clean-Up Day in Porong'" },
+    {
+      "tipe": "dialog",
+      "judul": "Our Clean-Up Day in Porong",
+      "isi": "[Orientation] Last Sunday morning, students of Class 8A in Porong joined a community clean-up near a small canal.\n[Events] First, our teacher gave us gloves and trash bags. We walked along the path and saw some plastic wrappers and dry leaves. Together, we picked up the plastic bottles and sorted them into recycle bins. After that, we put a 'No Littering' wooden sign near the bridge.\n[Reorientation] We felt tired, but we were very proud because the canal looked much cleaner and fresher."
+    },
+    { "tipe": "subjudul", "isi": "4. Penggunaan was vs were" },
+    {
+      "tipe": "daftar",
+      "items": [
+        "Gunakan WAS untuk subjek tunggal: I, he, she, it, Bima, the river.",
+        "Gunakan WERE untuk subjek jamak & you: you, we, they, the students.",
+        "INGAT: Setelah 'did' atau 'did not (didn't)', kata kerja WAJIB kembali ke bentuk dasar (V1)! Contoh benar: 'He did not go' (BUKAN 'He did not went')."
+      ]
+    }
+  ],
+  "hafalkan": [
+    "Simple Past Tense dipakai untuk kejadian yang sudah selesai di masa lalu (yesterday, last week, ... ago, in 2024).",
+    "Rumus verbal: (+) S + V2 | (−) S + did not + V1 | (?) Did + S + V1?",
+    "Setelah 'did' atau 'didn't', kata kerja SELALU kembali ke V1!",
+    "To be lampau: WAS (I, he, she, it) dan WERE (you, we, they).",
+    "Struktur Recount Text: (1) Orientation (siapa, kapan, di mana), (2) Series of Events (urutan kejadian), (3) Reorientation (penutup/perasaan).",
+    "Irregular verbs penting: go–went, see–saw, throw–threw, bring–brought, take–took, make–made, give–gave, feel–felt.",
+    "Time connectives (kata penghubung urutan): First, Then, Next, After that, Finally."
+  ],
+  "tahukahKamu": "Sebagian besar botol plastik sekali pakai membutuhkan ratusan tahun untuk terurai secara alami. Dengan menerapkan prinsip 3R (Reduce, Reuse, Recycle), pelajar ikut menjaga ekosistem Sungai Porong dan laut Jawa!",
+  "rangkuman": [
+    "Simple Past Tense menggunakan V2 pada kalimat positif dan did/didn't + V1 pada kalimat tanya/negatif.",
+    "Recount Text memiliki 3 struktur: Orientation, Series of Events, dan Reorientation.",
+    "Memahami kosakata lingkungan (litter, recycle, sort, clean up) membantu kita menyuarakan kampanye 'No Littering'."
+  ],
+  "sumber": [
+    { "jenis": "buku", "judul": "English for Nusantara untuk SMP/MTs Kelas VIII", "penulis": "Ika Lestari Damayanti, Iyen Nurlaelawati, Mahmud Layan Hutasuhut, dkk.", "penerbit": "Pusat Perbukuan, BSKAP, Kemendikbudristek", "tahun": 2022, "halaman": "183–236 (estimasi)", "url": "https://buku.kemdikbud.go.id" },
+    { "jenis": "regulasi", "judul": "Capaian Pembelajaran Fase D — Keputusan Kepala BSKAP No. 046/H/KR/2025", "penerbit": "Kemendikdasmen", "tahun": 2025, "halaman": "Lampiran Bahasa Inggris" },
+    { "jenis": "modul-lokal", "judul": "Modul pendamping Porong: belum tersedia", "penerbit": "Belum diunggah", "tahun": "-", "halaman": "-" }
+  ],
+  "gambar": [
+    { "file": "", "caption": "Rencana ilustrasi siswa SMP memilah botol plastik dan daun kering ke tempat sampah terpisah.", "alt": "Rencana ilustrasi kegiatan bersih sungai dan pilah sampah siswa", "prompt": "Clean semi-realistic educational illustration of Indonesian junior high school students wearing gloves sorting plastic bottles and dry leaves into separate colored recycling bins near a clean tree-lined canal, bright daylight, white margin, no text, no logos.", "model": "gemini-3.1-flash-lite-image", "dibuatAI": true, "statusCek": "belum-dibuat", "tersedia": false }
+  ],
+  "pilgan": [
+    { "id": "bing-4-1-pg1", "indikator": "Memahami arti 'No Littering'", "soal": "What does the sign 'No Littering' mean?", "pilihan": { "A": "Do not throw rubbish carelessly.", "B": "Do not bring water bottles.", "C": "Do not talk loudly.", "D": "Do not sit on the chair." }, "kunci": "A", "pembahasan": "'No Littering' berarti dilarang membuang sampah sembarangan.", "level": "mudah" },
+    { "id": "bing-4-1-pg2", "indikator": "Menentukan V2 irregular verb 'go'", "soal": "The past form (V2) of the verb 'go' is ....", "pilihan": { "A": "goed", "B": "went", "C": "going", "D": "goes" }, "kunci": "B", "pembahasan": "'go' adalah irregular verb: go (V1) – went (V2) – gone (V3).", "level": "mudah" },
+    { "id": "bing-4-1-pg3", "indikator": "Menentukan V2 regular verb 'collect'", "soal": "We ... twenty plastic bottles from the school yard yesterday.", "pilihan": { "A": "collect", "B": "collecting", "C": "collected", "D": "collects" }, "kunci": "C", "pembahasan": "Karena ada 'yesterday', gunakan V2 dari regular verb 'collect', yaitu 'collected'.", "level": "mudah" },
+    { "id": "bing-4-1-pg4", "indikator": "Memilih keterangan waktu lampau", "soal": "Which time expression is used for Simple Past Tense?", "pilihan": { "A": "tomorrow", "B": "next month", "C": "right now", "D": "last Sunday" }, "kunci": "D", "pembahasan": "'last Sunday' (Minggu lalu) menunjukkan waktu lampau.", "level": "mudah" },
+    { "id": "bing-4-1-pg5", "indikator": "Menggunakan was/were", "soal": "The canal ... very clean after the students picked up the trash.", "pilihan": { "A": "was", "B": "were", "C": "are", "D": "am" }, "kunci": "A", "pembahasan": "'The canal' adalah subjek tunggal (it), maka to be lampaunya adalah 'was'.", "level": "mudah" },
+    { "id": "bing-4-1-pg6", "indikator": "Menggunakan were untuk subjek jamak", "soal": "The students of Class 8A ... very proud of their teamwork.", "pilihan": { "A": "was", "B": "were", "C": "is", "D": "be" }, "kunci": "B", "pembahasan": "'The students' subjek jamak (they), jadi memakai 'were'.", "level": "sedang" },
+    { "id": "bing-4-1-pg7", "indikator": "Menyusun kalimat negatif Simple Past", "soal": "Raka ... plastic bags into the river yesterday.", "pilihan": { "A": "did not threw", "B": "does not throw", "C": "did not throw", "D": "was not throw" }, "kunci": "C", "pembahasan": "Setelah 'did not', kata kerja kembali ke V1 ('throw', bukan 'threw').", "level": "sedang" },
+    { "id": "bing-4-1-pg8", "indikator": "Menyusun kalimat tanya Simple Past", "soal": "... you bring your own reusable tumbler to school last week?", "pilihan": { "A": "Do", "B": "Are", "C": "Were", "D": "Did" }, "kunci": "D", "pembahasan": "Kalimat tanya verbal Simple Past (ada kata kerja 'bring') diawali 'Did'.", "level": "sedang" },
+    { "id": "bing-4-1-pg9", "indikator": "Menentukan V2 dari 'see'", "soal": "Last morning, Siti ... some dry leaves floating on the water.", "pilihan": { "A": "saw", "B": "seed", "C": "see", "D": "seeing" }, "kunci": "A", "pembahasan": "V2 dari 'see' adalah 'saw' (irregular verb).", "level": "sedang" },
+    { "id": "bing-4-1-pg10", "indikator": "Menentukan V2 dari 'bring'", "soal": "Our teacher ... gloves and big trash bags for the clean-up event.", "pilihan": { "A": "bringed", "B": "brought", "C": "brings", "D": "buy" }, "kunci": "B", "pembahasan": "V2 dari 'bring' adalah 'brought'.", "level": "sedang" },
+    { "id": "bing-4-1-pg11", "indikator": "Mengidentifikasi struktur Orientation", "soal": "In a Recount Text, the part that introduces who, when, and where the event happened is called ....", "pilihan": { "A": "Reorientation", "B": "Resolution", "C": "Orientation", "D": "Conclusion" }, "kunci": "C", "pembahasan": "Orientation memperkenalkan tokoh (who), waktu (when), dan tempat (where).", "level": "sedang" },
+    { "id": "bing-4-1-pg12", "indikator": "Mengidentifikasi struktur Reorientation", "soal": "The closing paragraph that tells the writer's feeling or comment at the end of a Recount Text is called ....", "pilihan": { "A": "Orientation", "B": "Title", "C": "Events", "D": "Reorientation" }, "kunci": "D", "pembahasan": "Reorientation berisi penutup, kesan, atau perasaan penulis setelah kejadian.", "level": "sedang" },
+    { "id": "bing-4-1-pg13", "indikator": "Memahami arti 'sort'", "soal": "'We sorted the organic waste and plastic bottles.' The word 'sorted' means ....", "pilihan": { "A": "memilah / mengelompokkan", "B": "membakar", "C": "mengubur", "D": "membeli" }, "kunci": "A", "pembahasan": "'sort' berarti memilah atau mengelompokkan sesuai jenis.", "level": "sedang" },
+    { "id": "bing-4-1-pg14", "indikator": "Memilih kata penghubung urutan", "soal": "First, we put on gloves. ..., we picked up the bottles along the path.", "pilihan": { "A": "Because", "B": "Then", "C": "Although", "D": "Unless" }, "kunci": "B", "pembahasan": "'Then' (kemudian) adalah time connective untuk mengurutkan peristiwa.", "level": "sedang" },
+    { "id": "bing-4-1-pg15", "indikator": "Menemukan informasi tersurat teks recount (HOTS)", "soal": "Based on 'Our Clean-Up Day in Porong', what did the teacher give the students first?", "pilihan": { "A": "bicycles and helmets", "B": "paint brushes", "C": "gloves and trash bags", "D": "fishing nets" }, "kunci": "C", "pembahasan": "Pada teks tertulis: 'First, our teacher gave us gloves and trash bags.'", "level": "sulit" },
+    { "id": "bing-4-1-pg16", "indikator": "Menyimpulkan perasaan penulis dalam teks (HOTS)", "soal": "How did the students feel at the end of the clean-up event in Porong?", "pilihan": { "A": "angry and sad", "B": "bored and sleepy", "C": "afraid and nervous", "D": "tired, yet very proud" }, "kunci": "D", "pembahasan": "Reorientation menyatakan: 'We felt tired, but we were very proud...'", "level": "sulit" },
+    { "id": "bing-4-1-pg17", "indikator": "Memperbaiki kesalahan grammar Simple Past (HOTS)", "soal": "Which sentence is grammatically CORRECT?", "pilihan": { "A": "Did Dina visit Candi Pari last month?", "B": "Did Dina visited Candi Pari last month?", "C": "Was Dina visit Candi Pari last month?", "D": "Does Dina visited Candi Pari last month?" }, "kunci": "A", "pembahasan": "Kalimat tanya Simple Past memakai Did + S + V1 ('visit').", "level": "sulit" },
+    { "id": "bing-4-1-pg18", "indikator": "Menyusun kata acak menjadi kalimat benar (HOTS)", "soal": "Arrange into a good sentence: river – not – into – throw – did – they – trash – the.", "pilihan": { "A": "They not did throw the river into trash.", "B": "They did not throw trash into the river.", "C": "They throw did not trash into the river.", "D": "Into the river they not throw did trash." }, "kunci": "B", "pembahasan": "Pola negatif: S (They) + did not + V1 (throw) + O (trash) + Adverb (into the river).", "level": "sulit" },
+    { "id": "bing-4-1-pg19", "indikator": "Menafsirkan tujuan teks recount (HOTS)", "soal": "What is the main communicative purpose of the text 'Our Clean-Up Day in Porong'?", "pilihan": { "A": "to advertise a plastic factory", "B": "to explain how to cook milkfish", "C": "to retell a past experience about cleaning a canal together", "D": "to persuade readers to buy new shoes" }, "kunci": "C", "pembahasan": "Tujuan utama Recount Text adalah menceritakan kembali (to retell) pengalaman masa lampau.", "level": "sulit" },
+    { "id": "bing-4-1-pg20", "indikator": "Menerapkan prinsip 3R (HOTS)", "soal": "Bringing your own cloth shopping bag to Pasar Porong instead of asking for new plastic bags is an example of ....", "pilihan": { "A": "littering", "B": "polluting", "C": "wasting", "D": "reducing and reusing" }, "kunci": "D", "pembahasan": "Membawa tas kain mengurangi (reduce) plastik baru dan memakai ulang (reuse) tas.", "level": "sulit" }
+  ],
+  "uraian": [
+    { "id": "bing-4-1-u1", "indikator": "Menuliskan fungsi & rumus Simple Past Tense", "soal": "Tuliskan kembali pengertian Simple Past Tense beserta rumus kalimat verbal (+), (−), dan (?)!", "skor": 12, "tulisKembali": true, "jumlahGaris": 4, "kunci": "Simple Past Tense adalah tense untuk menceritakan kejadian yang sudah selesai di masa lalu. Rumus verbal: (+) S + V2 + O; (−) S + did not + V1 + O; (?) Did + S + V1 + O?", "pedoman": "Pengertian (3) + 3 rumus masing-masing 3 poin (9)." },
+    { "id": "bing-4-1-u2", "indikator": "Menuliskan aturan was dan were", "soal": "Tuliskan kembali aturan penggunaan 'was' dan 'were' beserta masing-masing 1 contoh kalimat!", "skor": 10, "tulisKembali": true, "jumlahGaris": 3, "kunci": "WAS dipakai untuk I, he, she, it (tunggal), contoh: The river was clean. WERE dipakai untuk you, we, they (jamak), contoh: We were happy.", "pedoman": "Aturan (6) + 2 contoh kalimat benar (4)." },
+    { "id": "bing-4-1-u3", "indikator": "Menuliskan struktur Recount Text", "soal": "Tuliskan kembali 3 bagian struktur Recount Text beserta penjelasan singkatnya!", "skor": 9, "tulisKembali": true, "jumlahGaris": 4, "kunci": "(1) Orientation: pengenalan siapa, kapan, di mana; (2) Series of Events: urutan kejadian; (3) Reorientation: penutup/perasaan penulis.", "pedoman": "Masing-masing 3 poin." },
+    { "id": "bing-4-1-u4", "indikator": "Menuliskan 5 irregular verbs", "soal": "Tuliskan kembali bentuk V2 dan arti Bahasa Indonesia dari 5 kata kerja ini: go, see, throw, bring, make!", "skor": 10, "tulisKembali": true, "jumlahGaris": 4, "kunci": "go–went (pergi), see–saw (melihat), throw–threw (membuang/melempar), bring–brought (membawa), make–made (membuat).", "pedoman": "Setiap kata (V2 1 + arti 1) = 2 poin." },
+    { "id": "bing-4-1-u5", "indikator": "Menuliskan 4 regular verbs", "soal": "Tuliskan kembali bentuk V2 dan arti dari 4 regular verbs ini: clean, collect, sort, pick up!", "skor": 8, "tulisKembali": true, "jumlahGaris": 3, "kunci": "clean–cleaned (membersihkan), collect–collected (mengumpulkan), sort–sorted (memilah), pick up–picked up (memungut).", "pedoman": "Masing-masing 2 poin." },
+    { "id": "bing-4-1-u6", "indikator": "Menuliskan 4 time connectives", "soal": "Tuliskan kembali 4 kata penghubung urutan waktu (time connectives) dalam Recount Text beserta artinya!", "skor": 8, "tulisKembali": true, "jumlahGaris": 3, "kunci": "First (pertama), Then (kemudian), Next (berikutnya), After that (setelah itu), Finally (akhirnya) — pilih 4.", "pedoman": "Masing-masing 2 poin." },
+    { "id": "bing-4-1-u7", "indikator": "Mengubah kalimat ke bentuk negatif & tanya", "soal": "Ubahlah kalimat 'Bima cleaned the classroom yesterday' ke dalam bentuk negatif (−) dan tanya (?)!", "skor": 10, "tulisKembali": false, "jumlahGaris": 3, "kunci": "(−) Bima did not (didn't) clean the classroom yesterday. (?) Did Bima clean the classroom yesterday?", "pedoman": "Negatif tepat memakai V1 (5) + tanya tepat memakai V1 (5)." },
+    { "id": "bing-4-1-u8", "indikator": "Memperbaiki kesalahan grammar", "soal": "Perbaiki kesalahan pada dua kalimat berikut: (a) 'She did not went to school' dan (b) 'The students was happy.'", "skor": 10, "tulisKembali": false, "jumlahGaris": 3, "kunci": "(a) She did not go to school. (b) The students were happy.", "pedoman": "Masing-masing 5 poin." },
+    { "id": "bing-4-1-u9", "indikator": "Menerjemahkan kalimat sederhana", "soal": "Terjemahkan ke dalam Bahasa Inggris menggunakan Simple Past Tense: 'Kemarin kami memungut botol plastik di taman.'", "skor": 10, "tulisKembali": false, "jumlahGaris": 2, "kunci": "Yesterday we picked up (collected) plastic bottles in the park. / We picked up plastic bottles in the park yesterday.", "pedoman": "Subjek & V2 tepat (5) + kosakata & struktur (5)." },
+    { "id": "bing-4-1-u10", "indikator": "Menulis paragraf recount mini", "soal": "Tulislah 3–4 kalimat Recount Text sederhana dalam Bahasa Inggris tentang kegiatan membersihkan rumah atau kelasmu akhir pekan lalu!", "skor": 13, "tulisKembali": false, "jumlahGaris": 4, "kunci": "Minimal 3 kalimat menggunakan Simple Past Tense (V2 / was-were) yang runtut (ada waktu lampau, aksi, dan perasaan).", "pedoman": "Penggunaan V2/Past Tense (6), keruntutan ide (4), ejaan (3)." }
+  ],
+  "suaraPengantar": "Hello friends! Di Chapter 4 No Littering ini, kita belajar menceritakan kegiatan masa lampau menjaga kebersihan sungai memakai Simple Past Tense dan Recount Text."
+}

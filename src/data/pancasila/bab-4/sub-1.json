@@ -1,0 +1,552 @@
+{
+  "id": "pancasila-4-1",
+  "mapel": "pancasila",
+  "mapelNama": "Pendidikan Pancasila",
+  "babNo": 4,
+  "babJudul": "Melestarikan Budaya Bangsaku",
+  "subBabNo": 1,
+  "subBabJudul": "Tradisi, Kearifan Lokal, dan Pelestarian Budaya Nasional",
+  "verifikasi": false,
+  "modulPorong": "Modul pendamping Porong: belum tersedia",
+  "cp": [
+    "Mengidentifikasi keberagaman tradisi, kearifan lokal, dan budaya nasional Indonesia sebagai identitas bangsa serta berperan aktif dalam pelestariannya di tengah arus globalisasi."
+  ],
+  "atp": [
+    "Menjelaskan pengertian tradisi, kearifan lokal, dan budaya nasional beserta perbedaannya.",
+    "Mengidentifikasi contoh warisan budaya dan kearifan lokal di Kabupaten Sidoarjo dan Kecamatan Porong (seperti Candi Pari, batik Jetis, tari Banjar Kemuning).",
+    "Merumuskan langkah nyata pelajar dalam melestarikan budaya daerah dan nasional."
+  ],
+  "kataKunci": [
+    {
+      "istilah": "Budaya Nasional",
+      "arti": "Puncak-puncak kebudayaan daerah yang diakui dan dibanggakan seluruh bangsa Indonesia sebagai identitas bersama.",
+      "contohKalimat": "Batik, wayang, dan angklung merupakan bagian dari budaya nasional Indonesia."
+    },
+    {
+      "istilah": "Tradisi",
+      "arti": "Adat kebiasaan yang dilakukan secara turun-temurun dari generasi ke generasi oleh suatu masyarakat.",
+      "contohKalimat": "Tradisi gotong royong bersih desa masih terjaga di banyak kampung di Porong."
+    },
+    {
+      "istilah": "Kearifan Lokal",
+      "arti": "Nilai, pengetahuan, dan praktik bijak masyarakat setempat dalam menjaga keharmonisan dengan alam dan sesama.",
+      "contohKalimat": "Menanam mangrove di sekitar tambak pesisir Sidoarjo mencerminkan kearifan lokal menjaga lingkungan."
+    },
+    {
+      "istilah": "Cagar Budaya",
+      "arti": "Warisan budaya bersifat kebendaan (bangunan, situs, struktur) yang dilindungi undang-undang karena nilai sejarahnya.",
+      "contohKalimat": "Candi Pari di Kecamatan Porong merupakan situs cagar budaya peninggalan era Majapahit."
+    },
+    {
+      "istilah": "Globalisasi",
+      "arti": "Proses mendunianya arus informasi, budaya, teknologi, dan ekonomi yang menghubungkan berbagai negara.",
+      "contohKalimat": "Di era globalisasi, kita harus menyaring budaya asing agar jati diri bangsa tetap kuat."
+    }
+  ],
+  "pemantik": [
+    "Pernahkah kamu berkunjung ke Candi Pari di Kecamatan Porong? Menurutmu, mengapa bangunan bata merah berusia ratusan tahun itu harus dijaga?",
+    "Bagaimana caramu sebagai siswa kelas VIII memperkenalkan budaya khas Sidoarjo kepada teman dari daerah lain lewat cara kreatif?"
+  ],
+  "pengertian": {
+    "istilah": "Pelestarian Budaya Nasional",
+    "definisi": "Pelestarian budaya nasional adalah upaya menjaga, melindungi, mengembangkan, dan memanfaatkan warisan tradisi, kesenian, bahasa, serta kearifan lokal daerah agar tidak punah dan tetap relevan bagi generasi muda.",
+    "contoh": [
+      "Di Kecamatan Porong: mengenal, menjaga kebersihan, dan tidak mencoret-coret situs cagar budaya Candi Pari serta Candi Sumur peninggalan masa Majapahit.",
+      "Di Kabupaten Sidoarjo: mengapresiasi Batik Jetis Sidoarjo, Tari Banjar Kemuning, tradisi Nyadran/Lelang Bandeng, serta kuliner lokal seperti kupang lontong dan petis.",
+      "Di sekolah: memakai seragam batik pada hari tertentu, berbicara sopan menggunakan bahasa daerah (unggah-ungguh Jawa) saat pelajaran Mulok, dan mengikuti ekstrakurikuler tari/karawitan."
+    ],
+    "penerapan": "Pelajar dapat menerapkan pelestarian budaya melalui dua cara: culture experience (terjun langsung mempraktikkan kesenian/bahasa) dan culture knowledge (mempelajari serta membuat konten edukatif yang akurat tentang budaya daerah).",
+    "kaitanKonsep": "Pelestarian budaya diamanatkan oleh Pasal 32 ayat (1) UUD NRI Tahun 1945 serta UU Nomor 5 Tahun 2017 tentang Pemajuan Kebudayaan."
+  },
+  "materi": [
+    {
+      "tipe": "gambarRef",
+      "gambarIndex": 0
+    },
+    {
+      "tipe": "subjudul",
+      "isi": "1. Hubungan Budaya Daerah, Kearifan Lokal, dan Budaya Nasional"
+    },
+    {
+      "tipe": "paragraf",
+      "isi": "Indonesia adalah negara kepulauan yang memiliki ratusan suku bangsa, bahasa daerah, pakaian adat, rumah adat, dan kesenian. Budaya daerah yang hidup di masyarakat tumbuh menjadi tradisi dan kearifan lokal. Ketika unsur-unsur luhur dari budaya daerah tersebut diterima, dihargai, dan mewakili jati diri seluruh rakyat Indonesia, lahirlah budaya nasional. Jadi, melestarikan budaya daerah berarti sekaligus memperkuat budaya nasional."
+    },
+    {
+      "tipe": "paragraf",
+      "isi": "Dasar hukum pemajuan kebudayaan di Indonesia tercantum dalam Pasal 32 ayat (1) UUD NRI Tahun 1945 yang menyatakan bahwa negara memajukan kebudayaan nasional Indonesia di tengah peradaban dunia dengan menjamin kebebasan masyarakat dalam memelihara dan mengembangkan nilai-nilai budayanya. Selain itu, negara juga menghormati dan memelihara bahasa daerah sebagai kekayaan budaya nasional (Pasal 32 ayat 2)."
+    },
+    {
+      "tipe": "subjudul",
+      "isi": "2. Ragam Budaya & Kearifan Lokal di Sidoarjo dan Nusantara"
+    },
+    {
+      "tipe": "tabel",
+      "header": ["Jenis Warisan", "Contoh Lokal Sidoarjo / Jawa Timur", "Contoh Nusantara", "Nilai Luhur"],
+      "rows": [
+        ["Cagar Budaya (Benda)", "Candi Pari & Candi Sumur (Porong)", "Candi Borobudur, Candi Prambanan", "Sejarah, arsitektur, kebanggaan bangsa"],
+        ["Kriya & Wastra", "Batik Tulis Jetis Sidoarjo, kerajinan kulit Tanggulangin", "Songket Palembang, Tenun Ikat NTT", "Kreativitas, ketekunan, ekonomi lokal"],
+        ["Seni Pertunjukan", "Tari Banjar Kemuning, Ludruk, Wayang Kulit", "Tari Saman (Aceh), Tari Kecak (Bali)", "Kerja sama, etika, ekspresi estetika"],
+        ["Tradisi & Kuliner", "Gotong royong kampung, Lelang Bandeng, petis udang", "Subak (Bali), Sasi (Maluku)", "Kebersamaan, syukur, peduli lingkungan"]
+      ]
+    },
+    {
+      "tipe": "subjudul",
+      "isi": "3. Dua Strategi Pelestarian Budaya"
+    },
+    {
+      "tipe": "daftar",
+      "items": [
+        "Culture Experience (Pengalaman Budaya): terjun langsung mempelajari dan mempraktikkan budaya, misalnya ikut latihan tari daerah, membatik, atau berbahasa Jawa dengan santun.",
+        "Culture Knowledge (Pengetahuan Budaya): mendokumentasikan, meneliti, membaca sejarah, serta menyebarkan informasi budaya lewat majalah dinding, poster, atau media digital yang positif.",
+        "Menyaring Budaya Asing: bersikap terbuka terhadap kemajuan ilmu pengetahuan dan teknologi dunia, tetapi menolak gaya hidup yang bertentangan dengan nilai Pancasila."
+      ]
+    },
+    {
+      "tipe": "subjudul",
+      "isi": "4. Tantangan Pelestarian Budaya di Era Digital"
+    },
+    {
+      "tipe": "paragraf",
+      "isi": "Arus globalisasi membawa banyak kemudahan, namun juga menghadirkan tantangan bagi kelestarian budaya lokal. Sebagian remaja lebih mengenal budaya populer luar negeri dibandingkan sejarah daerahnya sendiri, atau merasa malu menggunakan bahasa daerah. Selain itu, kurangnya dokumentasi dan aksi vandalisme (corat-coret) di situs bersejarah dapat merusak warisan bangsa. Oleh sebab itu, generasi muda berperan sebagai penerus sekaligus penjaga agar budaya Indonesia tetap hidup."
+    }
+  ],
+  "hafalkan": [
+    "Budaya nasional adalah puncak-puncak kebudayaan daerah yang diakui sebagai identitas bersama bangsa Indonesia.",
+    "Tradisi adalah adat kebiasaan turun-temurun; kearifan lokal adalah nilai dan praktik bijak masyarakat dalam menjaga alam dan sesama.",
+    "Dasar hukum kebudayaan: Pasal 32 ayat (1) UUD NRI 1945 (pemajuan kebudayaan) dan Pasal 32 ayat (2) (pemeliharaan bahasa daerah).",
+    "UU Nomor 5 Tahun 2017 mengatur tentang Pemajuan Kebudayaan.",
+    "Contoh warisan budaya Sidoarjo–Porong: Candi Pari & Candi Sumur (Porong), Batik Jetis, Tari Banjar Kemuning, tradisi Lelang Bandeng.",
+    "Dua cara pelestarian budaya: Culture Experience (praktik langsung) dan Culture Knowledge (pusat informasi/dokumentasi).",
+    "Sikap terhadap budaya asing: selektif — mengambil yang positif (ilmu/teknologi) dan menyaring yang tidak sesuai Pancasila."
+  ],
+  "tahukahKamu": "Candi Pari di Desa Candipari, Kecamatan Porong, dibangun pada abad ke-14 pada masa pemerintahan Prabu Hayam Wuruk (Kerajaan Majapahit) dengan bahan batu bata merah. Gaya arsitekturnya menunjukkan akulturasi budaya yang unik di Jawa Timur!",
+  "rangkuman": [
+    "Budaya daerah, tradisi, dan kearifan lokal merupakan fondasi penting terbentuknya budaya nasional Indonesia.",
+    "Pasal 32 UUD NRI Tahun 1945 menjamin pemajuan kebudayaan nasional dan pemeliharaan bahasa daerah.",
+    "Pelestarian budaya dapat dilakukan melalui praktik langsung (culture experience) dan penyebaran pengetahuan (culture knowledge).",
+    "Siswa di Porong dan Sidoarjo dapat berkontribusi dengan menjaga cagar budaya lokal, bangga memakai batik, dan bersikap selektif terhadap budaya asing."
+  ],
+  "sumber": [
+    {
+      "jenis": "buku",
+      "judul": "Pendidikan Pancasila untuk SMP/MTs Kelas VIII",
+      "penulis": "Muhammad Sapei, Trezadigjaya, dan Prayogo",
+      "penerbit": "Pusat Perbukuan, BSKAP, Kemendikbudristek",
+      "tahun": 2023,
+      "halaman": "95–122 (estimasi)",
+      "url": "https://buku.kemdikbud.go.id"
+    },
+    {
+      "jenis": "regulasi",
+      "judul": "UUD NRI Tahun 1945 Pasal 32 & UU No. 5 Tahun 2017 tentang Pemajuan Kebudayaan",
+      "penerbit": "Pemerintah Republik Indonesia",
+      "tahun": 2017,
+      "halaman": "Pasal 32"
+    },
+    {
+      "jenis": "modul-lokal",
+      "judul": "Modul pendamping Porong: belum tersedia",
+      "penerbit": "Belum diunggah",
+      "tahun": "-",
+      "halaman": "-"
+    }
+  ],
+  "gambar": [
+    {
+      "file": "/src/assets/images/pancasila_candi_pari_1796569064926.jpg",
+      "caption": "Ilustrasi umum candi bata merah khas Jawa Timur yang terinspirasi dari Candi Pari di Kecamatan Porong, Sidoarjo, sebagai contoh situs cagar budaya yang wajib dilestarikan.",
+      "alt": "Ilustrasi candi bata merah khas Jawa Timur dikelilingi pepohonan hijau",
+      "prompt": "Clean semi-realistic educational illustration of a classic East Javanese red-brick heritage temple inspired by Candi Pari in Sidoarjo surrounded by tidy green tropical trees under a clear soft blue sky, warm natural lighting, pure white margins, flat vector textbook style, no text, no labels, no logos, no recognizable real people.",
+      "model": "gemini-3.1-flash-lite-image",
+      "dibuatAI": true,
+      "statusCek": "ok",
+      "catatanCek": "Bebas teks, bersih untuk cetak A4. Diberi keterangan ilustrasi umum terinspirasi Candi Pari sesuai pedoman Bagian 6.3.",
+      "tersedia": true
+    }
+  ],
+  "pilgan": [
+    {
+      "id": "pp-4-1-pg1",
+      "indikator": "Memahami pengertian tradisi",
+      "soal": "Adat kebiasaan yang diwariskan dan dijalankan secara turun-temurun oleh suatu masyarakat disebut ....",
+      "pilihan": {
+        "A": "globalisasi",
+        "B": "tradisi",
+        "C": "modernisasi",
+        "D": "urbanisasi"
+      },
+      "kunci": "B",
+      "pembahasan": "Tradisi adalah kebiasaan yang hidup dan diwariskan dari satu generasi ke generasi berikutnya.",
+      "level": "mudah"
+    },
+    {
+      "id": "pp-4-1-pg2",
+      "indikator": "Mengidentifikasi dasar hukum kebudayaan",
+      "soal": "Ketentuan mengenai negara memajukan kebudayaan nasional Indonesia tercantum dalam UUD NRI Tahun 1945 pasal ....",
+      "pilihan": {
+        "A": "Pasal 29 ayat (1)",
+        "B": "Pasal 30 ayat (1)",
+        "C": "Pasal 32 ayat (1)",
+        "D": "Pasal 34 ayat (1)"
+      },
+      "kunci": "C",
+      "pembahasan": "Pasal 32 ayat (1) UUD NRI Tahun 1945 mengatur tentang pemajuan kebudayaan nasional Indonesia.",
+      "level": "mudah"
+    },
+    {
+      "id": "pp-4-1-pg3",
+      "indikator": "Mengenal cagar budaya lokal Porong",
+      "soal": "Situs cagar budaya berupa bangunan candi bata merah peninggalan era Majapahit yang terletak di Kecamatan Porong, Sidoarjo, adalah ....",
+      "pilihan": {
+        "A": "Candi Pari",
+        "B": "Candi Penataran",
+        "C": "Candi Singosari",
+        "D": "Candi Jawi"
+      },
+      "kunci": "A",
+      "pembahasan": "Candi Pari dan Candi Sumur merupakan cagar budaya peninggalan masa Majapahit di Kecamatan Porong, Sidoarjo.",
+      "level": "mudah"
+    },
+    {
+      "id": "pp-4-1-pg4",
+      "indikator": "Mengidentifikasi contoh budaya nasional",
+      "soal": "Contoh karya wastra khas Kabupaten Sidoarjo yang terkenal sejak lama adalah ....",
+      "pilihan": {
+        "A": "Tenun Ikat Sumba",
+        "B": "Ulos Batak",
+        "C": "Songket Silungkang",
+        "D": "Batik Tulis Jetis"
+      },
+      "kunci": "D",
+      "pembahasan": "Kampung Batik Jetis di Sidoarjo dikenal sebagai sentra batik tulis tradisional khas Sidoarjo.",
+      "level": "mudah"
+    },
+    {
+      "id": "pp-4-1-pg5",
+      "indikator": "Memahami isi Pasal 32 ayat (2)",
+      "soal": "Menurut Pasal 32 ayat (2) UUD NRI Tahun 1945, negara menghormati dan memelihara ... sebagai kekayaan budaya nasional.",
+      "pilihan": {
+        "A": "bahasa daerah",
+        "B": "bahasa asing",
+        "C": "hiburan modern",
+        "D": "mode pakaian dunia"
+      },
+      "kunci": "A",
+      "pembahasan": "Pasal 32 ayat (2) secara khusus menegaskan perlindungan dan pemeliharaan bahasa daerah.",
+      "level": "mudah"
+    },
+    {
+      "id": "pp-4-1-pg6",
+      "indikator": "Membedakan kearifan lokal dan budaya populer",
+      "soal": "Pengetahuan dan praktik bijak masyarakat setempat untuk menjaga keharmonisan hubungan manusia dengan alam dan sesama disebut ....",
+      "pilihan": {
+        "A": "konsumerisme",
+        "B": "kearifan lokal",
+        "C": "individualisme",
+        "D": "hedonisme"
+      },
+      "kunci": "B",
+      "pembahasan": "Kearifan lokal memuat nilai bijak masyarakat setempat dalam merawat alam dan kehidupan sosial.",
+      "level": "sedang"
+    },
+    {
+      "id": "pp-4-1-pg7",
+      "indikator": "Mengidentifikasi undang-undang pemajuan kebudayaan",
+      "soal": "Undang-undang yang secara khusus mengatur tentang Pemajuan Kebudayaan di Indonesia adalah ....",
+      "pilihan": {
+        "A": "UU Nomor 20 Tahun 2003",
+        "B": "UU Nomor 24 Tahun 2009",
+        "C": "UU Nomor 5 Tahun 2017",
+        "D": "UU Nomor 39 Tahun 1999"
+      },
+      "kunci": "C",
+      "pembahasan": "UU Nomor 5 Tahun 2017 adalah payung hukum tentang Pemajuan Kebudayaan Indonesia.",
+      "level": "sedang"
+    },
+    {
+      "id": "pp-4-1-pg8",
+      "indikator": "Membedakan culture experience dan culture knowledge",
+      "soal": "Sinta mendaftar ekstrakurikuler tari tradisional di sekolah dan berlatih Tari Banjar Kemuning setiap pekan. Upaya Sinta termasuk strategi pelestarian ....",
+      "pilihan": {
+        "A": "culture shock",
+        "B": "culture lag",
+        "C": "culture knowledge",
+        "D": "culture experience"
+      },
+      "kunci": "D",
+      "pembahasan": "Culture experience adalah pelestarian budaya dengan terjun langsung mempraktikkan kesenian atau tradisi.",
+      "level": "sedang"
+    },
+    {
+      "id": "pp-4-1-pg9",
+      "indikator": "Memberi contoh culture knowledge",
+      "soal": "Berikut ini yang merupakan contoh penerapan strategi culture knowledge oleh siswa kelas VIII adalah ....",
+      "pilihan": {
+        "A": "membuat artikel dan infografis sejarah Candi Pari untuk majalah dinding sekolah",
+        "B": "menolak membaca buku sejarah daerah",
+        "C": "mencoret dinding batu bata di situs wisata",
+        "D": "mengejek logat bahasa teman dari luar pulau"
+      },
+      "kunci": "A",
+      "pembahasan": "Culture knowledge dilakukan melalui dokumentasi, pusat informasi, dan penyebaran pengetahuan budaya.",
+      "level": "sedang"
+    },
+    {
+      "id": "pp-4-1-pg10",
+      "indikator": "Mengenal hubungan budaya daerah dan nasional",
+      "soal": "Pernyataan yang tepat tentang hubungan budaya daerah dan budaya nasional adalah ....",
+      "pilihan": {
+        "A": "budaya nasional harus menghapus semua budaya daerah",
+        "B": "budaya nasional tumbuh dari puncak-puncak budaya daerah yang diakui bersama",
+        "C": "budaya daerah tidak ada kaitannya dengan identitas bangsa",
+        "D": "hanya budaya dari satu provinsi yang boleh menjadi budaya nasional"
+      },
+      "kunci": "B",
+      "pembahasan": "Budaya daerah adalah akar dan penyumbang utama terbentuknya budaya nasional Indonesia.",
+      "level": "sedang"
+    },
+    {
+      "id": "pp-4-1-pg11",
+      "indikator": "Mengenal kearifan lokal Nusantara",
+      "soal": "Sistem pengairan sawah tradisional di Bali yang mencerminkan kearifan lokal dalam keadilan dan pelestarian air bernama ....",
+      "pilihan": {
+        "A": "Sasi",
+        "B": "Mapalus",
+        "C": "Subak",
+        "D": "Gugur Gunung"
+      },
+      "kunci": "C",
+      "pembahasan": "Subak adalah sistem irigasi tradisional masyarakat Bali yang bahkan diakui UNESCO sebagai warisan dunia.",
+      "level": "sedang"
+    },
+    {
+      "id": "pp-4-1-pg12",
+      "indikator": "Mengidentifikasi kesenian daerah Sidoarjo",
+      "soal": "Tarian khas Kabupaten Sidoarjo yang terinspirasi dari kisah kehidupan masyarakat pesisir dan ketegaran istri nelayan adalah ....",
+      "pilihan": {
+        "A": "Tari Saman",
+        "B": "Tari Piring",
+        "C": "Tari Tor-Tor",
+        "D": "Tari Banjar Kemuning"
+      },
+      "kunci": "D",
+      "pembahasan": "Tari Banjar Kemuning adalah tari kreasi tradisional kebanggaan Kabupaten Sidoarjo.",
+      "level": "sedang"
+    },
+    {
+      "id": "pp-4-1-pg13",
+      "indikator": "Menunjukkan sikap bijak terhadap budaya asing",
+      "soal": "Sikap yang paling tepat menghadapi masuknya budaya asing di era globalisasi adalah ....",
+      "pilihan": {
+        "A": "selektif: menyerap hal positif dan menyaring hal yang bertentangan dengan Pancasila",
+        "B": "meniru seluruh gaya hidup luar negeri tanpa batas",
+        "C": "menutup diri dari perkembangan ilmu pengetahuan dunia",
+        "D": "mengganti seluruh bahasa daerah dengan bahasa asing"
+      },
+      "kunci": "A",
+      "pembahasan": "Sikap selektif membuat kita tetap maju mengikuti zaman tanpa kehilangan jati diri bangsa.",
+      "level": "sedang"
+    },
+    {
+      "id": "pp-4-1-pg14",
+      "indikator": "Menjelaskan nilai luhur kearifan lokal lingkungan",
+      "soal": "Kebiasaan menanam pohon mangrove di sekitar tambak pesisir Sidoarjo bermanfaat sebagai kearifan lokal untuk ....",
+      "pilihan": {
+        "A": "mempercepat pengikisan pantai",
+        "B": "mencegah abrasi dan menjaga keseimbangan ekosistem tambak",
+        "C": "mengurangi oksigen di sekitar sungai",
+        "D": "menutup seluruh jalur perahu nelayan"
+      },
+      "kunci": "B",
+      "pembahasan": "Akar mangrove menahan abrasi air laut dan menjadi habitat alami biota pesisir.",
+      "level": "sedang"
+    },
+    {
+      "id": "pp-4-1-pg15",
+      "indikator": "Menganalisis kasus pelestarian cagar budaya (HOTS)",
+      "soal": "Saat karya wisata ke Candi Pari di Porong, kamu melihat seorang pengunjung hendak menuliskan namanya pada batu bata candi. Tindakan terbaik yang kamu lakukan adalah ....",
+      "pilihan": {
+        "A": "ikut menulis nama agar tampak sebagai kenang-kenangan",
+        "B": "merekam lalu membiarkannya merusak candi",
+        "C": "menegur dengan sopan dan melaporkan kepada petugas pengelola bila diperlukan",
+        "D": "memarahinya dengan kata-kata kasar di depan umum"
+      },
+      "kunci": "C",
+      "pembahasan": "Menegur santun dan melapor ke petugas adalah wujud tanggung jawab warga negara dalam melindungi cagar budaya tanpa kekerasan.",
+      "level": "sulit"
+    },
+    {
+      "id": "pp-4-1-pg16",
+      "indikator": "Mengevaluasi ancaman kepunahan bahasa daerah (HOTS)",
+      "soal": "Sebuah survei sekolah menunjukkan banyak remaja jarang memakai bahasa daerah karena takut dianggap kuno. Solusi kreatif yang paling efektif bagi sekolah adalah ....",
+      "pilihan": {
+        "A": "menghapus pelajaran muatan lokal bahasa daerah",
+        "B": "menghukum siswa yang berbicara bahasa Indonesia",
+        "C": "melarang siswa memakai gawai di rumah",
+        "D": "mengadakan hari berbahasa daerah santun, lomba vlog budaya, dan pentas seni kreatif"
+      },
+      "kunci": "D",
+      "pembahasan": "Pendekatan kreatif yang dekat dengan dunia remaja menumbuhkan rasa bangga, bukan paksaan.",
+      "level": "sulit"
+    },
+    {
+      "id": "pp-4-1-pg17",
+      "indikator": "Menganalisis dampak ekonomi pelestarian budaya (HOTS)",
+      "soal": "Selain memperkuat identitas bangsa, melestarikan Batik Jetis dan kerajinan Tanggulangin juga memberikan manfaat ekonomi, yaitu ....",
+      "pilihan": {
+        "A": "membuka lapangan kerja dan meningkatkan pendapatan perajin UMKM daerah",
+        "B": "mengurangi minat wisatawan berkunjung ke Sidoarjo",
+        "C": "membuat harga bahan baku lokal tidak laku dijual",
+        "D": "menghentikan ekspor produk dalam negeri"
+      },
+      "kunci": "A",
+      "pembahasan": "Pelestarian kriya daerah menggerakkan ekonomi kreatif, UMKM, dan pariwisata lokal.",
+      "level": "sulit"
+    },
+    {
+      "id": "pp-4-1-pg18",
+      "indikator": "Menganalisis etnosentrisme (HOTS)",
+      "soal": "Sikap menganggap budaya daerah sendiri paling unggul dan merendahkan budaya daerah lain harus dihindari karena dapat ....",
+      "pilihan": {
+        "A": "mempererat tali persaudaraan antarprovinsi",
+        "B": "memicu konflik sosial dan melemahkan persatuan bangsa",
+        "C": "meningkatkan rasa saling menghormati",
+        "D": "memperkaya kerja sama antarsekolah"
+      },
+      "kunci": "B",
+      "pembahasan": "Sikap merendahkan budaya lain (etnosentrisme) bertentangan dengan Bhinneka Tunggal Ika dan rawan memecah belah.",
+      "level": "sulit"
+    },
+    {
+      "id": "pp-4-1-pg19",
+      "indikator": "Mengevaluasi pemanfaatan teknologi untuk budaya (HOTS)",
+      "soal": "Bagaimana cara memanfaatkan media sosial agar justru menjadi alat pelestarian budaya nasional, bukan penyebab lunturnya budaya?",
+      "pilihan": {
+        "A": "hanya membagikan konten hiburan luar negeri setiap hari",
+        "B": "menyebarkan informasi sejarah tanpa mengecek sumbernya",
+        "C": "membuat video pendek edukatif tentang kuliner, batik, dan sejarah lokal dengan data akurat",
+        "D": "mengomentari negatif unggahan kesenian dari daerah lain"
+      },
+      "kunci": "C",
+      "pembahasan": "Media sosial sangat efektif untuk culture knowledge bila diisi konten budaya yang menarik dan akurat.",
+      "level": "sulit"
+    },
+    {
+      "id": "pp-4-1-pg20",
+      "indikator": "Menyimpulkan peran nilai Pancasila sebagai penyaring budaya (HOTS)",
+      "soal": "Mengapa Pancasila disebut sebagai penyaring (filter) terhadap masuknya budaya asing di Indonesia?",
+      "pilihan": {
+        "A": "karena Pancasila melarang kerja sama dengan negara lain",
+        "B": "karena Pancasila hanya berlaku untuk generasi terdahulu",
+        "C": "karena Pancasila menghapus seluruh unsur teknologi modern",
+        "D": "karena nilai ketuhanan, kemanusiaan, persatuan, musyawarah, dan keadilan menjadi ukuran kelayakan budaya baru"
+      },
+      "kunci": "D",
+      "pembahasan": "Lima sila Pancasila menjadi pedoman nilai untuk menerima pengaruh positif dan menolak pengaruh negatif globalisasi.",
+      "level": "sulit"
+    }
+  ],
+  "uraian": [
+    {
+      "id": "pp-4-1-u1",
+      "indikator": "Menuliskan pengertian pelestarian budaya nasional dan contohnya",
+      "soal": "Tuliskan kembali pengertian pelestarian budaya nasional beserta 3 contoh nyatanya di lingkungan Sidoarjo/Porong dan sekolah!",
+      "skor": 12,
+      "tulisKembali": true,
+      "jumlahGaris": 5,
+      "kunci": "Pelestarian budaya nasional adalah upaya menjaga, melindungi, mengembangkan, dan memanfaatkan warisan tradisi, kesenian, bahasa, serta kearifan lokal agar tidak punah. Contoh: menjaga kebersihan Candi Pari di Porong, memakai dan mengapresiasi Batik Jetis Sidoarjo, serta berlatih tari daerah/berbahasa Jawa santun di sekolah.",
+      "pedoman": "Pengertian tepat (6 poin) + 3 contoh nyata masing-masing 2 poin (6 poin)."
+    },
+    {
+      "id": "pp-4-1-u2",
+      "indikator": "Membedakan tradisi, kearifan lokal, dan budaya nasional",
+      "soal": "Tuliskan kembali pengertian tradisi, kearifan lokal, dan budaya nasional!",
+      "skor": 12,
+      "tulisKembali": true,
+      "jumlahGaris": 5,
+      "kunci": "Tradisi adalah adat kebiasaan turun-temurun. Kearifan lokal adalah nilai dan praktik bijak masyarakat setempat dalam menjaga keharmonisan dengan alam dan sesama. Budaya nasional adalah puncak-puncak kebudayaan daerah yang diakui sebagai identitas bersama bangsa Indonesia.",
+      "pedoman": "Setiap istilah yang benar bernilai 4 poin (3 x 4 = 12 poin)."
+    },
+    {
+      "id": "pp-4-1-u3",
+      "indikator": "Menyebutkan dasar hukum kebudayaan",
+      "soal": "Tuliskan kembali dasar hukum pelestarian budaya dan bahasa daerah dalam UUD NRI Tahun 1945 serta nomor UU Pemajuan Kebudayaan!",
+      "skor": 9,
+      "tulisKembali": true,
+      "jumlahGaris": 3,
+      "kunci": "Pasal 32 ayat (1) UUD NRI 1945 (pemajuan kebudayaan nasional), Pasal 32 ayat (2) UUD NRI 1945 (penghormatan dan pemeliharaan bahasa daerah), dan UU Nomor 5 Tahun 2017 tentang Pemajuan Kebudayaan.",
+      "pedoman": "Masing-masing rujukan benar bernilai 3 poin (3 x 3 = 9 poin)."
+    },
+    {
+      "id": "pp-4-1-u4",
+      "indikator": "Menjelaskan 2 strategi pelestarian budaya",
+      "soal": "Sebutkan dan jelaskan kembali perbedaan antara strategi culture experience dan culture knowledge!",
+      "skor": 10,
+      "tulisKembali": true,
+      "jumlahGaris": 4,
+      "kunci": "Culture experience adalah pelestarian budaya dengan praktik langsung (misalnya menari atau membatik). Culture knowledge adalah pelestarian dengan mengumpulkan, mempelajari, dan menyebarkan informasi/dokumentasi budaya (misalnya membuat artikel atau mading).",
+      "pedoman": "Culture experience (5 poin) dan culture knowledge (5 poin)."
+    },
+    {
+      "id": "pp-4-1-u5",
+      "indikator": "Menyebutkan warisan budaya Sidoarjo–Porong",
+      "soal": "Tuliskan kembali 4 contoh warisan budaya atau tradisi lokal yang berasal dari Kabupaten Sidoarjo dan Kecamatan Porong!",
+      "skor": 8,
+      "tulisKembali": true,
+      "jumlahGaris": 3,
+      "kunci": "Candi Pari (Porong), Candi Sumur (Porong), Batik Tulis Jetis, Tari Banjar Kemuning, tradisi Lelang Bandeng, kerajinan kulit Tanggulangin, Ludruk, atau kuliner kupang lontong/petis (minimal 4).",
+      "pedoman": "Setiap contoh tepat bernilai 2 poin (4 x 2 = 8 poin)."
+    },
+    {
+      "id": "pp-4-1-u6",
+      "indikator": "Menuliskan sikap selektif terhadap budaya asing",
+      "soal": "Tuliskan kembali bagaimana sikap yang tepat terhadap masuknya budaya asing di era globalisasi!",
+      "skor": 9,
+      "tulisKembali": true,
+      "jumlahGaris": 3,
+      "kunci": "Bersikap selektif dan terbuka: mengambil unsur positif seperti ilmu pengetahuan, disiplin, dan teknologi, tetapi menolak gaya hidup atau nilai yang bertentangan dengan Pancasila dan norma bangsa.",
+      "pedoman": "Menyebut sikap selektif (3 poin), contoh unsur diterima (3 poin), dan unsur disaring (3 poin)."
+    },
+    {
+      "id": "pp-4-1-u7",
+      "indikator": "Menjelaskan ancaman terhadap budaya lokal",
+      "soal": "Sebutkan 3 tantangan yang dihadapi dalam melestarikan budaya daerah di kalangan remaja saat ini!",
+      "skor": 9,
+      "tulisKembali": false,
+      "jumlahGaris": 4,
+      "kunci": "(1) Kurangnya minat generasi muda karena lebih tertarik budaya populer asing; (2) Rasa malu menggunakan bahasa daerah; (3) Kurangnya dokumentasi serta tindakan vandalisme di situs cagar budaya.",
+      "pedoman": "Setiap tantangan logis dan relevan bernilai 3 poin."
+    },
+    {
+      "id": "pp-4-1-u8",
+      "indikator": "Menjelaskan kaitan budaya dengan ekonomi lokal",
+      "soal": "Jelaskan bagaimana pelestarian Batik Jetis atau kerajinan lokal dapat membantu perekonomian masyarakat Sidoarjo!",
+      "skor": 10,
+      "tulisKembali": false,
+      "jumlahGaris": 4,
+      "kunci": "Ketika masyarakat bangga membeli dan mempromosikan produk budaya lokal, permintaan meningkat sehingga usaha perajin UMKM berkembang, membuka lapangan kerja, dan menarik wisatawan.",
+      "pedoman": "Alur sebab-akibat jelas (permintaan → UMKM tumbuh → lapangan kerja/wisata) = 10 poin."
+    },
+    {
+      "id": "pp-4-1-u9",
+      "indikator": "Menganalisis kasus etnosentrisme",
+      "soal": "Mengapa sikap merendahkan budaya daerah lain (etnosentrisme) berbahaya bagi Indonesia yang beragam?",
+      "skor": 10,
+      "tulisKembali": false,
+      "jumlahGaris": 4,
+      "kunci": "Karena menimbulkan rasa tersinggung, prasangka, konflik antarkelompok, dan melemahkan semangat persatuan Bhinneka Tunggal Ika.",
+      "pedoman": "Menjelaskan dampak sosial/konflik (5 poin) dan ancaman persatuan bangsa (5 poin)."
+    },
+    {
+      "id": "pp-4-1-u10",
+      "indikator": "Merancang proyek sederhana pelestarian budaya",
+      "soal": "Rancanglah 1 ide kegiatan kelas sederhana untuk memperkenalkan budaya khas Porong/Sidoarjo saat peringatan Hari Kemerdekaan di sekolahmu!",
+      "skor": 11,
+      "tulisKembali": false,
+      "jumlahGaris": 4,
+      "kunci": "Contoh jawaban: Mengadakan pameran mini 'Kenal Sidoarjo' berisi poster sejarah Candi Pari, contoh motif Batik Jetis, kuis bahasa Jawa santun, dan penampilan singkat Tari Banjar Kemuning.",
+      "pedoman": "Ada nama kegiatan (3 poin), isi/unsur budaya lokal (5 poin), dan keterlibatan siswa (3 poin)."
+    }
+  ],
+  "suaraPengantar": "Yuk menjelajah kekayaan budaya bangsa! Mulai dari Candi Pari di Porong, Batik Jetis, sampai tradisi Nusantara, semua adalah jati diri yang wajib kita rawat bersama."
+}

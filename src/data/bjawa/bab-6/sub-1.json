@@ -1,0 +1,140 @@
+{
+  "id": "bjawa-6-1",
+  "mapel": "bjawa",
+  "mapelNama": "Bahasa Jawa (Muatan Lokal Jawa Timur)",
+  "babNo": 6,
+  "babJudul": "Wulangan 6: Budi Pekerti (Tembang Macapat)",
+  "subBabNo": 1,
+  "subBabJudul": "Paugeran lan Piwulang Luhur Tembang Macapat",
+  "verifikasi": false,
+  "modulPorong": "Modul pendamping Porong: belum tersedia",
+  "cp": [
+    "Memahami struktur, kaidah (paugeran: guru gatra, guru wilangan, guru lagu), watak, serta nilai budi pekerti (piwulang luhur) yang terkandung dalam teks tembang macapat."
+  ],
+  "atp": [
+    "Menjelaskan pengertian tembang macapat dan tiga paugeran utamanya (guru gatra, guru wilangan, guru lagu).",
+    "Menghitung guru gatra, guru wilangan, dan guru lagu dari bait (pada) tembang Pucung, Gambuh, dan Kinanthi.",
+    "Menafsirkan pesan moral (piwulang luhur) tembang macapat untuk kehidupan remaja di Sidoarjo."
+  ],
+  "kataKunci": [
+    { "istilah": "Tembang Macapat", "arti": "Puisi tradisional Jawa (tembang cilik) yang terikat oleh paugeran guru gatra, guru wilangan, dan guru lagu, serta dilagukan.", "contohKalimat": "Cacahing tembang macapat iku ana sewelas (11)." },
+    { "istilah": "Guru Gatra", "arti": "Cacahing larik (gatra) saben sapada (jumlah baris tiap satu bait).", "contohKalimat": "Guru gatra tembang Pucung yaiku 4 gatra." },
+    { "istilah": "Guru Wilangan", "arti": "Cacahing wanda (suku kata) saben sagatra (jumlah suku kata tiap baris).", "contohKalimat": "Ukara 'Ngel-mu i-ku ka-la-ko-ne kan-thi la-ku' duwe 12 wanda." },
+    { "istilah": "Guru Lagu", "arti": "Tibaning swara vokal (a, i, u, e, o) ing pungkasaning gatra (huruf vokal di akhir baris).", "contohKalimat": "Guru lagune tembang Pucung yaiku u, a, i, a." },
+    { "istilah": "Pada / Sapada", "arti": "Satu bait tembang macapat.", "contohKalimat": "Ayo nggoleki isi piwulang saka sapada tembang Kinanthi." },
+    { "istilah": "Piwulang Luhur", "arti": "Pesan moral atau ajaran budi pekerti yang mulia dalam tembang.", "contohKalimat": "Piwulang luhur tembang Pucung yaiku golek ilmu kudu sregep lan dipraktikake." }
+  ],
+  "pemantik": [
+    "Tau krungu tembang 'Ngelmu iku kalakone kanthi laku'? Menurutmu, apa maksude 'kanthi laku' kanggo siswa kelas VIII?",
+    "Kenapa wong Jawa jaman biyen mulang budi pekerti nganggo tembang macapat sing dilagokake?"
+  ],
+  "pengertian": {
+    "istilah": "Tembang Macapat",
+    "definisi": "Tembang macapat yaiku salah sijine karya sastra Jawa awujud geguritan/tembang tradhisional sing kaiket dening telung paugeran (aturan baku), yaiku guru gatra, guru wilangan, lan guru lagu, sarta ngemot piwulang luhur budi pekerti.",
+    "contoh": [
+      "Tembang Pucung (4 gatra: 12u, 6a, 8i, 12a) kanggo mulang sregep sinau lan cangkriman (tebak-tebakan).",
+      "Tembang Gambuh (5 gatra: 7u, 10u, 12i, 8u, 8o) kanggo menehi pitutur supaya rukun lan ngajeni wong liya.",
+      "Tembang Kinanthi (6 gatra: 8u, 8i, 8a, 8i, 8a, 8i) sing nduweni watak seneng, asih, lan pitutur tumrap bocah enom."
+    ],
+    "penerapan": "Nglestarekake tembang macapat ing sekolah lan omah ing Porong–Sidoarjo nglatih unggah-ungguh basa, rasa kaendahan, lan ngetrapake budi pekerti ing urip saben dina.",
+    "kaitanKonsep": "Tembang macapat sejajar karo materi puisi ing Bahasa Indonesia (Bab 5), nanging duwe aturan suku kata lan vokal akhir sing baku."
+  },
+  "materi": [
+    { "tipe": "subjudul", "isi": "1. 11 Jinis Tembang Macapat & Tabel Paugeran Populer" },
+    {
+      "tipe": "paragraf",
+      "isi": "Cacahing tembang macapat ana 11 (sewelas), yaiku: Maskumambang, Mijil, Sinom, Kinanthi, Asmarandana, Gambuh, Dhandhanggula, Durma, Pangkur, Megatruh, lan Pucung. Urutan kasebut asring digambarake minangka lelakuning uripe manungsa wiwit isih ana ing kandhutan (Maskumambang) nganti tumeka seda (Pucung)."
+    },
+    {
+      "tipe": "tabel",
+      "header": ["Jeneng Tembang", "Guru Gatra", "Guru Wilangan & Guru Lagu", "Watak / Kagunan"],
+      "rows": [
+        ["Pucung", "4 gatra", "12u, 6a, 8i, 12a", "Semawe/santey, guyonan, cangkriman, pitutur entheng."],
+        ["Gambuh", "5 gatra", "7u, 10u, 12i, 8u, 8o", "Rumaket, kulina, cocok kanggo pitutur lan wulangan."],
+        ["Kinanthi", "6 gatra", "8u, 8i, 8a, 8i, 8a, 8i", "Seneng, asih, tresna, nuntun bocah enom."],
+        ["Mijil", "6 gatra", "10i, 6o, 10e, 10i, 6i, 6u", "Welas asih, wedharing rasa, pitutur alus."],
+        ["Pangkur", "7 gatra", "8a, 11i, 8u, 7a, 12u, 8a, 8i", "Sereng, tegas, pitutur sing mantep."]
+      ]
+    },
+    { "tipe": "subjudul", "isi": "2. Tuladha Ngetung Paugeran: Tembang Pucung (Serat Wedhatama)" },
+    {
+      "tipe": "dialog",
+      "judul": "Tembang Pucung (Mangkunegara IV)",
+      "isi": "1. Ngel-mu i-ku ka-la-ko-ne kan-thi la-ku  → 12 wanda, vokal akhir 'u' (12u)\n2. Le-ka-se la-wan kas  → 6 wanda, vokal akhir 'a' (6a) [dudu 's', amarga guru lagu iku swara vokal!]\n3. Te-ge-se kas nyan-to-sa-ni  → 8 wanda, vokal akhir 'i' (8i)\n4. Se-tya bu-dya pa-nge-ke-se dur ang-ka-ra  → 12 wanda, vokal akhir 'a' (12a)"
+    },
+    {
+      "tipe": "paragraf",
+      "isi": "Piwulang luhure: Ilmu kuwi bisa kasil lan migunani yen ditindakake/dipraktikake (kanthi laku). Diwiwiti kanthi niat lan kemauan sing kuwat (kas). Tegese kemauan iku nguwatake jiwa. Budi pekerti kang setya lan becik bisa nyingkirake watak ala (dur angkara)."
+    },
+    { "tipe": "subjudul", "isi": "3. Tuladha Tembang Kinanthi (Budi Pekerti Pelajar)" },
+    {
+      "tipe": "dialog",
+      "judul": "Tembang Kinanthi (6 gatra: 8u, 8i, 8a, 8i, 8a, 8i)",
+      "isi": "Pa-dha gu-la-ngen ing kal-bu (8u)\nIng sas-mi-ta am-rih lan-tip (8i)\nA-ja pi-jer ma-ngan nen-dra (8a)\nKa-pra-wi-ran den ka-es-thi (8i)\nPe-su-nen sa-ri-ra-ni-ra (8a)\nSu-da-nen dha-har lan gu-ling (8i)"
+    },
+    {
+      "tipe": "kotakFakta",
+      "judul": "Tips Aja Keliru Guru Lagu!",
+      "isi": "Yen tembung pungkasan gatra ditutup huruf konsonan (kayata 'kas', 'lantip', 'kalbu' → u, 'guling' → i), sing dijupuk minangka GURU LAGU tetep huruf VOKAL pungkasan ing suku kata terakhir! Conto: 'kas' → a, 'lantip' → i, 'guling' → i."
+    }
+  ],
+  "hafalkan": [
+    "Tembang macapat cacahe ana 11: Maskumambang, Mijil, Sinom, Kinanthi, Asmarandana, Gambuh, Dhandhanggula, Durma, Pangkur, Megatruh, Pucung.",
+    "Guru gatra = cacahing larik saben sapada (jumlah baris per bait).",
+    "Guru wilangan = cacahing wanda saben sagatra (jumlah suku kata per baris).",
+    "Guru lagu = tibaning swara vokal (a, i, u, e, o) ing pungkasaning gatra.",
+    "Paugeran Pucung: 4 gatra (12u, 6a, 8i, 12a).",
+    "Paugeran Gambuh: 5 gatra (7u, 10u, 12i, 8u, 8o).",
+    "Paugeran Kinanthi: 6 gatra (8u, 8i, 8a, 8i, 8a, 8i).",
+    "Guru lagu mesthi awujud huruf vokal (a/i/u/e/o), dudu huruf konsonan (conto: 'kas' → a, 'lantip' → i)."
+  ],
+  "tahukahKamu": "Ing basa Jawa, tembung 'macapat' asring ditegesi 'maca papat-papat', yaiku cara nembangake sing dipedhot saben patang wanda (suku kata) supaya gampang lan kepenak dirungokake!",
+  "rangkuman": [
+    "Tembang macapat nduweni 11 jinis sing nggambarake lelakuning uripe manungsa.",
+    "Telung paugeran baku macapat yaiku guru gatra, guru wilangan, lan guru lagu.",
+    "Saben tembang ngemot piwulang luhur kayata sregep golek ilmu, rukun, sabar, lan ngendhaleni hawa nafsu."
+  ],
+  "sumber": [
+    { "jenis": "buku", "judul": "Kirtya Basa Kanggo SMP/MTs Kelas VIII", "penulis": "Tim MGMP Bahasa Jawa Provinsi Jawa Timur", "penerbit": "Dinas Pendidikan Provinsi Jawa Timur", "tahun": 2015, "halaman": "101–122 (estimasi)", "url": "https://dindik.jatimprov.go.id" },
+    { "jenis": "regulasi", "judul": "Kurikulum Muatan Lokal Bahasa Jawa SMP/MTs Provinsi Jawa Timur", "penerbit": "Dinas Pendidikan Provinsi Jawa Timur", "tahun": 2022, "halaman": "Fase D Kelas VIII" },
+    { "jenis": "modul-lokal", "judul": "Modul pendamping Porong: belum tersedia", "penerbit": "Belum diunggah", "tahun": "-", "halaman": "-" }
+  ],
+  "gambar": [
+    { "file": "", "caption": "Catatan: Sesuai Bagian 6.3, aksara Jawa dan teks cakepan tembang disajikan dalam teks/tabel HTML resmi agar tidak terjadi kesalahan bentuk huruf oleh AI.", "alt": "Rencana ilustrasi alat musik gamelan Jawa sebagai pengiring tembang", "prompt": "Clean semi-realistic educational illustration of traditional East Javanese gamelan instruments (saron and small kenong) arranged neatly on a wooden stage floor, pure white background, crisp textbook vector style, no text, no logos.", "model": "gemini-3.1-flash-lite-image", "dibuatAI": true, "statusCek": "belum-dibuat", "tersedia": false }
+  ],
+  "pilgan": [
+    { "id": "bj-6-1-pg1", "indikator": "Mengenal jumlah tembang macapat", "soal": "Cacahing jinis tembang macapat ing sastra Jawa ana ....", "pilihan": { "A": "9 jinis", "B": "10 jinis", "C": "11 jinis", "D": "12 jinis" }, "kunci": "C", "pembahasan": "Tembang macapat jumlahe 11: Maskumambang, Mijil, Sinom, Kinanthi, Asmarandana, Gambuh, Dhandhanggula, Durma, Pangkur, Megatruh, lan Pucung.", "level": "mudah" },
+    { "id": "bj-6-1-pg2", "indikator": "Memahami arti guru gatra", "soal": "Cacahing larik (baris) saben sapada ing tembang macapat diarani ....", "pilihan": { "A": "guru lagu", "B": "guru wilangan", "C": "purwakanthi", "D": "guru gatra" }, "kunci": "D", "pembahasan": "Guru gatra = jumlah baris saben sapada (1 bait).", "level": "mudah" },
+    { "id": "bj-6-1-pg3", "indikator": "Memahami arti guru wilangan", "soal": "Cacahing wanda (suku kata) saben sagatra diarani ....", "pilihan": { "A": "guru wilangan", "B": "guru gatra", "C": "guru lagu", "D": "cakepan" }, "kunci": "A", "pembahasan": "Guru wilangan yaiku jumlah suku kata (wanda) saben sak baris.", "level": "mudah" },
+    { "id": "bj-6-1-pg4", "indikator": "Memahami arti guru lagu", "soal": "Tibaning swara vokal (a, i, u, e, o) ing pungkasaning gatra diarani ....", "pilihan": { "A": "guru gatra", "B": "guru lagu", "C": "guru wilangan", "D": "titilaras" }, "kunci": "B", "pembahasan": "Guru lagu (dhong-dhing) yaiku swara vokal ing pungkasan saben baris.", "level": "mudah" },
+    { "id": "bj-6-1-pg5", "indikator": "Mengetahui arti 'sapada'", "soal": "Ing tembang macapat, tembung 'sapada' tegese ....", "pilihan": { "A": "sak huruf", "B": "sak suku kata", "C": "sak bait", "D": "sak buku" }, "kunci": "C", "pembahasan": "Pada = bait; gatra = baris; wanda = suku kata.", "level": "mudah" },
+    { "id": "bj-6-1-pg6", "indikator": "Mengidentifikasi guru gatra Pucung", "soal": "Tembang macapat Pucung nduweni guru gatra cacah ....", "pilihan": { "A": "7 gatra", "B": "6 gatra", "C": "5 gatra", "D": "4 gatra" }, "kunci": "D", "pembahasan": "Pucung nduweni 4 gatra kanthi paugeran 12u, 6a, 8i, 12a.", "level": "sedang" },
+    { "id": "bj-6-1-pg7", "indikator": "Mengidentifikasi paugeran Pucung", "soal": "Guru wilangan lan guru lagune tembang Pucung yaiku ....", "pilihan": { "A": "12u, 6a, 8i, 12a", "B": "7u, 10u, 12i, 8u, 8o", "C": "8u, 8i, 8a, 8i, 8a, 8i", "D": "10i, 6o, 10e, 10i, 6i, 6u" }, "kunci": "A", "pembahasan": "Paugeran baku Pucung: 12u, 6a, 8i, 12a.", "level": "sedang" },
+    { "id": "bj-6-1-pg8", "indikator": "Mengidentifikasi paugeran Gambuh", "soal": "Tembang macapat sing nduweni 5 gatra lan paugeran 7u, 10u, 12i, 8u, 8o yaiku ....", "pilihan": { "A": "Pucung", "B": "Gambuh", "C": "Kinanthi", "D": "Pangkur" }, "kunci": "B", "pembahasan": "Gambuh duwe 5 gatra: 7u, 10u, 12i, 8u, 8o.", "level": "sedang" },
+    { "id": "bj-6-1-pg9", "indikator": "Mengidentifikasi paugeran Kinanthi", "soal": "Paugeran tembang Kinanthi yaiku ....", "pilihan": { "A": "12u, 6a, 8i, 12a", "B": "7u, 10u, 12i, 8u, 8o", "C": "8u, 8i, 8a, 8i, 8a, 8i", "D": "8a, 11i, 8u, 7a, 12u, 8a, 8i" }, "kunci": "C", "pembahasan": "Kinanthi nduweni 6 gatra sing kabeh guru wilangane 8 wanda: 8u, 8i, 8a, 8i, 8a, 8i.", "level": "sedang" },
+    { "id": "bj-6-1-pg10", "indikator": "Menentukan guru lagu berakhiran konsonan", "soal": "Guru lagu saka gatra 'Lekase lawan kas' yaiku ....", "pilihan": { "A": "s", "B": "k", "C": "e", "D": "a" }, "kunci": "D", "pembahasan": "Guru lagu mesthi huruf vokal! Ing wanda pungkasan 'kas', swara vokale yaiku 'a'.", "level": "sedang" },
+    { "id": "bj-6-1-pg11", "indikator": "Menghitung guru wilangan gatra", "soal": "Gatra 'Aja pijer mangan nendra' nduweni guru wilangan lan guru lagu ....", "pilihan": { "A": "8a", "B": "7a", "C": "9a", "D": "8e" }, "kunci": "A", "pembahasan": "A-ja pi-jer ma-ngan nen-dra = 8 wanda, vokal akhir 'a' → 8a.", "level": "sedang" },
+    { "id": "bj-6-1-pg12", "indikator": "Memahami arti tembung 'kalbu' dan 'nendra'", "soal": "Ing tembang Kinanthi, tembung 'nendra' (utawa guling) nduweni teges ....", "pilihan": { "A": "mangan", "B": "turu", "C": "mlaku", "D": "sinau" }, "kunci": "B", "pembahasan": "Nendra/guling = turu; dhahar = mangan; kalbu = ati.", "level": "sedang" },
+    { "id": "bj-6-1-pg13", "indikator": "Mengenal filosofi Maskumambang", "soal": "Tembang macapat kang nggambarake manungsa nalika isih ana ing kandhutane ibu yaiku ....", "pilihan": { "A": "Pucung", "B": "Megatruh", "C": "Maskumambang", "D": "Durma" }, "kunci": "C", "pembahasan": "Maskumambang nggambarake janin sing isih 'kumambang' ing guwa garbane ibu.", "level": "sedang" },
+    { "id": "bj-6-1-pg14", "indikator": "Mengenal watak tembang Kinanthi", "soal": "Watak tembang Kinanthi sing cocok kanggo nuntun para mudha yaiku ....", "pilihan": { "A": "nesu lan perang", "B": "sedhih banget", "C": "medeni", "D": "seneng, asih, lan tresna" }, "kunci": "D", "pembahasan": "Kinanthi (saka tembung kanthi = tuntun/gandheng) nduweni watak seneng, asih, lan tresna.", "level": "sedang" },
+    { "id": "bj-6-1-pg15", "indikator": "Menafsirkan piwulang Pucung (HOTS)", "soal": "Makna piwulang saka gatra 'Ngelmu iku kalakone kanthi laku' tumrap siswa kelas VIII yaiku ....", "pilihan": { "A": "ilmu mung bisa kasil lan migunani yen tenanan disinau lan dipraktikake", "B": "ilmu bisa teka dhewe sanajan mung turu", "C": "siswa cukup tuku buku tanpa tau diwaca", "D": "ulangan kudu nyonto kancane" }, "kunci": "A", "pembahasan": "'Kanthi laku' tegese disertai usaha nyata, laku becik, lan praktik ing urip saben dina.", "level": "sulit" },
+    { "id": "bj-6-1-pg16", "indikator": "Menafsirkan piwulang Kinanthi (HOTS)", "soal": "Gatra 'Aja pijer mangan nendra' lan 'Sudanen dhahar lan guling' ing tembang Kinanthi mulang supaya bocah enom ....", "pilihan": { "A": "ora usah mangan lan turu babar pisan", "B": "ora kesed, bisa ngendhaleni dhiri (prihatin), lan sregep ngupaya cita-cita", "C": "turu terus nganti awan saben dina", "D": "mangan sakakeh-akehe nalika sinau" }, "kunci": "B", "pembahasan": "Dudu nglarang mangan/turu, nanging ngajak supaya ora keladuk (kesed) lan bisa ngatur wektu kanthi wicaksana.", "level": "sulit" },
+    { "id": "bj-6-1-pg17", "indikator": "Menentukan guru wilangan & lagu larik baru (HOTS)", "soal": "Gatekna gatra: 'Siswa Porong padha sregep sinau'. Guru wilangan lan guru lagune yaiku ....", "pilihan": { "A": "10u", "B": "12u", "C": "11u", "D": "11a" }, "kunci": "C", "pembahasan": "Sis-wa Po-rong pa-dha sre-gep si-na-u = 11 wanda, vokal akhir 'u' → 11u.", "level": "sulit" },
+    { "id": "bj-6-1-pg18", "indikator": "Membedakan paugeran tembang saka cuplikan (HOTS)", "soal": "Ana tembang nduweni 4 larik: larik 1 (12u), larik 2 (6a), larik 3 (8i), larik 4 (12a). Tembang kasebut mesthi klebu jinis ....", "pilihan": { "A": "Gambuh", "B": "Kinanthi", "C": "Mijil", "D": "Pucung" }, "kunci": "D", "pembahasan": "4 gatra kanthi pola 12u, 6a, 8i, 12a iku ciri khas tembang Pucung.", "level": "sulit" },
+    { "id": "bj-6-1-pg19", "indikator": "Menerapkan unggah-ungguh basa Jawa (HOTS)", "soal": "Nalika arep takon tugas tembang macapat marang Bapak/Ibu Guru, ukara basa Jawa sing paling sopan (krama alus) yaiku ....", "pilihan": { "A": "Nyuwun pangapunten, Bu. Kula badhe nyuwun pirsa babagan tugas tembang macapat.", "B": "Bu, tugase endi? Aku ora ngerti.", "C": "Heh Bu, iki piye carane nggarap?", "D": "Kowe wis mriksa tugasku durung, Bu?" }, "kunci": "A", "pembahasan": "Marang guru/wong tuwa kudu nganggo basa krama alus minangka wujud budi pekerti lan unggah-ungguh.", "level": "sulit" },
+    { "id": "bj-6-1-pg20", "indikator": "Menyunting gatra Pucung agar pas paugeran (HOTS)", "soal": "Gatra kapindho tembang Pucung paugerane 6a. Manakah gatra ing ngisor iki sing PAS 6a?", "pilihan": { "A": "Sregep sinau", "B": "Ayo sregep maca", "C": "Budhal menyang sekolah", "D": "Padha maca buku" }, "kunci": "B", "pembahasan": "A-yo sre-gep ma-ca = 6 wanda, pungkasane 'a' (6a). 'Sregep sinau' = 5u, 'Budhal menyang sekolah' = 7a, 'Padha maca buku' = 6u.", "level": "sulit" }
+  ],
+  "uraian": [
+    { "id": "bj-6-1-u1", "indikator": "Menuliskan pengertian tembang macapat", "soal": "Tulisen maneh (tuliskan kembali) pangertene tembang macapat lan telung paugeran bakune!", "skor": 12, "tulisKembali": true, "jumlahGaris": 4, "kunci": "Tembang macapat yaiku karya sastra/puisi tradhisional Jawa sing dilagokake lan kaiket telung paugeran: (1) guru gatra, (2) guru wilangan, lan (3) guru lagu.", "pedoman": "Pengertian (6) + 3 paugeran (6)." },
+    { "id": "bj-6-1-u2", "indikator": "Menjelaskan guru gatra, wilangan, lagu", "soal": "Tuliskan kembali arti dari guru gatra, guru wilangan, dan guru lagu!", "skor": 12, "tulisKembali": true, "jumlahGaris": 4, "kunci": "Guru gatra = jumlah baris saben sapada (bait). Guru wilangan = jumlah suku kata (wanda) saben sagatra (baris). Guru lagu = tibaning swara vokal (a,i,u,e,o) ing pungkasaning gatra.", "pedoman": "Masing-masing 4 poin." },
+    { "id": "bj-6-1-u3", "indikator": "Menyebutkan 11 tembang macapat", "soal": "Tuliskan kembali paling sedikit 8 dari 11 nama tembang macapat!", "skor": 8, "tulisKembali": true, "jumlahGaris": 3, "kunci": "Maskumambang, Mijil, Sinom, Kinanthi, Asmarandana, Gambuh, Dhandhanggula, Durma, Pangkur, Megatruh, Pucung.", "pedoman": "8 nama benar × 1 poin = 8 poin." },
+    { "id": "bj-6-1-u4", "indikator": "Menuliskan paugeran Pucung, Gambuh, Kinanthi", "soal": "Tuliskan kembali guru gatra, guru wilangan, lan guru lagune tembang Pucung, Gambuh, lan Kinanthi!", "skor": 12, "tulisKembali": true, "jumlahGaris": 4, "kunci": "Pucung: 4 gatra (12u, 6a, 8i, 12a). Gambuh: 5 gatra (7u, 10u, 12i, 8u, 8o). Kinanthi: 6 gatra (8u, 8i, 8a, 8i, 8a, 8i).", "pedoman": "Masing-masing 4 poin." },
+    { "id": "bj-6-1-u5", "indikator": "Menjelaskan watak Pucung & Kinanthi", "soal": "Tuliskan kembali watak (karakter) tembang Pucung, Gambuh, lan Kinanthi!", "skor": 9, "tulisKembali": true, "jumlahGaris": 3, "kunci": "Pucung: santai/guyonan/pitutur entheng. Gambuh: rumaket/kulina/pitutur. Kinanthi: seneng, asih, tresna.", "pedoman": "Masing-masing 3 poin." },
+    { "id": "bj-6-1-u6", "indikator": "Menuliskan arti pada, gatra, wanda", "soal": "Tuliskan kembali arti dari istilah pada, gatra, wanda, dan piwulang luhur!", "skor": 8, "tulisKembali": true, "jumlahGaris": 3, "kunci": "Pada = bait; gatra = baris; wanda = suku kata; piwulang luhur = pesan moral/ajaran budi pekerti mulia.", "pedoman": "Masing-masing 2 poin." },
+    { "id": "bj-6-1-u7", "indikator": "Menghitung guru wilangan & guru lagu", "soal": "Etungen guru wilangan lan guru lagune gatra iki: (a) 'Padha gulangen ing kalbu' lan (b) 'Ing sasmita amrih lantip'!", "skor": 10, "tulisKembali": false, "jumlahGaris": 3, "kunci": "(a) Pa-dha gu-la-ngen ing kal-bu = 8u. (b) Ing sas-mi-ta am-rih lan-tip = 8i.", "pedoman": "Masing-masing 5 poin (pemenggalan + hasil benar)." },
+    { "id": "bj-6-1-u8", "indikator": "Menjelaskan arti piwulang Pucung", "soal": "Jelaskan dengan bahasamu sendiri piwulang luhur (pesan moral) dari tembang Pucung 'Ngelmu iku kalakone kanthi laku'!", "skor": 10, "tulisKembali": false, "jumlahGaris": 3, "kunci": "Ilmu pengetahuan hanya dapat dikuasai dan bermanfaat apabila dipelajari dengan sungguh-sungguh, diawali niat kuat, serta dipraktikkan melalui perbuatan baik untuk menjauhi sifat buruk.", "pedoman": "Penjelasan tepat & runtut = 10 poin." },
+    { "id": "bj-6-1-u9", "indikator": "Menerjemahkan kosakata tembang", "soal": "Tuliskan arti Bahasa Indonesia dari 4 kata Jawa berikut: kalbu, nendra, dhahar, lan dur angkara!", "skor": 8, "tulisKembali": false, "jumlahGaris": 3, "kunci": "kalbu = hati; nendra = tidur; dhahar = makan; dur angkara = sifat buruk/angkara murka.", "pedoman": "Masing-masing 2 poin." },
+    { "id": "bj-6-1-u10", "indikator": "Membuat 1 kalimat krama alus & 1 gatra 6a", "soal": "Gawea (buatlah): (a) 1 ukara pamit menyang sekolah nganggo basa krama alus marang wong tuwa, lan (b) 1 gatra bebas sing paugerane 6a!", "skor": 11, "tulisKembali": false, "jumlahGaris": 3, "kunci": "Contoh (a): 'Bu, kula nyuwun pamit badhe bidhal dhateng sekolah.' Contoh (b): 'A-yo sre-gep ma-ca' (6a) utawa 'Mu-rid sre-gep ma-ca' (6a).", "pedoman": "Krama alus sopan & tepat (6) + gatra tepat 6 wanda vokal akhir 'a' (5)." }
+  ],
+  "suaraPengantar": "Sugeng sinau Basa Jawa! Ing Wulangan 6 iki awake dhewe bakal sinau paugeran tembang macapat—guru gatra, guru wilangan, guru lagu—sarta piwulang luhur kanggo budi pekerti."
+}

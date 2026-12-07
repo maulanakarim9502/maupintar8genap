@@ -1,0 +1,136 @@
+{
+  "id": "matematika-5-1",
+  "mapel": "matematika",
+  "mapelNama": "Matematika",
+  "babNo": 5,
+  "babJudul": "Persamaan Garis Lurus",
+  "subBabNo": 1,
+  "subBabJudul": "Gradien dan Menentukan Persamaan Garis Lurus",
+  "verifikasi": false,
+  "modulPorong": "Modul pendamping Porong: belum tersedia",
+  "cp": [
+    "Menyajikan, menganalisis, dan menyelesaikan masalah dengan menggunakan persamaan garis lurus dan konsep kemiringan (gradien)."
+  ],
+  "atp": [
+    "Menentukan gradien (kemiringan) garis dari dua titik, bentuk eksplisit y = mx + c, dan bentuk implisit ax + by + c = 0.",
+    "Menggunakan sifat gradien dua garis sejajar (m1 = m2) dan tegak lurus (m1 × m2 = −1).",
+    "Menyusun persamaan garis lurus melalui satu titik dengan gradien m atau melalui dua titik."
+  ],
+  "kataKunci": [
+    { "istilah": "Persamaan Garis Lurus (PGL)", "arti": "Persamaan linear dua variabel (x dan y berpangkat 1) yang grafiknya berupa garis lurus pada bidang Kartesius.", "contohKalimat": "y = 2x + 3 adalah contoh persamaan garis lurus." },
+    { "istilah": "Gradien (m)", "arti": "Ukuran kemiringan suatu garis, yaitu perbandingan perubahan tegak (Δy) terhadap perubahan mendatar (Δx).", "contohKalimat": "Gradien positif berarti garis naik dari kiri ke kanan." },
+    { "istilah": "Garis Sejajar", "arti": "Dua garis pada satu bidang yang tidak pernah berpotongan dan memiliki gradien sama (m1 = m2).", "contohKalimat": "Rel kereta api Porong–Sidoarjo adalah contoh dua garis sejajar." },
+    { "istilah": "Garis Tegak Lurus", "arti": "Dua garis yang berpotongan membentuk sudut 90° dengan hasil kali gradien m1 × m2 = −1.", "contohKalimat": "Sumbu X dan sumbu Y saling tegak lurus." }
+  ],
+  "pemantik": [
+    "Pernahkah kamu memperhatikan kemiringan tangga di sekolah atau lereng tanggul Sungai Porong? Mengapa tangga yang terlalu curam terasa lebih berat dinaiki?",
+    "Bagaimana cara mengetahui dua garis sejajar hanya dari persamaannya tanpa harus menggambar?"
+  ],
+  "pengertian": {
+    "istilah": "Gradien (Kemiringan Garis)",
+    "definisi": "Gradien (dilambangkan m) adalah bilangan yang menyatakan tingkat kemiringan suatu garis lurus, diperoleh dari perbandingan perubahan koordinat vertikal (Δy) dengan perubahan koordinat horizontal (Δx).",
+    "contoh": [
+      "Kemiringan ramp (jalur kursi roda) di sekolah atau rumah sakit yang dibuat landai agar aman.",
+      "Kemiringan atap rumah di Sidoarjo agar air hujan cepat mengalir ke talang.",
+      "Dua rel kereta api jalur Porong–Surabaya sebagai contoh nyata garis sejajar (kemiringan sama)."
+    ],
+    "penerapan": "Konsep gradien dan garis lurus digunakan dalam arsitektur (tangga, atap, jalan raya), fisika (grafik kecepatan), dan grafik pertumbuhan ekonomi.",
+    "kaitanKonsep": "Bentuk y = mx + c identik dengan fungsi linear f(x) = ax + b pada Bab 4, di mana a = m adalah gradiennya."
+  },
+  "materi": [
+    { "tipe": "subjudul", "isi": "1. Tabel Lengkap Rumus Gradien & Persamaan Garis Lurus" },
+    {
+      "tipe": "tabel",
+      "header": ["Kondisi yang Diketahui", "Rumus", "Contoh"],
+      "rows": [
+        ["Bentuk eksplisit y = mx + c", "Gradien = m", "y = 4x − 7 → m = 4"],
+        ["Bentuk implisit ax + by + c = 0", "m = −a / b", "2x + 4y − 8 = 0 → m = −2/4 = −1/2"],
+        ["Melalui dua titik (x1, y1) dan (x2, y2)", "m = (y2 − y1) / (x2 − x1)", "(1, 2) dan (4, 11) → m = (11−2)/(4−1) = 3"],
+        ["Melalui 1 titik (x1, y1) dengan gradien m", "y − y1 = m(x − x1)", "m = 2, (1, 5) → y − 5 = 2(x − 1) → y = 2x + 3"],
+        ["Dua garis sejajar (//)", "m1 = m2", "y = 3x + 1 sejajar dengan y = 3x − 5"],
+        ["Dua garis tegak lurus (⊥)", "m1 × m2 = −1", "Jika m1 = 2, maka m2 = −1/2"]
+      ]
+    },
+    { "tipe": "subjudul", "isi": "2. Membaca Arah Gradien" },
+    {
+      "tipe": "daftar",
+      "items": [
+        "m > 0 (positif): garis condong naik dari kiri ke kanan.",
+        "m < 0 (negatif): garis condong turun dari kiri ke kanan.",
+        "m = 0: garis mendatar (sejajar sumbu X), misalnya y = 5.",
+        "m tidak terdefinisi: garis tegak (sejajar sumbu Y), misalnya x = 3."
+      ]
+    },
+    { "tipe": "subjudul", "isi": "3. Contoh Soal Bertahap" },
+    {
+      "tipe": "rumus",
+      "judul": "Contoh 1: Persamaan Garis Melalui Dua Titik",
+      "simbol": "Tentukan PGL yang melalui A(2, 3) dan B(4, 9)!",
+      "keterangan": "Langkah 1: m = (9 − 3) / (4 − 2) = 6 / 2 = 3. Langkah 2: y − 3 = 3(x − 2) → y − 3 = 3x − 6 → y = 3x − 3."
+    },
+    {
+      "tipe": "rumus",
+      "judul": "Contoh 2: Garis Tegak Lurus",
+      "simbol": "Tentukan PGL melalui (0, 4) dan tegak lurus garis y = −1/2 x + 1!",
+      "keterangan": "m1 = −1/2. Karena tegak lurus: m1 × m2 = −1 → m2 = 2. Melalui (0, 4) berarti c = 4. Jadi y = 2x + 4."
+    }
+  ],
+  "hafalkan": [
+    "Bentuk umum persamaan garis lurus: y = mx + c (m = gradien, c = titik potong sumbu Y).",
+    "Dari ax + by + c = 0, rumus gradiennya adalah m = −a / b.",
+    "Gradien melalui dua titik (x1, y1) dan (x2, y2): m = (y2 − y1) / (x2 − x1).",
+    "Persamaan garis melalui (x1, y1) bergradien m: y − y1 = m(x − x1).",
+    "Garis sejajar memiliki gradien sama: m1 = m2.",
+    "Garis tegak lurus memenuhi: m1 × m2 = −1 (lawan dan kebalikan).",
+    "Garis mendatar (sejajar sumbu X) bergradien 0; garis tegak (sejajar sumbu Y) gradiennya tidak terdefinisi."
+  ],
+  "tahukahKamu": "Menurut standar aksesibilitas bangunan umum, kemiringan (gradien) jalur kursi roda (ramp) di luar ruangan idealnya paling curam sekitar 1:12 (m = 1/12), artinya untuk naik 1 meter diperlukan panjang datar 12 meter!",
+  "rangkuman": [
+    "Gradien m menyatakan kemiringan garis lurus (Δy/Δx).",
+    "Persamaan garis dapat disusun bila diketahui gradien & 1 titik, atau 2 titik yang dilalui.",
+    "Hubungan dua garis mudah ditentukan dari gradiennya: sejajar jika m1 = m2, tegak lurus jika m1 × m2 = −1."
+  ],
+  "sumber": [
+    { "jenis": "buku", "judul": "Matematika untuk SMP/MTs Kelas VIII", "penulis": "Mohammad Tohir, Abdur Rahman As'ari, Ahmad Choirul Anam, dan Ibnu Taufiq", "penerbit": "Pusat Perbukuan, BSKAP, Kemendikbudristek", "tahun": 2022, "halaman": "195–236 (estimasi)", "url": "https://buku.kemdikbud.go.id" },
+    { "jenis": "regulasi", "judul": "Capaian Pembelajaran Fase D — Keputusan Kepala BSKAP No. 046/H/KR/2025", "penerbit": "Kemendikdasmen", "tahun": 2025, "halaman": "Lampiran Matematika" },
+    { "jenis": "modul-lokal", "judul": "Modul pendamping Porong: belum tersedia", "penerbit": "Belum diunggah", "tahun": "-", "halaman": "-" }
+  ],
+  "gambar": [
+    { "file": "", "caption": "Rumus gradien dan persamaan garis disajikan menggunakan tabel dan teks terstruktur untuk menjaga ketepatan matematis (Bagian 6.3).", "alt": "Catatan penyajian visual rumus matematika", "prompt": "N/A - visual matematika menggunakan tabel dan rumus HTML presisi sesuai Bagian 6.3", "model": "html-table-formula", "dibuatAI": false, "statusCek": "ok", "tersedia": false }
+  ],
+  "pilgan": [
+    { "id": "mat-5-1-pg1", "indikator": "Mengidentifikasi persamaan garis lurus", "soal": "Di antara persamaan berikut, manakah yang merupakan persamaan garis lurus?", "pilihan": { "A": "y = x² + 2", "B": "y = 3x − 5", "C": "xy = 6", "D": "x² + y² = 9" }, "kunci": "B", "pembahasan": "Pada persamaan garis lurus, pangkat tertinggi variabel x dan y adalah 1 dan tidak saling dikalikan.", "level": "mudah" },
+    { "id": "mat-5-1-pg2", "indikator": "Menentukan gradien dari y = mx + c", "soal": "Gradien garis dengan persamaan y = −5x + 8 adalah ....", "pilihan": { "A": "8", "B": "5", "C": "−5", "D": "−8" }, "kunci": "C", "pembahasan": "Pada y = mx + c, koefisien x adalah gradien. Jadi m = −5.", "level": "mudah" },
+    { "id": "mat-5-1-pg3", "indikator": "Mengetahui gradien garis mendatar", "soal": "Gradien garis yang sejajar dengan sumbu X (mendatar), misalnya y = 4, adalah ....", "pilihan": { "A": "4", "B": "1", "C": "−1", "D": "0" }, "kunci": "D", "pembahasan": "Garis mendatar tidak naik maupun turun (Δy = 0), sehingga gradiennya 0.", "level": "mudah" },
+    { "id": "mat-5-1-pg4", "indikator": "Memahami syarat dua garis sejajar", "soal": "Dua garis lurus dengan gradien m1 dan m2 dikatakan saling sejajar apabila ....", "pilihan": { "A": "m1 = m2", "B": "m1 × m2 = −1", "C": "m1 + m2 = 0", "D": "m1 × m2 = 1" }, "kunci": "A", "pembahasan": "Dua garis sejajar selalu memiliki kemiringan yang sama (m1 = m2).", "level": "mudah" },
+    { "id": "mat-5-1-pg5", "indikator": "Menentukan titik potong sumbu Y", "soal": "Garis y = 2x + 7 memotong sumbu Y pada titik ....", "pilihan": { "A": "(7, 0)", "B": "(0, 7)", "C": "(2, 7)", "D": "(0, 2)" }, "kunci": "B", "pembahasan": "Memotong sumbu Y berarti x = 0 → y = 2(0) + 7 = 7, jadi titiknya (0, 7).", "level": "mudah" },
+    { "id": "mat-5-1-pg6", "indikator": "Menghitung gradien dari dua titik", "soal": "Gradien garis yang melalui titik A(1, 3) dan B(4, 15) adalah ....", "pilihan": { "A": "2", "B": "3", "C": "4", "D": "5" }, "kunci": "C", "pembahasan": "m = (15 − 3) / (4 − 1) = 12 / 3 = 4.", "level": "sedang" },
+    { "id": "mat-5-1-pg7", "indikator": "Menghitung gradien negatif dari dua titik", "soal": "Gradien garis yang melalui titik P(2, 10) dan Q(6, 2) adalah ....", "pilihan": { "A": "2", "B": "−4", "C": "4", "D": "−2" }, "kunci": "D", "pembahasan": "m = (2 − 10) / (6 − 2) = −8 / 4 = −2.", "level": "sedang" },
+    { "id": "mat-5-1-pg8", "indikator": "Menghitung gradien dari ax + by + c = 0", "soal": "Gradien garis dengan persamaan 6x + 3y − 12 = 0 adalah ....", "pilihan": { "A": "−2", "B": "2", "C": "−1/2", "D": "1/2" }, "kunci": "A", "pembahasan": "m = −a / b = −6 / 3 = −2.", "level": "sedang" },
+    { "id": "mat-5-1-pg9", "indikator": "Menghitung gradien dari ax − by = c", "soal": "Gradien garis dengan persamaan 3x − 6y = 18 adalah ....", "pilihan": { "A": "−1/2", "B": "1/2", "C": "2", "D": "−2" }, "kunci": "B", "pembahasan": "a = 3, b = −6 → m = −a / b = −3 / (−6) = 1/2.", "level": "sedang" },
+    { "id": "mat-5-1-pg10", "indikator": "Menentukan gradien garis tegak lurus", "soal": "Jika garis g memiliki gradien m1 = 3/4, maka gradien garis h yang tegak lurus terhadap g adalah ....", "pilihan": { "A": "3/4", "B": "−3/4", "C": "−4/3", "D": "4/3" }, "kunci": "C", "pembahasan": "m1 × m2 = −1 → (3/4) × m2 = −1 → m2 = −4/3.", "level": "sedang" },
+    { "id": "mat-5-1-pg11", "indikator": "Menentukan PGL dari m dan titik (0, c)", "soal": "Persamaan garis yang bergradien −3 dan memotong sumbu Y di (0, 5) adalah ....", "pilihan": { "A": "y = 5x − 3", "B": "y = 3x + 5", "C": "y = −3x − 5", "D": "y = −3x + 5" }, "kunci": "D", "pembahasan": "Substitusi m = −3 dan c = 5 ke y = mx + c menghasilkan y = −3x + 5.", "level": "sedang" },
+    { "id": "mat-5-1-pg12", "indikator": "Menentukan PGL melalui 1 titik dan gradien m", "soal": "Persamaan garis yang melalui titik (2, 7) dengan gradien 3 adalah ....", "pilihan": { "A": "y = 3x + 1", "B": "y = 3x − 1", "C": "y = 3x + 7", "D": "y = 3x + 5" }, "kunci": "A", "pembahasan": "y − 7 = 3(x − 2) → y − 7 = 3x − 6 → y = 3x + 1.", "level": "sedang" },
+    { "id": "mat-5-1-pg13", "indikator": "Mengidentifikasi pasangan garis sejajar", "soal": "Garis yang sejajar dengan y = 4x − 3 adalah ....", "pilihan": { "A": "4x + y = 5", "B": "8x − 2y = 10", "C": "x + 4y = 8", "D": "2x − 8y = 4" }, "kunci": "B", "pembahasan": "Pada 8x − 2y = 10, m = −8/(−2) = 4, sama dengan gradien y = 4x − 3.", "level": "sedang" },
+    { "id": "mat-5-1-pg14", "indikator": "Menentukan titik potong sumbu X", "soal": "Titik potong garis 2x + 5y = 10 terhadap sumbu X adalah ....", "pilihan": { "A": "(0, 2)", "B": "(2, 0)", "C": "(5, 0)", "D": "(0, 5)" }, "kunci": "C", "pembahasan": "Memotong sumbu X berarti y = 0 → 2x = 10 → x = 5, jadi (5, 0).", "level": "sedang" },
+    { "id": "mat-5-1-pg15", "indikator": "Menentukan PGL melalui dua titik (HOTS)", "soal": "Persamaan garis yang melalui titik (−1, 2) dan (3, 10) adalah ....", "pilihan": { "A": "y = 2x − 4", "B": "y = 3x + 5", "C": "y = 4x − 2", "D": "y = 2x + 4" }, "kunci": "D", "pembahasan": "m = (10−2)/(3−(−1)) = 8/4 = 2. y − 2 = 2(x + 1) → y = 2x + 4.", "level": "sulit" },
+    { "id": "mat-5-1-pg16", "indikator": "Menentukan PGL sejajar garis lain (HOTS)", "soal": "Persamaan garis yang melalui titik (3, 1) dan sejajar dengan garis y = 2x − 5 adalah ....", "pilihan": { "A": "y = 2x − 5", "B": "y = 2x + 5", "C": "y = −2x + 7", "D": "y = 2x − 1" }, "kunci": "A", "pembahasan": "m = 2. y − 1 = 2(x − 3) → y = 2x − 6 + 1 = 2x − 5 (berimpit/sejajar dengan m=2).", "level": "sulit" },
+    { "id": "mat-5-1-pg17", "indikator": "Menentukan PGL tegak lurus garis lain (HOTS)", "soal": "Persamaan garis yang melalui titik (4, 5) dan tegak lurus dengan garis y = −2x + 3 adalah ....", "pilihan": { "A": "y = −1/2 x + 7", "B": "y = 1/2 x + 3", "C": "y = 2x − 3", "D": "y = 1/2 x + 5" }, "kunci": "B", "pembahasan": "m1 = −2 → m2 = 1/2. y − 5 = 1/2(x − 4) → y − 5 = 1/2 x − 2 → y = 1/2 x + 3.", "level": "sulit" },
+    { "id": "mat-5-1-pg18", "indikator": "Menentukan variabel dari gradien dua titik (HOTS)", "soal": "Garis yang melalui titik (2, k) dan (5, 11) memiliki gradien 3. Nilai k adalah ....", "pilihan": { "A": "4", "B": "3", "C": "2", "D": "1" }, "kunci": "C", "pembahasan": "(11 − k) / (5 − 2) = 3 → 11 − k = 9 → k = 2.", "level": "sulit" },
+    { "id": "mat-5-1-pg19", "indikator": "Menyelesaikan soal cerita kemiringan tangga (HOTS)", "soal": "Sebuah tangga sekolah memiliki ketinggian vertikal 3 meter dan jarak mendatar 4 meter. Kemiringan (gradien) tangga tersebut adalah ....", "pilihan": { "A": "4/3", "B": "1/2", "C": "3/5", "D": "3/4" }, "kunci": "D", "pembahasan": "m = Δy / Δx = tinggi / datar = 3 / 4 = 0,75.", "level": "sulit" },
+    { "id": "mat-5-1-pg20", "indikator": "Menguji titik pada garis (HOTS)", "soal": "Jika titik (p, 13) terletak pada garis y = 4x − 3, maka nilai p adalah ....", "pilihan": { "A": "4", "B": "3", "C": "5", "D": "2" }, "kunci": "A", "pembahasan": "13 = 4p − 3 → 4p = 16 → p = 4.", "level": "sulit" }
+  ],
+  "uraian": [
+    { "id": "mat-5-1-u1", "indikator": "Menuliskan pengertian gradien dan contoh", "soal": "Tuliskan kembali pengertian gradien (m) beserta 3 contoh penerapan kemiringan garis dalam kehidupan sehari-hari!", "skor": 10, "tulisKembali": true, "jumlahGaris": 4, "kunci": "Gradien adalah bilangan yang menyatakan tingkat kemiringan garis lurus (Δy/Δx). Contoh: ramp kursi roda, kemiringan atap rumah, tangga sekolah, lereng tanggul sungai.", "pedoman": "Pengertian (4) + 3 contoh (6)." },
+    { "id": "mat-5-1-u2", "indikator": "Menuliskan rumus gradien", "soal": "Tuliskan kembali 3 rumus mencari gradien: dari y = mx + c, dari ax + by + c = 0, dan dari dua titik (x1,y1) & (x2,y2)!", "skor": 9, "tulisKembali": true, "jumlahGaris": 3, "kunci": "(1) Dari y=mx+c: gradien = m; (2) Dari ax+by+c=0: m = −a/b; (3) Dari dua titik: m = (y2−y1)/(x2−x1).", "pedoman": "Masing-masing 3 poin." },
+    { "id": "mat-5-1-u3", "indikator": "Menuliskan syarat sejajar & tegak lurus", "soal": "Tuliskan kembali syarat gradien dua garis sejajar dan dua garis saling tegak lurus!", "skor": 8, "tulisKembali": true, "jumlahGaris": 3, "kunci": "Sejajar: m1 = m2. Tegak lurus: m1 × m2 = −1.", "pedoman": "Masing-masing 4 poin." },
+    { "id": "mat-5-1-u4", "indikator": "Menjelaskan arah garis berdasarkan nilai m", "soal": "Tuliskan kembali arah garis lurus jika: (a) m > 0, (b) m < 0, (c) m = 0, dan (d) m tidak terdefinisi!", "skor": 8, "tulisKembali": true, "jumlahGaris": 4, "kunci": "(a) naik dari kiri ke kanan; (b) turun dari kiri ke kanan; (c) mendatar/sejajar sumbu X; (d) tegak/sejajar sumbu Y.", "pedoman": "Masing-masing 2 poin." },
+    { "id": "mat-5-1-u5", "indikator": "Menuliskan rumus PGL 1 titik", "soal": "Tuliskan kembali rumus menyusun persamaan garis lurus yang melalui titik (x1, y1) dengan gradien m!", "skor": 8, "tulisKembali": true, "jumlahGaris": 2, "kunci": "y − y1 = m(x − x1).", "pedoman": "Rumus tepat dan lengkap = 8 poin." },
+    { "id": "mat-5-1-u6", "indikator": "Membedakan PGL dan bukan PGL", "soal": "Tuliskan kembali ciri utama suatu persamaan disebut persamaan garis lurus dan berikan 2 contohnya!", "skor": 9, "tulisKembali": true, "jumlahGaris": 3, "kunci": "Pangkat tertinggi variabel x dan y adalah 1, tidak saling dikalikan, dan grafiknya berupa garis lurus. Contoh: y = 2x + 1, 3x + y = 6.", "pedoman": "Ciri (5) + 2 contoh (4)." },
+    { "id": "mat-5-1-u7", "indikator": "Menghitung gradien dari 2 bentuk", "soal": "Hitunglah gradien dari: (a) titik A(−2, 3) dan B(4, 15), serta (b) garis 4x − 2y + 10 = 0!", "skor": 12, "tulisKembali": false, "jumlahGaris": 4, "kunci": "(a) m = (15−3)/(4−(−2)) = 12/6 = 2. (b) m = −4/(−2) = 2.", "pedoman": "(a) langkah & hasil 6 poin, (b) langkah & hasil 6 poin." },
+    { "id": "mat-5-1-u8", "indikator": "Menyusun PGL melalui dua titik", "soal": "Tentukan persamaan garis lurus yang melalui titik (1, 4) dan (3, 10) lengkap dengan langkahnya!", "skor": 12, "tulisKembali": false, "jumlahGaris": 4, "kunci": "m = (10−4)/(3−1) = 6/2 = 3. y − 4 = 3(x − 1) → y = 3x − 3 + 4 → y = 3x + 1.", "pedoman": "m=3 (5), substitusi (4), hasil y=3x+1 (3)." },
+    { "id": "mat-5-1-u9", "indikator": "Menyusun PGL tegak lurus", "soal": "Tentukan persamaan garis yang melalui (2, 3) dan tegak lurus dengan garis y = −1/3 x + 2!", "skor": 12, "tulisKembali": false, "jumlahGaris": 4, "kunci": "m1 = −1/3 → m2 = 3. y − 3 = 3(x − 2) → y = 3x − 6 + 3 → y = 3x − 3.", "pedoman": "m2=3 (4), substitusi (4), hasil y=3x−3 (4)." },
+    { "id": "mat-5-1-u10", "indikator": "Menghitung kemiringan ramp kursi roda", "soal": "Sebuah SMP di Porong membangun jalur kursi roda (ramp) setinggi 0,5 meter dengan panjang mendatar 6 meter. Hitung gradiennya dan apakah sudah sesuai standar ideal 1/12?", "skor": 12, "tulisKembali": false, "jumlahGaris": 4, "kunci": "m = Δy/Δx = 0,5 / 6 = 5 / 60 = 1/12. Ya, sudah sesuai standar ideal 1/12 sehingga aman dan landai.", "pedoman": "Rumus & substitusi (4), hasil 1/12 (4), simpulan tepat (4)." }
+  ],
+  "suaraPengantar": "Pernah melihat kemiringan tangga atau tanggul Sungai Porong? Di Matematika, kemiringan itu disebut gradien! Ayo kuasai cara menghitung gradien dan menyusun Persamaan Garis Lurus."
+}

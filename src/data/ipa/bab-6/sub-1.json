@@ -1,0 +1,142 @@
+{
+  "id": "ipa-6-1",
+  "mapel": "ipa",
+  "mapelNama": "Ilmu Pengetahuan Alam (IPA)",
+  "babNo": 6,
+  "babJudul": "Struktur Bumi dan Perkembangannya",
+  "subBabNo": 1,
+  "subBabJudul": "Lapisan Bumi, Lempeng Tektonik, dan Mitigasi Bencana",
+  "verifikasi": false,
+  "modulPorong": "Modul pendamping Porong: belum tersedia",
+  "cp": [
+    "Menjelaskan struktur lapisan Bumi, pergerakan lempeng tektonik, fenomena gempa bumi dan gunung berapi, serta langkah mitigasi untuk mengurangi risiko bencana."
+  ],
+  "atp": [
+    "Mengidentifikasi empat lapisan utama penyusun Bumi (kerak, mantel, inti luar, inti dalam) beserta karakteristiknya.",
+    "Membedakan tiga jenis pergerakan batas lempeng tektonik (konvergen, divergen, transform).",
+    "Menjelaskan langkah kesiapsiagaan (mitigasi) sebelum, saat, dan sesudah gempa bumi secara tenang dan ilmiah."
+  ],
+  "kataKunci": [
+    { "istilah": "Kerak Bumi (Crust)", "arti": "Lapisan terluar Bumi yang tipis, padat, dan tempat makhluk hidup tinggal (terdiri dari kerak benua dan kerak samudra).", "contohKalimat": "Dataran rendah Delta Sidoarjo berada di atas kerak benua." },
+    { "istilah": "Mantel Bumi (Mantle)", "arti": "Lapisan tebal di bawah kerak yang terdiri dari batuan silikat panas bersifat plastis dan bergerak konveksi.", "contohKalimat": "Arus konveksi di mantel menggerakkan lempeng tektonik." },
+    { "istilah": "Lempeng Tektonik", "arti": "Pecahan-pecahan besar litosfer (kerak + mantel atas) yang bergerak perlahan di atas astenosfer.", "contohKalimat": "Indonesia terletak di pertemuan tiga lempeng besar dunia." },
+    { "istilah": "Hiposentrum & Episentrum", "arti": "Hiposentrum = pusat gempa di dalam Bumi; Episentrum = titik di permukaan Bumi tepat di atas hiposentrum.", "contohKalimat": "BMKG mengumumkan lokasi episentrum dan kedalaman gempa." },
+    { "istilah": "Mitigasi Bencana", "arti": "Serangkaian upaya terencana untuk mengurangi risiko dan dampak bencana, baik fisik maupun edukasi.", "contohKalimat": "Latihan evakuasi di sekolah adalah bagian dari mitigasi bencana." }
+  ],
+  "pemantik": [
+    "Indonesia berada di jalur Cincin Api Pasifik (Ring of Fire) dan punya tanah subur. Apa hubungannya dengan pergerakan lempeng Bumi?",
+    "Bagaimana sikap tenang dan aman yang harus kamu lakukan jika tiba-tiba terjadi gempa saat sedang belajar di kelas?"
+  ],
+  "pengertian": {
+    "istilah": "Struktur Bumi dan Tektonik Lempeng",
+    "definisi": "Bumi tersusun atas lapisan-lapisan konsentris dari luar ke dalam: kerak, mantel, inti luar, dan inti dalam. Bagian terluar yang kaku (litosfer) terpecah menjadi lempeng-lempeng tektonik yang bergerak sangat lambat setiap tahun akibat arus konveksi panas di mantel.",
+    "contoh": [
+      "Pertemuan tiga lempeng di Indonesia: Lempeng Indo-Australia, Eurasia, dan Pasifik.",
+      "Bentang alam dataran aluvial/delta yang subur di Kabupaten Sidoarjo (terbentuk dari endapan Sungai Brantas yang bercabang menjadi Sungai Mas dan Sungai Porong).",
+      "Keberadaan deretan gunung api di Jawa Timur (seperti Gunung Penanggungan, Welirang, dan Semeru) yang dipantau secara ilmiah oleh PVMBG."
+    ],
+    "penerapan": "Pengetahuan struktur Bumi membantu kita membangun rumah tahan gempa, menyiapkan tas siaga, menata drainase sungai, dan bertindak tenang mengikuti arahan BMKG/BPBD.",
+    "kaitanKonsep": "Arus konveksi di mantel Bumi berkaitan dengan perpindahan kalor (konveksi) serta gelombang seismik gempa yang menerapkan konsep gelombang (Bab 4)."
+  },
+  "materi": [
+    { "tipe": "gambarRef", "gambarIndex": 0 },
+    { "tipe": "subjudul", "isi": "1. Empat Lapisan Utama Penyusun Bumi" },
+    {
+      "tipe": "tabel",
+      "header": ["Lapisan", "Wujud & Bahan Utama", "Perkiraan Ketebalan", "Keterangan"],
+      "rows": [
+        ["Kerak Bumi (Crust)", "Padat (batuan granit di benua, basal di samudra)", "5–70 km", "Lapisan paling tipis, tempat tinggal manusia."],
+        ["Mantel Bumi (Mantle)", "Padat plastis panas (silikat kaya besi & magnesium)", "± 2.900 km", "Lapisan paling tebal; tempat arus konveksi."],
+        ["Inti Luar (Outer Core)", "Cair sangat panas (besi & nikel)", "± 2.200 km", "Menghasilkan medan magnet Bumi."],
+        ["Inti Dalam (Inner Core)", "Padat sangat panas (besi & nikel)", "± 1.250 km (jari-jari)", "Tetap padat karena tekanan luar biasa tinggi."]
+      ]
+    },
+    { "tipe": "subjudul", "isi": "2. Tiga Jenis Pergerakan Batas Lempeng Tektonik" },
+    {
+      "tipe": "tabel",
+      "header": ["Jenis Batas", "Arah Gerak Lempeng", "Dampak Geologis"],
+      "rows": [
+        ["Konvergen (Bertumbukan)", "Saling mendekat / menabrak", "Palung laut, pegunungan (Himalaya), gunung api, gempa."],
+        ["Divergen (Menjauh)", "Saling menjauh / memisah", "Pematang tengah samudra, lembah retakan, kerak baru."],
+        ["Transform (Bergesekan)", "Saling bergeser mendatar berlawanan", "Sesar/patahan mendatar dan gempa bumi."]
+      ]
+    },
+    { "tipe": "subjudul", "isi": "3. Mitigasi Gempa Bumi (Sebelum, Saat, Sesudah)" },
+    {
+      "tipe": "daftar",
+      "items": [
+        "Sebelum gempa: mengenali jalur evakuasi dan titik kumpul sekolah, menata perabot berat agar tidak mudah roboh, menyiapkan tas siaga bencana.",
+        "Saat gempa di dalam kelas: tetap tenang, terapkan 'Drop, Cover, Hold On' (jongkok, berlindung di bawah meja kokoh lindungi kepala, berpegangan), jauhi kaca/lemari, lalu keluar tertib ke titik kumpul setelah getaran berhenti.",
+        "Sesudah gempa: periksa kondisi diri dan teman, waspada gempa susulan, ikuti informasi resmi dari BMKG dan guru/BPBD (jangan percaya hoaks)."
+      ]
+    }
+  ],
+  "hafalkan": [
+    "Urutan lapisan Bumi dari luar ke dalam: Kerak Bumi → Mantel Bumi → Inti Luar → Inti Dalam.",
+    "Mantel adalah lapisan paling tebal; Inti Luar berwujud cair (pembentuk medan magnet); Inti Dalam padat karena tekanan sangat tinggi.",
+    "Lempeng bergerak karena arus konveksi panas di dalam mantel Bumi.",
+    "Indonesia terletak di pertemuan 3 lempeng: Eurasia, Indo-Australia, dan Pasifik.",
+    "Tiga jenis batas lempeng: Konvergen (mendekat), Divergen (menjauh), Transform (bergeser mendatar).",
+    "Hiposentrum = pusat gempa di dalam Bumi; Episentrum = titik permukaan tepat di atas hiposentrum.",
+    "Alat pencatat gelombang gempa = seismograf; langkah saat gempa = berlindung (Drop, Cover, Hold On), lindungi kepala, evakuasi tertib."
+  ],
+  "tahukahKamu": "Kabupaten Sidoarjo dijuluki 'Kota Delta' karena wilayahnya berada di antara dua percabangan besar Sungai Brantas, yaitu Kali Surabaya/Mas di utara dan Kali Porong di selatan. Endapan sungai selama ribuan tahun menjadikan tanahnya sangat subur!",
+  "rangkuman": [
+    "Bumi terdiri dari 4 lapisan utama: kerak, mantel, inti luar (cair), dan inti dalam (padat).",
+    "Pergerakan lempeng tektonik (konvergen, divergen, transform) dipicu oleh arus konveksi mantel.",
+    "Kesiapsiagaan dan mitigasi yang tenang membantu mengurangi risiko bencana alam di Indonesia."
+  ],
+  "sumber": [
+    { "jenis": "buku", "judul": "Ilmu Pengetahuan Alam untuk SMP Kelas VIII", "penulis": "Okky Fajar Tri Maryana, Victoriani Inabuy, Cece Sutia, Budiyanti Dwi Hardanie, dan Sri Handayani Lestari", "penerbit": "Pusat Perbukuan, BSKAP, Kemendikbudristek", "tahun": 2021, "halaman": "183–220 (estimasi)", "url": "https://buku.kemdikbud.go.id" },
+    { "jenis": "regulasi", "judul": "Capaian Pembelajaran Fase D — Keputusan Kepala BSKAP No. 046/H/KR/2025", "penerbit": "Kemendikdasmen", "tahun": 2025, "halaman": "Lampiran IPA" },
+    { "jenis": "modul-lokal", "judul": "Modul pendamping Porong: belum tersedia", "penerbit": "Belum diunggah", "tahun": "-", "halaman": "-" }
+  ],
+  "gambar": [
+    {
+      "file": "/src/assets/images/ipa_struktur_bumi_1796569064142.jpg",
+      "caption": "Ilustrasi penampang lapisan Bumi dari luar ke dalam. Terjemahan label pada gambar: Crust = Kerak Bumi, Mantle = Mantel Bumi, Outer Core = Inti Luar (cair), Inner Core = Inti Dalam (padat).",
+      "alt": "Penampang lapisan Bumi: kerak, mantel, inti luar, dan inti dalam",
+      "prompt": "Clean semi-realistic scientific cross-section illustration of Earth layers showing thin rocky crust, warm orange mantle, yellow outer core, and bright glowing inner core on a pure white background, neat flat-shaded textbook vector style, crisp outlines, no text, no labels, no letters, no numbers, print-friendly for junior high school science.",
+      "model": "gemini-3.1-flash-lite-image",
+      "dibuatAI": true,
+      "statusCek": "perlu-cek-guru",
+      "catatanCek": "Struktur 4 lapisan akurat dan ejaan benar, namun model tetap menyisipkan label teks bahasa Inggris (Crust, Mantle, Outer Core, Inner Core). Terjemahan sudah dicantumkan pada caption HTML; guru dapat membuat ulang tanpa teks jika diinginkan.",
+      "tersedia": true
+    }
+  ],
+  "pilgan": [
+    { "id": "ipa-6-1-pg1", "indikator": "Mengurutkan lapisan Bumi", "soal": "Urutan lapisan penyusun Bumi dari bagian paling luar menuju paling dalam adalah ....", "pilihan": { "A": "kerak – inti luar – mantel – inti dalam", "B": "kerak – mantel – inti luar – inti dalam", "C": "mantel – kerak – inti dalam – inti luar", "D": "inti dalam – inti luar – mantel – kerak" }, "kunci": "B", "pembahasan": "Dari luar ke dalam: Kerak (crust), Mantel (mantle), Inti Luar (outer core), dan Inti Dalam (inner core).", "level": "mudah" },
+    { "id": "ipa-6-1-pg2", "indikator": "Mengidentifikasi lapisan terluar Bumi", "soal": "Lapisan Bumi paling tipis yang menjadi tempat tinggal manusia, tumbuhan, dan hewan adalah ....", "pilihan": { "A": "mantel Bumi", "B": "inti luar", "C": "kerak Bumi", "D": "inti dalam" }, "kunci": "C", "pembahasan": "Kerak Bumi adalah lapisan terluar dan paling tipis (sekitar 5–70 km).", "level": "mudah" },
+    { "id": "ipa-6-1-pg3", "indikator": "Mengenal alat pencatat gempa", "soal": "Alat ilmiah yang digunakan untuk mencatat getaran gelombang gempa bumi adalah ....", "pilihan": { "A": "termometer", "B": "barometer", "C": "anemometer", "D": "seismograf" }, "kunci": "D", "pembahasan": "Seismograf mencatat getaran gempa; hasil rekamannya disebut seismogram.", "level": "mudah" },
+    { "id": "ipa-6-1-pg4", "indikator": "Memahami arti episentrum", "soal": "Titik di permukaan Bumi yang berada tepat tegak lurus di atas pusat gempa disebut ....", "pilihan": { "A": "episentrum", "B": "hiposentrum", "C": "magma", "D": "kaldera" }, "kunci": "A", "pembahasan": "Episentrum di permukaan Bumi, sedangkan hiposentrum adalah sumber gempa di kedalaman Bumi.", "level": "mudah" },
+    { "id": "ipa-6-1-pg5", "indikator": "Mengidentifikasi wujud inti luar", "soal": "Lapisan penyusun Bumi yang berwujud cair sangat panas dan berperan membentuk medan magnet Bumi adalah ....", "pilihan": { "A": "kerak benua", "B": "inti luar", "C": "inti dalam", "D": "litosfer" }, "kunci": "B", "pembahasan": "Inti luar terdiri dari besi dan nikel cair yang bergerak sehingga menghasilkan medan magnet Bumi.", "level": "mudah" },
+    { "id": "ipa-6-1-pg6", "indikator": "Mengidentifikasi tiga lempeng di Indonesia", "soal": "Wilayah Indonesia berada di pertemuan tiga lempeng tektonik besar, yaitu ....", "pilihan": { "A": "Afrika, Antartika, dan Amerika", "B": "Nazca, Karibia, dan Eurasia", "C": "Eurasia, Indo-Australia, dan Pasifik", "D": "Arab, Amerika Utara, dan Cocos" }, "kunci": "C", "pembahasan": "Tiga lempeng utama yang bertemu di Indonesia adalah Eurasia, Indo-Australia, dan Pasifik.", "level": "sedang" },
+    { "id": "ipa-6-1-pg7", "indikator": "Menjelaskan penyebab bergeraknya lempeng", "soal": "Pergerakan lempeng-lempeng tektonik di permukaan Bumi terutama disebabkan oleh ....", "pilihan": { "A": "tiupan angin laut", "B": "gelombang pasang surut sungai", "C": "perubahan musim hujan dan kemarau", "D": "arus konveksi panas di dalam mantel Bumi" }, "kunci": "D", "pembahasan": "Perbedaan suhu di mantel menimbulkan arus konveksi yang mendorong lempeng di atasnya.", "level": "sedang" },
+    { "id": "ipa-6-1-pg8", "indikator": "Mengidentifikasi batas konvergen", "soal": "Dua lempeng tektonik yang bergerak saling mendekat dan bertumbukan disebut batas lempeng ....", "pilihan": { "A": "konvergen", "B": "divergen", "C": "transform", "D": "statis" }, "kunci": "A", "pembahasan": "Konvergen = bertumbukan/mendekat, divergen = menjauh, transform = bergeser mendatar.", "level": "sedang" },
+    { "id": "ipa-6-1-pg9", "indikator": "Mengidentifikasi batas divergen", "soal": "Pematang tengah samudra dan terbentuknya kerak baru terjadi pada batas lempeng yang saling menjauh, yaitu ....", "pilihan": { "A": "konvergen", "B": "divergen", "C": "subduksi", "D": "transform" }, "kunci": "B", "pembahasan": "Saat lempeng saling menjauh (divergen), magma naik mendingin membentuk kerak baru.", "level": "sedang" },
+    { "id": "ipa-6-1-pg10", "indikator": "Mengidentifikasi batas transform", "soal": "Pergerakan dua lempeng yang saling bergesekan secara mendatar dan berlawanan arah disebut ....", "pilihan": { "A": "konvergen", "B": "divergen", "C": "transform", "D": "erupsi" }, "kunci": "C", "pembahasan": "Batas transform menghasilkan patahan/sesar mendatar yang dapat memicu gempa.", "level": "sedang" },
+    { "id": "ipa-6-1-pg11", "indikator": "Mengenal lapisan paling tebal", "soal": "Di antara keempat lapisan utama Bumi, lapisan yang memiliki ketebalan paling besar (± 2.900 km) adalah ....", "pilihan": { "A": "kerak samudra", "B": "kerak benua", "C": "inti dalam", "D": "mantel Bumi" }, "kunci": "D", "pembahasan": "Mantel Bumi mencapai ketebalan sekitar 2.900 km dan menyusun sebagian besar volume Bumi.", "level": "sedang" },
+    { "id": "ipa-6-1-pg12", "indikator": "Memahami julukan Kota Delta Sidoarjo", "soal": "Secara geografis, Kabupaten Sidoarjo disebut 'Kota Delta' karena berada di antara dua cabang Sungai Brantas, yaitu ....", "pilihan": { "A": "Kali Surabaya/Mas dan Kali Porong", "B": "Sungai Bengawan Solo dan Sungai Cisadane", "C": "Sungai Musi dan Sungai Kapuas", "D": "Sungai Citarum dan Sungai Progo" }, "kunci": "A", "pembahasan": "Sungai Brantas bercabang menjadi Kali Surabaya/Mas di utara dan Kali Porong di selatan yang mengapit Sidoarjo.", "level": "sedang" },
+    { "id": "ipa-6-1-pg13", "indikator": "Menjelaskan arti mitigasi bencana", "soal": "Serangkaian upaya terencana sebelum bencana untuk mengurangi risiko dan dampak kerugian disebut ....", "pilihan": { "A": "eksploitasi", "B": "mitigasi bencana", "C": "reklamasi", "D": "urbanisasi" }, "kunci": "B", "pembahasan": "Mitigasi bertujuan mengurangi korban jiwa dan kerusakan sebelum maupun saat bencana terjadi.", "level": "sedang" },
+    { "id": "ipa-6-1-pg14", "indikator": "Membedakan magma dan lava", "soal": "Batuan cair panas yang masih berada di dalam perut Bumi disebut magma, sedangkan setelah keluar ke permukaan Bumi disebut ....", "pilihan": { "A": "debu vulkanik", "B": "kerak", "C": "lava", "D": "basal" }, "kunci": "C", "pembahasan": "Magma yang keluar mencapai permukaan Bumi melalui letusan gunung api disebut lava.", "level": "sedang" },
+    { "id": "ipa-6-1-pg15", "indikator": "Menganalisis penyebab inti dalam padat (HOTS)", "soal": "Suhu inti dalam Bumi lebih panas daripada inti luar, tetapi inti dalam justru berwujud PADAT. Penyebab utamanya adalah ....", "pilihan": { "A": "inti dalam terkena angin dari atmosfer", "B": "inti dalam terbuat dari es dan air laut", "C": "inti dalam tidak mengandung logam", "D": "tekanan di pusat Bumi luar biasa tinggi sehingga partikel besi-nikel terpadatkan" }, "kunci": "D", "pembahasan": "Tekanan gravitasi yang ekstrem di pusat Bumi mencegah atom besi-nikel mencair meski suhunya sangat tinggi.", "level": "sulit" },
+    { "id": "ipa-6-1-pg16", "indikator": "Menentukan tindakan tepat saat gempa di kelas (HOTS)", "soal": "Jika terjadi guncangan gempa bumi saat kamu berada di ruang kelas lantai dua, tindakan pertama yang paling aman adalah ....", "pilihan": { "A": "tetap tenang, berlindung di bawah meja kokoh melindungi kepala, jauhi kaca, lalu evakuasi tertib setelah getaran reda", "B": "melompat langsung dari jendela lantai dua", "C": "berdesak-desakan berlari di tangga sambil membawa seluruh buku", "D": "berdiri tepat di bawah lemari tinggi dekat kaca jendela" }, "kunci": "A", "pembahasan": "Prinsip Drop, Cover, Hold On melindungi kepala dari benda jatuh; keluar tertib setelah guncangan mereda mencegah cedera.", "level": "sulit" },
+    { "id": "ipa-6-1-pg17", "indikator": "Menganalisis dampak positif aktivitas vulkanik (HOTS)", "soal": "Selain memiliki risiko bencana, keberadaan gunung api di Jawa Timur juga memberikan manfaat jangka panjang bagi masyarakat, yaitu ....", "pilihan": { "A": "menghentikan siklus hujan selamanya", "B": "menghasilkan tanah subur kaya mineral, sumber energi panas bumi, dan bahan bangunan alami", "C": "membuat air sungai selalu asin", "D": "menghilangkan seluruh tanaman pangan" }, "kunci": "B", "pembahasan": "Abu vulkanik yang telah melapuk menyuburkan tanah pertanian dan wilayah vulkanik kaya potensi panas bumi (geotermal).", "level": "sulit" },
+    { "id": "ipa-6-1-pg18", "indikator": "Membandingkan gempa tektonik dan vulkanik (HOTS)", "soal": "Gempa bumi yang umumnya terasa sangat luas dan paling sering memicu guncangan kuat di Indonesia terjadi akibat pergeseran lempeng, disebut gempa ....", "pilihan": { "A": "runtuhan", "B": "buatan", "C": "tektonik", "D": "tumbukan meteor" }, "kunci": "C", "pembahasan": "Gempa tektonik berasal dari pelepasan energi pergeseran lempeng tektonik dan dampaknya paling luas.", "level": "sulit" },
+    { "id": "ipa-6-1-pg19", "indikator": "Mengevaluasi informasi pascagempa (HOTS)", "soal": "Setelah gempa kecil terasa di Sidoarjo, beredar pesan berantai tidak jelas di media sosial yang meramalkan jam pasti gempa besar berikutnya. Sikap ilmiah yang tepat adalah ....", "pilihan": { "A": "langsung meneruskan pesan agar semua warga panik", "B": "memercayai ramalan tersebut tanpa mengecek", "C": "mematikan semua lampu kota", "D": "tidak menyebarkannya dan memeriksa informasi resmi dari BMKG/BPBD karena gempa belum bisa diprediksi jam pastinya" }, "kunci": "D", "pembahasan": "Secara ilmiah saat ini waktu pasti gempa belum dapat diprediksi; selalu rujuk sumber resmi BMKG dan BPBD.", "level": "sulit" },
+    { "id": "ipa-6-1-pg20", "indikator": "Menganalisis isi tas siaga bencana (HOTS)", "soal": "Barang berikut yang paling prioritas dimasukkan ke dalam tas siaga bencana keluarga adalah ....", "pilihan": { "A": "air minum, makanan tahan lama, obat/P3K, senter, peluit, dan salinan dokumen penting", "B": "televisi, lemari pakaian, dan mainan berat", "C": "makanan cepat basi tanpa kemasan", "D": "benda pecah belah dari kaca" }, "kunci": "A", "pembahasan": "Tas siaga berisi kebutuhan dasar bertahan hidup darurat (air, pangan awet, P3K, penerangan, peluit, dokumen).", "level": "sulit" }
+  ],
+  "uraian": [
+    { "id": "ipa-6-1-u1", "indikator": "Menuliskan 4 lapisan Bumi & cirinya", "soal": "Tuliskan kembali 4 lapisan utama penyusun Bumi dari luar ke dalam beserta wujud masing-masing!", "skor": 12, "tulisKembali": true, "jumlahGaris": 4, "kunci": "(1) Kerak Bumi: padat; (2) Mantel Bumi: padat plastis panas; (3) Inti Luar: cair panas (besi-nikel); (4) Inti Dalam: padat panas (besi-nikel).", "pedoman": "Setiap lapisan urut + wujud benar = 3 poin." },
+    { "id": "ipa-6-1-u2", "indikator": "Menjelaskan penyebab gerak lempeng", "soal": "Tuliskan kembali pengertian lempeng tektonik dan apa yang menyebabkan lempeng tersebut bergerak!", "skor": 10, "tulisKembali": true, "jumlahGaris": 4, "kunci": "Lempeng tektonik adalah pecahan besar litosfer yang bergerak perlahan di atas astenosfer. Penyebabnya adalah arus konveksi panas di dalam mantel Bumi.", "pedoman": "Pengertian (5) + arus konveksi mantel (5)." },
+    { "id": "ipa-6-1-u3", "indikator": "Menyebutkan 3 lempeng di Indonesia", "soal": "Tuliskan kembali 3 lempeng tektonik besar yang bertemu di wilayah Indonesia!", "skor": 9, "tulisKembali": true, "jumlahGaris": 3, "kunci": "Lempeng Eurasia, Lempeng Indo-Australia, dan Lempeng Pasifik.", "pedoman": "Masing-masing 3 poin." },
+    { "id": "ipa-6-1-u4", "indikator": "Membedakan 3 jenis batas lempeng", "soal": "Tuliskan kembali 3 jenis pergerakan batas lempeng tektonik beserta arah geraknya!", "skor": 9, "tulisKembali": true, "jumlahGaris": 4, "kunci": "(1) Konvergen: saling mendekat/bertumbukan; (2) Divergen: saling menjauh; (3) Transform: saling bergeser mendatar berlawanan arah.", "pedoman": "Masing-masing 3 poin." },
+    { "id": "ipa-6-1-u5", "indikator": "Membedakan hiposentrum dan episentrum", "soal": "Tuliskan kembali perbedaan hiposentrum dan episentrum gempa bumi, serta nama alat pencatat gempa!", "skor": 9, "tulisKembali": true, "jumlahGaris": 3, "kunci": "Hiposentrum adalah pusat sumber gempa di dalam Bumi. Episentrum adalah titik di permukaan Bumi tepat di atas hiposentrum. Alat pencatat gempa adalah seismograf.", "pedoman": "Masing-masing 3 poin." },
+    { "id": "ipa-6-1-u6", "indikator": "Menuliskan langkah saat gempa", "soal": "Tuliskan kembali pengertian mitigasi bencana dan 3 langkah prinsip 'Drop, Cover, Hold On' saat terjadi gempa di dalam kelas!", "skor": 10, "tulisKembali": true, "jumlahGaris": 4, "kunci": "Mitigasi adalah upaya mengurangi risiko bencana. Langkah saat gempa: jongkok/merunduk (Drop), berlindung di bawah meja kokoh melindungi kepala (Cover), berpegangan sampai getaran reda (Hold On), lalu keluar tertib ke titik kumpul.", "pedoman": "Mitigasi (4) + 3 langkah tepat (6)." },
+    { "id": "ipa-6-1-u7", "indikator": "Menjelaskan wujud padat inti dalam", "soal": "Mengapa inti dalam Bumi tetap berwujud padat walaupun suhunya lebih panas daripada inti luar yang cair?", "skor": 10, "tulisKembali": false, "jumlahGaris": 3, "kunci": "Karena inti dalam mengalami tekanan yang luar biasa tinggi dari seluruh lapisan Bumi di atasnya sehingga partikel besi dan nikel tetap terpadatkan.", "pedoman": "Penjelasan tekanan ekstrem tepat = 10 poin." },
+    { "id": "ipa-6-1-u8", "indikator": "Menjelaskan manfaat tanah delta Sidoarjo", "soal": "Jelaskan secara singkat mengapa Kabupaten Sidoarjo dijuluki 'Kota Delta' dan apa manfaatnya bagi penduduk!", "skor": 10, "tulisKembali": false, "jumlahGaris": 3, "kunci": "Karena diapit dua percabangan Sungai Brantas, yakni Kali Surabaya/Mas dan Kali Porong. Endapan aluvial membuat tanahnya subur untuk pertanian, permukiman, dan cocok untuk tambak perikanan.", "pedoman": "Asal dua sungai (5) + manfaat bagi penduduk (5)." },
+    { "id": "ipa-6-1-u9", "indikator": "Menyebutkan manfaat jangka panjang gunung api", "soal": "Sebutkan 3 manfaat positif jangka panjang adanya aktivitas gunung api bagi kehidupan di Indonesia!", "skor": 9, "tulisKembali": false, "jumlahGaris": 3, "kunci": "(1) Tanah menjadi subur kaya mineral; (2) Sumber energi panas bumi (geotermal); (3) Pasir dan batu untuk bahan bangunan serta potensi wisata alam.", "pedoman": "Masing-masing 3 poin." },
+    { "id": "ipa-6-1-u10", "indikator": "Merancang daftar tas siaga", "soal": "Sebutkan 6 benda penting yang sebaiknya disiapkan di dalam tas siaga bencana keluarga beserta alasan singkatnya!", "skor": 12, "tulisKembali": false, "jumlahGaris": 5, "kunci": "Air minum, makanan kering tahan lama, kotak P3K/obat pribadi, senter & baterai, peluit (tanda minta tolong), salinan dokumen penting (serta pakaian ganti/masker).", "pedoman": "Setiap benda + alasan logis = 2 poin (6 × 2 = 12)." }
+  ],
+  "suaraPengantar": "Apa saja isi di bawah tanah yang kita pijak? Yuk mengenal empat lapisan Bumi, pergerakan lempeng tektonik, dan langkah mitigasi bencana yang tenang dan ilmiah."
+}

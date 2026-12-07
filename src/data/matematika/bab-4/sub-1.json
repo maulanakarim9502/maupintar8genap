@@ -1,0 +1,147 @@
+{
+  "id": "matematika-4-1",
+  "mapel": "matematika",
+  "mapelNama": "Matematika",
+  "babNo": 4,
+  "babJudul": "Relasi dan Fungsi",
+  "subBabNo": 1,
+  "subBabJudul": "Konsep Relasi, Fungsi, dan Nilai Fungsi",
+  "verifikasi": false,
+  "modulPorong": "Modul pendamping Porong: belum tersedia",
+  "cp": [
+    "Memahami relasi dan fungsi (domain, kodomain, range) serta menyajikannya dalam bentuk diagram panah, tabel, himpunan pasangan berurutan, dan grafik; menyelesaikan masalah terkait nilai fungsi dan korespondensi satu-satu."
+  ],
+  "atp": [
+    "Membedakan relasi biasa, fungsi (pemetaan), dan korespondensi satu-satu.",
+    "Menentukan domain, kodomain, dan range dari suatu fungsi.",
+    "Menghitung nilai fungsi f(x) = ax + b serta banyaknya pemetaan dan korespondensi satu-satu."
+  ],
+  "kataKunci": [
+    { "istilah": "Relasi", "arti": "Aturan yang memasangkan anggota himpunan A dengan anggota himpunan B.", "contohKalimat": "Relasi 'makanan khas favorit' memasangkan siswa dengan kuliner Sidoarjo." },
+    { "istilah": "Fungsi (Pemetaan)", "arti": "Relasi khusus yang memasangkan SETIAP anggota himpunan A dengan TEPAT SATU anggota himpunan B.", "contohKalimat": "Setiap siswa memiliki tepat satu NISN, sehingga relasi siswa → NISN adalah fungsi." },
+    { "istilah": "Domain", "arti": "Daerah asal (seluruh anggota himpunan A).", "contohKalimat": "Jika A = {1, 2, 3}, maka domainnya adalah {1, 2, 3}." },
+    { "istilah": "Kodomain", "arti": "Daerah kawan (seluruh anggota himpunan B).", "contohKalimat": "Semua pilihan nilai pada himpunan B disebut kodomain." },
+    { "istilah": "Range", "arti": "Daerah hasil (anggota himpunan B yang memiliki pasangan dari A).", "contohKalimat": "Range selalu merupakan himpunan bagian dari kodomain." },
+    { "istilah": "Korespondensi Satu-Satu", "arti": "Fungsi di mana setiap anggota A berpasangan dengan tepat satu anggota B, dan setiap anggota B juga berpasangan dengan tepat satu anggota A.", "contohKalimat": "Syarat korespondensi satu-satu adalah n(A) = n(B)." }
+  ],
+  "pemantik": [
+    "Di kelasmu, mungkinkah satu siswa memiliki dua tanggal lahir berbeda? Bagaimana dengan dua siswa yang tanggal lahirnya kebetulan sama?",
+    "Jika harga 1 bungkus kerupuk udang Sidoarjo Rp15.000, bagaimana rumus fungsi total harga f(x) untuk x bungkus?"
+  ],
+  "pengertian": {
+    "istilah": "Relasi dan Fungsi (Pemetaan)",
+    "definisi": "Relasi adalah aturan yang menghubungkan anggota dua himpunan. Fungsi (pemetaan) dari himpunan A ke B adalah relasi khusus yang memasangkan SETIAP anggota A (tidak boleh ada yang kosong) dengan TEPAT SATU anggota B (tidak boleh bercabang).",
+    "contoh": [
+      "Bukan fungsi (relasi biasa): 'hobi olahraga siswa' — karena satu siswa bisa menyukai dua olahraga sekaligus (futsal dan bulu tangkis).",
+      "Fungsi: 'nomor absen siswa kelas VIII di Porong' — setiap siswa hanya punya tepat satu nomor absen.",
+      "Fungsi linear sehari-hari: tarif parkir sepeda motor atau total belanja x kg ikan bandeng di Pasar Porong dengan rumus f(x) = 32.000x."
+    ],
+    "penerapan": "Konsep fungsi dipakai dalam rumus fisika, tarif ojek daring, penghitungan tagihan listrik, pemrograman komputer, dan pemodelan ekonomi.",
+    "kaitanKonsep": "Fungsi linear f(x) = ax + b menjadi dasar utama Bab 5 (Persamaan Garis Lurus y = mx + c)."
+  },
+  "materi": [
+    { "tipe": "subjudul", "isi": "1. Cara Menyajikan Relasi dan Fungsi" },
+    {
+      "tipe": "daftar",
+      "items": [
+        "Diagram Panah: menggunakan dua kurva tertutup (himpunan A dan B) yang dihubungkan tanda panah.",
+        "Himpunan Pasangan Berurutan (HPB): ditulis {(a, b), ...} dengan a ∈ A dan b ∈ B.",
+        "Tabel Fungsi: memuat baris nilai x (domain) dan baris nilai f(x) (hasil).",
+        "Diagram Kartesius (Grafik): menempatkan domain pada sumbu mendatar (X) dan kodomain pada sumbu tegak (Y)."
+      ]
+    },
+    { "tipe": "subjudul", "isi": "2. Rumus Penting Relasi, Fungsi, dan Korespondensi Satu-Satu" },
+    {
+      "tipe": "tabel",
+      "header": ["Konsep", "Rumus", "Contoh Perhitungan"],
+      "rows": [
+        ["Banyak fungsi dari A ke B", "n(B)^n(A)", "n(A) = 2, n(B) = 3 → 3² = 9 fungsi"],
+        ["Banyak fungsi dari B ke A", "n(A)^n(B)", "n(A) = 2, n(B) = 3 → 2³ = 8 fungsi"],
+        ["Banyak korespondensi satu-satu (jika n(A)=n(B)=n)", "n! = n × (n−1) × ... × 1", "n = 4 → 4! = 4×3×2×1 = 24"],
+        ["Nilai fungsi linear", "f(x) = ax + b", "f(x) = 2x + 5, maka f(3) = 2(3) + 5 = 11"]
+      ]
+    },
+    { "tipe": "subjudul", "isi": "3. Contoh Soal Bertahap (Langkah Demi Langkah)" },
+    {
+      "tipe": "rumus",
+      "judul": "Contoh 1: Menentukan Nilai Fungsi",
+      "simbol": "Diketahui f(x) = 3x − 4 dengan domain A = {1, 2, 3, 4}. Tentukan range!",
+      "keterangan": "f(1) = 3(1)−4 = −1 | f(2) = 3(2)−4 = 2 | f(3) = 3(3)−4 = 5 | f(4) = 3(4)−4 = 8. Jadi Range = {−1, 2, 5, 8}."
+    },
+    {
+      "tipe": "rumus",
+      "judul": "Contoh 2: Mencari Nilai x jika f(x) Diketahui",
+      "simbol": "Jika f(x) = 2x + 7 dan f(k) = 19, tentukan nilai k!",
+      "keterangan": "2k + 7 = 19 → 2k = 19 − 7 → 2k = 12 → k = 12 : 2 = 6."
+    },
+    {
+      "tipe": "rumus",
+      "judul": "Contoh 3: Menentukan Rumus Fungsi Linear f(x) = ax + b",
+      "simbol": "Diketahui f(2) = 9 dan f(5) = 18. Tentukan rumus f(x)!",
+      "keterangan": "Pers (1): 2a + b = 9. Pers (2): 5a + b = 18. Kurangkan: 3a = 9 → a = 3. Substitusi ke (1): 2(3) + b = 9 → b = 3. Jadi f(x) = 3x + 3."
+    },
+    {
+      "tipe": "kotakFakta",
+      "judul": "Catatan Visual Matematika (Bagian 6.3)",
+      "isi": "Untuk menjamin ketepatan angka dan notasi himpunan, contoh relasi dan rumus disajikan dalam tabel dan teks terstruktur (bukan gambar AI yang rawan keliru angka)."
+    }
+  ],
+  "hafalkan": [
+    "Syarat fungsi dari A ke B: SETIAP anggota A punya pasangan (tidak jomblo/kosong) dan TEPAT SATU pasangan di B (tidak bercabang).",
+    "Domain = daerah asal (A); Kodomain = daerah kawan (B); Range = daerah hasil (anggota B yang terkena panah).",
+    "Pada himpunan pasangan berurutan {(x, y)}, relasi adalah FUNGSI jika tidak ada nilai x yang berulang.",
+    "Banyak fungsi (pemetaan) dari A ke B = n(B)^n(A).",
+    "Syarat korespondensi satu-satu: n(A) = n(B) = n, banyaknya = n! = n × (n−1) × ... × 2 × 1.",
+    "Nilai 1! = 1, 2! = 2, 3! = 6, 4! = 24, 5! = 120.",
+    "Untuk menghitung f(k), ganti setiap huruf x pada rumus fungsi dengan bilangan k, lalu hitung sesuai urutan operasi."
+  ],
+  "tahukahKamu": "Notasi f(x) yang kita pakai di seluruh dunia hari ini pertama kali diperkenalkan oleh matematikawan Swiss Leonhard Euler pada abad ke-18 (tahun 1734)!",
+  "rangkuman": [
+    "Relasi memasangkan dua himpunan; fungsi adalah relasi khusus di mana tiap anggota domain memiliki tepat satu pasangan di kodomain.",
+    "Fungsi dapat disajikan dengan diagram panah, himpunan pasangan berurutan, tabel, rumus f(x), dan grafik Kartesius.",
+    "Banyak pemetaan A → B adalah n(B)^n(A), sedangkan banyak korespondensi satu-satu untuk n anggota adalah n!."
+  ],
+  "sumber": [
+    { "jenis": "buku", "judul": "Matematika untuk SMP/MTs Kelas VIII", "penulis": "Mohammad Tohir, Abdur Rahman As'ari, Ahmad Choirul Anam, dan Ibnu Taufiq", "penerbit": "Pusat Perbukuan, BSKAP, Kemendikbudristek", "tahun": 2022, "halaman": "141–194 (estimasi)", "url": "https://buku.kemdikbud.go.id" },
+    { "jenis": "regulasi", "judul": "Capaian Pembelajaran Fase D — Keputusan Kepala BSKAP No. 046/H/KR/2025", "penerbit": "Kemendikdasmen", "tahun": 2025, "halaman": "Lampiran Matematika" },
+    { "jenis": "modul-lokal", "judul": "Modul pendamping Porong: belum tersedia", "penerbit": "Belum diunggah", "tahun": "-", "halaman": "-" }
+  ],
+  "gambar": [
+    { "file": "", "caption": "Diagram himpunan dan perhitungan disajikan dengan tabel/notasi HTML agar akurasi matematis 100% terjaga (sesuai aturan Bagian 6.3).", "alt": "Catatan penyajian visual tabel matematika", "prompt": "N/A - visual matematika menggunakan tabel dan rumus HTML presisi sesuai Bagian 6.3", "model": "html-table-formula", "dibuatAI": false, "statusCek": "ok", "catatanCek": "Disengaja tanpa gambar AI untuk mencegah kesalahan angka/panah.", "tersedia": false }
+  ],
+  "pilgan": [
+    { "id": "mat-4-1-pg1", "indikator": "Memahami pengertian domain", "soal": "Pada suatu fungsi dari himpunan A ke himpunan B, daerah asal disebut ....", "pilihan": { "A": "domain", "B": "kodomain", "C": "range", "D": "gradien" }, "kunci": "A", "pembahasan": "Domain = daerah asal, kodomain = daerah kawan, range = daerah hasil.", "level": "mudah" },
+    { "id": "mat-4-1-pg2", "indikator": "Memahami pengertian range", "soal": "Himpunan semua anggota daerah kawan (B) yang memiliki pasangan dari daerah asal (A) disebut ....", "pilihan": { "A": "domain", "B": "range", "C": "semesta", "D": "komplemen" }, "kunci": "B", "pembahasan": "Range (daerah hasil) berisi anggota kodomain yang terpilih sebagai pasangan anggota domain.", "level": "mudah" },
+    { "id": "mat-4-1-pg3", "indikator": "Mengenali fungsi dari himpunan pasangan berurutan", "soal": "Di antara himpunan pasangan berurutan berikut, manakah yang merupakan FUNGSI?", "pilihan": { "A": "{(1,2), (1,3), (2,4)}", "B": "{(2,1), (2,5), (3,1)}", "C": "{(1,4), (2,4), (3,5)}", "D": "{(4,1), (5,2), (4,3)}" }, "kunci": "C", "pembahasan": "Pada {(1,4), (2,4), (3,5)}, setiap nilai x (1, 2, 3) hanya muncul tepat satu kali (tidak bercabang).", "level": "mudah" },
+    { "id": "mat-4-1-pg4", "indikator": "Menentukan syarat korespondensi satu-satu", "soal": "Syarat utama agar himpunan A dan himpunan B dapat berkorespondensi satu-satu adalah ....", "pilihan": { "A": "n(A) > n(B)", "B": "n(A) < n(B)", "C": "n(A) + n(B) = 10", "D": "n(A) = n(B)" }, "kunci": "D", "pembahasan": "Korespondensi satu-satu mengharuskan jumlah anggota himpunan A sama dengan jumlah anggota himpunan B.", "level": "mudah" },
+    { "id": "mat-4-1-pg5", "indikator": "Menghitung nilai fungsi sederhana", "soal": "Diketahui fungsi f(x) = 2x + 3. Nilai dari f(4) adalah ....", "pilihan": { "A": "11", "B": "9", "C": "10", "D": "14" }, "kunci": "A", "pembahasan": "f(4) = 2(4) + 3 = 8 + 3 = 11.", "level": "mudah" },
+    { "id": "mat-4-1-pg6", "indikator": "Menentukan relasi sehari-hari yang merupakan fungsi", "soal": "Relasi berikut yang PASTI merupakan fungsi adalah ....", "pilihan": { "A": "siswa → makanan khas Sidoarjo yang disukai", "B": "siswa → nomor induk siswa nasional (NISN)", "C": "kabupaten → tempat wisata yang dimiliki", "D": "anak → warna favorit" }, "kunci": "B", "pembahasan": "Setiap siswa memiliki tepat satu NISN yang unik.", "level": "sedang" },
+    { "id": "mat-4-1-pg7", "indikator": "Menghitung nilai fungsi dengan bilangan negatif", "soal": "Jika f(x) = 4x − 5, maka nilai f(−2) adalah ....", "pilihan": { "A": "3", "B": "−3", "C": "−13", "D": "13" }, "kunci": "C", "pembahasan": "f(−2) = 4(−2) − 5 = −8 − 5 = −13.", "level": "sedang" },
+    { "id": "mat-4-1-pg8", "indikator": "Menentukan range dari fungsi", "soal": "Diketahui f(x) = 3x + 1 dengan domain {0, 1, 2}. Daerah hasil (range) fungsi tersebut adalah ....", "pilihan": { "A": "{0, 3, 6}", "B": "{1, 3, 5}", "C": "{2, 4, 7}", "D": "{1, 4, 7}" }, "kunci": "D", "pembahasan": "f(0)=1, f(1)=4, f(2)=7. Jadi range = {1, 4, 7}.", "level": "sedang" },
+    { "id": "mat-4-1-pg9", "indikator": "Menghitung banyak pemetaan A ke B", "soal": "Jika A = {a, b, c} dan B = {1, 2}, maka banyaknya fungsi (pemetaan) yang mungkin dari A ke B adalah ....", "pilihan": { "A": "8", "B": "9", "C": "6", "D": "5" }, "kunci": "A", "pembahasan": "n(A) = 3, n(B) = 2. Banyak fungsi A → B = n(B)^n(A) = 2³ = 8.", "level": "sedang" },
+    { "id": "mat-4-1-pg10", "indikator": "Menghitung banyak pemetaan B ke A", "soal": "Jika P = {2, 3} dan Q = {x, y, z}, maka banyaknya fungsi dari P ke Q adalah ....", "pilihan": { "A": "8", "B": "9", "C": "6", "D": "12" }, "kunci": "B", "pembahasan": "n(P) = 2, n(Q) = 3. Banyak fungsi P → Q = 3² = 9.", "level": "sedang" },
+    { "id": "mat-4-1-pg11", "indikator": "Menghitung banyak korespondensi satu-satu", "soal": "Himpunan K = {p, q, r, s} dan L = {1, 2, 3, 4}. Banyaknya korespondensi satu-satu yang mungkin antara K dan L adalah ....", "pilihan": { "A": "12", "B": "16", "C": "24", "D": "64" }, "kunci": "C", "pembahasan": "n = 4 → 4! = 4 × 3 × 2 × 1 = 24.", "level": "sedang" },
+    { "id": "mat-4-1-pg12", "indikator": "Menentukan nilai x dari f(x)", "soal": "Diketahui f(x) = 5x − 2. Jika f(m) = 23, maka nilai m adalah ....", "pilihan": { "A": "3", "B": "4", "C": "6", "D": "5" }, "kunci": "D", "pembahasan": "5m − 2 = 23 → 5m = 25 → m = 5.", "level": "sedang" },
+    { "id": "mat-4-1-pg13", "indikator": "Menentukan aturan relasi dari HPB", "soal": "Diketahui himpunan pasangan berurutan {(2, 4), (3, 9), (4, 16), (5, 25)}. Aturan relasi dari himpunan pertama ke kedua yang tepat adalah ....", "pilihan": { "A": "akar kuadrat dari", "B": "kuadrat dari", "C": "setengah dari", "D": "dua kurangnya dari" }, "kunci": "A", "pembahasan": "2 adalah akar kuadrat dari 4, 3 akar kuadrat dari 9, 4 akar kuadrat dari 16, 5 akar kuadrat dari 25.", "level": "sedang" },
+    { "id": "mat-4-1-pg14", "indikator": "Menghitung f(a) + f(b)", "soal": "Jika f(x) = x² + 1, maka nilai f(2) + f(3) adalah ....", "pilihan": { "A": "13", "B": "15", "C": "14", "D": "17" }, "kunci": "B", "pembahasan": "f(2) = 4+1 = 5 dan f(3) = 9+1 = 10. Jadi f(2) + f(3) = 15.", "level": "sedang" },
+    { "id": "mat-4-1-pg15", "indikator": "Menentukan rumus fungsi dari dua nilai (HOTS)", "soal": "Suatu fungsi linear f(x) = ax + b memenuhi f(1) = 5 dan f(3) = 11. Rumus fungsi f(x) adalah ....", "pilihan": { "A": "f(x) = 2x + 3", "B": "f(x) = 4x + 1", "C": "f(x) = 3x + 2", "D": "f(x) = 3x − 2" }, "kunci": "C", "pembahasan": "3a+b=11 dan a+b=5 → 2a=6 → a=3. Substitusi: 3+b=5 → b=2. Jadi f(x) = 3x + 2.", "level": "sulit" },
+    { "id": "mat-4-1-pg16", "indikator": "Menyelesaikan soal cerita tarif UMKM Sidoarjo (HOTS)", "soal": "Sebuah usaha katering bandeng presto di Porong mematok ongkos kirim tetap Rp10.000 ditambah Rp25.000 per kotak. Jika Ibu membeli 6 kotak, total biaya f(6) adalah ....", "pilihan": { "A": "Rp140.000", "B": "Rp150.000", "C": "Rp175.000", "D": "Rp160.000" }, "kunci": "D", "pembahasan": "f(x) = 25.000x + 10.000 → f(6) = 150.000 + 10.000 = Rp160.000.", "level": "sulit" },
+    { "id": "mat-4-1-pg17", "indikator": "Menentukan nilai f(x) lanjutan (HOTS)", "soal": "Diketahui fungsi linear f(x) = ax + b dengan f(2) = 7 dan f(5) = 16. Nilai dari f(10) adalah ....", "pilihan": { "A": "31", "B": "29", "C": "30", "D": "33" }, "kunci": "A", "pembahasan": "(5−2)a = 16−7 → 3a=9 → a=3. 2(3)+b=7 → b=1. Jadi f(x)=3x+1, sehingga f(10) = 31.", "level": "sulit" },
+    { "id": "mat-4-1-pg18", "indikator": "Menghitung n dari banyaknya korespondensi satu-satu (HOTS)", "soal": "Jika banyak korespondensi satu-satu antara himpunan A dan B adalah 120, maka banyak anggota himpunan A adalah ....", "pilihan": { "A": "4", "B": "5", "C": "6", "D": "10" }, "kunci": "B", "pembahasan": "5! = 5 × 4 × 3 × 2 × 1 = 120. Jadi n(A) = 5.", "level": "sulit" },
+    { "id": "mat-4-1-pg19", "indikator": "Mencari jumlah barang dari total biaya (HOTS)", "soal": "Tarif sewa perahu wisata sungai dinyatakan f(t) = 15.000t + 20.000 (t dalam jam). Jika rombongan siswa membayar Rp95.000, lama mereka menyewa perahu adalah ....", "pilihan": { "A": "3 jam", "B": "4 jam", "C": "5 jam", "D": "6 jam" }, "kunci": "C", "pembahasan": "15.000t + 20.000 = 95.000 → 15.000t = 75.000 → t = 5 jam.", "level": "sulit" },
+    { "id": "mat-4-1-pg20", "indikator": "Menganalisis n(A) dari jumlah pemetaan (HOTS)", "soal": "Diketahui n(B) = 3 dan banyak fungsi dari A ke B adalah 81. Nilai n(A) adalah ....", "pilihan": { "A": "2", "B": "3", "C": "5", "D": "4" }, "kunci": "D", "pembahasan": "n(B)^n(A) = 81 → 3^n(A) = 81 = 3⁴. Jadi n(A) = 4.", "level": "sulit" }
+  ],
+  "uraian": [
+    { "id": "mat-4-1-u1", "indikator": "Menuliskan pengertian relasi dan fungsi", "soal": "Tuliskan kembali pengertian relasi dan fungsi (pemetaan), serta 2 syarat utama agar suatu relasi disebut fungsi!", "skor": 10, "tulisKembali": true, "jumlahGaris": 4, "kunci": "Relasi adalah aturan yang memasangkan anggota dua himpunan. Fungsi dari A ke B adalah relasi khusus yang memasangkan setiap anggota A dengan tepat satu anggota B. Dua syarat: (1) tidak ada anggota A yang kosong, (2) tidak ada anggota A yang bercabang.", "pedoman": "Relasi (3), fungsi (3), 2 syarat (4)." },
+    { "id": "mat-4-1-u2", "indikator": "Menjelaskan domain, kodomain, range", "soal": "Tuliskan kembali pengertian domain, kodomain, dan range!", "skor": 9, "tulisKembali": true, "jumlahGaris": 3, "kunci": "Domain = daerah asal (seluruh anggota A). Kodomain = daerah kawan (seluruh anggota B). Range = daerah hasil (anggota B yang memiliki pasangan dari A).", "pedoman": "Masing-masing 3 poin." },
+    { "id": "mat-4-1-u3", "indikator": "Menyebutkan 4 cara penyajian fungsi", "soal": "Tuliskan kembali 4 cara menyajikan relasi dan fungsi!", "skor": 8, "tulisKembali": true, "jumlahGaris": 3, "kunci": "(1) Diagram panah, (2) Himpunan pasangan berurutan, (3) Tabel fungsi, (4) Diagram Kartesius (grafik).", "pedoman": "Masing-masing 2 poin." },
+    { "id": "mat-4-1-u4", "indikator": "Menuliskan rumus banyak pemetaan & korespondensi satu-satu", "soal": "Tuliskan kembali rumus banyaknya fungsi dari A ke B, fungsi dari B ke A, dan korespondensi satu-satu!", "skor": 9, "tulisKembali": true, "jumlahGaris": 3, "kunci": "Fungsi A→B = n(B)^n(A). Fungsi B→A = n(A)^n(B). Korespondensi satu-satu (jika n(A)=n(B)=n) = n! = n×(n−1)×...×1.", "pedoman": "Masing-masing 3 poin." },
+    { "id": "mat-4-1-u5", "indikator": "Memberi contoh fungsi dan bukan fungsi", "soal": "Tuliskan kembali masing-masing 2 contoh relasi dalam kehidupan sehari-hari yang merupakan fungsi dan yang bukan fungsi!", "skor": 8, "tulisKembali": true, "jumlahGaris": 4, "kunci": "Fungsi: siswa→NISN, siswa→tanggal lahir. Bukan fungsi: siswa→hobi, siswa→makanan favorit.", "pedoman": "Setiap contoh tepat = 2 poin." },
+    { "id": "mat-4-1-u6", "indikator": "Menuliskan pengertian korespondensi satu-satu", "soal": "Tuliskan kembali pengertian korespondensi satu-satu beserta nilai dari 3!, 4!, dan 5!!", "skor": 10, "tulisKembali": true, "jumlahGaris": 3, "kunci": "Korespondensi satu-satu adalah fungsi di mana tiap anggota A berpasangan dengan tepat satu anggota B dan sebaliknya (syarat n(A)=n(B)). 3! = 6, 4! = 24, 5! = 120.", "pedoman": "Pengertian (4), tiga nilai faktorial (2+2+2=6)." },
+    { "id": "mat-4-1-u7", "indikator": "Menghitung range fungsi linear", "soal": "Diketahui f(x) = 2x − 3 dengan domain A = {−1, 0, 1, 2, 3}. Hitunglah setiap nilai fungsi dengan langkahnya dan tuliskan himpunan range-nya!", "skor": 12, "tulisKembali": false, "jumlahGaris": 5, "kunci": "f(−1)=−5, f(0)=−3, f(1)=−1, f(2)=1, f(3)=3. Range = {−5, −3, −1, 1, 3}.", "pedoman": "5 perhitungan × 2 poin (10) + penulisan himpunan range (2)." },
+    { "id": "mat-4-1-u8", "indikator": "Menghitung banyak pemetaan", "soal": "Diketahui A = {faktor dari 6} dan B = {bilangan prima kurang dari 5}. Tentukan anggota A, anggota B, dan banyaknya fungsi dari A ke B!", "skor": 10, "tulisKembali": false, "jumlahGaris": 4, "kunci": "A = {1, 2, 3, 6} → n(A) = 4. B = {2, 3} → n(B) = 2. Banyak fungsi A→B = 2⁴ = 16.", "pedoman": "A benar (3), B benar (3), perhitungan 2⁴=16 (4)." },
+    { "id": "mat-4-1-u9", "indikator": "Menentukan rumus fungsi linear f(x)=ax+b", "soal": "Suatu fungsi linear f(x) = ax + b diketahui f(2) = 8 dan f(4) = 14. Tentukan nilai a, nilai b, rumus f(x), dan f(7)!", "skor": 12, "tulisKembali": false, "jumlahGaris": 5, "kunci": "4a+b=14 dan 2a+b=8 → 2a=6 → a=3. 2(3)+b=8 → b=2. Rumus: f(x) = 3x + 2. f(7) = 3(7)+2 = 23.", "pedoman": "a=3 (3), b=2 (3), rumus (3), f(7)=23 (3)." },
+    { "id": "mat-4-1-u10", "indikator": "Menyelesaikan soal cerita fungsi", "soal": "Di Pasar Porong, harga 1 bungkus petis udang Rp18.000 dan biaya tas kemasan Rp2.000 per transaksi. Tuliskan rumus fungsi biaya f(x) untuk x bungkus, lalu hitung f(5)!", "skor": 12, "tulisKembali": false, "jumlahGaris": 4, "kunci": "f(x) = 18.000x + 2.000. Untuk x = 5: f(5) = 18.000(5) + 2.000 = 90.000 + 2.000 = Rp92.000.", "pedoman": "Rumus tepat (6), substitusi & hasil Rp92.000 (6)." }
+  ],
+  "suaraPengantar": "Di bab Relasi dan Fungsi ini, kita belajar membedakan relasi biasa dengan fungsi, mengenal domain, kodomain, dan range, serta menghitung nilai fungsi langkah demi langkah."
+}

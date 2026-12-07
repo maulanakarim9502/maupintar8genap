@@ -1,0 +1,1023 @@
+{
+  "kurikulum": "Kurikulum Merdeka (Fase D)",
+  "jenjang": "SMP/MTs Kelas VIII",
+  "semester": "Genap (Semester 2)",
+  "regulasiCP": "Keputusan Kepala BSKAP Nomor 046/H/KR/2025 (pembaruan atas Nomor 032/H/KR/2024)",
+  "konteksLokal": "Kecamatan Porong, Kabupaten Sidoarjo, Jawa Timur",
+  "modulPorongStatus": "belum tersedia (pengguna belum mengunggah berkas modul pendamping siswa Kecamatan Porong; urutan dan isi sementara mengacu pada buku siswa SIBI Kemendikbudristek & Kirtya Basa Jawa Timur)",
+  "terakhirDiperbarui": "2026-12-06",
+  "mapel": [
+    {
+      "id": "pai",
+      "nama": "Pendidikan Agama Islam dan Budi Pekerti",
+      "namaPendek": "PAI & BP",
+      "kategori": "wajib",
+      "agama": "islam",
+      "agamaTersedia": [
+        {
+          "id": "islam",
+          "nama": "Islam",
+          "status": "aktif"
+        },
+        {
+          "id": "kristen",
+          "nama": "Kristen",
+          "status": "siap-ditambahkan"
+        },
+        {
+          "id": "katolik",
+          "nama": "Katolik",
+          "status": "siap-ditambahkan"
+        },
+        {
+          "id": "hindu",
+          "nama": "Hindu",
+          "status": "siap-ditambahkan"
+        },
+        {
+          "id": "buddha",
+          "nama": "Buddha",
+          "status": "siap-ditambahkan"
+        },
+        {
+          "id": "konghucu",
+          "nama": "Konghucu",
+          "status": "siap-ditambahkan"
+        }
+      ],
+      "warna": "#047857",
+      "ikon": "crescent",
+      "bukuUtama": {
+        "judul": "Pendidikan Agama Islam dan Budi Pekerti untuk SMP Kelas VIII",
+        "penulis": "Tatik Pudjiani dan Bagus Mustakim",
+        "penerbit": "Pusat Perbukuan, BSKAP, Kemendikbudristek",
+        "tahun": 2021,
+        "url": "https://buku.kemdikbud.go.id"
+      },
+      "modulPorongStatus": "Modul pendamping Porong: belum tersedia",
+      "bab": [
+        {
+          "babNo": 6,
+          "judul": "Inspirasi Al-Qur'an: Indahnya Beragama Secara Moderat",
+          "ikon": "book",
+          "ringkasan": "Memahami Q.S. al-Baqarah/2:143 tentang umat pertengahan (wasatiyah), hukum bacaan nun sukun/tanwin dan mim sukun, serta sikap moderat dalam kehidupan sehari-hari.",
+          "subBab": [
+            {
+              "id": "pai-6-1",
+              "subBabNo": 1,
+              "judul": "Moderasi Beragama dalam Q.S. al-Baqarah/2:143 & Tajwid",
+              "halamanBuku": "127–148 (estimasi edisi 2021)",
+              "cpRingkas": "Memahami ayat Al-Qur'an tentang moderasi beragama serta menerapkan ilmu tajwid dengan benar.",
+              "atpRingkas": "Menjelaskan makna ummatan wasathan, ciri moderasi beragama, serta hukum bacaan nun sukun/tanwin dan mim sukun.",
+              "verifikasi": false,
+              "dataFile": "pai/bab-6/sub-1.json"
+            }
+          ]
+        },
+        {
+          "babNo": 7,
+          "judul": "Meyakini Nabi dan Rasul Allah: Menjadi Generasi Digital yang Berkarakter",
+          "ikon": "crescent",
+          "ringkasan": "Memahami iman kepada Nabi dan Rasul Allah, sifat wajib-mustahil-jaiz, Rasul Ulul 'Azmi, serta meneladani akhlak rasul di era digital.",
+          "subBab": [
+            {
+              "id": "pai-7-1",
+              "subBabNo": 1,
+              "judul": "Iman kepada Nabi & Rasul, Sifat-Sifatnya, Rasul Ulul 'Azmi, dan Teladan di Era Digital",
+              "halamanBuku": "Bab 7, hlm. 149–174 (estimasi)",
+              "cpRingkas": "Memahami hakikat iman kepada nabi dan rasul Allah Swt. sebagai rukun iman keempat serta meneladani akhlaknya dalam kehidupan sehari-hari dan ruang digital.",
+              "atpRingkas": "Membedakan pengertian nabi dan rasul serta menyebutkan tugas utama para rasul.",
+              "verifikasi": false,
+              "dataFile": "pai/bab-7/sub-1.json"
+            }
+          ]
+        },
+        {
+          "babNo": 8,
+          "judul": "Menjadi Generasi Toleran Membangun Harmoni Intern dan Antar Umat Beragama",
+          "ikon": "heart",
+          "ringkasan": "Memahami konsep toleransi (tasamuh) dalam Islam serta membangun harmoni intern dan antarumat beragama.",
+          "subBab": [
+            {
+              "id": "pai-8-1",
+              "subBabNo": 1,
+              "judul": "Konsep Toleransi (Tasamuh) dan Harmoni Kehidupan Beragama",
+              "halamanBuku": "Bab 8, hlm. 175–200 (estimasi)",
+              "cpRingkas": "Memahami konsep toleransi (tasamuh) dalam ajaran Islam serta mengamalkannya untuk membangun harmoni intern dan antarumat beragama.",
+              "atpRingkas": "Menjelaskan pengertian toleransi (tasamuh) dan batasannya dalam akidah serta muamalah.",
+              "verifikasi": false,
+              "dataFile": "pai/bab-8/sub-1.json"
+            }
+          ]
+        },
+        {
+          "babNo": 9,
+          "judul": "Menjadi Pribadi yang Dapat Dipercaya serta Terhindar dari Riba dalam Jual Beli dan Hutang Piutang",
+          "ikon": "coins",
+          "ringkasan": "Memahami ketentuan jual beli yang sah, adab hutang piutang, dan larangan riba beserta hikmahnya dalam kehidupan sehari-hari.",
+          "subBab": [
+            {
+              "id": "pai-9-1",
+              "subBabNo": 1,
+              "judul": "Ketentuan Jual Beli, Hutang Piutang, dan Larangan Riba dalam Islam",
+              "halamanBuku": "Bab 9, hlm. 201–226 (estimasi)",
+              "cpRingkas": "Memahami ketentuan muamalah (jual beli, hutang piutang, dan riba) dalam Islam serta menerapkannya secara jujur dan amanah.",
+              "atpRingkas": "Menjelaskan pengertian, hukum, rukun, dan syarat sah jual beli serta khiyar.",
+              "verifikasi": false,
+              "dataFile": "pai/bab-9/sub-1.json"
+            }
+          ]
+        },
+        {
+          "babNo": 10,
+          "judul": "Meneladani Inspirasi dan Kontribusi Ilmuwan Muslim pada Masa Bani Abbasiyah",
+          "ikon": "scroll",
+          "ringkasan": "Menelusuri kejayaan peradaban Islam masa Bani Abbasiyah, peran Bait al-Hikmah, serta kontribusi ilmuwan Muslim bagi dunia.",
+          "subBab": [
+            {
+              "id": "pai-10-1",
+              "subBabNo": 1,
+              "judul": "Kejayaan Peradaban, Bait al-Hikmah, dan Ilmuwan Muslim Masa Bani Abbasiyah",
+              "halamanBuku": "Bab 10, hlm. 227–254 (estimasi)",
+              "cpRingkas": "Menganalisis sejarah pertumbuhan ilmu pengetahuan pada masa Daulah Abbasiyah dan meneladani semangat literasi serta inovasi para ilmuwan muslim.",
+              "atpRingkas": "Menjelaskan sejarah singkat berdirinya dan masa keemasan Daulah Bani Abbasiyah (750–1258 M).",
+              "verifikasi": false,
+              "dataFile": "pai/bab-10/sub-1.json"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pancasila",
+      "nama": "Pendidikan Pancasila",
+      "namaPendek": "Pancasila",
+      "kategori": "wajib",
+      "warna": "#B91C1C",
+      "ikon": "shield",
+      "bukuUtama": {
+        "judul": "Pendidikan Pancasila untuk SMP/MTs Kelas VIII",
+        "penulis": "Muhammad Sapei, Trezadigjaya, dan Prayogo",
+        "penerbit": "Pusat Perbukuan, BSKAP, Kemendikbudristek",
+        "tahun": 2023,
+        "url": "https://buku.kemdikbud.go.id"
+      },
+      "modulPorongStatus": "Modul pendamping Porong: belum tersedia",
+      "bab": [
+        {
+          "babNo": 4,
+          "judul": "Melestarikan Budaya Bangsaku",
+          "ikon": "temple",
+          "ringkasan": "Mengenal tradisi, kearifan lokal, cagar budaya daerah (termasuk Candi Pari di Porong), dan upaya pelestarian budaya nasional di era global.",
+          "subBab": [
+            {
+              "id": "pancasila-4-1",
+              "subBabNo": 1,
+              "judul": "Tradisi, Kearifan Lokal, dan Pelestarian Budaya Nasional",
+              "halamanBuku": "95–122 (estimasi edisi 2023)",
+              "cpRingkas": "Mengidentifikasi keberagaman tradisi, kearifan lokal, serta budaya nasional sebagai identitas bangsa.",
+              "atpRingkas": "Menjelaskan pengertian budaya nasional, kearifan lokal, contoh di Sidoarjo–Porong, dan strategi pelestariannya.",
+              "verifikasi": false,
+              "dataFile": "pancasila/bab-4/sub-1.json"
+            },
+            {
+              "id": "pancasila-4-2",
+              "subBabNo": 2,
+              "judul": "Budaya Nasional sebagai Identitas, Jati Diri, dan Pemersatu Bangsa",
+              "halamanBuku": "108–122 (estimasi Bab 4 bagian B–C)",
+              "cpRingkas": "Mengidentifikasi dan menghargai budaya nasional Indonesia sebagai puncak-puncak kebudayaan daerah yang menjadi identitas, jati diri, dan alat pemersatu bangsa.",
+              "atpRingkas": "Menjelaskan landasan konstitusional pelestarian budaya nasional (Pasal 32 ayat 1 dan 2 UUD NRI Tahun 1945).",
+              "verifikasi": false,
+              "dataFile": "pancasila/bab-4/sub-2.json"
+            }
+          ]
+        },
+        {
+          "babNo": 5,
+          "judul": "Merawat Keutuhan Bangsa dan Negaraku",
+          "ikon": "flag",
+          "ringkasan": "Memahami Wawasan Nusantara, faktor pemersatu dan tantangan keutuhan NKRI, serta peran pelajar dalam menjaga persatuan.",
+          "subBab": [
+            {
+              "id": "pancasila-5-1",
+              "subBabNo": 1,
+              "judul": "Wawasan Nusantara dan Menjaga Keutuhan NKRI",
+              "halamanBuku": "123–150 (estimasi edisi 2023)",
+              "cpRingkas": "Memahami wilayah NKRI dalam konteks Wawasan Nusantara serta berpartisipasi menjaga keutuhan bangsa.",
+              "atpRingkas": "Menjelaskan makna Wawasan Nusantara, asas persatuan, ancaman perpecahan, dan sikap pelajar menjaga NKRI.",
+              "verifikasi": false,
+              "dataFile": "pancasila/bab-5/sub-1.json"
+            },
+            {
+              "id": "pancasila-5-2",
+              "subBabNo": 2,
+              "judul": "Pelaksanaan Wawasan Nusantara dan Tantangan Keutuhan NKRI",
+              "halamanBuku": "136–150 (estimasi Bab 5 bagian B–C)",
+              "cpRingkas": "Memahami pelaksanaan Wawasan Nusantara dalam bidang politik, ekonomi, sosial budaya, dan pertahanan keamanan.",
+              "atpRingkas": "Menjelaskan empat perwujudan Wawasan Nusantara (kesatuan politik, ekonomi, sosial budaya, dan hankam).",
+              "verifikasi": false,
+              "dataFile": "pancasila/bab-5/sub-2.json"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bindo",
+      "nama": "Bahasa Indonesia",
+      "namaPendek": "B. Indonesia",
+      "kategori": "wajib",
+      "warna": "#0369A1",
+      "ikon": "quill",
+      "bukuUtama": {
+        "judul": "Bahasa Indonesia untuk SMP Kelas VIII",
+        "penulis": "Maya Lestari Gusfitri dan Elly Delfia",
+        "penerbit": "Pusat Perbukuan, BSKAP, Kemendikbudristek",
+        "tahun": 2021,
+        "url": "https://buku.kemdikbud.go.id"
+      },
+      "modulPorongStatus": "Modul pendamping Porong: belum tersedia",
+      "bab": [
+        {
+          "babNo": 4,
+          "judul": "Mengulas Karya Fiksi",
+          "ikon": "bookopen",
+          "ringkasan": "Mengenali unsur intrinsik karya fiksi, menilai kelebihan dan kekurangan cerita, serta menyusun resensi/ulasan fiksi yang santun dan objektif.",
+          "subBab": [
+            {
+              "id": "bindo-4-1",
+              "subBabNo": 1,
+              "judul": "Unsur Karya Fiksi dan Menyusun Teks Ulasan",
+              "halamanBuku": "105–134 (estimasi edisi 2021)",
+              "cpRingkas": "Mengevaluasi gagasan, pesan, dan unsur karya fiksi serta menyajikan teks ulasan secara lisan/tertulis.",
+              "atpRingkas": "Mengidentifikasi unsur intrinsik fiksi, struktur teks ulasan, dan kaidah kebahasaan (denotasi–konotasi).",
+              "verifikasi": false,
+              "dataFile": "bindo/bab-4/sub-1.json"
+            }
+          ]
+        },
+        {
+          "babNo": 5,
+          "judul": "Menciptakan Puisi",
+          "ikon": "feather",
+          "ringkasan": "Memahami puisi diafan dan prismatis, majas, imaji, rima, dan langkah menciptakan serta mendeklamasikan puisi.",
+          "subBab": [
+            {
+              "id": "bindo-5-1",
+              "subBabNo": 1,
+              "judul": "Unsur Puisi, Puisi Diafan–Prismatis, dan Majas",
+              "halamanBuku": "135–166 (estimasi edisi 2021)",
+              "cpRingkas": "Mengapresiasi pesan puisi dan menulis puisi kreatif dengan pilihan diksi dan majas yang tepat.",
+              "atpRingkas": "Membedakan puisi diafan dan prismatis, mengidentifikasi majas (metafora, simile, repetisi), dan menulis puisi.",
+              "verifikasi": false,
+              "dataFile": "bindo/bab-5/sub-1.json"
+            }
+          ]
+        },
+        {
+          "babNo": 6,
+          "judul": "Menulis Teks Pidato",
+          "ikon": "speech",
+          "ringkasan": "Mempelajari struktur, kaidah kebahasaan, metode penyampaian (impromptu, manuskrip, memoriter, ekstemporan), dan menulis teks pidato persuasif.",
+          "subBab": [
+            {
+              "id": "bindo-6-1",
+              "subBabNo": 1,
+              "judul": "Struktur, Kaidah Kebahasaan, Metode, dan Menulis Teks Pidato Persuasif",
+              "halamanBuku": "Bab 6, hlm. 167–196 (estimasi)",
+              "cpRingkas": "Memahami gagasan, struktur, dan unsur kebahasaan teks pidato serta menulis dan menyampaikan pidato secara santun, runtut, dan persuasif.",
+              "atpRingkas": "Mengidentifikasi pengertian, tujuan, dan struktur teks pidato (pembukaan, isi, penutup).",
+              "verifikasi": false,
+              "dataFile": "bindo/bab-6/sub-1.json"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "matematika",
+      "nama": "Matematika",
+      "namaPendek": "Matematika",
+      "kategori": "wajib",
+      "warna": "#1D4ED8",
+      "ikon": "grid",
+      "bukuUtama": {
+        "judul": "Matematika untuk SMP/MTs Kelas VIII",
+        "penulis": "Mohammad Tohir, Abdur Rahman As'ari, Ahmad Choirul Anam, dan Ibnu Taufiq",
+        "penerbit": "Pusat Perbukuan, BSKAP, Kemendikbudristek",
+        "tahun": 2022,
+        "url": "https://buku.kemdikbud.go.id"
+      },
+      "modulPorongStatus": "Modul pendamping Porong: belum tersedia",
+      "bab": [
+        {
+          "babNo": 4,
+          "judul": "Relasi dan Fungsi",
+          "ikon": "nodes",
+          "ringkasan": "Memahami relasi, cara penyajiannya, syarat fungsi (pemetaan), domain–kodomain–range, nilai fungsi, dan korespondensi satu-satu.",
+          "subBab": [
+            {
+              "id": "matematika-4-1",
+              "subBabNo": 1,
+              "judul": "Konsep Relasi, Fungsi, dan Nilai Fungsi",
+              "halamanBuku": "141–194 (estimasi edisi 2022)",
+              "cpRingkas": "Memahami relasi dan fungsi (domain, kodomain, range) dan menyajikannya dalam diagram panah, tabel, himpunan pasangan berurutan, dan grafik.",
+              "atpRingkas": "Membedakan relasi dan fungsi, menghitung nilai fungsi f(x)=ax+b, dan menentukan banyak korespondensi satu-satu.",
+              "verifikasi": false,
+              "dataFile": "matematika/bab-4/sub-1.json"
+            },
+            {
+              "id": "matematika-4-2",
+              "subBabNo": 2,
+              "judul": "Korespondensi Satu-Satu, Grafik Fungsi, dan Masalah Kontekstual",
+              "halamanBuku": "172–194 (estimasi Bab 4 bagian C)",
+              "cpRingkas": "Memahami konsep korespondensi satu-satu serta menyajikan fungsi linear dalam bentuk tabel, rumus, himpunan pasangan berurutan, dan grafik Kartesius.",
+              "atpRingkas": "Membedakan fungsi biasa dengan korespondensi satu-satu dan menghitung banyaknya korespondensi satu-satu dengan rumus n!.",
+              "verifikasi": false,
+              "dataFile": "matematika/bab-4/sub-2.json"
+            }
+          ]
+        },
+        {
+          "babNo": 5,
+          "judul": "Persamaan Garis Lurus",
+          "ikon": "slope",
+          "ringkasan": "Menggambar grafik persamaan garis lurus, menghitung kemiringan (gradien), serta menentukan persamaan garis yang sejajar atau tegak lurus.",
+          "subBab": [
+            {
+              "id": "matematika-5-1",
+              "subBabNo": 1,
+              "judul": "Gradien dan Menentukan Persamaan Garis Lurus",
+              "halamanBuku": "195–236 (estimasi edisi 2022)",
+              "cpRingkas": "Menyajikan dan menyelesaikan masalah menggunakan persamaan garis lurus serta memahami konsep gradien.",
+              "atpRingkas": "Menghitung gradien dari dua titik atau persamaan, serta menyusun persamaan garis lurus dari kondisi yang diketahui.",
+              "verifikasi": false,
+              "dataFile": "matematika/bab-5/sub-1.json"
+            }
+          ]
+        },
+        {
+          "babNo": 6,
+          "judul": "Statistika",
+          "ikon": "chart",
+          "ringkasan": "Menghitung ukuran pemusatan data (mean, median, modus) dan ukuran penyebaran data (jangkauan, kuartil, jangkauan interkuartil).",
+          "subBab": [
+            {
+              "id": "matematika-6-1",
+              "subBabNo": 1,
+              "judul": "Pemusatan Data (Mean, Median, Modus) dan Jangkauan",
+              "halamanBuku": "237–282 (estimasi edisi 2022)",
+              "cpRingkas": "Menentukan dan menafsirkan rerata (mean), median, modus, dan jangkauan (range) untuk menyelesaikan masalah.",
+              "atpRingkas": "Menghitung mean, median, modus, dan jangkauan dari data tunggal maupun tabel frekuensi sederhana.",
+              "verifikasi": false,
+              "dataFile": "matematika/bab-6/sub-1.json"
+            },
+            {
+              "id": "matematika-6-2",
+              "subBabNo": 2,
+              "judul": "Ukuran Penyebaran Data: Kuartil, Jangkauan Interkuartil, dan Simpangan Kuartil",
+              "halamanBuku": "262–282 (estimasi Bab 6 bagian B)",
+              "cpRingkas": "Menentukan dan menafsirkan ukuran penyebaran data (jangkauan, kuartil Q1, Q2, Q3, jangkauan interkuartil, dan simpangan kuartil) untuk membandingkan suatu data terhadap kelompoknya.",
+              "atpRingkas": "Mengurutkan data tunggal dari terkecil ke terbesar sebelum menentukan kuartil bawah (Q1), median (Q2), dan kuartil atas (Q3).",
+              "verifikasi": false,
+              "dataFile": "matematika/bab-6/sub-2.json"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ipa",
+      "nama": "Ilmu Pengetahuan Alam (IPA)",
+      "namaPendek": "IPA",
+      "kategori": "wajib",
+      "warna": "#0F766E",
+      "ikon": "flask",
+      "bukuUtama": {
+        "judul": "Ilmu Pengetahuan Alam untuk SMP Kelas VIII",
+        "penulis": "Okky Fajar Tri Maryana, Victoriani Inabuy, Cece Sutia, Budiyanti Dwi Hardanie, dan Sri Handayani Lestari",
+        "penerbit": "Pusat Perbukuan, BSKAP, Kemendikbudristek",
+        "tahun": 2021,
+        "url": "https://buku.kemdikbud.go.id"
+      },
+      "modulPorongStatus": "Modul pendamping Porong: belum tersedia",
+      "bab": [
+        {
+          "babNo": 4,
+          "judul": "Getaran, Gelombang, dan Cahaya",
+          "ikon": "wave",
+          "ringkasan": "Mempelajari getaran (frekuensi & periode), gelombang transversal–longitudinal, bunyi, sifat cahaya, pemantulan, pembiasan, dan alat optik.",
+          "subBab": [
+            {
+              "id": "ipa-4-1",
+              "subBabNo": 1,
+              "judul": "Getaran, Gelombang, Bunyi, dan Sifat Cahaya",
+              "halamanBuku": "107–146 (estimasi edisi 2021)",
+              "cpRingkas": "Memahami getaran dan gelombang, pemantulan dan pembiasan cahaya termasuk alat-alat optik sederhana.",
+              "atpRingkas": "Menghitung frekuensi, periode, cepat rambat gelombang, serta menjelaskan sifat bunyi dan cahaya dalam kehidupan.",
+              "verifikasi": false,
+              "dataFile": "ipa/bab-4/sub-1.json"
+            }
+          ]
+        },
+        {
+          "babNo": 5,
+          "judul": "Unsur, Senyawa, dan Campuran",
+          "ikon": "flask",
+          "ringkasan": "Memahami klasifikasi materi (unsur, senyawa, campuran homogen-heterogen), sifat logam-nonlogam, serta metode pemisahan campuran.",
+          "subBab": [
+            {
+              "id": "ipa-5-1",
+              "subBabNo": 1,
+              "judul": "Klasifikasi Materi: Unsur, Senyawa, Campuran, dan Pemisahan Campuran",
+              "halamanBuku": "Bab 5, hlm. 147–182 (estimasi)",
+              "cpRingkas": "Memahami klasifikasi materi berdasarkan sifat kimia dan fisika (unsur, senyawa, dan campuran) serta metode pemisahan campuran sederhana dalam kehidupan sehari-hari.",
+              "atpRingkas": "Membedakan unsur logam, nonlogam, dan metaloid serta menuliskan lambang unsur berdasarkan aturan Berzelius.",
+              "verifikasi": false,
+              "dataFile": "ipa/bab-5/sub-1.json"
+            }
+          ]
+        },
+        {
+          "babNo": 6,
+          "judul": "Struktur Bumi dan Perkembangannya",
+          "ikon": "globe",
+          "ringkasan": "Mempelajari lapisan penyusun Bumi, teori tektonik lempeng, gempa bumi, gunung berapi, dan langkah mitigasi bencana secara ilmiah.",
+          "subBab": [
+            {
+              "id": "ipa-6-1",
+              "subBabNo": 1,
+              "judul": "Lapisan Bumi, Lempeng Tektonik, dan Mitigasi Bencana",
+              "halamanBuku": "183–220 (estimasi edisi 2021)",
+              "cpRingkas": "Menjelaskan struktur lapisan Bumi, pergerakan lempeng tektonik, serta upaya pengurangan risiko bencana.",
+              "atpRingkas": "Mengidentifikasi karakteristik kerak, mantel, inti luar, inti dalam, jenis batas lempeng, dan kesiapsiagaan gempa.",
+              "verifikasi": false,
+              "dataFile": "ipa/bab-6/sub-1.json"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ips",
+      "nama": "Ilmu Pengetahuan Sosial (IPS)",
+      "namaPendek": "IPS",
+      "kategori": "wajib",
+      "warna": "#B45309",
+      "ikon": "compass",
+      "bukuUtama": {
+        "judul": "Ilmu Pengetahuan Sosial untuk SMP Kelas VIII",
+        "penulis": "Supardi, Mohammad Rizky Satria, Sari Oktafiana, dan M. Nursa'ban",
+        "penerbit": "Pusat Perbukuan, BSKAP, Kemendikbudristek",
+        "tahun": 2021,
+        "url": "https://buku.kemdikbud.go.id"
+      },
+      "modulPorongStatus": "Modul pendamping Porong: belum tersedia",
+      "bab": [
+        {
+          "babNo": 3,
+          "judul": "Tema 3: Nasionalisme dan Jati Diri Bangsa",
+          "ikon": "monument",
+          "ringkasan": "Penjelajahan samudra, perlawanan daerah terhadap kolonialisme, lahirnya pergerakan nasional, Sumpah Pemuda, dan makna kemerdekaan.",
+          "subBab": [
+            {
+              "id": "ips-3-1",
+              "subBabNo": 1,
+              "judul": "Kolonialisme, Pergerakan Nasional, dan Jati Diri Bangsa",
+              "halamanBuku": "143–204 (estimasi edisi 2021)",
+              "cpRingkas": "Menganalisis proses lahirnya pergerakan kebangsaan Indonesia dan meneladani semangat persatuan.",
+              "atpRingkas": "Menjelaskan faktor pendorong kedatangan bangsa Barat, organisasi pergerakan nasional, dan arti Sumpah Pemuda.",
+              "verifikasi": false,
+              "dataFile": "ips/bab-3/sub-1.json"
+            },
+            {
+              "id": "ips-3-2",
+              "subBabNo": 2,
+              "judul": "Konflik Sosial, Integrasi Sosial, dan Pemerataan Pembangunan",
+              "halamanBuku": "178–204 (estimasi Tema 3 bagian B–C)",
+              "cpRingkas": "Menganalisis penyebab dan dampak konflik sosial serta merumuskan upaya pencegahan dan penyelesaian konflik secara damai.",
+              "atpRingkas": "Mengidentifikasi faktor penyebab konflik sosial dan membedakan dampak positif maupun negatifnya.",
+              "verifikasi": false,
+              "dataFile": "ips/bab-3/sub-2.json"
+            }
+          ]
+        },
+        {
+          "babNo": 4,
+          "judul": "Tema 4: Pembangunan Perekonomian Indonesia",
+          "ikon": "coins",
+          "ringkasan": "Kondisi perekonomian Indonesia, perdagangan internasional (ekspor–impor), UMKM daerah seperti tambak bandeng dan kerajinan Tanggulangin, serta dinamika penduduk.",
+          "subBab": [
+            {
+              "id": "ips-4-1",
+              "subBabNo": 1,
+              "judul": "Perekonomian Nasional, Ekspor–Impor, dan Ekonomi Lokal",
+              "halamanBuku": "205–272 (estimasi edisi 2021)",
+              "cpRingkas": "Memahami upaya pembangunan ekonomi Indonesia, perdagangan antarnegara, dan peran UMKM daerah.",
+              "atpRingkas": "Menjelaskan konsep ekspor–impor, faktor pendorong perdagangan internasional, dan potensi ekonomi Sidoarjo.",
+              "verifikasi": false,
+              "dataFile": "ips/bab-4/sub-1.json"
+            },
+            {
+              "id": "ips-4-2",
+              "subBabNo": 2,
+              "judul": "Lembaga Keuangan, Dinamika Penduduk, dan Bonus Demografi",
+              "halamanBuku": "240–272 (estimasi Tema 4 bagian B–C)",
+              "cpRingkas": "Memahami peran lembaga keuangan bank dan bukan bank (termasuk koperasi) dalam mendukung pembangunan ekonomi masyarakat.",
+              "atpRingkas": "Membedakan fungsi lembaga keuangan bank (bank sentral, bank umum, BPR) dan lembaga keuangan bukan bank (koperasi, pegadaian, asuransi, pasar modal).",
+              "verifikasi": false,
+              "dataFile": "ips/bab-4/sub-2.json"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bing",
+      "nama": "Bahasa Inggris (English for Nusantara)",
+      "namaPendek": "B. Inggris",
+      "kategori": "wajib",
+      "warna": "#4338CA",
+      "ikon": "speech",
+      "bukuUtama": {
+        "judul": "English for Nusantara untuk SMP/MTs Kelas VIII",
+        "penulis": "Ika Lestari Damayanti, Iyen Nurlaelawati, Mahmud Layan Hutasuhut, dkk.",
+        "penerbit": "Pusat Perbukuan, BSKAP, Kemendikbudristek",
+        "tahun": 2022,
+        "url": "https://buku.kemdikbud.go.id"
+      },
+      "modulPorongStatus": "Modul pendamping Porong: belum tersedia",
+      "bab": [
+        {
+          "babNo": 3,
+          "judul": "Chapter 3: Love Our World",
+          "ikon": "leaf",
+          "ringkasan": "Mempelajari kepedulian terhadap lingkungan dan penghematan air menggunakan imperative sentences, procedure text, dan poster edukasi.",
+          "subBab": [
+            {
+              "id": "bing-3-1",
+              "subBabNo": 1,
+              "judul": "Saving Water, Imperative Sentences, Procedure Text, and Environmental Posters",
+              "halamanBuku": "Chapter 3, hlm. 129–182 (estimasi)",
+              "cpRingkas": "Memahami dan menggunakan kalimat perintah (imperative), ungkapan saran/ajakan, teks prosedur sederhana, dan poster untuk menjaga lingkungan sekitar.",
+              "atpRingkas": "Mengidentifikasi dan membuat kalimat imperative positif dan negatif (Don't...) terkait hemat air & kebersihan.",
+              "verifikasi": false,
+              "dataFile": "bing/bab-3/sub-1.json"
+            }
+          ]
+        },
+        {
+          "babNo": 4,
+          "judul": "Chapter 4: No Littering",
+          "ikon": "leaf",
+          "ringkasan": "Membahas kejadian masa lampau terkait kepedulian lingkungan dan sungai menggunakan Simple Past Tense serta Past Continuous / Recount Text.",
+          "subBab": [
+            {
+              "id": "bing-4-1",
+              "subBabNo": 1,
+              "judul": "Simple Past Tense & Recount Text: Keeping Our Rivers Clean",
+              "halamanBuku": "183–236 (estimasi edisi 2022)",
+              "cpRingkas": "Memahami dan menyusun teks recount sederhana tentang peristiwa masa lampau terkait lingkungan sekitar.",
+              "atpRingkas": "Menggunakan regular/irregular verb Simple Past Tense, pertanyaan did/was/were, dan struktur teks recount.",
+              "verifikasi": false,
+              "dataFile": "bing/bab-4/sub-1.json"
+            }
+          ]
+        },
+        {
+          "babNo": 5,
+          "judul": "Chapter 5: Embrace Yourself",
+          "ikon": "speech",
+          "ringkasan": "Membangun rasa percaya diri (self-confidence), ungkapan asking & giving opinion, serta penggunaan adverbs of manner.",
+          "subBab": [
+            {
+              "id": "bing-5-1",
+              "subBabNo": 1,
+              "judul": "Self-Confidence, Asking & Giving Opinion, and Adverbs of Manner",
+              "halamanBuku": "Chapter 5, hlm. 237–288 (estimasi)",
+              "cpRingkas": "Memahami dan menggunakan ungkapan meminta/memberi pendapat, kata keterangan cara (adverbs of manner), serta teks narasi/cerita pribadi tentang penerimaan diri dan kepercayaan diri.",
+              "atpRingkas": "Menggunakan ungkapan Asking for Opinion, Giving Opinion, Agreeing, dan Disagreeing secara santun.",
+              "verifikasi": false,
+              "dataFile": "bing/bab-5/sub-1.json"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pjok",
+      "nama": "Pendidikan Jasmani, Olahraga, dan Kesehatan",
+      "namaPendek": "PJOK",
+      "kategori": "wajib",
+      "warna": "#15803D",
+      "ikon": "heart",
+      "bukuUtama": {
+        "judul": "Buku Panduan Guru PJOK untuk SMP Kelas VIII (mengacu CP Fase D)",
+        "penulis": "Ebta Heri Susanto dan Muhajir",
+        "penerbit": "Pusat Perbukuan, BSKAP, Kemendikbudristek",
+        "tahun": 2021,
+        "url": "https://buku.kemdikbud.go.id"
+      },
+      "modulPorongStatus": "Modul pendamping Porong: belum tersedia",
+      "bab": [
+        {
+          "babNo": 5,
+          "judul": "Aktivitas Kebugaran Jasmani Terkait Kesehatan",
+          "ikon": "bolt",
+          "ringkasan": "Komponen kebugaran jasmani (kekuatan, daya tahan, kelenturan, komposisi tubuh), prinsip latihan FITT, dan pola hidup aktif aman bagi remaja.",
+          "subBab": [
+            {
+              "id": "pjok-5-1",
+              "subBabNo": 1,
+              "judul": "Komponen Kebugaran Jasmani dan Prinsip Latihan FITT",
+              "halamanBuku": "Unit 7 / Semester Genap (estimasi edisi 2021)",
+              "cpRingkas": "Menganalisis dan mempraktikkan latihan kebugaran jasmani terkait kesehatan serta mengukur denyut nadi.",
+              "atpRingkas": "Menjelaskan komponen kebugaran jasmani, prinsip FITT, pemanasan–pendinginan, dan penghitungan denyut nadi latihan.",
+              "verifikasi": false,
+              "dataFile": "pjok/bab-5/sub-1.json"
+            }
+          ]
+        },
+        {
+          "babNo": 6,
+          "judul": "Aktivitas Senam Lantai dan Gerak Berirama",
+          "ikon": "bolt",
+          "ringkasan": "Mempelajari keterampilan senam lantai (meroda, guling lenting) dan aktivitas gerak berirama dengan keselamatan dan koordinasi.",
+          "subBab": [
+            {
+              "id": "pjok-6-1",
+              "subBabNo": 1,
+              "judul": "Keterampilan Senam Lantai (Meroda, Guling Lenting) dan Senam Berirama",
+              "halamanBuku": "Unit 5 & 6 (Senam & Gerak Berirama, estimasi)",
+              "cpRingkas": "Memahami dan mempraktikkan variasi dan kombinasi gerak spesifik senam lantai serta aktivitas gerak berirama sesuai prosedur keselamatan.",
+              "atpRingkas": "Menjelaskan prinsip keselamatan, teknik dasar guling depan, guling belakang, meroda (cartwheel), dan guling lenting.",
+              "verifikasi": false,
+              "dataFile": "pjok/bab-6/sub-1.json"
+            }
+          ]
+        },
+        {
+          "babNo": 7,
+          "judul": "Aktivitas Permainan dan Olahraga Air (Renang Gaya Dada)",
+          "ikon": "wave",
+          "ringkasan": "Mempelajari teknik dasar renang gaya dada (meluncur, gerakan kaki, lengan, pernapasan) serta prinsip keselamatan di air.",
+          "subBab": [
+            {
+              "id": "pjok-7-1",
+              "subBabNo": 1,
+              "judul": "Teknik Dasar Renang Gaya Dada dan Keselamatan di Air",
+              "halamanBuku": "Unit 7 / Aktivitas Air (estimasi)",
+              "cpRingkas": "Memahami dan mempraktikkan gerak spesifik renang gaya dada (posisi tubuh, tungkai, lengan, pernapasan, koordinasi) serta prosedur keselamatan penyelamatan di air.",
+              "atpRingkas": "Menjelaskan posisi tubuh streamline, gerakan tungkai (kaki katak), ayunan lengan, dan teknik pernapasan renang gaya dada.",
+              "verifikasi": false,
+              "dataFile": "pjok/bab-7/sub-1.json"
+            }
+          ]
+        },
+        {
+          "babNo": 8,
+          "judul": "Pencegahan Pergaulan Bebas dan Keselamatan di Jalan Raya",
+          "ikon": "heart",
+          "ringkasan": "Memahami bahaya pergaulan bebas remaja, rokok/NAPZA, serta etika dan keselamatan berlalu lintas di jalan raya.",
+          "subBab": [
+            {
+              "id": "pjok-8-1",
+              "subBabNo": 1,
+              "judul": "Mencegah Pergaulan Bebas Remaja, Bahaya Napza/Rokok, & Tertib Lalu Lintas",
+              "halamanBuku": "Unit 8 (Kesehatan & Keselamatan Jalan Raya, estimasi)",
+              "cpRingkas": "Memahami hakikat pencegahan pergaulan bebas, bahaya merokok/minuman keras/NAPZA, serta menerapkan prinsip keselamatan diri di jalan raya bagi remaja.",
+              "atpRingkas": "Menjelaskan pengertian, ciri, faktor penyebab, dan dampak pergaulan bebas serta cara membangun pergaulan sehat.",
+              "verifikasi": false,
+              "dataFile": "pjok/bab-8/sub-1.json"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "informatika",
+      "nama": "Informatika",
+      "namaPendek": "Informatika",
+      "kategori": "wajib",
+      "warna": "#0E7490",
+      "ikon": "cpu",
+      "bukuUtama": {
+        "judul": "Informatika untuk SMP Kelas VIII",
+        "penulis": "Vania Natali, Mewati Ayub, Maresha Caroline Wijanto, dkk.",
+        "penerbit": "Pusat Perbukuan, BSKAP, Kemendikbudristek",
+        "tahun": 2021,
+        "url": "https://buku.kemdikbud.go.id"
+      },
+      "modulPorongStatus": "Modul pendamping Porong: belum tersedia",
+      "bab": [
+        {
+          "babNo": 5,
+          "judul": "Jaringan Komputer dan Internet",
+          "ikon": "network",
+          "ringkasan": "Mengenal jaringan lokal (LAN) dan internet, routing sederhana, komunikasi data ponsel, serta keamanan berselancar (phishing, enkripsi dasar).",
+          "subBab": [
+            {
+              "id": "informatika-5-1",
+              "subBabNo": 1,
+              "judul": "Jaringan Lokal, Internet, Komunikasi Data, dan Keamanan",
+              "halamanBuku": "111–134 (estimasi edisi 2021)",
+              "cpRingkas": "Memahami konektivitas jaringan lokal dan internet, komunikasi data, serta proteksi data saat daring.",
+              "atpRingkas": "Membedakan LAN dan internet, menjelaskan konfigurasi routing sederhana, HTTPS, dan cara mencegah phishing.",
+              "verifikasi": false,
+              "dataFile": "informatika/bab-5/sub-1.json"
+            }
+          ]
+        },
+        {
+          "babNo": 6,
+          "judul": "Analisis Data (AD)",
+          "ikon": "chart",
+          "ringkasan": "Mengolah dan menganalisis data spreadsheet menggunakan fungsi pencarian (VLOOKUP/HLOOKUP), peringkasan (SUMIFS/COUNTIFS), pivot, dan grafik.",
+          "subBab": [
+            {
+              "id": "informatika-6-1",
+              "subBabNo": 1,
+              "judul": "Pencarian Data (VLOOKUP/HLOOKUP), Peringkasan, dan Visualisasi Grafik",
+              "halamanBuku": "Bab 6, hlm. 135–176 (estimasi)",
+              "cpRingkas": "Memahami cara mengakses, mengolah, mencari, meringkas, dan memvisualisasikan sekumpulan data menggunakan aplikasi lembar kerja (spreadsheet).",
+              "atpRingkas": "Menggunakan fungsi pencarian data VLOOKUP, HLOOKUP, dan MATCH/INDEX sederhana.",
+              "verifikasi": false,
+              "dataFile": "informatika/bab-6/sub-1.json"
+            }
+          ]
+        },
+        {
+          "babNo": 7,
+          "judul": "Algoritma dan Pemrograman (AP)",
+          "ikon": "cpu",
+          "ringkasan": "Mengenal algoritma dan pemrograman visual Scratch serta Blockly meliputi variabel, percabangan, perulangan, dan koordinat panggung.",
+          "subBab": [
+            {
+              "id": "informatika-7-1",
+              "subBabNo": 1,
+              "judul": "Pemrograman Visual Scratch & Blockly, Variabel, Percabangan, dan Perulangan",
+              "halamanBuku": "Bab 7, hlm. 177–220 (estimasi)",
+              "cpRingkas": "Memahami konsep algoritma dan pemrograman visual (Scratch/Blockly) serta prosedural sederhana meliputi variabel, input-output, percabangan, perulangan, dan modularisasi (fungsi/custom block).",
+              "atpRingkas": "Menjelaskan konsep variabel, tipe data dasar (bilangan, teks/string, boolean), dan ekspresi logika.",
+              "verifikasi": false,
+              "dataFile": "informatika/bab-7/sub-1.json"
+            }
+          ]
+        },
+        {
+          "babNo": 8,
+          "judul": "Dampak Sosial Informatika (DSI)",
+          "ikon": "shield",
+          "ringkasan": "Menganalisis dampak sosial media sosial, cara mengkaji kebenaran informasi (anti-hoaks), dan pencegahan cyberbullying.",
+          "subBab": [
+            {
+              "id": "informatika-8-1",
+              "subBabNo": 1,
+              "judul": "Media Sosial, Mengkaji Informasi (Anti-Hoaks), dan Mencegah Cyberbullying",
+              "halamanBuku": "Bab 8, hlm. 221–248 (estimasi)",
+              "cpRingkas": "Memahami ketersediaan data dan informasi lewat aplikasi media sosial, menganalisis kebenaran informasi (hoaks), menjaga etika digital, dan mencegah perundungan maya (cyberbullying).",
+              "atpRingkas": "Menganalisis dampak positif dan negatif penggunaan media sosial bagi remaja.",
+              "verifikasi": false,
+              "dataFile": "informatika/bab-8/sub-1.json"
+            }
+          ]
+        },
+        {
+          "babNo": 9,
+          "judul": "Praktik Lintas Bidang (PLB)",
+          "ikon": "nodes",
+          "ringkasan": "Menerapkan kolaborasi tim, abstraksi, perancangan, pengembangan, dan pengujian artefak komputasional lintas mata pelajaran.",
+          "subBab": [
+            {
+              "id": "informatika-9-1",
+              "subBabNo": 1,
+              "judul": "Kolaborasi Tim, Abstraksi, Pengembangan & Pengujian Artefak Komputasional",
+              "halamanBuku": "Bab 9, hlm. 249–272 (estimasi)",
+              "cpRingkas": "Berkolaborasi melaksanakan tugas dengan tema komputasi, mengenali dan mendefinisikan persoalan, serta mengembangkan, menguji, dan mempresentasikan artefak komputasional sederhana.",
+              "atpRingkas": "Menjelaskan peran kolaborasi tim dan pembagian tugas yang adil dalam proyek informatika.",
+              "verifikasi": false,
+              "dataFile": "informatika/bab-9/sub-1.json"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "seni",
+      "nama": "Seni Budaya (Seni Rupa)",
+      "namaPendek": "Seni Rupa",
+      "kategori": "pilihan",
+      "warna": "#BE185D",
+      "ikon": "palette",
+      "bukuUtama": {
+        "judul": "Buku Panduan Guru Seni Rupa untuk SMP Kelas VIII",
+        "penulis": "Ardhana Riswarie dan Ratih Ayu Apsari (Tim Kemendikbudristek)",
+        "penerbit": "Pusat Perbukuan, BSKAP, Kemendikbudristek",
+        "tahun": 2021,
+        "url": "https://buku.kemdikbud.go.id"
+      },
+      "modulPorongStatus": "Modul pendamping Porong: belum tersedia",
+      "bab": [
+        {
+          "babNo": 4,
+          "judul": "Menggambar Perspektif dan Skala",
+          "ikon": "brush",
+          "ringkasan": "Memahami prinsip menggambar perspektif satu titik hilang, garis horizon, sudut pandang mata, dan penerapannya pada lingkungan sekitar.",
+          "subBab": [
+            {
+              "id": "seni-4-1",
+              "subBabNo": 1,
+              "judul": "Perspektif Satu Titik Hilang dan Garis Horizon",
+              "halamanBuku": "Unit 1–3 Semester Genap (estimasi edisi 2021)",
+              "cpRingkas": "Menciptakan karya gambar ruang menggunakan kaidah perspektif, proporsi, dan komposisi yang tepat.",
+              "atpRingkas": "Menjelaskan unsur perspektif (garis horizon, titik hilang, garis proyeksi) dan membedakan tiga sudut pandang.",
+              "verifikasi": false,
+              "dataFile": "seni/bab-4/sub-1.json"
+            }
+          ]
+        },
+        {
+          "babNo": 5,
+          "judul": "Apresiasi Karya Seni Rupa Nusantara dan Lokal",
+          "ikon": "palette",
+          "ringkasan": "Mengenal konsep apresiasi karya seni rupa Nusantara dan lokal, ragam hias, seni murni vs terapan, serta kritik seni sederhana.",
+          "subBab": [
+            {
+              "id": "seni-5-1",
+              "subBabNo": 1,
+              "judul": "Konsep Apresiasi, Ragam Hias, Seni Murni vs Terapan, dan Kritik Seni Sederhana",
+              "halamanBuku": "Unit 3 (Apresiasi Seni Rupa, estimasi)",
+              "cpRingkas": "Mengamati, memahami, menghargai, dan memberikan tanggapan/apresiasi terhadap karya seni rupa Nusantara dan lokal secara santun dan objektif.",
+              "atpRingkas": "Menjelaskan pengertian, tujuan, dan 3 tingkatan apresiasi seni rupa (empatik, estetis, kritis).",
+              "verifikasi": false,
+              "dataFile": "seni/bab-5/sub-1.json"
+            }
+          ]
+        },
+        {
+          "babNo": 6,
+          "judul": "Berkarya dengan Bahan Alam dan Daur Ulang",
+          "ikon": "leaf",
+          "ringkasan": "Berkarya seni rupa kreatif dengan memanfaatkan pewarna alam, bahan alam sekitar, dan pengolahan bahan daur ulang.",
+          "subBab": [
+            {
+              "id": "seni-6-1",
+              "subBabNo": 1,
+              "judul": "Mengolah Pewarna Alam, Hiasan Daun Kering, dan Karya Daur Ulang",
+              "halamanBuku": "Unit 4 (Berkarya dengan Bahan Alam, estimasi)",
+              "cpRingkas": "Menciptakan karya seni rupa sederhana menggunakan bahan alam (pewarna alami, daun kering, ranting) dan bahan daur ulang yang ramah lingkungan.",
+              "atpRingkas": "Mengidentifikasi sumber bahan pewarna alami dari tumbuhan di sekitar rumah dan cara mengekstraknya.",
+              "verifikasi": false,
+              "dataFile": "seni/bab-6/sub-1.json"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "prakarya",
+      "nama": "Prakarya: Pengolahan (Opsional)",
+      "namaPendek": "Prakarya",
+      "kategori": "pilihan",
+      "opsional": true,
+      "warna": "#C2410C",
+      "ikon": "utensils",
+      "bukuUtama": {
+        "judul": "Buku Panduan Guru Prakarya: Pengolahan untuk SMP/MTs Kelas VIII",
+        "penulis": "Tim Penulis Kemendikbudristek",
+        "penerbit": "Pusat Perbukuan, BSKAP, Kemendikbudristek",
+        "tahun": 2022,
+        "url": "https://buku.kemdikbud.go.id"
+      },
+      "modulPorongStatus": "Modul pendamping Porong: belum tersedia",
+      "bab": [
+        {
+          "babNo": 4,
+          "judul": "Pengolahan Pangan Hasil Perikanan dan Produk Setengah Jadi",
+          "ikon": "fish",
+          "ringkasan": "Karakteristik ikan dan udang segar, teknik pengolahan pangan (mengukus, presto, pengeringan), keamanan pangan, serta pengemasan produk khas Sidoarjo.",
+          "subBab": [
+            {
+              "id": "prakarya-4-1",
+              "subBabNo": 1,
+              "judul": "Pengolahan Ikan & Udang menjadi Produk Bernilai Ekonomi",
+              "halamanBuku": "Unit Pengolahan Semester Genap (estimasi edisi 2022)",
+              "cpRingkas": "Merancang, mengolah, dan mengemas produk pangan higienis dari potensi bahan lokal daerah.",
+              "atpRingkas": "Mengidentifikasi ciri ikan segar, teknik pengolahan (bandeng presto, kerupuk udang, petis), dan syarat kemasan.",
+              "verifikasi": false,
+              "dataFile": "prakarya/bab-4/sub-1.json"
+            }
+          ]
+        },
+        {
+          "babNo": 5,
+          "judul": "Pengolahan Bahan Pangan Hasil Samping Perikanan dan Peternakan",
+          "ikon": "utensils",
+          "ringkasan": "Merancang, mengolah, dan mengemas bahan pangan hasil samping perikanan dan peternakan (tulang, kulit, kepala ikan/udang) secara higienis.",
+          "subBab": [
+            {
+              "id": "prakarya-5-1",
+              "subBabNo": 1,
+              "judul": "Mengolah Hasil Samping (Kepala, Tulang, Kulit Ikan/Udang) Menjadi Pangan Bernilai",
+              "halamanBuku": "Unit Pengolahan Hasil Samping Semester Genap (estimasi)",
+              "cpRingkas": "Merancang, mengolah, menyajikan, dan mengemas produk pangan dari bahan hasil samping perikanan dan peternakan secara higienis serta mengevaluasi nilai ekonominya.",
+              "atpRingkas": "Memahami pengertian bahan pangan hasil samping perikanan/peternakan dan kandungan gizinya.",
+              "verifikasi": false,
+              "dataFile": "prakarya/bab-5/sub-1.json"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bjawa",
+      "nama": "Bahasa Jawa (Muatan Lokal Jawa Timur)",
+      "namaPendek": "B. Jawa",
+      "kategori": "mulok",
+      "warna": "#7C2D12",
+      "ikon": "scroll",
+      "bukuUtama": {
+        "judul": "Kirtya Basa Kanggo SMP/MTs Kelas VIII",
+        "penulis": "Tim MGMP Bahasa Jawa Provinsi Jawa Timur",
+        "penerbit": "Dinas Pendidikan Provinsi Jawa Timur",
+        "tahun": 2015,
+        "url": "https://dindik.jatimprov.go.id"
+      },
+      "modulPorongStatus": "Modul pendamping Porong: belum tersedia",
+      "bab": [
+        {
+          "babNo": 5,
+          "judul": "Wulangan 5: Kekeluargaan (Layang Pribadi)",
+          "ikon": "quill",
+          "ringkasan": "Mengenal jenis-jenis layang Jawa, 9 perangan (struktur) layang pribadi (iber-iber), pilihan adangiyah, lan unggah-ungguh basa.",
+          "subBab": [
+            {
+              "id": "bjawa-5-1",
+              "subBabNo": 1,
+              "judul": "Struktur, Jinis, lan Unggah-Ungguh Layang Pribadi",
+              "halamanBuku": "83–100 (estimasi Wulangan 5)",
+              "cpRingkas": "Memahami struktur, isi, jenis, dan kaidah kebahasaan (unggah-ungguh basa) dalam teks surat pribadi (layang pribadi) berbahasa Jawa.",
+              "atpRingkas": "Menjelaskan pengertian dan macam-macam layang dalam tradisi Bahasa Jawa.",
+              "verifikasi": false,
+              "dataFile": "bjawa/bab-5/sub-1.json"
+            }
+          ]
+        },
+        {
+          "babNo": 6,
+          "judul": "Wulangan 6: Budi Pekerti (Tembang Macapat)",
+          "ikon": "music",
+          "ringkasan": "Mengenal paugeran tembang macapat (guru gatra, guru wilangan, guru lagu), watak tembang Kinanthi & Gambuh, serta piwulang luhur (pesan moral).",
+          "subBab": [
+            {
+              "id": "bjawa-6-1",
+              "subBabNo": 1,
+              "judul": "Paugeran lan Piwulang Luhur Tembang Macapat",
+              "halamanBuku": "101–122 (estimasi Kirtya Basa VIII)",
+              "cpRingkas": "Memahami struktur, kaidah (paugeran), dan nilai budi pekerti dalam teks tembang macapat.",
+              "atpRingkas": "Menentukan guru gatra, guru wilangan, dan guru lagu tembang macapat serta menafsirkan isi tembang.",
+              "verifikasi": false,
+              "dataFile": "bjawa/bab-6/sub-1.json"
+            }
+          ]
+        },
+        {
+          "babNo": 7,
+          "judul": "Wulangan 7: Kepahlawanan (Crita Wayang lan Aksara Murda)",
+          "ikon": "shield",
+          "ringkasan": "Memahami unsur intrinsik dan nilai kepahlawanan crita wayang (Ramayana/Mahabharata) serta paugeran panulisan 8 aksara murda.",
+          "subBab": [
+            {
+              "id": "bjawa-7-1",
+              "subBabNo": 1,
+              "judul": "Crita Wayang Ramayana/Mahabharata lan Panulisan Aksara Murda",
+              "halamanBuku": "123–142 (estimasi Wulangan 7)",
+              "cpRingkas": "Memahami unsur intrinsik, tokoh, watak, dan nilai kepahlawanan dalam teks cerita wayang (Ramayana/Mahabharata).",
+              "atpRingkas": "Mengidentifikasi unsur intrinsik dan nilai keteladanan dalam lakon wayang (seperti Pandhawa, Anoman, lan Resi Jatayu).",
+              "verifikasi": false,
+              "dataFile": "bjawa/bab-7/sub-1.json"
+            }
+          ]
+        },
+        {
+          "babNo": 8,
+          "judul": "Wulangan 8: Tata Krama (Unggah-Ungguh Basa lan Sandiwara)",
+          "ikon": "speech",
+          "ringkasan": "Menerapkan 4 tingkatan unggah-ungguh basa Jawa dalam pacelathon (dialog) serta mengenal sandiwara tradhisional Ludruk lan Kethoprak.",
+          "subBab": [
+            {
+              "id": "bjawa-8-1",
+              "subBabNo": 1,
+              "judul": "Unggah-Ungguh Basa (Pacelathon) lan Sandiwara Tradhisional",
+              "halamanBuku": "143–164 (estimasi Wulangan 8)",
+              "cpRingkas": "Memahami kaidah unggah-ungguh basa Jawa (ngoko lugu, ngoko alus, krama lugu, krama alus) dalam dialog (pacelathon) dan teks drama/sandiwara tradisional.",
+              "atpRingkas": "Membedakan empat tingkatan unggah-ungguh basa Jawa beserta contoh penggunaannya.",
+              "verifikasi": false,
+              "dataFile": "bjawa/bab-8/sub-1.json"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

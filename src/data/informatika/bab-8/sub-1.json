@@ -1,0 +1,170 @@
+{
+  "id": "informatika-8-1",
+  "mapel": "informatika",
+  "mapelNama": "Informatika",
+  "babNo": 8,
+  "babJudul": "Dampak Sosial Informatika (DSI)",
+  "subBabNo": 1,
+  "subBabJudul": "Media Sosial, Mengkaji Informasi (Anti-Hoaks), dan Mencegah Cyberbullying",
+  "verifikasi": false,
+  "modulPorong": "Modul pendamping Porong: belum tersedia (mengacu SIBI Kemendikbudristek 2021 + contoh lokal Sidoarjo/Porong)",
+  "cp": [
+    "Memahami ketersediaan data dan informasi lewat aplikasi media sosial, menganalisis kebenaran informasi (hoaks), menjaga etika digital, dan mencegah perundungan maya (cyberbullying)."
+  ],
+  "atp": [
+    "Menganalisis dampak positif dan negatif penggunaan media sosial bagi remaja.",
+    "Mengenali ciri-ciri berita bohong (hoaks) dan menerapkan langkah verifikasi informasi (cek fakta).",
+    "Mengidentifikasi bentuk-bentuk perundungan maya (cyberbullying) serta cara mencegah dan menanganinya.",
+    "Menjaga jejak digital dan privasi data pribadi."
+  ],
+  "kataKunci": [
+    { "istilah": "Media Sosial", "arti": "Platform digital yang memungkinkan pengguna membuat, berbagi konten, dan berinteraksi secara daring.", "contohKalimat": "Media sosial membantu UMKM Sidoarjo mempromosikan bandeng dan tas kulit." },
+    { "istilah": "Hoaks (Hoax)", "arti": "Informasi bohong, palsu, atau dimanipulasi yang disebarkan seolah-olah fakta benar.", "contohKalimat": "Saring sebelum sharing agar tidak ikut menyebarkan hoaks." },
+    { "istilah": "Cyberbullying", "arti": "Perundungan yang dilakukan secara berulang menggunakan perangkat digital/internet untuk menyakiti atau mempermalukan orang lain.", "contohKalimat": "Mengejek fisik teman di kolom komentar termasuk cyberbullying." },
+    { "istilah": "Jejak Digital", "arti": "Rekaman seluruh aktivitas seseorang di internet (unggahan, komentar, foto, riwayat) yang sulit dihapus sepenuhnya.", "contohKalimat": "Jaga jejak digital yang positif karena dapat dilihat di masa depan." }
+  ],
+  "pemantik": [
+    "Mengapa berita palsu (hoaks) yang memancing emosi marah sering menyebar jauh lebih cepat daripada berita benar?",
+    "Apa yang harus kamu lakukan jika dirimu atau temanmu mengalami cyberbullying di grup chat?"
+  ],
+  "pengertian": {
+    "istilah": "Dampak Sosial Informatika & Kewargaan Digital",
+    "definisi": "Kajian tentang bagaimana teknologi informasi dan media sosial memengaruhi cara manusia berkomunikasi, belajar, bekerja, dan bersosialisasi, serta tanggung jawab etis pengguna agar ruang digital tetap aman dan sehat.",
+    "contoh": [
+      "Pengrajin tas Tanggulangin dan penjual kue di Porong memasarkan produknya ke seluruh Indonesia lewat media sosial (dampak positif).",
+      "Pelajar memeriksa kebenaran kabar libur sekolah ke pengumuman resmi guru/web sekolah sebelum meneruskannya ke grup.",
+      "Siswa tidak mengunggah foto kartu pelajar, alamat rumah lengkap, atau jadwal bepergian keluarga ke akun publik.",
+      "Menolak ikut berkomentar kasar di media sosial dan segera melapor ke orang tua/guru BK jika melihat cyberbullying."
+    ],
+    "penerapan": "Menerapkan prinsip 'Saring sebelum Sharing', menjaga privasi data, membatasi waktu layar (screen time), dan berkomunikasi dengan empati (netiket).",
+    "kaitanKonsep": "Berkaitan erat dengan PAI Bab 7 (Generasi Digital Berkarakter) dan Bab 8 (Toleransi & Anti-Ujaran Kebencian) serta B. Inggris Chapter 5."
+  },
+  "materi": [
+    {
+      "tipe": "subjudul",
+      "judul": "A. Dampak Positif & Negatif Media Sosial"
+    },
+    {
+      "tipe": "tabel",
+      "header": ["Dampak Positif", "Dampak Negatif"],
+      "rows": [
+        ["Memudahkan komunikasi jarak jauh & kolaborasi belajar", "Kecanduan gawai (screen time berlebihan) & kurang tidur"],
+        ["Sumber belajar gratis, video tutorial, berita cepat", "Penyebaran hoaks, ujaran kebencian, dan penipuan"],
+        ["Peluang promosi usaha/UMKM dan karya kreatif", "Cyberbullying, perbandingan sosial, kurang percaya diri"],
+        ["Membangun jejaring hobi dan aksi sosial", "Kebocoran privasi data pribadi & jejak digital buruk"]
+      ]
+    },
+    {
+      "tipe": "subjudul",
+      "judul": "B. Mengenal Ciri Hoaks & Langkah Cek Fakta"
+    },
+    {
+      "tipe": "daftar",
+      "judul": "Ciri Umum Berita Hoaks",
+      "items": [
+        "Judul provokatif, sensasional, penuh HURUF KAPITAL dan tanda seru berlebihan (clickbait).",
+        "Meminta pembaca segera menyebarkan ('Sebarkan ke 10 grup sebelum dihapus!').",
+        "Tidak mencantumkan sumber resmi, tanggal jelas, atau alamat situsnya mencurigakan.",
+        "Foto atau video merupakan kejadian lama/daerah lain yang diberi keterangan palsu.",
+        "Memicu rasa takut, marah, atau kebencian terhadap kelompok tertentu."
+      ]
+    },
+    {
+      "tipe": "kotakFakta",
+      "judul": "5 Langkah Cek Fakta (Saring Sebelum Sharing)",
+      "isi": "1) Baca utuh (jangan judul saja), 2) Cek sumber & tanggal terbit, 3) Bandingkan dengan media kredibel/resmi (mis. situs pemerintah, BMKG, turnbackhoax.id), 4) Cek keaslian foto/video, 5) Jangan sebarkan jika belum yakin 100%."
+    },
+    {
+      "tipe": "subjudul",
+      "judul": "C. Cyberbullying & Prinsip Penanganannya"
+    },
+    {
+      "tipe": "daftar",
+      "judul": "Bentuk Cyberbullying yang Sering Terjadi",
+      "items": [
+        "Flaming / Harassment: mengirim pesan atau komentar kasar/menghina terus-menerus.",
+        "Denigration: menyebar gosip, fitnah, atau editan foto memalukan tentang korban.",
+        "Impersonation: membuat akun palsu mengatasnamakan orang lain untuk merusak nama baiknya.",
+        "Exclusion: sengaja mengucilkan seseorang dari grup kelas secara menyakitkan.",
+        "Outing / Doxing: membocorkan rahasia atau data pribadi (alamat/nomor HP) tanpa izin."
+      ]
+    },
+    {
+      "tipe": "daftar",
+      "judul": "Apa yang Harus Dilakukan Jika Mengalami Cyberbullying?",
+      "items": [
+        "JANGAN membalas dengan hinaan (membalas hanya memperpanjang konflik).",
+        "SIMPAN bukti (screenshot komentar/pesan, waktu, nama akun pelaku).",
+        "BLOKIR & LAPORKAN (report) akun atau konten pelaku ke platform.",
+        "CERITA & MINTA BANTUAN kepada orang tua, wali kelas, atau guru BK."
+      ]
+    }
+  ],
+  "hafalkan": [
+    "Prinsip bijak bermedia sosial: 'Saring sebelum Sharing' — baca utuh, cek sumber, bandingkan.",
+    "Ciri hoaks: judul provokatif, desakan viralkan, tanpa sumber jelas, foto lama didaur ulang.",
+    "Jejak digital bersifat permanen dan sulit dihapus sepenuhnya — berhati-hatilah sebelum mengunggah.",
+    "4 langkah hadapi cyberbullying: Jangan balas → Simpan bukti (screenshot) → Blokir & Report → Lapor orang tua/guru.",
+    "Doxing adalah tindakan menyebarkan data pribadi orang lain tanpa izin di internet."
+  ],
+  "tahukahKamu": "Di Indonesia, penyebaran berita bohong yang merugikan, pencemaran nama baik, dan perundungan/ancaman digital diatur secara hukum dalam Undang-Undang Informasi dan Transaksi Elektronik (UU ITE).",
+  "rangkuman": [
+    "Media sosial membawa banyak manfaat belajar dan ekonomi, namun perlu dikendalikan agar terhindar dari kecanduan dan risiko privasi.",
+    "Berpikir kritis dan cek fakta melindungi kita dari penipuan dan penyebaran hoaks.",
+    "Cyberbullying berdampak serius pada kesehatan mental; wajib dicegah dengan empati (netiket) dan ditangani dengan menyimpan bukti serta melapor."
+  ],
+  "sumber": [
+    {
+      "jenis": "buku",
+      "judul": "Informatika untuk SMP Kelas VIII",
+      "penulis": "Vania Natali, Mewati Ayub, Maresha Caroline Wijanto, dkk.",
+      "penerbit": "Pusat Perbukuan, BSKAP, Kemendikbudristek",
+      "tahun": 2021,
+      "halaman": "Bab 8, hlm. 221–248 (estimasi)",
+      "url": "https://buku.kemdikbud.go.id"
+    },
+    {
+      "jenis": "regulasi",
+      "judul": "Keputusan Kepala BSKAP No. 046/H/KR/2025 tentang Capaian Pembelajaran Fase D",
+      "penerbit": "Kemendikdasmen RI",
+      "tahun": 2025,
+      "halaman": "Elemen Dampak Sosial Informatika"
+    }
+  ],
+  "gambar": [],
+  "pilgan": [
+    { "id": "inf-8-1-pg1", "indikator": "Mengenal pengertian hoaks", "soal": "Informasi palsu, bohong, atau dimanipulasi yang disebarkan seolah-olah fakta benar disebut ....", "pilihan": { "A": "hoaks (hoax)", "B": "algoritma", "C": "protokol", "D": "spreadsheet" }, "kunci": "A", "pembahasan": "Hoaks dibuat untuk menipu, mencari sensasi, atau memprovokasi pembaca.", "level": "mudah" },
+    { "id": "inf-8-1-pg2", "indikator": "Mengidentifikasi dampak positif medsos", "soal": "Contoh dampak POSITIF media sosial bagi masyarakat Kabupaten Sidoarjo adalah ....", "pilihan": { "A": "menyebarkan gosip tetangga", "B": "UMKM mempromosikan bandeng presto dan tas kulit ke pembeli luar kota", "C": "siswa begadang sampai pagi menonton video", "D": "membocorkan nomor telepon teman" }, "kunci": "B", "pembahasan": "Media sosial membuka akses pemasaran digital yang luas dan hemat biaya bagi UMKM.", "level": "mudah" },
+    { "id": "inf-8-1-pg3", "indikator": "Mengenal istilah jejak digital", "soal": "Rekaman semua aktivitas seseorang di internet berupa foto, komentar, unggahan, dan riwayat pencarian disebut ....", "pilihan": { "A": "sinyal radio", "B": "kartu memori", "C": "jejak digital (digital footprint)", "D": "alamat rumah" }, "kunci": "C", "pembahasan": "Jejak digital bisa bertahan sangat lama meski unggahan asli sudah dihapus.", "level": "mudah" },
+    { "id": "inf-8-1-pg4", "indikator": "Mengenal pengertian cyberbullying", "soal": "Tindakan mengejek, mengancam, atau mempermalukan seseorang secara berulang melalui media digital/internet disebut ....", "pilihan": { "A": "coding", "B": "browsing", "C": "e-learning", "D": "cyberbullying" }, "kunci": "D", "pembahasan": "Cyberbullying adalah perundungan di ruang siber.", "level": "mudah" },
+    { "id": "inf-8-1-pg5", "indikator": "Mengenal istilah netiket", "soal": "Tata krama dan etika sopan santun saat berkomunikasi di internet disebut ....", "pilihan": { "A": "netiket (netiquette)", "B": "phishing", "C": "malware", "D": "clickbait" }, "kunci": "A", "pembahasan": "Netiket berasal dari kata network + etiquette.", "level": "mudah" },
+    { "id": "inf-8-1-pg6", "indikator": "Mengidentifikasi data pribadi sensitif", "soal": "Informasi berikut yang TIDAK BOLEH diunggah sembarangan ke akun media sosial publik adalah ....", "pilihan": { "A": "foto pemandangan matahari terbenam", "B": "foto KTP/KK, kata sandi, kode OTP, dan alamat rumah lengkap", "C": "gambar sketsa bunga buatan sendiri", "D": "ringkasan rumus matematika" }, "kunci": "B", "pembahasan": "Data pribadi sensitif rawan disalahgunakan untuk pencurian identitas dan penipuan.", "level": "mudah" },
+    { "id": "inf-8-1-pg7", "indikator": "Mengenali ciri judul hoaks", "soal": "Judul berita 'GEGER!! MINUM AIR INI LANGSUNG SEMBUH TOTAL, SEBARKAN KE 10 GRUP SEBELUM DIHAPUS!!' menunjukkan ciri ....", "pilihan": { "A": "jurnal ilmiah resmi", "B": "laporan cuaca BMKG", "C": "berita hoaks / clickbait provokatif", "D": "pengumuman resmi sekolah" }, "kunci": "C", "pembahasan": "Huruf kapital penuh, klaim bombastis, dan desakan menyebarkan adalah ciri khas hoaks.", "level": "mudah" },
+    { "id": "inf-8-1-pg8", "indikator": "Mengenal slogan anti-hoaks", "soal": "Prinsip utama sebelum meneruskan informasi di grup WhatsApp adalah ....", "pilihan": { "A": "sharing dulu, baca nanti", "B": "kirim ke semua kontak secepatnya", "C": "percaya semua yang viral", "D": "saring sebelum sharing" }, "kunci": "D", "pembahasan": "Periksa kebenaran dan manfaat berita sebelum membagikannya.", "level": "mudah" },
+    { "id": "inf-8-1-pg9", "indikator": "Mengenal jenis cyberbullying impersonation", "soal": "Membuat akun media sosial palsu memakai foto dan nama teman untuk mengirim komentar buruk disebut ....", "pilihan": { "A": "impersonation", "B": "downloading", "C": "editing", "D": "encrypting" }, "kunci": "A", "pembahasan": "Impersonation berarti menyamar sebagai orang lain untuk merusak reputasinya.", "level": "sedang" },
+    { "id": "inf-8-1-pg10", "indikator": "Mengenal istilah doxing", "soal": "Sengaja menyebarkan alamat rumah, nomor HP pribadi, atau rahasia seseorang ke internet tanpa izin dengan niat merugikan disebut ....", "pilihan": { "A": "coding", "B": "doxing / outing", "C": "blogging", "D": "vlogging" }, "kunci": "B", "pembahasan": "Doxing melanggar privasi dan membahayakan keselamatan fisik korban.", "level": "sedang" },
+    { "id": "inf-8-1-pg11", "indikator": "Mengenal cara memeriksa info bencana", "soal": "Jika beredar pesan berantai tentang gempa bumi besar yang akan terjadi besok pukul 12.00 di Sidoarjo, sumber resmi untuk memeriksa kebenarannya adalah ....", "pilihan": { "A": "komentar akun anonim di TikTok", "B": "pesan berantai tanpa nama", "C": "situs/akun resmi BMKG (dan ingat: gempa belum bisa diprediksi jam tepatnya)", "D": "grup jual beli bekas" }, "kunci": "C", "pembahasan": "BMKG adalah lembaga resmi; secara ilmiah waktu gempa bumi belum dapat diprediksi secara pasti.", "level": "sedang" },
+    { "id": "inf-8-1-pg12", "indikator": "Memahami dampak screen time berlebih", "soal": "Bermain gawai sambil tiduran hingga larut malam secara terus-menerus dapat menyebabkan ....", "pilihan": { "A": "daya ingat meningkat drastis", "B": "mata menjadi semakin tajam", "C": "stamina olahraga langsung penuh", "D": "mata lelah, gangguan tidur, dan menurunnya konsentrasi belajar" }, "kunci": "D", "pembahasan": "Cahaya biru layar dan kurang tidur mengganggu kesehatan mata serta fokus belajar.", "level": "sedang" },
+    { "id": "inf-8-1-pg13", "indikator": "Mengetahui regulasi ruang digital Indonesia", "soal": "Undang-undang di Indonesia yang mengatur etika, transaksi, serta sanksi kejahatan di ruang digital disebut ....", "pilihan": { "A": "UU ITE", "B": "UU Lalu Lintas", "C": "UU Perikanan", "D": "UU Kehutanan" }, "kunci": "A", "pembahasan": "UU ITE (Informasi dan Transaksi Elektronik) mengatur aktivitas dan perlindungan hukum di ruang siber.", "level": "sedang" },
+    { "id": "inf-8-1-pg14", "indikator": "Mengenal istilah FOMO", "soal": "Rasa cemas berlebihan karena takut ketinggalan tren atau unggahan terbaru di media sosial dikenal dengan istilah ....", "pilihan": { "A": "HTTP", "B": "FOMO (Fear of Missing Out)", "C": "CPU", "D": "HTML" }, "kunci": "B", "pembahasan": "FOMO membuat seseorang terus mengecek ponsel dan sulit fokus pada kehidupan nyata.", "level": "sedang" },
+    { "id": "inf-8-1-pg15", "indikator": "Menangani kasus cyberbullying (HOTS)", "soal": "Sari menerima pesan hinaan terus-menerus dari akun tidak dikenal di Instagram. Urutan langkah paling tepat yang harus dilakukan Sari adalah ....", "pilihan": { "A": "membalas hinaan dengan kata lebih kasar", "B": "menghapus semua bukti lalu diam saja sambil stres", "C": "tidak membalas, mengambil screenshot bukti, memblokir & melaporkan akun, lalu bercerita kepada orang tua/guru BK", "D": "mengajak teman membalas merundung akun lain" }, "kunci": "C", "pembahasan": "Empat langkah aman: jangan balas, simpan bukti, blokir & report, minta bantuan orang dewasa terpercaya.", "level": "sulit" },
+    { "id": "inf-8-1-pg16", "indikator": "Menilai peran saksi (upstander) (HOTS)", "soal": "Di grup chat kelas, dua siswa mulai mengedit foto teman menjadi meme yang memalukan. Sikap sebagai 'upstander' (saksi yang peduli) adalah ....", "pilihan": { "A": "ikut tertawa dan meneruskan meme ke grup lain", "B": "menambah stiker ejekan", "C": "menyimpan meme untuk bahan olok-olok esok hari", "D": "tidak ikut menyebarkan, mengingatkan pelaku secara baik agar berhenti, dan memberi dukungan kepada korban" }, "kunci": "D", "pembahasan": "Upstander berani menghentikan rantai perundungan dan mendukung korban.", "level": "sulit" },
+    { "id": "inf-8-1-pg17", "indikator": "Memahami bahaya 'echo chamber' / bias (HOTS)", "soal": "Mengapa kita perlu membandingkan sebuah berita di minimal 2–3 media resmi yang berbeda sebelum mempercayainya?", "pilihan": { "A": "untuk mengurangi bias, memastikan akurasi fakta, dan menghindari informasi sepihak/palsu", "B": "agar kuota internet cepat habis", "C": "supaya bisa menyalin tanpa membaca", "D": "karena semua media selalu salah" }, "kunci": "A", "pembahasan": "Cross-checking (verifikasi silang) adalah inti literasi informasi kritis.", "level": "sulit" },
+    { "id": "inf-8-1-pg18", "indikator": "Menganalisis jejak digital jangka panjang (HOTS)", "soal": "Rama menghapus komentar kasarnya 5 menit setelah mengunggahnya, lalu merasa 100% aman. Pernyataan yang tepat adalah ....", "pilihan": { "A": "benar, data internet hilang otomatis tanpa jejak", "B": "keliru, karena orang lain bisa saja sudah mengambil tangkapan layar (screenshot) atau tersimpan di server/arsip", "C": "komentar di bawah 10 menit tidak pernah terbaca", "D": "komentar kasar tidak memengaruhi reputasi" }, "kunci": "B", "pembahasan": "Prinsip utama jejak digital: sekali terkirim ke internet, kendali penuh tidak lagi di tangan kita.", "level": "sulit" },
+    { "id": "inf-8-1-pg19", "indikator": "Membedakan kode OTP yang rahasia (HOTS)", "soal": "Seseorang menelepon mengaku 'petugas bank/aplikasi' dan meminta 6 digit kode OTP yang baru masuk ke SMS ibumu. Tindakan yang tepat adalah ....", "pilihan": { "A": "segera membacakan kode OTP agar akun aman", "B": "mengirim screenshot SMS ke penelepon", "C": "menolak memberikan kode OTP kepada siapa pun dan memutus telepon", "D": "membagikan kode OTP di status WhatsApp" }, "kunci": "C", "pembahasan": "OTP (One-Time Password) adalah kunci rahasia pribadi; petugas resmi TIDAK pernah meminta OTP.", "level": "sulit" },
+    { "id": "inf-8-1-pg20", "indikator": "Mengatur keseimbangan digital (HOTS)", "soal": "Kebiasaan sehat untuk mencegah kecanduan media sosial bagi siswa SMP adalah ....", "pilihan": { "A": "membawa ponsel saat tidur dengan notifikasi penuh", "B": "membuka media sosial setiap 2 menit saat belajar", "C": "menghindari olahraga dan interaksi tatap muka", "D": "menetapkan jadwal bebas gawai saat belajar/makan/sebelum tidur serta aktif kegiatan nyata" }, "kunci": "D", "pembahasan": "Digital wellbeing menjaga keseimbangan antara aktivitas daring dan kehidupan nyata.", "level": "sulit" }
+  ],
+  "uraian": [
+    { "id": "inf-8-1-u1", "indikator": "Menuliskan dampak positif & negatif medsos", "soal": "Tuliskan kembali masing-masing 3 dampak positif dan 3 dampak negatif media sosial!", "skor": 12, "tulisKembali": true, "jumlahGaris": 4, "kunci": "Positif: komunikasi cepat, sumber belajar, promosi UMKM/karya. Negatif: kecanduan/kurang tidur, hoaks, cyberbullying/kebocoran privasi.", "pedoman": "6 poin × 2 = 12." },
+    { "id": "inf-8-1-u2", "indikator": "Menuliskan pengertian & ciri hoaks", "soal": "Tuliskan kembali pengertian hoaks beserta 4 ciri umumnya!", "skor": 12, "tulisKembali": true, "jumlahGaris": 4, "kunci": "Hoaks adalah informasi bohong/dimanipulasi seolah benar. Ciri: judul provokatif/kapital penuh, desakan sebarkan cepat, tanpa sumber jelas, foto lama didaur ulang.", "pedoman": "Pengertian (4) + 4 ciri (8)." },
+    { "id": "inf-8-1-u3", "indikator": "Menuliskan 5 langkah cek fakta", "soal": "Tuliskan kembali 5 langkah cek fakta ('Saring sebelum Sharing')!", "skor": 10, "tulisKembali": true, "jumlahGaris": 3, "kunci": "1. Baca utuh (bukan judul saja); 2. Cek sumber & tanggal; 3. Bandingkan dengan media resmi/kredibel; 4. Cek keaslian foto/video; 5. Jangan sebarkan jika belum yakin.", "pedoman": "5 × 2 poin = 10." },
+    { "id": "inf-8-1-u4", "indikator": "Menuliskan pengertian & bentuk cyberbullying", "soal": "Tuliskan kembali pengertian cyberbullying dan 3 contoh bentuknya!", "skor": 10, "tulisKembali": true, "jumlahGaris": 3, "kunci": "Cyberbullying adalah perundungan berulang lewat media digital untuk menyakiti/mempermalukan. Bentuk: flaming/harassment (hinaan), denigration (fitnah/meme), impersonation (akun palsu), doxing (sebar data pribadi).", "pedoman": "Pengertian (4) + 3 bentuk (6)." },
+    { "id": "inf-8-1-u5", "indikator": "Menuliskan 4 langkah hadapi cyberbullying", "soal": "Tuliskan kembali 4 langkah yang harus dilakukan jika mengalami cyberbullying!", "skor": 12, "tulisKembali": true, "jumlahGaris": 4, "kunci": "1. Jangan membalas dengan hinaan; 2. Simpan bukti (screenshot); 3. Blokir dan laporkan (report) akun pelaku; 4. Cerita dan minta bantuan orang tua, wali kelas, atau guru BK.", "pedoman": "Masing-masing 3 poin." },
+    { "id": "inf-8-1-u6", "indikator": "Menjelaskan jejak digital & netiket", "soal": "Tuliskan kembali pengertian jejak digital dan netiket!", "skor": 8, "tulisKembali": true, "jumlahGaris": 2, "kunci": "Jejak digital = rekaman seluruh aktivitas di internet yang sulit dihapus sepenuhnya. Netiket = etika/sopan santun berkomunikasi di internet.", "pedoman": "Masing-masing 4 poin." },
+    { "id": "inf-8-1-u7", "indikator": "Menyebutkan data pribadi yang wajib dijaga", "soal": "Sebutkan 4 data pribadi yang tidak boleh dibagikan ke akun media sosial publik!", "skor": 8, "tulisKembali": false, "jumlahGaris": 2, "kunci": "Foto KTP/KK/kartu pelajar, alamat rumah lengkap, nomor HP pribadi, kata sandi (password), kode OTP (pilih 4).", "pedoman": "Masing-masing 2 poin." },
+    { "id": "inf-8-1-u8", "indikator": "Menganalisis kasus pesan berantai", "soal": "Jika ada pesan di grup RT tentang 'besok sekolah libur karena gempa besar pukul 10.00', bagaimana cara kamu memverifikasinya?", "skor": 10, "tulisKembali": false, "jumlahGaris": 3, "kunci": "Tidak langsung menyebarkan; memeriksa pengumuman resmi wali kelas/sekolah untuk kabar libur, serta mengecek akun resmi BMKG (gempa tidak bisa diprediksi jam tepatnya).", "pedoman": "Verifikasi sekolah (5) + BMKG/sains (5)." },
+    { "id": "inf-8-1-u9", "indikator": "Menjelaskan bahaya doxing", "soal": "Mengapa tindakan doxing (menyebar alamat rumah atau nomor HP orang lain tanpa izin) sangat berbahaya?", "skor": 9, "tulisKembali": false, "jumlahGaris": 3, "kunci": "Karena dapat mengancam keamanan fisik korban, memicu teror/penipuan, merusak privasi, dan dapat dikenai sanksi hukum.", "pedoman": "Penjelasan tepat (9)." },
+    { "id": "inf-8-1-u10", "indikator": "Menyusun jadwal sehat gawai", "soal": "Tuliskan 3 aturan pribadi yang bisa kamu terapkan agar waktu penggunaan ponsel (screen time) tetap sehat!", "skor": 9, "tulisKembali": false, "jumlahGaris": 3, "kunci": "1. Tidak memakai ponsel saat jam belajar kecuali untuk mencari materi; 2. Mematikan gawai 30–60 menit sebelum tidur; 3. Meluangkan waktu olahraga dan mengobrol langsung bersama keluarga.", "pedoman": "Masing-masing 3 poin." }
+  ],
+  "suaraPengantar": "Halo warga digital cerdas! Di Bab 8 Informatika ini kita membahas Dampak Sosial Informatika: memanfaatkan media sosial secara positif, melawan hoaks, menjaga jejak digital, dan mencegah cyberbullying."
+}

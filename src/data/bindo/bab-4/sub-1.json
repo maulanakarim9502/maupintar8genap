@@ -1,0 +1,560 @@
+{
+  "id": "bindo-4-1",
+  "mapel": "bindo",
+  "mapelNama": "Bahasa Indonesia",
+  "babNo": 4,
+  "babJudul": "Mengulas Karya Fiksi",
+  "subBabNo": 1,
+  "subBabJudul": "Unsur Karya Fiksi dan Menyusun Teks Ulasan",
+  "verifikasi": false,
+  "modulPorong": "Modul pendamping Porong: belum tersedia",
+  "cp": [
+    "Mengevaluasi gagasan, pesan, dan unsur intrinsik dalam karya fiksi serta menyajikan teks ulasan/resensi secara lisan dan tertulis dengan bahasa yang santun dan objektif."
+  ],
+  "atp": [
+    "Mengidentifikasi enam unsur intrinsik karya fiksi (tema, tokoh/penokohan, latar, alur, sudut pandang, amanat).",
+    "Membedakan makna denotasi dan konotasi dalam kalimat ulasan.",
+    "Menyusun teks ulasan karya fiksi sesuai struktur (identitas, orientasi, sinopsis, analisis/penilaian, rekomendasi)."
+  ],
+  "kataKunci": [
+    {
+      "istilah": "Karya Fiksi",
+      "arti": "Cerita rekaan atau khayalan penulis (seperti cerpen, novel, dongeng) yang tetap dapat terinspirasi dari kehidupan nyata.",
+      "contohKalimat": "Novel remaja tentang persahabatan di tepi Sungai Porong termasuk karya fiksi."
+    },
+    {
+      "istilah": "Teks Ulasan (Resensi)",
+      "arti": "Teks yang berisi penilaian objektif terhadap kelebihan, kekurangan, serta isi suatu karya (buku, film, cerpen).",
+      "contohKalimat": "Teks ulasan membantu pembaca memutuskan apakah sebuah buku menarik untuk dibaca."
+    },
+    {
+      "istilah": "Denotasi",
+      "arti": "Makna kata yang sebenarnya atau lugas sesuai kamus.",
+      "contohKalimat": "Bunga mawar di halaman sekolah mulai mekar."
+    },
+    {
+      "istilah": "Konotasi",
+      "arti": "Makna kiasan atau makna tambahan yang tidak sebenarnya.",
+      "contohKalimat": "Nadia menjadi bintang kelas karena tekun belajar."
+    },
+    {
+      "istilah": "Sinopsis",
+      "arti": "Ringkasan singkat jalan cerita tanpa membocorkan akhir cerita secara berlebihan.",
+      "contohKalimat": "Sinopsis novel diletakkan sebelum bagian penilaian kelebihan buku."
+    }
+  ],
+  "pemantik": [
+    "Pernahkah kamu merekomendasikan novel atau film seru kepada temanmu? Hal apa saja yang biasanya kamu ceritakan?",
+    "Mengapa saat menulis ulasan buku kita tidak boleh hanya memuji atau hanya mengkritik tanpa alasan yang jelas?"
+  ],
+  "pengertian": {
+    "istilah": "Teks Ulasan Karya Fiksi",
+    "definisi": "Teks ulasan karya fiksi adalah tulisan yang memperkenalkan, meringkas, menelaah unsur cerita, serta menilai kelebihan dan kekurangan sebuah karya rekaan (cerpen atau novel) secara objektif dan santun agar bermanfaat bagi pembaca.",
+    "contoh": [
+      "Ulasan cerpen bertema kehidupan anak petambak bandeng di Sidoarjo pada majalah dinding SMP.",
+      "Resensi novel remaja di perpustakaan sekolah di Porong yang memuat identitas buku, sinopsis, dan keunggulan bahasa.",
+      "Tanggapan tertulis siswa setelah membaca kumpulan cerita rakyat Jawa Timur."
+    ],
+    "penerapan": "Keterampilan mengulas melatih kita berpikir kritis, menghargai karya orang lain, dan menyampaikan kritik yang membangun dengan data dari isi teks.",
+    "kaitanKonsep": "Mengulas karya fiksi berkaitan erat dengan pemahaman unsur intrinsik serta pilihan kata denotasi dan konotasi."
+  },
+  "materi": [
+    {
+      "tipe": "subjudul",
+      "isi": "1. Unsur Intrinsik Karya Fiksi"
+    },
+    {
+      "tipe": "paragraf",
+      "isi": "Sebelum mengulas sebuah cerpen atau novel, pembaca harus mengenali unsur-unsur pembangun dari dalam cerita yang disebut unsur intrinsik. Dengan memahami unsur intrinsik, penilaian kita menjadi lebih tajam, terarah, dan didukung bukti kutipan cerita."
+    },
+    {
+      "tipe": "tabel",
+      "header": ["Unsur Intrinsik", "Penjelasan", "Contoh pada Cerpen Remaja"],
+      "rows": [
+        ["Tema", "Ide pokok atau gagasan utama yang mendasari keseluruhan cerita.", "Kegigihan meraih cita-cita dan persahabatan."],
+        ["Tokoh & Penokohan", "Pelaku cerita (protagonis, antagonis, tritagonis) beserta wataknya.", "Bima (tekun, jujur), Sari (peduli), Raka (sempat iri lalu berubah)."],
+        ["Latar (Setting)", "Keterangan tempat, waktu, dan suasana terjadinya peristiwa.", "Tepi Sungai Porong, pagi hari yang sejuk, suasana haru."],
+        ["Alur (Plot)", "Rangkaian urutan peristiwa: maju, mundur, atau campuran.", "Alur maju dari awal lomba hingga pengumuman juara."],
+        ["Sudut Pandang", "Posisi pencerita: orang pertama ('aku') atau orang ketiga ('dia/nama').", "Sudut pandang orang ketiga serba tahu."],
+        ["Amanat", "Pesan moral yang ingin disampaikan penulis kepada pembaca.", "Kerja keras dan kejujuran membawa hasil terbaik."]
+      ]
+    },
+    {
+      "tipe": "subjudul",
+      "isi": "2. Struktur Teks Ulasan (Resensi)"
+    },
+    {
+      "tipe": "daftar",
+      "items": [
+        "Identitas Karya: judul buku/cerpen, penulis, penerbit, tahun terbit, dan jumlah halaman.",
+        "Orientasi: pengenalan umum tentang karya, siapa penulisnya, dan gambaran besar daya tariknya.",
+        "Sinopsis: ringkasan singkat isi cerita secara runtut (hindari membocorkan akhir cerita penting).",
+        "Analisis / Evaluasi (Penilaian): uraian kelebihan dan kekurangan karya berdasarkan bukti unsur cerita, bahasa, atau ilustrasi.",
+        "Rekomendasi / Simpulan: saran kepada calon pembaca (misalnya cocok untuk pelajar SMP) dan ajakan membaca."
+      ]
+    },
+    {
+      "tipe": "subjudul",
+      "isi": "3. Contoh Teks Bacaan Pendek & Ulasan Ringkas"
+    },
+    {
+      "tipe": "dialog",
+      "judul": "Cuplikan Cerpen: 'Perahu Kertas di Sungai Porong'",
+      "isi": "Pagi itu kabut tipis menggantung di atas Sungai Porong. Dimas merapikan sketsa perahu dari kertas bekas sambil menunggu adiknya siap berangkat sekolah. Meskipun sepedanya sudah tua, semangat Dimas tak pernah padam. Ia ingin suatu hari merancang jembatan yang kokoh untuk desanya."
+    },
+    {
+      "tipe": "paragraf",
+      "isi": "Pada cuplikan tersebut, frasa 'semangat Dimas tak pernah padam' menggunakan makna konotasi (kiasan) yang berarti semangatnya selalu menyala dan pantang menyerah. Sementara kalimat 'kabut tipis menggantung di atas Sungai Porong' menggambarkan latar tempat dan suasana pagi yang tenang."
+    },
+    {
+      "tipe": "subjudul",
+      "isi": "4. Diksi: Denotasi vs Konotasi"
+    },
+    {
+      "tipe": "tabel",
+      "header": ["Kata / Frasa", "Kalimat Denotasi (Sebenarnya)", "Kalimat Konotasi (Kiasan)"],
+      "rows": [
+        ["Ringan tangan", "Tangan adik terasa ringan setelah perban dilepas.", "Rina dikenal ringan tangan karena suka menolong tetangga."],
+        ["Bintang", "Malam ini banyak bintang di langit Sidoarjo.", "Dimas menjadi bintang lapangan pada lomba futsal SMP."],
+        ["Buah hati", "Dokter memeriksa buah hati (tidak lazim secara medis).", "Ibu sangat menyayangi buah hatinya."]
+      ]
+    }
+  ],
+  "hafalkan": [
+    "Karya fiksi adalah cerita rekaan (cerpen, novel, dongeng); nonfiksi adalah tulisan berdasarkan fakta.",
+    "Enam unsur intrinsik karya fiksi: (1) tema, (2) tokoh & penokohan, (3) latar, (4) alur, (5) sudut pandang, (6) amanat.",
+    "Jenis watak tokoh: protagonis (baik/utama), antagonis (penentang/konflik), tritagonis (penengah/pendukung).",
+    "Struktur teks ulasan: Identitas karya → Orientasi → Sinopsis → Evaluasi (kelebihan & kekurangan) → Rekomendasi.",
+    "Denotasi adalah makna sebenarnya (lugas); konotasi adalah makna kiasan (tidak sebenarnya).",
+    "Penilaian dalam ulasan harus objektif (disertai bukti teks), seimbang (kelebihan & kekurangan), dan berbahasa santun."
+  ],
+  "tahukahKamu": "Kata 'resensi' berasal dari bahasa Latin 'revidere' atau 'recensere' yang berarti melihat kembali, menimbang, atau menilai suatu karya secara cermat!",
+  "rangkuman": [
+    "Karya fiksi dibangun oleh unsur intrinsik: tema, tokoh/penokohan, latar, alur, sudut pandang, dan amanat.",
+    "Teks ulasan tersusun atas identitas karya, orientasi, sinopsis, evaluasi/penilaian, dan rekomendasi.",
+    "Pengulas wajib menggunakan bahasa santun, objektif, serta mampu membedakan kata bermakna denotasi dan konotasi."
+  ],
+  "sumber": [
+    {
+      "jenis": "buku",
+      "judul": "Bahasa Indonesia untuk SMP Kelas VIII",
+      "penulis": "Maya Lestari Gusfitri dan Elly Delfia",
+      "penerbit": "Pusat Perbukuan, BSKAP, Kemendikbudristek",
+      "tahun": 2021,
+      "halaman": "105–134 (estimasi)",
+      "url": "https://buku.kemdikbud.go.id"
+    },
+    {
+      "jenis": "regulasi",
+      "judul": "Capaian Pembelajaran Fase D — Keputusan Kepala BSKAP No. 046/H/KR/2025",
+      "penerbit": "Kemendikdasmen",
+      "tahun": 2025,
+      "halaman": "Lampiran Bahasa Indonesia"
+    },
+    {
+      "jenis": "modul-lokal",
+      "judul": "Modul pendamping Porong: belum tersedia",
+      "penerbit": "Belum diunggah",
+      "tahun": "-",
+      "halaman": "-"
+    }
+  ],
+  "gambar": [
+    {
+      "file": "",
+      "caption": "Ilustrasi siswa SMP membaca buku fiksi dan mencatat poin ulasan di perpustakaan sekolah.",
+      "alt": "Rencana ilustrasi meja baca perpustakaan sekolah dengan novel dan buku catatan",
+      "prompt": "Clean semi-realistic educational illustration of a tidy Indonesian junior high school library reading desk with an open storybook, notebook, pen, bookmark, and small stack of colorful books on a pure white background, crisp outlines, no text, no logos.",
+      "model": "gemini-3.1-flash-lite-image",
+      "dibuatAI": true,
+      "statusCek": "belum-dibuat",
+      "catatanCek": "Prompt siap dijalankan melalui scripts/generate-images.mjs.",
+      "tersedia": false
+    }
+  ],
+  "pilgan": [
+    {
+      "id": "bi-4-1-pg1",
+      "indikator": "Membedakan karya fiksi dan nonfiksi",
+      "soal": "Berikut ini yang termasuk contoh karya fiksi adalah ....",
+      "pilihan": {
+        "A": "kamus bahasa dan ensiklopedia",
+        "B": "laporan praktikum IPA",
+        "C": "novel, cerpen, dan dongeng",
+        "D": "buku panduan perakitan mesin"
+      },
+      "kunci": "C",
+      "pembahasan": "Novel, cerpen, dan dongeng merupakan cerita rekaan (fiksi), sedangkan lainnya adalah teks nonfiksi.",
+      "level": "mudah"
+    },
+    {
+      "id": "bi-4-1-pg2",
+      "indikator": "Mengidentifikasi unsur intrinsik tema",
+      "soal": "Ide pokok atau gagasan utama yang mendasari keseluruhan isi sebuah cerita fiksi disebut ....",
+      "pilihan": {
+        "A": "latar",
+        "B": "alur",
+        "C": "amanat",
+        "D": "tema"
+      },
+      "kunci": "D",
+      "pembahasan": "Tema adalah gagasan pokok yang mengikat seluruh peristiwa dalam cerita.",
+      "level": "mudah"
+    },
+    {
+      "id": "bi-4-1-pg3",
+      "indikator": "Mengidentifikasi unsur amanat",
+      "soal": "Pesan moral yang ingin disampaikan pengarang kepada pembaca melalui ceritanya disebut ....",
+      "pilihan": {
+        "A": "amanat",
+        "B": "sudut pandang",
+        "C": "identitas buku",
+        "D": "orientasi"
+      },
+      "kunci": "A",
+      "pembahasan": "Amanat berisi nasihat atau pesan kebaikan yang dapat dipetik dari cerita.",
+      "level": "mudah"
+    },
+    {
+      "id": "bi-4-1-pg4",
+      "indikator": "Memahami arti denotasi",
+      "soal": "Makna kata yang sebenarnya atau lugas sesuai kamus disebut makna ....",
+      "pilihan": {
+        "A": "konotasi",
+        "B": "denotasi",
+        "C": "kiasan",
+        "D": "figuratif"
+      },
+      "kunci": "B",
+      "pembahasan": "Denotasi adalah makna asli/sebenarnya, sedangkan konotasi adalah makna kiasan.",
+      "level": "mudah"
+    },
+    {
+      "id": "bi-4-1-pg5",
+      "indikator": "Mengenal sinopsis dalam teks ulasan",
+      "soal": "Ringkasan singkat jalan cerita sebuah novel dalam teks ulasan disebut ....",
+      "pilihan": {
+        "A": "indeks",
+        "B": "glosarium",
+        "C": "sinopsis",
+        "D": "daftar pustaka"
+      },
+      "kunci": "C",
+      "pembahasan": "Sinopsis memuat ringkasan garis besar alur cerita tanpa membocorkan akhir cerita penting.",
+      "level": "mudah"
+    },
+    {
+      "id": "bi-4-1-pg6",
+      "indikator": "Mengidentifikasi jenis latar cerita",
+      "soal": "Perhatikan kalimat: 'Hujan rintik turun sore itu di depan Pasar Porong, membuat suasana terasa syahdu.' Unsur latar yang tampak pada kalimat tersebut adalah ....",
+      "pilihan": {
+        "A": "tempat saja",
+        "B": "waktu saja",
+        "C": "suasana saja",
+        "D": "tempat, waktu, dan suasana"
+      },
+      "kunci": "D",
+      "pembahasan": "Tempat (depan Pasar Porong), waktu (sore itu), dan suasana (syahdu/hujan rintik).",
+      "level": "sedang"
+    },
+    {
+      "id": "bi-4-1-pg7",
+      "indikator": "Mengidentifikasi sudut pandang",
+      "soal": "Cerita yang pengarangnya menggunakan kata ganti 'aku' atau 'saya' sebagai pelaku utama menggunakan sudut pandang ....",
+      "pilihan": {
+        "A": "orang pertama",
+        "B": "orang kedua",
+        "C": "orang ketiga serba tahu",
+        "D": "orang ketiga pengamat"
+      },
+      "kunci": "A",
+      "pembahasan": "Kata ganti 'aku/saya' menandakan sudut pandang orang pertama.",
+      "level": "sedang"
+    },
+    {
+      "id": "bi-4-1-pg8",
+      "indikator": "Mengurutkan struktur teks ulasan",
+      "soal": "Urutan struktur teks ulasan buku yang paling tepat adalah ....",
+      "pilihan": {
+        "A": "rekomendasi – sinopsis – identitas – evaluasi",
+        "B": "identitas – orientasi – sinopsis – evaluasi – rekomendasi",
+        "C": "sinopsis – rekomendasi – orientasi – identitas",
+        "D": "evaluasi – identitas – rekomendasi – sinopsis"
+      },
+      "kunci": "B",
+      "pembahasan": "Teks ulasan dimulai dari identitas karya, orientasi, sinopsis, evaluasi/analisis, dan ditutup rekomendasi.",
+      "level": "sedang"
+    },
+    {
+      "id": "bi-4-1-pg9",
+      "indikator": "Membedakan jenis tokoh",
+      "soal": "Tokoh yang berfungsi sebagai penengah atau pendukung yang membantu tokoh utama disebut ....",
+      "pilihan": {
+        "A": "protagonis",
+        "B": "antagonis",
+        "C": "tritagonis",
+        "D": "figuran pasif"
+      },
+      "kunci": "C",
+      "pembahasan": "Protagonis = tokoh utama/baik, antagonis = penentang, tritagonis = penengah/pendukung.",
+      "level": "sedang"
+    },
+    {
+      "id": "bi-4-1-pg10",
+      "indikator": "Mengenali kalimat bermakna konotasi",
+      "soal": "Kalimat berikut yang mengandung kata bermakna konotasi adalah ....",
+      "pilihan": {
+        "A": "Ibu membeli dua kilogram ikan bandeng segar.",
+        "B": "Meja belajar itu terbuat dari kayu jati.",
+        "C": "Halaman sekolah disapu setiap pagi.",
+        "D": "Bima menjadi anak emas pelatih karena kedisiplinannya."
+      },
+      "kunci": "D",
+      "pembahasan": "'Anak emas' bermakna kiasan (konotasi), yaitu anak yang paling disayang atau diandalkan.",
+      "level": "sedang"
+    },
+    {
+      "id": "bi-4-1-pg11",
+      "indikator": "Mengenali kalimat bermakna denotasi",
+      "soal": "Kalimat berikut yang seluruh katanya bermakna denotasi (lugas) adalah ....",
+      "pilihan": {
+        "A": "Adik memetik sekuntum bunga melati di taman.",
+        "B": "Ia banting tulang demi menyekolahkan anaknya.",
+        "C": "Jangan menjadi orang yang besar kepala saat juara.",
+        "D": "Berita itu menjadi buah bibir warga sekampung."
+      },
+      "kunci": "A",
+      "pembahasan": "Kalimat A menyatakan makna sebenarnya. 'Banting tulang', 'besar kepala', dan 'buah bibir' adalah konotasi.",
+      "level": "sedang"
+    },
+    {
+      "id": "bi-4-1-pg12",
+      "indikator": "Mengidentifikasi bagian identitas karya",
+      "soal": "Data berikut yang termasuk bagian identitas buku dalam teks ulasan adalah ....",
+      "pilihan": {
+        "A": "saran agar buku dibaca pelajar SMP",
+        "B": "judul, penulis, penerbit, tahun terbit, dan tebal halaman",
+        "C": "penilaian kekurangan cetak halaman",
+        "D": "ringkasan bab pertama sampai terakhir"
+      },
+      "kunci": "B",
+      "pembahasan": "Identitas buku memuat data bibliografi dasar karya yang diulas.",
+      "level": "sedang"
+    },
+    {
+      "id": "bi-4-1-pg13",
+      "indikator": "Mengidentifikasi jenis alur",
+      "soal": "Sebuah novel dimulai dari kisah sang tokoh saat sudah dewasa, lalu ia mengenang masa kecilnya di Sidoarjo secara panjang lebar. Alur yang digunakan adalah ....",
+      "pilihan": {
+        "A": "alur maju murni",
+        "B": "alur datar",
+        "C": "alur mundur (sorot balik)",
+        "D": "alur tanpa konflik"
+      },
+      "kunci": "C",
+      "pembahasan": "Menceritakan kembali peristiwa masa lalu dari masa kini merupakan alur mundur (flashback).",
+      "level": "sedang"
+    },
+    {
+      "id": "bi-4-1-pg14",
+      "indikator": "Mengidentifikasi kalimat evaluasi kelebihan",
+      "soal": "Manakah kalimat yang menyatakan kelebihan karya fiksi dalam bagian evaluasi?",
+      "pilihan": {
+        "A": "Sayangnya, masih ditemukan beberapa salah ketik pada bab ketiga.",
+        "B": "Novel ini diterbitkan pada tahun 2023 dengan 180 halaman.",
+        "C": "Tokoh utama tinggal bersama kakeknya di desa pesisir.",
+        "D": "Bahasa yang digunakan sangat mengalir dan ilustrasi sampulnya memikat pembaca remaja."
+      },
+      "kunci": "D",
+      "pembahasan": "Kalimat D menilai sisi positif (kelebihan) bahasa dan ilustrasi buku.",
+      "level": "sedang"
+    },
+    {
+      "id": "bi-4-1-pg15",
+      "indikator": "Menilai kesantunan kalimat kritik (HOTS)",
+      "soal": "Manakah kalimat kritik kekurangan novel yang paling santun dan objektif?",
+      "pilihan": {
+        "A": "Penyelesaian konflik pada bab akhir terasa sedikit tergesa-gesa sehingga pembaca berharap ada penjelasan lebih rinci.",
+        "B": "Novel ini sangat buruk dan penulisnya tidak bisa mengarang cerita.",
+        "C": "Jangan pernah membeli buku membosankan seperti ini karena membuang uang.",
+        "D": "Ceritanya aneh dan tidak pantas dibaca siapa pun."
+      },
+      "kunci": "A",
+      "pembahasan": "Kritik yang baik fokus pada bagian karya secara spesifik, objektif, dan tetap menghargai penulis.",
+      "level": "sulit"
+    },
+    {
+      "id": "bi-4-1-pg16",
+      "indikator": "Menganalisis watak tokoh dari stimulus (HOTS)",
+      "soal": "Bacalah kutipan: 'Meski hujan deras, Tari tetap mengayuh sepedanya mengembalikan dompet yang ditemukannya di dekat musala.' Watak Tari berdasarkan kutipan tersebut adalah ....",
+      "pilihan": {
+        "A": "ceroboh dan terburu-buru",
+        "B": "jujur dan bertanggung jawab",
+        "C": "pemalu dan penakut",
+        "D": "egois dan kikir"
+      },
+      "kunci": "B",
+      "pembahasan": "Mengembalikan barang temuan meski hujan deras membuktikan sifat jujur dan bertanggung jawab.",
+      "level": "sulit"
+    },
+    {
+      "id": "bi-4-1-pg17",
+      "indikator": "Menyimpulkan amanat dari stimulus (HOTS)",
+      "soal": "Dalam cerpen 'Perahu Kertas di Sungai Porong', Dimas tetap rajin belajar dan membuat sketsa meski sepedanya tua. Amanat yang paling tepat adalah ....",
+      "pilihan": {
+        "A": "sepeda tua sebaiknya langsung dibuang",
+        "B": "cita-cita hanya milik orang yang kaya",
+        "C": "keterbatasan fasilitas tidak boleh memadamkan semangat belajar meraih cita-cita",
+        "D": "bermain perahu kertas lebih penting dari bersekolah"
+      },
+      "kunci": "C",
+      "pembahasan": "Ketekunan Dimas di tengah kesederhanaan mengajarkan semangat pantang menyerah.",
+      "level": "sulit"
+    },
+    {
+      "id": "bi-4-1-pg18",
+      "indikator": "Mengevaluasi larangan spoiler dalam sinopsis (HOTS)",
+      "soal": "Mengapa penulis resensi sebaiknya tidak membocorkan akhir cerita rahasia (spoiler) pada bagian sinopsis?",
+      "pilihan": {
+        "A": "agar tulisan resensi menjadi sulit dipahami",
+        "B": "karena penulis resensi belum membaca bukunya",
+        "C": "supaya harga buku menjadi lebih mahal",
+        "D": "agar rasa penasaran dan kenikmatan membaca calon pembaca tetap terjaga"
+      },
+      "kunci": "D",
+      "pembahasan": "Sinopsis cukup memberi gambaran konflik utama agar calon pembaca tertarik membaca karya aslinya.",
+      "level": "sulit"
+    },
+    {
+      "id": "bi-4-1-pg19",
+      "indikator": "Membedakan bagian orientasi dan rekomendasi (HOTS)",
+      "soal": "Kalimat 'Buku ini sangat direkomendasikan bagi siswa SMP yang menyukai kisah petualangan alam dan nilai persahabatan' tepat diletakkan pada bagian ....",
+      "pilihan": {
+        "A": "rekomendasi / penutup",
+        "B": "identitas buku",
+        "C": "sinopsis awal",
+        "D": "daftar isi"
+      },
+      "kunci": "A",
+      "pembahasan": "Kalimat saran sasaran pembaca merupakan ciri khas bagian rekomendasi di akhir teks ulasan.",
+      "level": "sulit"
+    },
+    {
+      "id": "bi-4-1-pg20",
+      "indikator": "Menganalisis makna konotasi dalam kalimat ulasan (HOTS)",
+      "soal": "Dalam sebuah resensi tertulis: 'Sayangnya, beberapa dialog antartokoh terasa kaku dan dingin.' Maksud kata 'dingin' pada kalimat tersebut adalah ....",
+      "pilihan": {
+        "A": "suhu ruangan tokoh berada di bawah nol derajat",
+        "B": "percakapan kurang hangat dan kurang menyentuh emosi pembaca",
+        "C": "cerita terjadi di negara bersalju",
+        "D": "kertas buku terasa lembap saat dipegang"
+      },
+      "kunci": "B",
+      "pembahasan": "Kata 'dingin' dipakai secara konotatif untuk menggambarkan dialog yang kurang hidup/emosional.",
+      "level": "sulit"
+    }
+  ],
+  "uraian": [
+    {
+      "id": "bi-4-1-u1",
+      "indikator": "Menuliskan pengertian teks ulasan dan contohnya",
+      "soal": "Tuliskan kembali pengertian teks ulasan karya fiksi serta sebutkan 3 contoh karya yang dapat diulas!",
+      "skor": 10,
+      "tulisKembali": true,
+      "jumlahGaris": 4,
+      "kunci": "Teks ulasan karya fiksi adalah tulisan yang memperkenalkan, meringkas, menelaah unsur cerita, serta menilai kelebihan dan kekurangan sebuah karya rekaan secara objektif dan santun. Contoh karya: cerpen, novel, dongeng/cerita rakyat, film fiksi.",
+      "pedoman": "Pengertian lengkap (7 poin) + 3 contoh (3 poin)."
+    },
+    {
+      "id": "bi-4-1-u2",
+      "indikator": "Menyebutkan 6 unsur intrinsik karya fiksi",
+      "soal": "Tuliskan kembali 6 unsur intrinsik karya fiksi beserta penjelasan singkat masing-masing!",
+      "skor": 12,
+      "tulisKembali": true,
+      "jumlahGaris": 6,
+      "kunci": "(1) Tema: ide pokok cerita; (2) Tokoh & penokohan: pelaku dan wataknya; (3) Latar: tempat, waktu, suasana; (4) Alur: urutan peristiwa; (5) Sudut pandang: posisi pencerita; (6) Amanat: pesan moral.",
+      "pedoman": "Setiap unsur + penjelasan benar = 2 poin (6 x 2 = 12 poin)."
+    },
+    {
+      "id": "bi-4-1-u3",
+      "indikator": "Menuliskan struktur teks ulasan",
+      "soal": "Tuliskan kembali 5 bagian struktur teks ulasan secara berurutan!",
+      "skor": 10,
+      "tulisKembali": true,
+      "jumlahGaris": 4,
+      "kunci": "(1) Identitas karya, (2) Orientasi, (3) Sinopsis, (4) Analisis/Evaluasi (kelebihan dan kekurangan), (5) Rekomendasi/Simpulan.",
+      "pedoman": "Setiap bagian benar dan urut = 2 poin (5 x 2 = 10 poin)."
+    },
+    {
+      "id": "bi-4-1-u4",
+      "indikator": "Membedakan protagonis, antagonis, tritagonis",
+      "soal": "Tuliskan kembali perbedaan antara tokoh protagonis, antagonis, dan tritagonis!",
+      "skor": 9,
+      "tulisKembali": true,
+      "jumlahGaris": 3,
+      "kunci": "Protagonis adalah tokoh utama/berwatak baik. Antagonis adalah tokoh penentang yang memicu konflik. Tritagonis adalah tokoh penengah atau pendukung.",
+      "pedoman": "Masing-masing 3 poin (3 x 3 = 9 poin)."
+    },
+    {
+      "id": "bi-4-1-u5",
+      "indikator": "Membedakan denotasi dan konotasi",
+      "soal": "Tuliskan kembali pengertian makna denotasi dan makna konotasi!",
+      "skor": 8,
+      "tulisKembali": true,
+      "jumlahGaris": 3,
+      "kunci": "Denotasi adalah makna kata yang sebenarnya/lugas sesuai kamus. Konotasi adalah makna kiasan atau makna tambahan yang tidak sebenarnya.",
+      "pedoman": "Denotasi (4 poin) + konotasi (4 poin)."
+    },
+    {
+      "id": "bi-4-1-u6",
+      "indikator": "Menuliskan prinsip penilaian ulasan",
+      "soal": "Tuliskan kembali 3 syarat penilaian yang baik saat menulis teks ulasan!",
+      "skor": 9,
+      "tulisKembali": true,
+      "jumlahGaris": 3,
+      "kunci": "(1) Objektif dan disertai bukti dari teks; (2) Seimbang antara kelebihan dan kekurangan; (3) Menggunakan bahasa yang santun dan membangun.",
+      "pedoman": "Setiap syarat benar = 3 poin."
+    },
+    {
+      "id": "bi-4-1-u7",
+      "indikator": "Membuat kalimat denotasi dan konotasi",
+      "soal": "Buatlah masing-masing 1 kalimat denotasi dan 1 kalimat konotasi dari kata 'bintang'!",
+      "skor": 10,
+      "tulisKembali": false,
+      "jumlahGaris": 3,
+      "kunci": "Denotasi: Bintang berkelap-kelip di langit malam. Konotasi: Sari menjadi bintang kelas karena selalu meraih peringkat pertama.",
+      "pedoman": "Kalimat denotasi tepat (5 poin) + kalimat konotasi tepat (5 poin)."
+    },
+    {
+      "id": "bi-4-1-u8",
+      "indikator": "Memperbaiki kalimat kritik kasar",
+      "soal": "Ubahlah kalimat kritik kasar berikut menjadi kalimat santun dan objektif: 'Buku ini jelek banget, bahasanya bikin pusing dan nggak layak baca!'",
+      "skor": 10,
+      "tulisKembali": false,
+      "jumlahGaris": 3,
+      "kunci": "Contoh perbaikan: 'Beberapa istilah dalam buku ini cukup tinggi sehingga sedikit sulit dipahami pembaca pemula; akan lebih baik bila dilengkapi glosarium.'",
+      "pedoman": "Santun tanpa menyerang pribadi (5 poin) + jelas & memberi saran (5 poin)."
+    },
+    {
+      "id": "bi-4-1-u9",
+      "indikator": "Menentukan unsur intrinsik cuplikan cerita",
+      "soal": "Dari cuplikan: 'Sore hari di tepi tambak bandeng, aku membantu ayah menebar pakan sambil mendengarkan nasihatnya tentang kesabaran.' Tentukan latar tempat, latar waktu, dan sudut pandangnya!",
+      "skor": 9,
+      "tulisKembali": false,
+      "jumlahGaris": 3,
+      "kunci": "Latar tempat: tepi tambak bandeng. Latar waktu: sore hari. Sudut pandang: orang pertama ('aku').",
+      "pedoman": "Masing-masing 3 poin (3 x 3 = 9 poin)."
+    },
+    {
+      "id": "bi-4-1-u10",
+      "indikator": "Menulis paragraf rekomendasi buku",
+      "soal": "Tulislah 1 paragraf singkat (3–4 kalimat) berisi rekomendasi sebuah buku cerita atau novel yang pernah kamu baca untuk teman kelas VIII!",
+      "skor": 13,
+      "tulisKembali": false,
+      "jumlahGaris": 5,
+      "kunci": "Contoh: Menyebut judul buku, 1–2 alasan menarik/kelebihan, sasaran pembaca, dan kalimat ajakan dengan ejaan baku.",
+      "pedoman": "Judul & alasan jelas (5 poin), sasaran pembaca (4 poin), ejaan & kesantunan bahasa (4 poin)."
+    }
+  ],
+  "suaraPengantar": "Suka membaca cerpen atau novel? Sekarang kita belajar mengenali enam unsur intrinsik karya fiksi, membedakan denotasi dan konotasi, serta menyusun teks ulasan yang santun."
+}

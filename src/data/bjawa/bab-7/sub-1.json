@@ -1,0 +1,541 @@
+{
+  "id": "bjawa-7-1",
+  "mapel": "bjawa",
+  "mapelNama": "Bahasa Jawa (Muatan Lokal Jawa Timur)",
+  "babNo": 7,
+  "babJudul": "Wulangan 7: Kepahlawanan (Crita Wayang lan Aksara Murda)",
+  "subBabNo": 1,
+  "subBabJudul": "Crita Wayang Ramayana/Mahabharata lan Panulisan Aksara Murda",
+  "verifikasi": false,
+  "modulPorong": "Modul pendamping Porong: belum tersedia (mengacu buku Kirtya Basa VIII Dinas Pendidikan Provinsi Jawa Timur)",
+  "cp": [
+    "Memahami unsur intrinsik, tokoh, watak, dan nilai kepahlawanan dalam teks cerita wayang (Ramayana/Mahabharata).",
+    "Membaca dan menulis kata/kalimat sederhana berhuruf Jawa yang menerapkan aksara murda dengan tepat."
+  ],
+  "atp": [
+    "Mengidentifikasi unsur intrinsik dan nilai keteladanan dalam lakon wayang (seperti Pandhawa, Anoman, lan Resi Jatayu).",
+    "Mengenali delapan aksara murda dalam aksara Jawa (Na, Ka, Ta, Sa, Pa, Nya, Ga, Ba).",
+    "Menerapkan aturan (paugeran) penulisan aksara murda untuk nama diri, gelar, nama tempat, dan lembaga."
+  ],
+  "kataKunci": [
+    {
+      "istilah": "Wayang kulit",
+      "arti": "Seni pertunjukan tradhisional Jawa kang diakoni UNESCO, nggunakake boneka kulit lan dilakokake dening dhalang.",
+      "contohKalimat": "Ing Sidoarjo asring digelar pagelaran wayang kulit nalika acara ruwat desa."
+    },
+    {
+      "istilah": "Pandhawa Lima",
+      "arti": "Lima sedulur satriya ing epos Mahabharata kang nduweni watak luhur: Puntadewa, Werkudara, Janaka, Nakula, lan Sadewa.",
+      "contohKalimat": "Watake Pandhawa Lima dadi patuladhan babagan kejujuran lan kepahlawanan."
+    },
+    {
+      "istilah": "Resi Jatayu",
+      "arti": "Manuk garudha gagah ing crita Ramayana kang rela ngorbanake nyawane kanggo nulungi Dewi Sinta saka Rahwana.",
+      "contohKalimat": "Resi Jatayu minangka simbol pahlawan sejati sing mbela bebener."
+    },
+    {
+      "istilah": "Aksara Murda",
+      "arti": "Aksara kapital (pakurmatan) ing tata tulis aksara Jawa kang cacahe ana wolu (Na, Ka, Ta, Sa, Pa, Nya, Ga, Ba).",
+      "contohKalimat": "Jeneng kutha Sidoarjo lan Porong ditulis nganggo aksara murda minangka pakurmatan."
+    },
+    {
+      "istilah": "Paugeran",
+      "arti": "Aturan utawa kaidah baku kang kudu ditaati nalika nulis aksara Jawa utawa tembang.",
+      "contohKalimat": "Miturut paugeran, aksara murda ora kena dadi sesigeging wanda (huruf mati ing pungkasan)."
+    }
+  ],
+  "pemantik": [
+    "Tokoh wayang apa sing paling kokngerteni lan watak becik apa sing bisa dituladhani saka tokoh iku?",
+    "Ing basa Indonesia kita nggunakake huruf kapital kanggo nulis jeneng kutha kaya Porong lan Sidoarjo. Kepriye carane nulis ing aksara Jawa?",
+    "Apa bedane fungsi huruf kapital basa Indonesia karo aksara murda ing aksara Jawa?"
+  ],
+  "pengertian": {
+    "istilah": "Crita Wayang lan Aksara Murda",
+    "definisi": "Crita wayang yaiku crita klasik tradhisional kang sumber utamane saka epos Ramayana lan Mahabharata sarta ngemot piwulang moral lan kepahlawanan. Dene aksara murda yaiku aksara pakurmatan (mirip huruf kapital) ing aksara Jawa kang digunakake kanggo nulis jeneng wong, gelar, panggonan, lan lembaga.",
+    "contoh": [
+      "Lakon 'Jatayu Nulungi Sinta' lan 'Anoman Duta' saka epos Ramayana.",
+      "Lakon 'Pandhawa Lima' lan 'Gathutkaca Gugur' saka epos Mahabharata.",
+      "Panulisan jeneng panggonan kayata 'Porong' (nganggo murda Pa), 'Sidoarjo' (nganggo murda Sa), lan 'Prabu Kresna' (nganggo murda Pa lan Ka)."
+    ],
+    "penerapan": "Nilai kepahlawanan wayang bisa ditrapake dadi semangat jujur, wani mbela bebener, lan gotong royong ing sekolah. Penguasaan aksara murda migunani nalika maca papan jeneng dalan lan bangunan ing Jawa Timur.",
+    "kaitanKonsep": "Berhubungan dengan pelestarian warisan budaya Nusantara (Pendidikan Pancasila) dan unsur intrinsik cerita fiksi (Bahasa Indonesia)."
+  },
+  "materi": [
+    {
+      "tipe": "subjudul",
+      "judul": "1. Tokoh lan Watak Kepahlawanan ing Crita Wayang"
+    },
+    {
+      "tipe": "tabel",
+      "judul": "Tuladha Tokoh Wayang lan Patuladhane",
+      "header": ["Tokoh", "Asal Epos", "Kasatriyan / Papan", "Watak Utama"],
+      "rows": [
+        ["Puntadewa (Yudhistira)", "Mahabharata", "Amarta", "Jujur, sabar, adil, ora tau goroh."],
+        ["Werkudara (Bima)", "Mahabharata", "Jodhipati", "Kendel (wani), teges, setya, mbela sing lemah."],
+        ["Janaka (Arjuna)", "Mahabharata", "Madukara", "Alus budine, pinter manah, tekun sinau."],
+        ["Nakula & Sadewa", "Mahabharata", "Sawojajar & Bumi Retawu", "Wicaksana, pinter nambani, setya marang sedulur."],
+        ["Resi Jatayu", "Ramayana", "Mitra Prabu Dasarata", "Rela berkorban, setya kanca, wani nglawan angkara."],
+        ["Anoman", "Ramayana", "Kendhalisada", "Tanggung jawab, tangkas, pinter, setya marang Rama."]
+      ]
+    },
+    {
+      "tipe": "subjudul",
+      "judul": "2. Unsur Intrinsik Crita Wayang"
+    },
+    {
+      "tipe": "daftar",
+      "judul": "Unsur Kang Mbangun Crita Wayang",
+      "items": [
+        "Tema: gagasan pokok crita (tuladha: kepahlawanan, kesetiaan, bebener ngalahake angkara).",
+        "Paraga lan watak: tokoh-tokoh ing crita (protagonis/becik, antagonis/ala, tritagonis/panengah).",
+        "Alur (plot): urutan kedadeyan (maju, mundur, campuran).",
+        "Latar (setting): panggonan, wektu, lan swasana kedadeyan.",
+        "Amanat (piwulang): pesen moral kang bisa dijupuk dening pamaos."
+      ]
+    },
+    {
+      "tipe": "subjudul",
+      "judul": "3. Wolu (8) Aksara Murda ing Aksara Jawa"
+    },
+    {
+      "tipe": "paragraf",
+      "isi": "Ora kabeh aksara carakan (20 aksara) duwe aksara murda. Ing paugeran aksara Jawa, mung ana 8 aksara murda kang gampang diapalake nganggo jembatan keledai: Na-Ka-Ta-Sa-Pa-Nya-Ga-Ba (utawa: Nata Kasa Panya Gaba)."
+    },
+    {
+      "tipe": "tabel",
+      "judul": "Daftar 8 Aksara Murda",
+      "header": ["No", "Bunyi", "Aksara Jawa Murda", "Aksara Legena (Biasa)", "Tuladha Tembung"],
+      "rows": [
+        ["1", "Na", "ꦟ", "ꦤ", "Nakula, Negara"],
+        ["2", "Ka", "ꦑ", "ꦏ", "Kresna, Kediri"],
+        ["3", "Ta", "ꦡ", "ꦠ", "Tanggulangin, Tuban"],
+        ["4", "Sa", "ꦯ", "ꦱ", "Sidoarjo, Surabaya, Sinta"],
+        ["5", "Pa", "ꦦ", "ꦥ", "Porong, Pandhawa, Prabu"],
+        ["6", "Nya", "ꦘ", "ꦚ", "Nyai Ageng (jarang dienggo, umum nggo gelar)"],
+        ["7", "Ga", "ꦓ", "ꦒ", "Gathutkaca, Gresik"],
+        ["8", "Ba", "ꦨ", "ꦧ", "Bima, Blitar, Brantas"]
+      ]
+    },
+    {
+      "tipe": "kotakFakta",
+      "judul": "Paugeran (Aturan) Nulis Aksara Murda",
+      "isi": "1. Ora kanggo wiwitan ukara biasa (beda karo huruf kapital Latin), nanging kanggo pakurmatan (jeneng wong, gelar, panggonan, lembaga, jeneng gusti). 2. Cukup siji aksara murda ing saben satembung, dipilih sing paling ngarep sing duwe murda. Tuladha: 'Surabaya' cukup 'Sa' sing murda. 3. Yen aksara paling ngarep ora duwe murda, pindhah menyang aksara sabanjure sing duwe murda. Tuladha: 'Malang' (Ma lan La ora duwe murda -> ora perlu murda); 'Rama' (Ra & Ma ora duwe murda); 'Jatayu' (Ja ora duwe murda -> 'Ta' ditulis murda!). 4. Aksara murda ora kena dadi sesigeging wanda (ora oleh dipangku/mati)."
+    }
+  ],
+  "hafalkan": [
+    "8 Aksara Murda: Na (ꦟ), Ka (ꦑ), Ta (ꦡ), Sa (ꦯ), Pa (ꦦ), Nya (ꦘ), Ga (ꦓ), Ba (ꦨ).",
+    "Saben satembung cukup ditulis siji aksara murda ing aksara paling ngarep sing duwe wangun murda.",
+    "Aksara murda ora kena dadi sesigeging wanda (ora kena dipangku ing pungkasan tembung).",
+    "Pandhawa Lima: Puntadewa (Amarta), Werkudara (Jodhipati), Janaka (Madukara), Nakula (Sawojajar), Sadewa (Bumi Retawu)."
+  ],
+  "tahukahKamu": "UNESCO netepake Wayang Kulit Indonesia minangka 'Masterpiece of Oral and Intangible Heritage of Humanity' (Warisan Budaya Takbenda Dunia) tanggal 7 November 2003. Ing Kabupaten Sidoarjo, gagrak (gaya) wayang sing misuwur yaiku Wayang Kulit Gagrak Jawa Timuran!",
+  "rangkuman": [
+    "Crita wayang ngemot ajaran budi pekerti lan kepahlawanan kayata kejujuran Puntadewa, kendelane Werkudara, lan pangorbanane Resi Jatayu.",
+    "Aksara murda cacahe ana 8 (Na, Ka, Ta, Sa, Pa, Nya, Ga, Ba) lan fungsine kanggo tata prunggu (pakurmatan).",
+    "Paugeran utama aksara murda: siji aksara murda saben tembung, kanggo jeneng/gelar/papan, lan ora kena dadi aksara sigeg (mati)."
+  ],
+  "sumber": [
+    {
+      "jenis": "buku",
+      "judul": "Kirtya Basa Kanggo SMP/MTs Kelas VIII",
+      "penulis": "Tim MGMP Bahasa Jawa Provinsi Jawa Timur",
+      "penerbit": "Dinas Pendidikan Provinsi Jawa Timur",
+      "tahun": 2015,
+      "halaman": "123–142 (estimasi Wulangan 7)",
+      "url": "https://dindik.jatimprov.go.id"
+    },
+    {
+      "jenis": "modul-lokal",
+      "judul": "Modul Pendamping Siswa Bahasa Jawa Kelas VIII Kecamatan Porong",
+      "penerbit": "MGMP Kecamatan Porong, Kabupaten Sidoarjo",
+      "tahun": "-",
+      "halaman": "Belum tersedia (perlu verifikasi guru)"
+    }
+  ],
+  "gambar": [],
+  "pilgan": [
+    {
+      "id": "bj-7-1-pg01",
+      "indikator": "Mengidentifikasi jumlah aksara murda",
+      "soal": "Cacahe aksara murda ing tata tulis aksara Jawa ana ....",
+      "pilihan": {
+        "A": "8 aksara",
+        "B": "5 aksara",
+        "C": "10 aksara",
+        "D": "20 aksara"
+      },
+      "kunci": "A",
+      "pembahasan": "Aksara murda cacahe ana 8, yaiku Na, Ka, Ta, Sa, Pa, Nya, Ga, lan Ba.",
+      "level": "mudah"
+    },
+    {
+      "id": "bj-7-1-pg02",
+      "indikator": "Mengidentifikasi tokoh Resi Jatayu",
+      "soal": "Paraga manuk garudha ing crita Ramayana kang rela ngorbanake nyawane kanggo nulungi Dewi Sinta saka Rahwana yaiku ....",
+      "pilihan": {
+        "A": "Anoman",
+        "B": "Resi Jatayu",
+        "C": "Gathutkaca",
+        "D": "Kumbakarna"
+      },
+      "kunci": "B",
+      "pembahasan": "Resi Jatayu yaiku mitra Prabu Dasarata kang wani nglawan Rahwana kanggo nylametake Dewi Sinta nganti gugur.",
+      "level": "mudah"
+    },
+    {
+      "id": "bj-7-1-pg03",
+      "indikator": "Mengidentifikasi kasatriyan Werkudara",
+      "soal": "Satriya Pandhawa nomer loro yaiku Werkudara (Bima). Kasatriyane Werkudara yaiku ....",
+      "pilihan": {
+        "A": "Madukara",
+        "B": "Amarta",
+        "C": "Jodhipati",
+        "D": "Sawojajar"
+      },
+      "kunci": "C",
+      "pembahasan": "Puntadewa ing Amarta, Werkudara ing Jodhipati, Janaka ing Madukara, Nakula ing Sawojajar, Sadewa ing Bumi Retawu.",
+      "level": "mudah"
+    },
+    {
+      "id": "bj-7-1-pg04",
+      "indikator": "Menentukan daftar aksara murda yang tepat",
+      "soal": "Kelompok aksara ing ngisor iki kang KABEH nduweni aksara murda yaiku ....",
+      "pilihan": {
+        "A": "Ha, Na, Ca, Ra",
+        "B": "Ma, Ga, Ba, Tha",
+        "C": "Da, Ta, Sa, Wa",
+        "D": "Na, Ka, Ta, Sa"
+      },
+      "kunci": "D",
+      "pembahasan": "Wolu aksara murda yaiku Na, Ka, Ta, Sa, Pa, Nya, Ga, Ba. Dadi Na, Ka, Ta, Sa kabeh duwe murda.",
+      "level": "sedang"
+    },
+    {
+      "id": "bj-7-1-pg05",
+      "indikator": "Menjelaskan fungsi aksara murda",
+      "soal": "Fungsi utama aksara murda ing panulisan aksara Jawa yaiku kanggo ....",
+      "pilihan": {
+        "A": "nulis tembung serapan saka basa Arab",
+        "B": "tata prunggu utawa pakurmatan (jeneng wong, gelar, panggonan, lembaga)",
+        "C": "wiwitan saben ukara biasa",
+        "D": "nulis angka lan tanggal"
+      },
+      "kunci": "B",
+      "pembahasan": "Aksara murda fungsine kanggo pakurmatan (jeneng diri, gelar, panggonan, lembaga), dudu kanggo wiwitan saben ukara biasa.",
+      "level": "mudah"
+    },
+    {
+      "id": "bj-7-1-pg06",
+      "indikator": "Menerapkan aksara murda pada kata Porong",
+      "soal": "Nalika nulis jeneng Kecamatan 'Porong' nganggo aksara Jawa, aksara kang ditulis nganggo aksara murda yaiku ....",
+      "pilihan": {
+        "A": "Pa (ꦦ)",
+        "B": "Ra",
+        "C": "Nga",
+        "D": "ora ana sing murda"
+      },
+      "kunci": "A",
+      "pembahasan": "Tembung 'Porong' diwiwiti aksara Pa, lan Pa nduweni wangun aksara murda (ꦦ).",
+      "level": "mudah"
+    },
+    {
+      "id": "bj-7-1-pg07",
+      "indikator": "Menerapkan aksara murda pada kata Jatayu",
+      "soal": "Ing tembung 'Jatayu', aksara Ja ora duwe aksara murda. Miturut paugeran, aksara kang ditulis nganggo aksara murda yaiku ....",
+      "pilihan": {
+        "A": "Ja",
+        "B": "Ya",
+        "C": "kabeh ditulis legena",
+        "D": "Ta (ꦡ)"
+      },
+      "kunci": "D",
+      "pembahasan": "Yen aksara ngarep (Ja) ora duwe murda, pindhah menyang aksara sabanjure sing duwe murda, yaiku Ta (ꦡ).",
+      "level": "sulit"
+    },
+    {
+      "id": "bj-7-1-pg08",
+      "indikator": "Memahami larangan aksara murda",
+      "soal": "Ing ngisor iki kang kalebu larangan (ora oleh ditindakake) ing paugeran aksara murda yaiku ....",
+      "pilihan": {
+        "A": "diwenehi sandhangan swara (wulu, suku, taling)",
+        "B": "digunakake kanggo nulis jeneng kutha",
+        "C": "dadi sesigeging wanda (dipangku / huruf mati pungkasan)",
+        "D": "ditulis siji saben satembung"
+      },
+      "kunci": "C",
+      "pembahasan": "Aksara murda ora kena dadi sesigeging wanda (ora kena mati/dipangku).",
+      "level": "sedang"
+    },
+    {
+      "id": "bj-7-1-pg09",
+      "indikator": "Mengidentifikasi aksara yang tidak memiliki murda",
+      "soal": "Tembung jeneng kutha ing ngisor iki kang ORA bisa ditulis nganggo aksara murda babar pisan yaiku ....",
+      "pilihan": {
+        "A": "Sidoarjo",
+        "B": "Kediri",
+        "C": "Malang",
+        "D": "Gresik"
+      },
+      "kunci": "C",
+      "pembahasan": "Ing tembung 'Malang', aksara Ma, La, lan cecak (-ng) ora ana sing duwe aksara murda.",
+      "level": "sulit"
+    },
+    {
+      "id": "bj-7-1-pg10",
+      "indikator": "Mengidentifikasi watak Puntadewa",
+      "soal": "Prabu Puntadewa (Yudhistira) kondhang minangka pambarepe Pandhawa kang nduweni watak ....",
+      "pilihan": {
+        "A": "brangasan lan gampang nesu",
+        "B": "licik lan seneng ngapusi",
+        "C": "sombong lan serakah",
+        "D": "jujur, sabar, adil, lan ora tau goroh"
+      },
+      "kunci": "D",
+      "pembahasan": "Puntadewa dikenal nduweni getih putih simbol kesucian, jujur, sabar, lan adil.",
+      "level": "mudah"
+    },
+    {
+      "id": "bj-7-1-pg11",
+      "indikator": "Mengenali simbol aksara murda Sa",
+      "soal": "Wujud aksara murda ꦯ iku muni ....",
+      "pilihan": {
+        "A": "Sa",
+        "B": "Pa",
+        "C": "Ka",
+        "D": "Ba"
+      },
+      "kunci": "A",
+      "pembahasan": "ꦯ yaiku aksara murda Sa, tuladhane kanggo nulis Sidoarjo utawa Surabaya.",
+      "level": "sedang"
+    },
+    {
+      "id": "bj-7-1-pg12",
+      "indikator": "Mengenali simbol aksara murda Ga",
+      "soal": "Kanggo nulis jeneng satriya 'Gathutkaca', aksara murda ꦓ sing digunakake muni ....",
+      "pilihan": {
+        "A": "Na",
+        "B": "Ga",
+        "C": "Ta",
+        "D": "Nya"
+      },
+      "kunci": "B",
+      "pembahasan": "ꦓ yaiku aksara murda Ga kanggo nulis tembung Gathutkaca utawa Gresik.",
+      "level": "sedang"
+    },
+    {
+      "id": "bj-7-1-pg13",
+      "indikator": "Mengidentifikasi epos sumber wayang",
+      "soal": "Crita Anoman Duta lan Rama-Sinta dijupuk saka kitab epos ....",
+      "pilihan": {
+        "A": "Mahabharata",
+        "B": "Babad Tanah Jawi",
+        "C": "Negarakertagama",
+        "D": "Ramayana"
+      },
+      "kunci": "D",
+      "pembahasan": "Lakon Rama, Sinta, Anoman, Jatayu, lan Rahwana asale saka epos Ramayana.",
+      "level": "mudah"
+    },
+    {
+      "id": "bj-7-1-pg14",
+      "indikator": "Mengidentifikasi peran dhalang",
+      "soal": "Wong kang nduweni jejibahan nglakokake wayang lan nyritakake lakon ing pagelaran wayang kulit diarani ....",
+      "pilihan": {
+        "A": "sindhen",
+        "B": "niyaga",
+        "C": "dhalang",
+        "D": "pujangga"
+      },
+      "kunci": "C",
+      "pembahasan": "Dhalang nglakokake wayang; sindhen nembang; niyaga/pengrawit nabuh gamelan.",
+      "level": "mudah"
+    },
+    {
+      "id": "bj-7-1-pg15",
+      "indikator": "Menentukan unsur intrinsik amanat",
+      "soal": "Pesen moral utawa piwulang becik kang pengin diaturake pangripta liwat crita wayang diarani ....",
+      "pilihan": {
+        "A": "alur",
+        "B": "amanat",
+        "C": "latar",
+        "D": "paraga"
+      },
+      "kunci": "B",
+      "pembahasan": "Amanat (piwulang luhur) yaiku pesen moral sing bisa dijupuk saka sawijining crita.",
+      "level": "mudah"
+    },
+    {
+      "id": "bj-7-1-pg16",
+      "indikator": "Mengidentifikasi paraga antagonis",
+      "soal": "Ing crita Ramayana, Prabu Rahwana (Dasamuka) kang nyulik Dewi Sinta nduweni peran minangka paraga ....",
+      "pilihan": {
+        "A": "antagonis",
+        "B": "protagonis",
+        "C": "tritagonis",
+        "D": "figuran"
+      },
+      "kunci": "A",
+      "pembahasan": "Paraga antagonis yaiku tokoh kang nduweni watak ala lan dadi mungsuh tokoh utama (protagonis).",
+      "level": "mudah"
+    },
+    {
+      "id": "bj-7-1-pg17",
+      "indikator": "Menerapkan aturan satu murda per kata",
+      "soal": "Ing tembung 'Surabaya', aksara Sa lan Ba padha-padha duwe aksara murda. Miturut paugeran umum, cara nulis sing bener yaiku ....",
+      "pilihan": {
+        "A": "mung aksara Sa sing ditulis murda",
+        "B": "loro-lorone kudu ditulis murda kabeh",
+        "C": "mung aksara Ba sing ditulis murda",
+        "D": "ora oleh nganggo aksara murda"
+      },
+      "kunci": "A",
+      "pembahasan": "Miturut paugeran umum, cukup siji aksara murda saben satembung, dipilih sing paling ngarep (Sa).",
+      "level": "sedang"
+    },
+    {
+      "id": "bj-7-1-pg18",
+      "indikator": "Menganalisis sikap kepahlawanan pelajar",
+      "soal": "Tuladha tumindak siswa SMP ing Porong kang nuladhani watak kepahlawanan Anoman (tanggung jawab lan jujur) yaiku ....",
+      "pilihan": {
+        "A": "nyontek nalika ujian supaya bijine apik",
+        "B": "ngrampungake tugas kelompok kanthi temen lan ngakoni yen ana salah",
+        "C": "ninggalake piket kelas supaya cepet mulih",
+        "D": "ngece kanca sing beda panemu"
+      },
+      "kunci": "B",
+      "pembahasan": "Ngrampungake amanah kanthi tanggung jawab lan jujur minangka wujud nyata nuladhani watak Anoman.",
+      "level": "mudah"
+    },
+    {
+      "id": "bj-7-1-pg19",
+      "indikator": "Mengenali pengakuan UNESCO terhadap wayang",
+      "soal": "Wayang kulit Indonesia diakoni UNESCO minangka Warisan Budaya Takbenda Dunia ing tanggal ....",
+      "pilihan": {
+        "A": "17 Agustus 1945",
+        "B": "28 Oktober 1928",
+        "C": "7 November 2003",
+        "D": "2 Oktober 2009"
+      },
+      "kunci": "C",
+      "pembahasan": "Wayang diakoni UNESCO tanggal 7 November 2003 (dene 2 Oktober 2009 iku Hari Batik Nasional).",
+      "level": "sedang"
+    },
+    {
+      "id": "bj-7-1-pg20",
+      "indikator": "Mengenali gagrak wayang lokal",
+      "soal": "Gaya (gagrak) pagelaran wayang kulit tradhisional kang urip lan ngrembaka ing wilayah Sidoarjo, Mojokerto, lan Surabaya diarani ....",
+      "pilihan": {
+        "A": "Gagrak Surakarta",
+        "B": "Gagrak Yogyakarta",
+        "C": "Gagrak Banyumasan",
+        "D": "Gagrak Jawa Timuran"
+      },
+      "kunci": "D",
+      "pembahasan": "Wilayah Sidoarjo, Surabaya, Mojokerto, lan Jombang misuwur kanthi Wayang Kulit Gagrak Jawa Timuran (Wetanan).",
+      "level": "sedang"
+    }
+  ],
+  "uraian": [
+    {
+      "id": "bj-7-1-u01",
+      "indikator": "Menyebutkan 8 aksara murda",
+      "soal": "Tulis kembali 8 bunyi aksara murda ing aksara Jawa kanthi jangkep!",
+      "skor": 10,
+      "tulisKembali": true,
+      "jumlahGaris": 4,
+      "kunci": "Na (ꦟ), Ka (ꦑ), Ta (ꦡ), Sa (ꦯ), Pa (ꦦ), Nya (ꦘ), Ga (ꦓ), Ba (ꦨ).",
+      "pedoman": "Skor 10 jika 8 benar (boleh latin atau aksara Jawa); kurangi 1,25 per kekurangan."
+    },
+    {
+      "id": "bj-7-1-u02",
+      "indikator": "Menjelaskan fungsi aksara murda",
+      "soal": "Tulis kembali apa fungsine aksara murda lan apa bedane karo huruf kapital ing basa Indonesia?",
+      "skor": 10,
+      "tulisKembali": true,
+      "jumlahGaris": 5,
+      "kunci": "Aksara murda fungsine kanggo pakurmatan (jeneng wong, gelar, panggonan, lembaga). Bedane: huruf kapital Latin mesthi dienggo ing wiwitan ukara lan cacahe 26 lengkap, dene aksara murda ora kanggo wiwitan ukara biasa lan mung ana 8.",
+      "pedoman": "Skor 5 fungsi, skor 5 perbedaan yang tepat."
+    },
+    {
+      "id": "bj-7-1-u03",
+      "indikator": "Menjelaskan paugeran aksara murda",
+      "soal": "Tulis kembali 3 paugeran (aturan) utama panulisan aksara murda!",
+      "skor": 10,
+      "tulisKembali": true,
+      "jumlahGaris": 5,
+      "kunci": "1) Digunakake kanggo pakurmatan (jeneng/gelar/papan/lembaga), 2) Cukup siji aksara murda saben satembung (dipilih sing paling ngarep), 3) Ora kena dadi sesigeging wanda (ora kena dipangku/mati).",
+      "pedoman": "Skor 3–4 per aturan yang benar."
+    },
+    {
+      "id": "bj-7-1-u04",
+      "indikator": "Menyebutkan Pandhawa Lima dan wataknya",
+      "soal": "Tulis kembali jeneng Pandhawa Lima kanthi runtut sarta kasatriyane!",
+      "skor": 10,
+      "tulisKembali": true,
+      "jumlahGaris": 6,
+      "kunci": "1) Puntadewa (Amarta), 2) Werkudara (Jodhipati), 3) Janaka (Madukara), 4) Nakula (Sawojajar), 5) Sadewa (Bumi Retawu).",
+      "pedoman": "Skor 2 per tokoh + kasatriyan yang benar."
+    },
+    {
+      "id": "bj-7-1-u05",
+      "indikator": "Menjelaskan unsur intrinsik wayang",
+      "soal": "Tulis kembali 5 unsur intrinsik kang mbangun crita wayang lan jlentrehna cekak!",
+      "skor": 10,
+      "tulisKembali": true,
+      "jumlahGaris": 6,
+      "kunci": "Tema (gagasan pokok), Paraga & watak (tokoh lan sipate), Alur (urutan crita), Latar (papan/wektu/swasana), Amanat (pesen moral).",
+      "pedoman": "Skor 2 per unsur dan penjelasan."
+    },
+    {
+      "id": "bj-7-1-u06",
+      "indikator": "Menentukan nilai kepahlawanan Resi Jatayu",
+      "soal": "Tulis kembali nilai kepahlawanan apa sing bisa dituladhani saka Resi Jatayu ing crita Ramayana?",
+      "skor": 10,
+      "tulisKembali": true,
+      "jumlahGaris": 4,
+      "kunci": "Rela berkorban, wani mbela bebener lan wong sing lemah, setya marang kekancan, sarta ora wedi nglawan angkara murka sanajan mungsuhe luwih kuwat.",
+      "pedoman": "Skor 10 jika menyebut minimal 3 nilai luhur."
+    },
+    {
+      "id": "bj-7-1-u07",
+      "indikator": "Menentukan aksara murda pada 4 nama tempat",
+      "soal": "Tentukan aksara endi sing kudu ditulis nganggo aksara murda ing tembung: (a) Sidoarjo, (b) Tanggulangin, (c) Jatayu, (d) Malang!",
+      "skor": 12,
+      "tulisKembali": false,
+      "jumlahGaris": 5,
+      "kunci": "(a) Sidoarjo -> Sa (ꦯ), (b) Tanggulangin -> Ta (ꦡ), (c) Jatayu -> Ta (ꦡ) amarga Ja ora duwe murda, (d) Malang -> ora ana sing murda amarga Ma lan La ora duwe murda.",
+      "pedoman": "Skor 3 per kata yang tepat beserta alasan singkat."
+    },
+    {
+      "id": "bj-7-1-u08",
+      "indikator": "Menyebutkan sumber epos wayang",
+      "soal": "Tulis kembali loro kitab epos gedhe kang dadi sumber crita wayang lan sebutna siji tuladha tokoh saka saben epos!",
+      "skor": 8,
+      "tulisKembali": true,
+      "jumlahGaris": 4,
+      "kunci": "1) Ramayana (tokoh: Rama, Sinta, Anoman, Resi Jatayu, Rahwana). 2) Mahabharata (tokoh: Pandhawa Lima, Kresna, Gathutkaca, Kurawa).",
+      "pedoman": "Skor 4 per epos + contoh tokoh."
+    },
+    {
+      "id": "bj-7-1-u09",
+      "indikator": "Membedakan dhalang, sindhen, dan niyaga",
+      "soal": "Apa bedane jejibahane (tugase) dhalang, sindhen, lan niyaga ing pagelaran wayang kulit?",
+      "skor": 10,
+      "tulisKembali": false,
+      "jumlahGaris": 4,
+      "kunci": "Dhalang nglakokake wayang lan nyritakake lakon; sindhen (waranggana) nembang iringan gamelan; niyaga (pengrawit) nabuh gamelan.",
+      "pedoman": "Skor 10 jika ketiga peran benar."
+    },
+    {
+      "id": "bj-7-1-u10",
+      "indikator": "Mengusulkan cara melestarikan wayang bagi remaja",
+      "soal": "Kepriye carane pelajar SMP ing Sidoarjo supaya crita wayang tetep disenengi lan lestari ing jaman media sosial saiki? Sebutna 3 cara!",
+      "skor": 10,
+      "tulisKembali": false,
+      "jumlahGaris": 5,
+      "kunci": "1) Nggawe komik/animasi cekak babagan tokoh wayang, 2) Nonton lan mromosekake pagelaran wayang lokal liwat media sosial, 3) Melu ekstrakurikuler karawitan/seni pedalangan utawa maca crita wayang ing perpustakaan.",
+      "pedoman": "Skor 10 jika menyebutkan 3 ide kreatif dan relevan."
+    }
+  ],
+  "suaraPengantar": "Sugeng rawuh ing Wulangan pitu! Ayo sinau watak kepahlawanan tokoh wayang Pandhawa lan Resi Jatayu, uga aturan nulis wolu aksara murda ing aksara Jawa."
+}

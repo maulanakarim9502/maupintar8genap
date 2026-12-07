@@ -1,0 +1,137 @@
+{
+  "id": "ips-4-1",
+  "mapel": "ips",
+  "mapelNama": "Ilmu Pengetahuan Sosial (IPS)",
+  "babNo": 4,
+  "babJudul": "Tema 4: Pembangunan Perekonomian Indonesia",
+  "subBabNo": 1,
+  "subBabJudul": "Perekonomian Nasional, Ekspor–Impor, dan Ekonomi Lokal",
+  "verifikasi": false,
+  "modulPorong": "Modul pendamping Porong: belum tersedia",
+  "cp": [
+    "Memahami upaya pembangunan perekonomian Indonesia, perdagangan internasional (ekspor–impor), kerja sama ekonomi, serta peran UMKM dan potensi ekonomi lokal."
+  ],
+  "atp": [
+    "Menjelaskan konsep perdagangan internasional (ekspor, impor, devisa, neraca perdagangan).",
+    "Mengidentifikasi faktor pendorong dan hambatan perdagangan antarnegara.",
+    "Menganalisis potensi ekonomi kreatif dan UMKM Kabupaten Sidoarjo (tambak bandeng, udang, kerupuk, petis, tas/sepatu Tanggulangin)."
+  ],
+  "kataKunci": [
+    { "istilah": "Ekspor", "arti": "Kegiatan menjual atau mengirim barang dan jasa dari dalam negeri ke luar negeri.", "contohKalimat": "Indonesia mengekspor produk perikanan olahan dan kerajinan ke berbagai negara." },
+    { "istilah": "Impor", "arti": "Kegiatan membeli atau mendatangkan barang dan jasa dari luar negeri ke dalam negeri.", "contohKalimat": "Beberapa bahan mesin pabrik masih diperoleh melalui impor." },
+    { "istilah": "Devisa", "arti": "Alat pembayaran luar negeri (seperti mata uang asing/dolar) yang diterima negara, salah satunya dari ekspor.", "contohKalimat": "Peningkatan ekspor UMKM menambah devisa negara." },
+    { "istilah": "UMKM", "arti": "Usaha Mikro, Kecil, dan Menengah yang menjadi tulang punggung perekonomian rakyat.", "contohKalimat": "Sentra kerupuk udang dan tas kulit Tanggulangin di Sidoarjo banyak dijalankan pelaku UMKM." },
+    { "istilah": "Ekonomi Kreatif", "arti": "Kegiatan ekonomi yang mengutamakan ide, kreativitas, keterampilan, dan inovasi.", "contohKalimat": "Pengemasan modern bandeng presto dan batik tulis merupakan bagian ekonomi kreatif." }
+  ],
+  "pemantik": [
+    "Pernahkah kamu melihat oleh-oleh khas Sidoarjo seperti bandeng asap, kerupuk udang, atau tas kulit Tanggulangin dijual secara daring ke luar kota?",
+    "Mengapa suatu negara tetap melakukan perdagangan dengan negara lain meskipun sudah kaya sumber daya alam?"
+  ],
+  "pengertian": {
+    "istilah": "Perdagangan Internasional dan Pembangunan Ekonomi",
+    "definisi": "Perdagangan internasional adalah pertukaran barang dan jasa yang dilakukan penduduk/lembaga suatu negara dengan negara lain atas dasar kesepakatan bersama melalui kegiatan ekspor dan impor untuk meningkatkan kesejahteraan dan pembangunan ekonomi nasional.",
+    "contoh": [
+      "Potensi perikanan tambak Sidoarjo: budidaya ikan bandeng dan udang yang diolah menjadi bandeng presto, bandeng asap, kerupuk udang, dan petis.",
+      "Sentra industri kecil menengah (IKM) tas, sepatu, dan dompet kulit di Tanggulangin, Sidoarjo (berdekatan dengan Kecamatan Porong).",
+      "Kegiatan perdagangan sehari-hari di Pasar Porong yang menyalurkan hasil pertanian, perikanan, dan kerajinan ke konsumen."
+    ],
+    "penerapan": "Pelajar dapat mendukung ekonomi nasional dengan mencintai produk lokal, belajar literasi keuangan (menabung, membedakan kebutuhan vs keinginan), dan melatih jiwa kewirausahaan kreatif.",
+    "kaitanKonsep": "Potensi ekonomi Sidoarjo sangat dipengaruhi kondisi geografisnya sebagai daerah delta pesisir (IPS & IPA) serta didukung nilai pengolahan pangan (Prakarya)."
+  },
+  "materi": [
+    { "tipe": "gambarRef", "gambarIndex": 0 },
+    { "tipe": "subjudul", "isi": "1. Ekspor, Impor, dan Neraca Perdagangan" },
+    {
+      "tipe": "tabel",
+      "header": ["Konsep", "Pengertian", "Dampak / Kondisi"],
+      "rows": [
+        ["Ekspor", "Menjual barang/jasa ke luar negeri (pelaku: eksportir).", "Menghasilkan devisa, memperluas pasar, membuka lapangan kerja."],
+        ["Impor", "Membeli barang/jasa dari luar negeri (pelaku: importir).", "Memenuhi kebutuhan yang belum cukup diproduksi di dalam negeri."],
+        ["Neraca Surplus", "Nilai ekspor > nilai impor.", "Posisi perdagangan menguntungkan; cadangan devisa bertambah."],
+        ["Neraca Defisit", "Nilai ekspor < nilai impor.", "Pengeluaran devisa lebih besar dari pemasukan ekspor."]
+      ]
+    },
+    { "tipe": "subjudul", "isi": "2. Faktor Pendorong & Hambatan Perdagangan Internasional" },
+    {
+      "tipe": "daftar",
+      "items": [
+        "Faktor Pendorong: perbedaan sumber daya alam, perbedaan iklim & geografi, perbedaan penguasaan teknologi/SDM, selera masyarakat, dan keinginan memperluas pasar.",
+        "Hambatan: perbedaan mata uang, kebijakan proteksi (tarif bea masuk tinggi & kuota impor), biaya pengiriman, serta konflik/keamanan internasional.",
+        "Contoh Kerja Sama Ekonomi: ASEAN (AFTA/MEA), APEC, dan WTO."
+      ]
+    },
+    { "tipe": "subjudul", "isi": "3. Peran UMKM & Ekonomi Lokal Sidoarjo" },
+    {
+      "tipe": "paragraf",
+      "isi": "Kabupaten Sidoarjo merupakan salah satu penggerak ekonomi penting di Jawa Timur. Sektor perikanan tambak menghasilkan bandeng dan udang yang diolah menjadi beragam produk bernilai tambah tinggi. Sementara itu, sentra IKM/UMKM seperti kerajinan kulit Tanggulangin, Batik Jetis, dan industri kecil rumah tangga menyerap banyak tenaga kerja lokal. Dengan pemanfaatan kemasan higienis dan pemasaran digital (e-commerce), produk lokal Sidoarjo mampu menembus pasar nasional bahkan internasional."
+    }
+  ],
+  "hafalkan": [
+    "Ekspor = menjual barang/jasa ke luar negeri (eksportir); Impor = membeli barang/jasa dari luar negeri (importir).",
+    "Devisa adalah alat pembayaran luar negeri yang salah satunya diperoleh dari hasil ekspor.",
+    "Neraca perdagangan surplus jika Ekspor > Impor; defisit jika Ekspor < Impor.",
+    "Faktor pendorong perdagangan internasional: perbedaan SDA, iklim, teknologi/SDM, selera, dan efisiensi biaya.",
+    "Hambatan perdagangan: tarif (bea masuk), kuota impor, perbedaan mata uang, dan faktor keamanan.",
+    "Contoh potensi ekonomi unggulan Sidoarjo: tambak bandeng & udang, kerupuk udang, petis, Batik Jetis, dan kerajinan kulit Tanggulangin.",
+    "UMKM (Usaha Mikro, Kecil, Menengah) berperan penting menyerap tenaga kerja dan menggerakkan ekonomi daerah."
+  ],
+  "tahukahKamu": "Pada lambang resmi Kabupaten Sidoarjo terdapat gambar udang dan ikan bandeng! Keduanya mencerminkan kekayaan tambak pesisir dan kerja keras masyarakat Sidoarjo sebagai penghasil perikanan utama di Jawa Timur.",
+  "rangkuman": [
+    "Perdagangan internasional (ekspor–impor) terjadi karena setiap negara memiliki perbedaan SDA, teknologi, dan kebutuhan.",
+    "Ekspor memperkuat devisa dan mendorong neraca perdagangan surplus.",
+    "UMKM dan ekonomi kreatif lokal seperti perikanan tambak dan kerajinan di Sidoarjo berperan besar dalam pembangunan ekonomi."
+  ],
+  "sumber": [
+    { "jenis": "buku", "judul": "Ilmu Pengetahuan Sosial untuk SMP Kelas VIII", "penulis": "Supardi, Mohammad Rizky Satria, Sari Oktafiana, dan M. Nursa'ban", "penerbit": "Pusat Perbukuan, BSKAP, Kemendikbudristek", "tahun": 2021, "halaman": "205–272 (estimasi)", "url": "https://buku.kemdikbud.go.id" },
+    { "jenis": "regulasi", "judul": "Capaian Pembelajaran Fase D — Keputusan Kepala BSKAP No. 046/H/KR/2025", "penerbit": "Kemendikdasmen", "tahun": 2025, "halaman": "Lampiran IPS" },
+    { "jenis": "modul-lokal", "judul": "Modul pendamping Porong: belum tersedia", "penerbit": "Belum diunggah", "tahun": "-", "halaman": "-" }
+  ],
+  "gambar": [
+    {
+      "file": "/src/assets/images/ips_tambak_bandeng_1796569067324.jpg",
+      "caption": "Ilustrasi kawasan tambak bandeng dan hutan mangrove di wilayah delta pesisir Jawa Timur sebagai contoh pemanfaatan sumber daya alam berkelanjutan dan penggerak ekonomi lokal Sidoarjo.",
+      "alt": "Ilustrasi tambak bandeng dan sungai bermangrove di wilayah delta",
+      "prompt": "Clean semi-realistic educational illustration of traditional coastal milkfish aquaculture ponds in East Java delta region with neat earthen embankments, calm reflective blue water, small wooden boats, lush mangrove trees along a river channel, bright soft daylight, textbook vector style on clean white margin, no text, no labels, no logos.",
+      "model": "gemini-3.1-flash-lite-image",
+      "dibuatAI": true,
+      "statusCek": "ok",
+      "catatanCek": "Bebas teks, warna sejuk, jelas saat dicetak A4. Merupakan ilustrasi umum kawasan tambak delta.",
+      "tersedia": true
+    }
+  ],
+  "pilgan": [
+    { "id": "ips-4-1-pg1", "indikator": "Memahami arti ekspor", "soal": "Kegiatan menjual dan mengirim barang atau jasa dari dalam negeri ke luar negeri disebut ....", "pilihan": { "A": "impor", "B": "konsumsi", "C": "ekspor", "D": "inflasi" }, "kunci": "C", "pembahasan": "Ekspor adalah penjualan barang/jasa ke luar negeri; pelakunya disebut eksportir.", "level": "mudah" },
+    { "id": "ips-4-1-pg2", "indikator": "Memahami arti importir", "soal": "Perusahaan atau pihak yang mendatangkan barang dari luar negeri ke dalam negeri disebut ....", "pilihan": { "A": "eksportir", "B": "distributor lokal", "C": "produsen", "D": "importir" }, "kunci": "D", "pembahasan": "Importir adalah pelaku kegiatan impor.", "level": "mudah" },
+    { "id": "ips-4-1-pg3", "indikator": "Mengenal pengertian devisa", "soal": "Alat pembayaran luar negeri yang diterima negara salah satunya dari kegiatan ekspor disebut ....", "pilihan": { "A": "devisa", "B": "subsidi", "C": "kuota", "D": "retribusi" }, "kunci": "A", "pembahasan": "Devisa (misalnya mata uang asing/valas) diperoleh dari ekspor, pariwisata mancanegara, dan remitansi.", "level": "mudah" },
+    { "id": "ips-4-1-pg4", "indikator": "Mengenal kepanjangan UMKM", "soal": "Singkatan UMKM dalam perekonomian Indonesia adalah ....", "pilihan": { "A": "Usaha Mandiri Kota Maju", "B": "Usaha Mikro, Kecil, dan Menengah", "C": "Unit Modal Koperasi Masyarakat", "D": "Usaha Mesin Komputer Modern" }, "kunci": "B", "pembahasan": "UMKM adalah Usaha Mikro, Kecil, dan Menengah.", "level": "mudah" },
+    { "id": "ips-4-1-pg5", "indikator": "Mengenal ikon komoditas Sidoarjo", "soal": "Dua komoditas perikanan unggulan yang menjadi ikon pada lambang Kabupaten Sidoarjo adalah ....", "pilihan": { "A": "ikan tuna dan cumi", "B": "ikan lele dan gurame", "C": "udang dan ikan bandeng", "D": "kepiting dan rumput laut" }, "kunci": "C", "pembahasan": "Udang dan ikan bandeng adalah ikon sekaligus komoditas tambak unggulan Sidoarjo.", "level": "mudah" },
+    { "id": "ips-4-1-pg6", "indikator": "Memahami neraca perdagangan surplus", "soal": "Neraca perdagangan suatu negara dikatakan SURPLUS apabila ....", "pilihan": { "A": "nilai ekspor lebih kecil dari impor", "B": "tidak ada kegiatan ekspor", "C": "harga semua barang turun nol", "D": "nilai ekspor lebih besar daripada nilai impor" }, "kunci": "D", "pembahasan": "Surplus perdagangan terjadi saat nilai ekspor > nilai impor.", "level": "sedang" },
+    { "id": "ips-4-1-pg7", "indikator": "Mengidentifikasi faktor pendorong perdagangan", "soal": "Indonesia mengekspor minyak sawit dan kopi ke negara empat musim, sementara mengimpor gandum dari negara tersebut. Faktor pendorong utamanya adalah ....", "pilihan": { "A": "perbedaan iklim dan sumber daya alam", "B": "kesamaan jenis tanaman", "C": "persamaan mata uang", "D": "larangan ekspor internasional" }, "kunci": "A", "pembahasan": "Iklim tropis dan subtropis menghasilkan komoditas pertanian berbeda sehingga saling melengkapi.", "level": "sedang" },
+    { "id": "ips-4-1-pg8", "indikator": "Memahami kebijakan kuota impor", "soal": "Pembatasan jumlah fisik maksimal suatu barang yang boleh masuk dari luar negeri disebut ....", "pilihan": { "A": "devisa", "B": "kuota impor", "C": "subsidi ekspor", "D": "neraca jasa" }, "kunci": "B", "pembahasan": "Kuota adalah pembatasan jumlah barang impor untuk melindungi produsen dalam negeri.", "level": "sedang" },
+    { "id": "ips-4-1-pg9", "indikator": "Memahami kebijakan tarif", "soal": "Pajak atau bea masuk yang dikenakan pemerintah terhadap barang impor disebut ....", "pilihan": { "A": "dividen", "B": "premi", "C": "tarif", "D": "royalti" }, "kunci": "C", "pembahasan": "Tarif adalah pajak atas barang yang melintasi batas negara (bea masuk).", "level": "sedang" },
+    { "id": "ips-4-1-pg10", "indikator": "Mengenal sentra IKM dekat Porong", "soal": "Sentra industri kecil menengah tas, sepatu, dan dompet kulit yang terkenal dekat Kecamatan Porong terletak di Kecamatan ....", "pilihan": { "A": "Waru", "B": "Gedangan", "C": "Taman", "D": "Tanggulangin" }, "kunci": "D", "pembahasan": "Kecamatan Tanggulangin di Sidoarjo terkenal sebagai sentra kerajinan kulit (tas, sepatu, koper).", "level": "sedang" },
+    { "id": "ips-4-1-pg11", "indikator": "Memahami konsep ekonomi kreatif", "soal": "Ciri utama kegiatan ekonomi kreatif dibandingkan ekonomi tradisional adalah mengandalkan ....", "pilihan": { "A": "ide, kreativitas, desain, dan inovasi SDM", "B": "penebangan hutan tanpa batas", "C": "ekspor bahan mentah tanpa diolah", "D": "tenaga mesin berat saja" }, "kunci": "A", "pembahasan": "Ekonomi kreatif memberi nilai tambah tinggi lewat kreativitas, desain, dan inovasi.", "level": "sedang" },
+    { "id": "ips-4-1-pg12", "indikator": "Mengenal contoh kerja sama ekonomi regional", "soal": "Kerja sama perdagangan bebas antarnegara di kawasan Asia Tenggara dikenal dengan sebutan ....", "pilihan": { "A": "Uni Eropa", "B": "AFTA / Masyarakat Ekonomi ASEAN (MEA)", "C": "NAFTA", "D": "OPEC" }, "kunci": "B", "pembahasan": "AFTA dan MEA adalah bentuk kerja sama ekonomi kawasan ASEAN.", "level": "sedang" },
+    { "id": "ips-4-1-pg13", "indikator": "Memahami manfaat nilai tambah olahan", "soal": "Menjual ikan bandeng dalam bentuk bandeng presto kemasan vakum lebih menguntungkan daripada menjual ikan mentah karena ....", "pilihan": { "A": "berat ikannya berkurang setengah", "B": "tidak perlu izin edar pangan", "C": "memiliki nilai tambah ekonomi, lebih awet, dan mudah dikirim jauh", "D": "harganya menjadi lebih murah" }, "kunci": "C", "pembahasan": "Pengolahan dan pengemasan vakum meningkatkan daya tahan, jangkauan pasar, dan harga jual.", "level": "sedang" },
+    { "id": "ips-4-1-pg14", "indikator": "Mengenal dampak positif ekspor", "soal": "Salah satu manfaat utama meningkatnya ekspor kerajinan daerah bagi masyarakat sekitar adalah ....", "pilihan": { "A": "meningkatnya pengangguran", "B": "menurunnya pendapatan daerah", "C": "hilangnya bahan baku pangan", "D": "terbukanya lapangan kerja baru" }, "kunci": "D", "pembahasan": "Permintaan ekspor mendorong produksi naik sehingga menyerap lebih banyak tenaga kerja.", "level": "sedang" },
+    { "id": "ips-4-1-pg15", "indikator": "Menghitung neraca perdagangan (HOTS)", "soal": "Pada suatu bulan, sebuah negara mencatat nilai ekspor Rp120 triliun dan nilai impor Rp95 triliun. Kondisi neraca perdagangannya adalah ....", "pilihan": { "A": "surplus sebesar Rp25 triliun", "B": "defisit sebesar Rp25 triliun", "C": "seimbang nol rupiah", "D": "surplus sebesar Rp215 triliun" }, "kunci": "A", "pembahasan": "Ekspor (120) − Impor (95) = +25 triliun → surplus Rp25 triliun.", "level": "sulit" },
+    { "id": "ips-4-1-pg16", "indikator": "Menganalisis strategi UMKM menghadapi produk impor (HOTS)", "soal": "Produk tas impor membanjiri pasar daring dengan harga murah. Strategi paling sehat agar perajin tas Tanggulangin tetap berdaya saing adalah ....", "pilihan": { "A": "menurunkan kualitas jahitan agar cepat selesai", "B": "meningkatkan mutu bahan, inovasi desain kekinian, serta pemasaran digital", "C": "menutup seluruh toko dan berhenti berproduksi", "D": "meniru merek berhak cipta negara lain" }, "kunci": "B", "pembahasan": "Inovasi desain, kualitas unggul, merek orisinal, dan pemasaran digital adalah daya saing berkelanjutan.", "level": "sulit" },
+    { "id": "ips-4-1-pg17", "indikator": "Menganalisis keseimbangan ekonomi & lingkungan (HOTS)", "soal": "Petambak di pesisir Sidoarjo menerapkan sistem silvofishery (tambak yang dipadukan dengan penanaman pohon mangrove). Keunggulan pendekatan ini adalah ....", "pilihan": { "A": "menghasilkan keuntungan cepat dengan merusak sungai", "B": "menghilangkan seluruh jenis ikan di tambak", "C": "menjaga produksi tambak sekaligus melindungi pesisir dari abrasi secara berkelanjutan", "D": "menambah limbah plastik di laut" }, "kunci": "C", "pembahasan": "Pembangunan berkelanjutan memadukan manfaat ekonomi dengan kelestarian ekosistem alam.", "level": "sulit" },
+    { "id": "ips-4-1-pg18", "indikator": "Mengevaluasi dampak ketergantungan impor (HOTS)", "soal": "Jika suatu negara terlalu bergantung pada impor bahan pangan pokok padahal memiliki lahan subur, risiko jangka panjang yang dapat muncul adalah ....", "pilihan": { "A": "petani lokal makin kaya tanpa bekerja", "B": "cadangan devisa bertambah terus-menerus", "C": "harga pangan dunia menjadi gratis", "D": "rentan terhadap kenaikan harga global dan melemahkan semangat petani lokal" }, "kunci": "D", "pembahasan": "Ketergantungan impor menguras devisa dan melemahkan ketahanan pangan nasional.", "level": "sulit" },
+    { "id": "ips-4-1-pg19", "indikator": "Menerapkan literasi keuangan remaja (HOTS)", "soal": "Rina mendapat uang saku tambahan Rp50.000. Ia butuh buku tulis Rp15.000, ingin membeli gantungan kunci lucu Rp40.000, dan berencana menabung. Keputusan ekonomi paling bijak adalah ....", "pilihan": { "A": "membeli buku tulis Rp15.000 terlebih dahulu lalu menabung sisanya Rp35.000", "B": "membeli gantungan kunci dulu dan meminjam buku teman", "C": "menghabiskan seluruh uang untuk jajanan sekaligus", "D": "berutang Rp5.000 agar bisa membeli semuanya hari ini" }, "kunci": "A", "pembahasan": "Skala prioritas mendahulukan kebutuhan (buku tulis) dibandingkan keinginan, lalu menabung.", "level": "sulit" },
+    { "id": "ips-4-1-pg20", "indikator": "Menyimpulkan peran hilirisasi (HOTS)", "soal": "Pemerintah mendorong pengolahan bahan mentah di dalam negeri sebelum diekspor (hilirisasi). Tujuan utamanya adalah ....", "pilihan": { "A": "membuat barang lebih cepat rusak", "B": "meningkatkan nilai jual, pendapatan negara, dan lapangan kerja di dalam negeri", "C": "mengurangi keterampilan tenaga kerja Indonesia", "D": "menghentikan semua perdagangan antarprovinsi" }, "kunci": "B", "pembahasan": "Menjual produk jadi/setengah jadi memberi nilai tambah ekonomi dan lapangan kerja jauh lebih besar dibanding bahan mentah.", "level": "sulit" }
+  ],
+  "uraian": [
+    { "id": "ips-4-1-u1", "indikator": "Menuliskan pengertian ekspor, impor, devisa", "soal": "Tuliskan kembali pengertian ekspor, impor, dan devisa!", "skor": 9, "tulisKembali": true, "jumlahGaris": 4, "kunci": "Ekspor = menjual barang/jasa ke luar negeri. Impor = membeli barang/jasa dari luar negeri. Devisa = alat pembayaran luar negeri (valuta asing) yang salah satunya diperoleh dari ekspor.", "pedoman": "Masing-masing 3 poin." },
+    { "id": "ips-4-1-u2", "indikator": "Membedakan neraca surplus & defisit", "soal": "Tuliskan kembali perbedaan neraca perdagangan surplus dan neraca perdagangan defisit!", "skor": 8, "tulisKembali": true, "jumlahGaris": 3, "kunci": "Surplus jika nilai ekspor lebih besar daripada nilai impor. Defisit jika nilai ekspor lebih kecil daripada nilai impor.", "pedoman": "Masing-masing 4 poin." },
+    { "id": "ips-4-1-u3", "indikator": "Menyebutkan faktor pendorong perdagangan", "soal": "Tuliskan kembali 4 faktor pendorong terjadinya perdagangan internasional!", "skor": 8, "tulisKembali": true, "jumlahGaris": 3, "kunci": "Perbedaan sumber daya alam, perbedaan iklim/geografi, perbedaan penguasaan teknologi & SDM, perbedaan selera masyarakat, dan memperluas pasar.", "pedoman": "4 faktor benar × 2 poin = 8 poin." },
+    { "id": "ips-4-1-u4", "indikator": "Menyebutkan hambatan perdagangan", "soal": "Tuliskan kembali 3 hambatan perdagangan internasional beserta penjelasan singkatnya!", "skor": 9, "tulisKembali": true, "jumlahGaris": 4, "kunci": "(1) Tarif/bea masuk: pajak barang impor; (2) Kuota impor: pembatasan jumlah barang impor; (3) Perbedaan mata uang / biaya pengiriman / keamanan.", "pedoman": "Masing-masing 3 poin." },
+    { "id": "ips-4-1-u5", "indikator": "Menyebutkan potensi ekonomi Sidoarjo", "soal": "Tuliskan kembali 4 produk/potensi ekonomi unggulan dari Kabupaten Sidoarjo!", "skor": 8, "tulisKembali": true, "jumlahGaris": 3, "kunci": "Ikan bandeng (presto/asap), udang/kerupuk udang, petis udang, Batik Jetis, dan kerajinan kulit Tanggulangin (minimal 4).", "pedoman": "Masing-masing 2 poin." },
+    { "id": "ips-4-1-u6", "indikator": "Menuliskan arti UMKM dan ekonomi kreatif", "soal": "Tuliskan kembali kepanjangan UMKM serta pengertian ekonomi kreatif!", "skor": 10, "tulisKembali": true, "jumlahGaris": 3, "kunci": "UMKM = Usaha Mikro, Kecil, dan Menengah. Ekonomi kreatif adalah kegiatan ekonomi yang mengutamakan ide, kreativitas, keterampilan, desain, dan inovasi untuk memberi nilai tambah.", "pedoman": "UMKM (4) + ekonomi kreatif (6)." },
+    { "id": "ips-4-1-u7", "indikator": "Menghitung neraca perdagangan", "soal": "Suatu negara memiliki nilai ekspor Rp240 triliun dan nilai impor Rp205 triliun. Apakah neraca perdagangannya surplus atau defisit? Berapa besar selisihnya?", "skor": 10, "tulisKembali": false, "jumlahGaris": 3, "kunci": "Surplus (karena ekspor > impor). Selisih = 240 − 205 = Rp35 triliun.", "pedoman": "Surplus (5) + hitungan Rp35 triliun (5)." },
+    { "id": "ips-4-1-u8", "indikator": "Menjelaskan keunggulan produk olahan", "soal": "Mengapa mengolah udang menjadi kerupuk udang atau petis kemasan rapi lebih menguntungkan bagi UMKM Sidoarjo daripada menjual udang mentah saja?", "skor": 12, "tulisKembali": false, "jumlahGaris": 4, "kunci": "Karena pengolahan memberi nilai tambah (harga jual lebih tinggi), memperpanjang masa simpan (lebih awet), lebih mudah dikirim ke luar kota/negeri, dan membuka lapangan kerja pengolahan.", "pedoman": "Minimal 3 alasan logis × 4 poin = 12 poin." },
+    { "id": "ips-4-1-u9", "indikator": "Merancang strategi pemasaran UMKM", "soal": "Berikan 3 saran agar usaha kerajinan lokal di sekitar Porong/Tanggulangin semakin diminati pembeli muda di seluruh Indonesia!", "skor": 12, "tulisKembali": false, "jumlahGaris": 4, "kunci": "(1) Membuat desain modern yang tetap berciri lokal; (2) Menjaga kualitas bahan dan kemasan rapi; (3) Memanfaatkan toko daring (e-commerce) dan promosi foto/video media sosial.", "pedoman": "3 saran konkret × 4 poin = 12 poin." },
+    { "id": "ips-4-1-u10", "indikator": "Menjelaskan kaitan mangrove dan tambak", "soal": "Jelaskan mengapa menjaga kelestarian hutan mangrove di sekitar tambak penting bagi ekonomi jangka panjang masyarakat pesisir!", "skor": 14, "tulisKembali": false, "jumlahGaris": 4, "kunci": "Mangrove menahan abrasi agar tambak tidak rusak tergerus ombak, menyaring kualitas air, serta menjadi tempat hidup alami ikan/udang sehingga hasil panen tambak tetap lestari untuk generasi berikutnya.", "pedoman": "Penjelasan ekologi (7) + dampak ekonomi berkelanjutan (7)." }
+  ],
+  "suaraPengantar": "Tahukah kamu ikan bandeng, kerupuk udang, dan tas Tanggulangin Sidoarjo bisa menembus pasar nasional bahkan luar negeri? Yuk belajar ekspor, impor, neraca perdagangan, dan peran UMKM!"
+}

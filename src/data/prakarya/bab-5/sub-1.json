@@ -1,0 +1,156 @@
+{
+  "id": "prakarya-5-1",
+  "mapel": "prakarya",
+  "mapelNama": "Prakarya: Pengolahan (Opsional)",
+  "babNo": 5,
+  "babJudul": "Pengolahan Bahan Pangan Hasil Samping Perikanan dan Peternakan",
+  "subBabNo": 1,
+  "subBabJudul": "Mengolah Hasil Samping (Kepala, Tulang, Kulit Ikan/Udang) Menjadi Pangan Bernilai",
+  "verifikasi": false,
+  "modulPorong": "Modul pendamping Porong: belum tersedia (mengacu Buku Prakarya: Pengolahan VIII 2022 + contoh lokal Sidoarjo/Porong)",
+  "cp": [
+    "Merancang, mengolah, menyajikan, dan mengemas produk pangan dari bahan hasil samping perikanan dan peternakan secara higienis serta mengevaluasi nilai ekonominya."
+  ],
+  "atp": [
+    "Memahami pengertian bahan pangan hasil samping perikanan/peternakan dan kandungan gizinya.",
+    "Mengidentifikasi contoh olahan hasil samping khas Sidoarjo/Nusantara (petis kepala udang, kerupuk kulit ikan, kaldu/tepung tulang bandeng, ceker/ceker krispi).",
+    "Menjelaskan teknik pengolahan, pengemasan, label pangan, dan konsep zero waste (bebas limbah pangan).",
+    "Menghitung sederhana biaya produksi (HPP) dan harga jual produk olahan."
+  ],
+  "kataKunci": [
+    { "istilah": "Hasil Samping Pangan", "arti": "Bagian tambahan selain produk utama (daging fillet) yang masih layak makan dan bergizi, seperti kepala udang, tulang, kulit, dan sisik ikan.", "contohKalimat": "Kepala udang sisa pabrik di Sidoarjo diolah menjadi petis udang yang gurih." },
+    { "istilah": "Zero Waste", "arti": "Prinsip meminimalkan limbah dengan memanfaatkan seluruh bagian bahan baku secara optimal.", "contohKalimat": "Mengolah tulang bandeng menjadi tepung berkalsium mendukung zero waste." },
+    { "istilah": "HPP", "arti": "Harga Pokok Produksi: total seluruh biaya bahan, kemasan, dan tenaga kerja dibagi jumlah produk yang dihasilkan.", "contohKalimat": "Menghitung HPP membantu menentukan harga jual agar usaha tidak rugi." },
+    { "istilah": "Kalsium & Kolagen", "arti": "Zat gizi utama yang banyak terkandung pada tulang ikan (kalsium) dan kulit/ceker (kolagen).", "contohKalimat": "Stik tulang ikan bandeng kaya kalsium untuk pertumbuhan tulang remaja." }
+  ],
+  "pemantik": [
+    "Saat ibu membersihkan udang atau ikan bandeng, bagian kepala dan kulitnya dibuang atau masih bisa diolah menjadi makanan lezat?",
+    "Bagaimana cara UMKM Sidoarjo menjadikan limbah kepala udang menjadi oleh-oleh petis dan terasi bernilai tinggi?"
+  ],
+  "pengertian": {
+    "istilah": "Pengolahan Bahan Pangan Hasil Samping",
+    "definisi": "Kegiatan mengolah bagian sampingan dari hasil perikanan dan peternakan (selain daging utama)—seperti kepala/kulit udang, tulang/kulit/kepala ikan, ceker ayam, kulit sapi—menjadi produk pangan lezat, higienis, bergizi, dan bernilai ekonomi.",
+    "contoh": [
+      "Petis udang khas Sidoarjo dibuat dari rebusan sari kepala dan kulit udang yang dikentalkan dengan bumbu dan gula merah.",
+      "Kerupuk kulit ikan, stik tulang ikan bandeng (kaya kalsium), dan otak-otak/gulai kepala ikan khas Jawa Timur.",
+      "Terasi udang rebon dan bubuk kaldu udang alami dari kulit udang yang disangrai lalu dihaluskan.",
+      "Rambak/kerupuk kulit sapi khas daerah sekitar Jawa Timur dan olahan ceker ayam."
+    ],
+    "penerapan": "Mengurangi pencemaran bau limbah perikanan/rumah tangga, menambah asupan gizi (protein, kalsium, kolagen), serta membuka peluang kewirausahaan lokal.",
+    "kaitanKonsep": "Melanjutkan Prakarya Bab 4 (Pengolahan Ikan & Udang) serta selaras dengan IPS Bab 4 (Ekonomi Lokal & UMKM Sidoarjo)."
+  },
+  "materi": [
+    {
+      "tipe": "subjudul",
+      "judul": "A. Contoh Bahan Hasil Samping, Gizi, & Olahannya"
+    },
+    {
+      "tipe": "tabel",
+      "header": ["Bahan Hasil Samping", "Kandungan Gizi Menonjol", "Contoh Produk Olahan"],
+      "rows": [
+        ["Kepala & kulit udang", "Protein, mineral, kitin, cita rasa umami alami", "Petis udang Sidoarjo, kaldu bubuk udang, kerupuk sari udang"],
+        ["Tulang ikan (bandeng/tuna)", "Kalsium tinggi & fosfor (baik untuk tulang/gigi)", "Tepung tulang ikan, stik/kue kering kalsium, bakso"],
+        ["Kulit ikan", "Protein & kolagen", "Kerupuk kulit ikan krispi"],
+        ["Kepala ikan", "Protein, omega-3, lemak sehat", "Gulai kepala ikan, sup/asem-asem kepala bandeng"],
+        ["Ceker ayam / kulit sapi", "Kolagen, protein, kalsium", "Keripik ceker, soto ceker, kerupuk rambak"]
+      ]
+    },
+    {
+      "tipe": "subjudul",
+      "judul": "B. Teknik Pengolahan & Syarat Higiene"
+    },
+    {
+      "tipe": "daftar",
+      "items": [
+        "Pencucian & Sanitasi: hasil samping cepat berbau amis dan membusuk; cuci bersih di air mengalir, beri perasan jeruk nipis/jahe untuk mengurangi bau amis.",
+        "Perebusan (Boiling) & Pengentalan: digunakan untuk membuat sari kaldu dan petis udang.",
+        "Presto (Tekanan Tinggi): melunakkan tulang ikan agar dapat dimakan atau mudah digiling menjadi tepung.",
+        "Pengeringan & Penyangraian: mengurangi kadar air (mis. pada kulit udang → kaldu bubuk) agar awet lebih lama.",
+        "Penggorengan (Deep Frying): menghasilkan tekstur renyah pada kerupuk kulit ikan dan stik tulang."
+      ]
+    },
+    {
+      "tipe": "subjudul",
+      "judul": "C. Informasi Wajib pada Label Kemasan & Hitung HPP"
+    },
+    {
+      "tipe": "daftar",
+      "items": [
+        "Syarat Label Pangan: (1) Nama produk, (2) Daftar bahan/komposisi, (3) Berat bersih (netto), (4) Nama & alamat produsen, (5) Tanggal kedaluwarsa (expired date), (6) Kode produksi / izin edar (PIRT/BPOM) & label halal."
+      ]
+    },
+    {
+      "tipe": "rumus",
+      "judul": "Rumus Dasar HPP & Laba",
+      "simbol": "HPP per bungkus = Total Biaya Produksi ÷ Jumlah Produk",
+      "keterangan": "Laba (keuntungan) = Harga Jual − HPP. Pastikan menghitung biaya bahan, bumbu, gas/listrik, dan kemasan!"
+    }
+  ],
+  "hafalkan": [
+    "Hasil samping perikanan meliputi kepala/kulit udang, tulang, kulit, dan kepala ikan — bukan sampah jika diolah higienis!",
+    "Tulang ikan kaya KALSIUM & FOSFOR; kulit ikan & ceker kaya KOLAGEN & PROTEIN.",
+    "Petis udang khas Sidoarjo memanfaatkan sari rebusan kepala dan kulit udang.",
+    "Teknik presto melunakkan tulang; pengeringan menurunkan kadar air agar produk lebih awet.",
+    "HPP per unit = Total Biaya Produksi ÷ Jumlah Produk; Laba = Harga Jual − HPP."
+  ],
+  "tahukahKamu": "Sebanyak 30%–50% berat tubuh ikan dan udang di industri fillet adalah hasil samping (kepala, tulang, kulit). Di Sidoarjo, rantai UMKM kreatif berhasil mengubah hampir seluruh bagian itu menjadi petis, kerupuk, terasi, hingga pakan ternak!",
+  "rangkuman": [
+    "Pengolahan bahan hasil samping mendukung konsep zero waste, mengurangi limbah, dan meningkatkan nilai ekonomi.",
+    "Pemilihan bahan yang masih segar, pencucian higienis, dan teknik pengolahan tepat menjamin keamanan pangan.",
+    "Kemasan kedap udara, label informatif, dan perhitungan HPP yang teliti adalah kunci sukses usaha olahan pangan."
+  ],
+  "sumber": [
+    {
+      "jenis": "buku",
+      "judul": "Buku Panduan Guru Prakarya: Pengolahan untuk SMP/MTs Kelas VIII",
+      "penulis": "Tim Penulis Kemendikbudristek",
+      "penerbit": "Pusat Perbukuan, BSKAP, Kemendikbudristek",
+      "tahun": 2022,
+      "halaman": "Unit Pengolahan Hasil Samping Semester Genap (estimasi)",
+      "url": "https://buku.kemdikbud.go.id"
+    },
+    {
+      "jenis": "regulasi",
+      "judul": "Keputusan Kepala BSKAP No. 046/H/KR/2025 tentang Capaian Pembelajaran Fase D",
+      "penerbit": "Kemendikdasmen RI",
+      "tahun": 2025,
+      "halaman": "Prakarya: Pengolahan Fase D"
+    }
+  ],
+  "gambar": [],
+  "pilgan": [
+    { "id": "pk-5-1-pg1", "indikator": "Memahami arti hasil samping pangan", "soal": "Bagian tambahan dari ikan/udang selain daging utamanya yang masih layak diolah menjadi makanan bergizi disebut ....", "pilihan": { "A": "bahan pangan hasil samping", "B": "limbah beracun B3", "C": "bahan sintetis", "D": "pewarna tekstil" }, "kunci": "A", "pembahasan": "Contohnya kepala & kulit udang, tulang ikan, kulit ikan, kepala ikan, dan ceker.", "level": "mudah" },
+    { "id": "pk-5-1-pg2", "indikator": "Mengenal olahan khas Sidoarjo", "soal": "Produk khas Kabupaten Sidoarjo yang dibuat dari sari rebusan kepala dan kulit udang yang dikentalkan dengan gula merah dan bumbu adalah ....", "pilihan": { "A": "dodol garut", "B": "petis udang", "C": "gudeg nangka", "D": "rendang daging" }, "kunci": "B", "pembahasan": "Petis udang adalah ikon kuliner Sidoarjo yang biasa dipakai pada tahu tek, rujak cingur, dan lontong kupang.", "level": "mudah" },
+    { "id": "pk-5-1-pg3", "indikator": "Mengenal gizi tulang ikan", "soal": "Zat gizi mineral yang sangat tinggi terkandung pada tulang ikan bandeng dan baik untuk pertumbuhan tulang serta gigi adalah ....", "pilihan": { "A": "vitamin C", "B": "serat selulosa", "C": "kalsium dan fosfor", "D": "kafein" }, "kunci": "C", "pembahasan": "Tepung/stik tulang ikan kaya kalsium dan fosfor alami.", "level": "mudah" },
+    { "id": "pk-5-1-pg4", "indikator": "Mengenal gizi kulit ikan & ceker", "soal": "Kulit ikan dan ceker ayam banyak mengandung protein struktural yang baik bagi kesehatan kulit dan sendi, yaitu ....", "pilihan": { "A": "klorofil", "B": "amilum", "C": "glukosa", "D": "kolagen" }, "kunci": "D", "pembahasan": "Kolagen adalah protein penting yang melimpah pada kulit ikan, kulit sapi, dan ceker.", "level": "mudah" },
+    { "id": "pk-5-1-pg5", "indikator": "Mengenal teknik pelunakan tulang", "soal": "Teknik memasak dengan uap bertekanan tinggi untuk melunakkan tulang ikan agar mudah dikonsumsi atau digiling adalah ....", "pilihan": { "A": "presto (autoklaf)", "B": "pemanggangan kering", "C": "pembekuan", "D": "fermentasi" }, "kunci": "A", "pembahasan": "Panci presto menaikkan suhu di atas 100°C sehingga tulang keras cepat lunak.", "level": "mudah" },
+    { "id": "pk-5-1-pg6", "indikator": "Mengenal cara mengurangi bau amis", "soal": "Bahan dapur alami yang efektif membantu mengurangi bau amis saat mencuci kepala/kulit ikan sebelum diolah adalah ....", "pilihan": { "A": "sabun cuci piring", "B": "air perasan jeruk nipis, asam jawa, atau jahe", "C": "gula pasir saja", "D": "pewarna makanan" }, "kunci": "B", "pembahasan": "Asam sitrat pada jeruk nipis menetralkan senyawa amina penyebab bau amis ikan.", "level": "mudah" },
+    { "id": "pk-5-1-pg7", "indikator": "Mengenal konsep zero waste", "soal": "Prinsip mengolah seluruh bagian bahan baku ikan (daging, kepala, tulang, kulit) sehingga hampir tidak ada sampah terbuang disebut ....", "pilihan": { "A": "fast food", "B": "over production", "C": "zero waste (bebas limbah)", "D": "monopoli" }, "kunci": "C", "pembahasan": "Zero waste ramah lingkungan sekaligus memaksimalkan keuntungan usaha.", "level": "mudah" },
+    { "id": "pk-5-1-pg8", "indikator": "Mengenal arti netto pada label", "soal": "Tulisan 'Netto: 100 gram' pada kemasan kerupuk kulit ikan menunjukkan ....", "pilihan": { "A": "harga produk", "B": "tanggal produksi", "C": "jumlah kalori", "D": "berat bersih isi makanan tanpa kemasannya" }, "kunci": "D", "pembahasan": "Netto = berat bersih isi; bruto = berat kotor termasuk kemasan.", "level": "mudah" },
+    { "id": "pk-5-1-pg9", "indikator": "Menentukan fungsi pengeringan", "soal": "Mengapa kulit udang yang akan dijadikan bubuk kaldu alami harus disangrai atau dikeringkan terlebih dahulu?", "pilihan": { "A": "untuk menurunkan kadar air sehingga mudah dihaluskan dan awet tidak cepat berjamur", "B": "agar beratnya bertambah dua kali lipat", "C": "supaya berubah menjadi cairan", "D": "agar baunya semakin amis" }, "kunci": "A", "pembahasan": "Mikroorganisme/jamur sulit tumbuh pada bahan berkadar air rendah.", "level": "sedang" },
+    { "id": "pk-5-1-pg10", "indikator": "Mengidentifikasi syarat label pangan", "soal": "Berikut ini yang merupakan informasi PENTING pada label kemasan pangan, KECUALI ....", "pilihan": { "A": "nama produk dan daftar komposisi", "B": "hobi dan warna favorit pembuatnya", "C": "berat bersih (netto) dan alamat produsen", "D": "tanggal kedaluwarsa (expired date)" }, "kunci": "B", "pembahasan": "Label pangan memuat informasi resmi bagi keamanan dan hak konsumen.", "level": "sedang" },
+    { "id": "pk-5-1-pg11", "indikator": "Memilih bahan hasil samping yang layak", "soal": "Ciri kepala/kulit udang yang MASIH LAYAK diolah menjadi kaldu bubuk atau petis adalah ....", "pilihan": { "A": "berlendir tebal dan berbau busuk menyengat", "B": "sudah menghitam dan dikerumuni lalat", "C": "masih segar, baru dikupas, bau khas udang segar, dan bersih", "D": "sudah dibiarkan 3 hari di tempat sampah" }, "kunci": "C", "pembahasan": "Hasil samping tetap HARUS segar dan higienis — bukan sampah busuk!", "level": "sedang" },
+    { "id": "pk-5-1-pg12", "indikator": "Memilih kemasan kerupuk kulit ikan", "soal": "Agar kerupuk kulit ikan tetap renyah (tidak melempem), jenis kemasan yang paling tepat adalah ....", "pilihan": { "A": "kertas koran bekas terbuka", "B": "kantong kertas tipis berlubang", "C": "daun pisang tanpa perekat", "D": "standing pouch kedap udara (zip-lock / heat sealer) berbahan food grade" }, "kunci": "D", "pembahasan": "Kemasan kedap udara mencegah masuknya uap air dan oksigen penyebab melempem dan tengik.", "level": "sedang" },
+    { "id": "pk-5-1-pg13", "indikator": "Menghitung HPP sederhana", "soal": "Kelompok VIII-A mengeluarkan total biaya produksi Rp120.000 dan menghasilkan 20 bungkus stik tulang bandeng. Berapa HPP per bungkusnya?", "pilihan": { "A": "Rp6.000", "B": "Rp5.000", "C": "Rp8.000", "D": "Rp12.000" }, "kunci": "A", "pembahasan": "HPP = Rp120.000 ÷ 20 = Rp6.000 per bungkus.", "level": "sedang" },
+    { "id": "pk-5-1-pg14", "indikator": "Menentukan izin edar UMKM pangan", "soal": "Nomor izin edar resmi bagi produk pangan olahan industri rumah tangga/UMKM (seperti kerupuk dan stik ikan kering) di Indonesia adalah ....", "pilihan": { "A": "SIM C", "B": "SPP-IRT / PIRT", "C": "NPWP pribadi saja", "D": "ISBN" }, "kunci": "B", "pembahasan": "PIRT (Pangan Industri Rumah Tangga) diterbitkan pemerintah daerah/OSS untuk keamanan produk UMKM.", "level": "sedang" },
+    { "id": "pk-5-1-pg15", "indikator": "Menghitung total keuntungan usaha (HOTS)", "soal": "Jika HPP 1 botol kaldu udang bubuk adalah Rp9.000 dan dijual seharga Rp13.000 per botol, berapakah total laba bersih jika terjual 25 botol?", "pilihan": { "A": "Rp50.000", "B": "Rp75.000", "C": "Rp100.000", "D": "Rp325.000" }, "kunci": "C", "pembahasan": "Laba per botol = Rp13.000 − Rp9.000 = Rp4.000. Total laba = 25 × Rp4.000 = Rp100.000.", "level": "sulit" },
+    { "id": "pk-5-1-pg16", "indikator": "Menganalisis risiko keamanan pangan (HOTS)", "soal": "Mengapa kertas koran bekas atau kantong kresek hitam TIDAK BOLEH digunakan untuk membungkus langsung gorengan kerupuk kulit ikan panas?", "pilihan": { "A": "karena terlalu mahal harganya", "B": "karena warnanya terlalu cerah", "C": "karena kerupuk menjadi terlalu renyah", "D": "karena tinta cetak koran dan plastik daur ulang non-food grade dapat melepaskan zat kimia berbahaya ke makanan panas/berminyak" }, "kunci": "D", "pembahasan": "Makanan panas/berminyak wajib menggunakan kemasan food grade agar aman dari migrasi zat toksik.", "level": "sulit" },
+    { "id": "pk-5-1-pg17", "indikator": "Mengevaluasi penyebab bau tengik (HOTS)", "soal": "Kerupuk kulit ikan yang baru disimpan 1 minggu sudah berbau tengik. Penyebab paling mungkin dan solusinya adalah ....", "pilihan": { "A": "minyak goreng masih banyak menempel/kemasan tidak rapat → tiriskan dengan spinner minyak & pakai kemasan kedap udara", "B": "terlalu banyak garam → tambah gula", "C": "terlalu bersih saat dicuci → jangan dicuci", "D": "stiker label terlalu besar → lepas labelnya" }, "kunci": "A", "pembahasan": "Oksidasi sisa minyak oleh udara menimbulkan bau tengik; penirisan (spinner) dan pengemasan rapat memperpanjang daya simpan.", "level": "sulit" },
+    { "id": "pk-5-1-pg18", "indikator": "Menganalisis nilai tambah ekonomi (HOTS)", "soal": "Awalnya 1 kg kepala udang sisa pabrik tidak berharga (Rp2.000/kg). Setelah diolah higienis menjadi 4 botol kaldu udang bubuk @Rp12.000 (biaya tambahan Rp18.000), nilai tambahnya menunjukkan bahwa ....", "pilihan": { "A": "mengolah hasil samping selalu merugikan", "B": "inovasi pengolahan mengubah bahan murah menjadi produk bernilai ekonomi tinggi (laba Rp28.000)", "C": "lebih baik langsung dibuang ke sungai", "D": "biaya tambahan selalu lebih besar dari hasil jual" }, "kunci": "B", "pembahasan": "Omzet = 4 × Rp12.000 = Rp48.000. Total biaya = Rp2.000 + Rp18.000 = Rp20.000. Laba = Rp28.000.", "level": "sulit" },
+    { "id": "pk-5-1-pg19", "indikator": "Memperhatikan peringatan alergen pada label (HOTS)", "soal": "Mengapa pada label kaldu bubuk kulit udang penting mencantumkan peringatan 'Mengandung alergen: udang/makanan laut'?", "pilihan": { "A": "hanya untuk hiasan tulisan", "B": "agar tidak ada orang yang mau membeli", "C": "untuk melindungi konsumen yang memiliki alergi udang/seafood agar tidak mengalami reaksi alergi berbahaya", "D": "supaya harga bisa dinaikkan sepuluh kali lipat" }, "kunci": "C", "pembahasan": "Kejujuran informasi alergen (BPOM) melindungi keselamatan konsumen.", "level": "sulit" },
+    { "id": "pk-5-1-pg20", "indikator": "Menyusun strategi pemasaran lokal (HOTS)", "soal": "Strategi promosi yang paling efektif dan jujur bagi kelompok siswa yang menjual stik tulang bandeng saat bazar sekolah di Porong adalah ....", "pilihan": { "A": "menulis klaim palsu bisa menyembuhkan semua penyakit", "B": "menyembunyikan tanggal kedaluwarsa", "C": "memaksa pembeli membeli dengan harga terlalu tinggi", "D": "menonjolkan keunggulan asli (kaya kalsium, renyah, higienis, ramah lingkungan), kemasan rapi, dan memberi tester kecil" }, "kunci": "D", "pembahasan": "Pemasaran etis menonjolkan kualitas nyata, transparansi komposisi, dan pelayanan ramah.", "level": "sulit" }
+  ],
+  "uraian": [
+    { "id": "pk-5-1-u1", "indikator": "Menuliskan pengertian hasil samping pangan", "soal": "Tuliskan kembali pengertian bahan pangan hasil samping perikanan/peternakan beserta 4 contoh bahannya!", "skor": 12, "tulisKembali": true, "jumlahGaris": 3, "kunci": "Hasil samping adalah bagian tambahan selain daging utama yang masih layak konsumsi dan bergizi. Contoh: kepala/kulit udang, tulang ikan, kulit ikan, kepala ikan, ceker ayam, kulit sapi.", "pedoman": "Pengertian (8) + 4 contoh (4)." },
+    { "id": "pk-5-1-u2", "indikator": "Menyebutkan 4 produk olahan hasil samping", "soal": "Tuliskan kembali 4 contoh produk olahan dari hasil samping perikanan/peternakan (termasuk khas Sidoarjo)!", "skor": 8, "tulisKembali": true, "jumlahGaris": 3, "kunci": "1. Petis udang Sidoarjo; 2. Kaldu bubuk kulit udang; 3. Stik/tepung tulang ikan bandeng; 4. Kerupuk kulit ikan / rambak kulit sapi.", "pedoman": "4 × 2 poin = 8." },
+    { "id": "pk-5-1-u3", "indikator": "Menyebutkan gizi tulang & kulit ikan", "soal": "Tuliskan kembali zat gizi utama yang terkandung pada tulang ikan dan kulit ikan/ceker beserta manfaatnya!", "skor": 10, "tulisKembali": true, "jumlahGaris": 3, "kunci": "Tulang ikan kaya kalsium & fosfor (baik untuk tulang dan gigi). Kulit ikan/ceker kaya kolagen & protein (baik untuk kulit, sendi, dan pertumbuhan sel).", "pedoman": "Tulang (5) + kulit/ceker (5)." },
+    { "id": "pk-5-1-u4", "indikator": "Menjelaskan 3 teknik pengolahan", "soal": "Tuliskan kembali tujuan 3 teknik pengolahan berikut: presto, pengeringan/penyangraian, dan perebusan!", "skor": 12, "tulisKembali": true, "jumlahGaris": 3, "kunci": "Presto: melunakkan tulang keras dengan tekanan tinggi. Pengeringan/penyangraian: menurunkan kadar air agar awet & mudah dihaluskan. Perebusan: mengekstrak sari/kaldu (mis. membuat petis).", "pedoman": "Masing-masing 4 poin." },
+    { "id": "pk-5-1-u5", "indikator": "Menyebutkan 5 unsur label pangan", "soal": "Tuliskan kembali 5 informasi wajib yang harus tercantum pada label kemasan pangan!", "skor": 10, "tulisKembali": true, "jumlahGaris": 3, "kunci": "1. Nama produk; 2. Daftar komposisi; 3. Berat bersih (netto); 4. Nama & alamat produsen; 5. Tanggal kedaluwarsa (plus izin PIRT/halal/alergen).", "pedoman": "5 × 2 poin = 10." },
+    { "id": "pk-5-1-u6", "indikator": "Menuliskan rumus HPP & laba", "soal": "Tuliskan kembali rumus menghitung HPP per bungkus dan laba per bungkus!", "skor": 8, "tulisKembali": true, "jumlahGaris": 2, "kunci": "HPP per bungkus = Total Biaya Produksi ÷ Jumlah Produk. Laba per bungkus = Harga Jual − HPP.", "pedoman": "HPP (4) + Laba (4)." },
+    { "id": "pk-5-1-u7", "indikator": "Menghitung HPP & laba usaha", "soal": "Biaya membuat 25 bungkus kerupuk kulit ikan adalah Rp175.000. Jika dijual Rp10.000/bungkus dan semua habis terjual, hitunglah: (a) HPP per bungkus, (b) total laba bersih!", "skor": 12, "tulisKembali": false, "jumlahGaris": 3, "kunci": "(a) HPP = Rp175.000 ÷ 25 = Rp7.000/bungkus. (b) Laba/bungkus = Rp10.000 − Rp7.000 = Rp3.000. Total laba = 25 × Rp3.000 = Rp75.000.", "pedoman": "HPP benar (6) + total laba benar (6)." },
+    { "id": "pk-5-1-u8", "indikator": "Menjelaskan cara mencegah bau amis & tengik", "soal": "Bagaimana cara mengurangi bau amis saat menyiapkan kulit ikan dan mencegah bau tengik setelah digoreng?", "skor": 10, "tulisKembali": false, "jumlahGaris": 3, "kunci": "Kurangi amis: cuci bersih air mengalir lalu rendam perasan jeruk nipis/jahe. Cegah tengik: tiriskan minyak hingga kering (spinner/tisu food grade) dan simpan di kemasan kedap udara.", "pedoman": "Amis (5) + tengik (5)." },
+    { "id": "pk-5-1-u9", "indikator": "Menjelaskan manfaat lingkungan zero waste", "soal": "Sebutkan 2 manfaat mengolah kepala udang dan tulang ikan bagi lingkungan sekitar tambak/pasar di Sidoarjo!", "skor": 8, "tulisKembali": false, "jumlahGaris": 2, "kunci": "1. Mengurangi tumpukan sampah organik dan bau busuk/pencemaran air; 2. Menghemat sumber daya dan menambah penghasilan warga/UMKM.", "pedoman": "Masing-masing 4 poin." },
+    { "id": "pk-5-1-u10", "indikator": "Menjelaskan alasan info alergen", "soal": "Mengapa kemasan kaldu bubuk udang wajib mencantumkan keterangan 'mengandung udang (alergen)'?", "skor": 10, "tulisKembali": false, "jumlahGaris": 2, "kunci": "Agar konsumen yang memiliki alergi makanan laut/udang dapat berhati-hati dan terhindar dari reaksi alergi yang membahayakan kesehatan.", "pedoman": "Penjelasan tepat & jelas (10)." }
+  ],
+  "suaraPengantar": "Halo calon wirausahawan muda! Di Bab 5 Prakarya kita belajar mengolah hasil samping perikanan—seperti kepala udang menjadi petis dan tulang bandeng menjadi stik kaya kalsium!"
+}

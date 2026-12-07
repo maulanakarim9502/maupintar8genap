@@ -1,0 +1,150 @@
+{
+  "id": "ipa-4-1",
+  "mapel": "ipa",
+  "mapelNama": "Ilmu Pengetahuan Alam (IPA)",
+  "babNo": 4,
+  "babJudul": "Getaran, Gelombang, dan Cahaya",
+  "subBabNo": 1,
+  "subBabJudul": "Getaran, Gelombang, Bunyi, dan Sifat Cahaya",
+  "verifikasi": false,
+  "modulPorong": "Modul pendamping Porong: belum tersedia",
+  "cp": [
+    "Memahami getaran dan gelombang, pemantulan dan pembiasan cahaya termasuk alat-alat optik sederhana yang sering dimanfaatkan dalam kehidupan sehari-hari."
+  ],
+  "atp": [
+    "Menghitung frekuensi (f), periode (T), dan cepat rambat gelombang (v = λ × f).",
+    "Membedakan gelombang transversal dan longitudinal serta klasifikasi bunyi berdasarkan frekuensi.",
+    "Menjelaskan sifat-sifat cahaya (merambat lurus, dipantulkan, dibiaskan, diuraikan) dan contoh alat optik."
+  ],
+  "kataKunci": [
+    { "istilah": "Getaran", "arti": "Gerak bolak-balik secara periodik melalui titik kesetimbangan.", "contohKalimat": "Senar gitar yang dipetik melakukan getaran." },
+    { "istilah": "Frekuensi (f)", "arti": "Banyaknya getaran atau gelombang yang terjadi dalam 1 detik (satuan Hertz / Hz).", "contohKalimat": "Frekuensi 10 Hz berarti terjadi 10 getaran setiap detik." },
+    { "istilah": "Periode (T)", "arti": "Waktu yang dibutuhkan untuk melakukan 1 kali getaran penuh (satuan sekon / s).", "contohKalimat": "Periode berbanding terbalik dengan frekuensi (T = 1/f)." },
+    { "istilah": "Gelombang", "arti": "Getaran yang merambat membawa energi dari satu tempat ke tempat lain.", "contohKalimat": "Riak air Sungai Porong ketika batu dilempar adalah contoh gelombang." },
+    { "istilah": "Pembiasan (Refraksi)", "arti": "Pembelokan arah rambat cahaya saat melewati dua medium berbeda kerapatan optiknya.", "contohKalimat": "Sedotan dalam gelas berisi air terlihat patah karena pembiasan cahaya." }
+  ],
+  "pemantik": [
+    "Saat batu dijatuhkan ke permukaan tambak di Sidoarjo, riaknya menyebar ke tepi. Apakah airnya ikut berpindah jauh, atau energinya yang merambat?",
+    "Mengapa kita melihat kilat petir lebih dahulu sebelum mendengar suara guruhnya?"
+  ],
+  "pengertian": {
+    "istilah": "Getaran, Gelombang, dan Cahaya",
+    "definisi": "Getaran adalah gerak bolak-balik teratur di sekitar titik seimbang. Gelombang adalah getaran yang merambat memindahkan energi. Cahaya adalah gelombang elektromagnetik yang dapat merambat tanpa medium (bisa melewati ruang hampa).",
+    "contoh": [
+      "Getaran: bandul jam dinding, senar gitar, garpu tala, dan pita suara saat kita berbicara.",
+      "Gelombang mekanik: riak air di tambak atau Sungai Porong, gelombang tali, dan gelombang bunyi bel sekolah.",
+      "Cahaya & optik: pelangi setelah hujan di langit Porong, bayangan di cermin datar, kacamata, lup, dan kamera."
+    ],
+    "penerapan": "Teknologi USG medis memakai gelombang ultrasonik, kapal memakai sonar untuk mengukur kedalaman laut, dan fiber optik internet memanfaatkan pemantulan sempurna cahaya.",
+    "kaitanKonsep": "Bunyi adalah gelombang longitudinal dan mekanik (butuh medium), sedangkan cahaya adalah gelombang transversal dan elektromagnetik (tidak butuh medium)."
+  },
+  "materi": [
+    { "tipe": "gambarRef", "gambarIndex": 0 },
+    { "tipe": "subjudul", "isi": "1. Rumus Dasar Getaran & Gelombang" },
+    {
+      "tipe": "tabel",
+      "header": ["Besaran", "Simbol & Satuan", "Rumus", "Hubungan"],
+      "rows": [
+        ["Frekuensi", "f (Hz)", "f = n / t", "f = 1 / T"],
+        ["Periode", "T (sekon)", "T = t / n", "T = 1 / f"],
+        ["Panjang gelombang", "λ (meter)", "λ = s / n", "1 bukit + 1 lembah (transversal)"],
+        ["Cepat rambat", "v (m/s)", "v = λ × f", "v = λ / T = s / t"]
+      ]
+    },
+    { "tipe": "subjudul", "isi": "2. Gelombang Transversal vs Longitudinal" },
+    {
+      "tipe": "tabel",
+      "header": ["Aspek", "Gelombang Transversal", "Gelombang Longitudinal"],
+      "rows": [
+        ["Arah getar vs arah rambat", "Tegak lurus (⊥)", "Sejajar (//)"],
+        ["Bentuk 1 gelombang (1λ)", "1 bukit + 1 lembah", "1 rapatan + 1 regangan"],
+        ["Contoh", "Gelombang tali, permukaan air, cahaya", "Gelombang bunyi, slinki didorong"]
+      ]
+    },
+    { "tipe": "subjudul", "isi": "3. Klasifikasi Bunyi & Sifat-Sifat Cahaya" },
+    {
+      "tipe": "daftar",
+      "items": [
+        "Infrasonik (< 20 Hz): didengar gajah dan jangkrik.",
+        "Audiosonik (20 Hz – 20.000 Hz): dapat didengar telinga manusia normal.",
+        "Ultrasonik (> 20.000 Hz): didengar kelelawar dan lumba-lumba; dipakai pada USG & sonar.",
+        "Empat sifat utama cahaya: (1) merambat lurus, (2) dapat dipantulkan (refleksi), (3) dapat dibiaskan (refraksi), (4) merupakan gelombang elektromagnetik & dapat diuraikan (dispersi) menjadi spektrum warna (mejikuhibiniu)."
+      ]
+    },
+    {
+      "tipe": "rumus",
+      "judul": "Contoh Hitungan Cepat Rambat Gelombang",
+      "simbol": "Sebuah gelombang memiliki panjang gelombang λ = 2 m dan frekuensi f = 50 Hz. Hitung cepat rambat (v)!",
+      "keterangan": "v = λ × f = 2 × 50 = 100 m/s."
+    }
+  ],
+  "hafalkan": [
+    "Getaran = gerak bolak-balik periodik melalui titik seimbang; simpangan terjauh disebut amplitudo.",
+    "Rumus: f = n / t, T = t / n, f = 1 / T, dan cepat rambat v = λ × f = λ / T.",
+    "Gelombang transversal: arah getar tegak lurus arah rambat (1λ = 1 bukit + 1 lembah).",
+    "Gelombang longitudinal: arah getar sejajar arah rambat (1λ = 1 rapatan + 1 regangan).",
+    "Rentang bunyi: Infrasonik (< 20 Hz), Audiosonik (20–20.000 Hz, manusia), Ultrasonik (> 20.000 Hz).",
+    "Bunyi butuh medium (tidak merambat di ruang hampa); cahaya TIDAK butuh medium (gelombang elektromagnetik).",
+    "Sifat cahaya: merambat lurus, dapat dipantulkan, dapat dibiaskan, dan dapat diuraikan (dispersi prisma/pelangi)."
+  ],
+  "tahukahKamu": "Cahaya merambat di ruang hampa dengan kecepatan sekitar 300.000 km/detik, jauh lebih cepat daripada bunyi di udara (sekitar 340 m/detik). Itulah sebabnya kita selalu melihat kilat terlebih dahulu sebelum mendengar guruh!",
+  "rangkuman": [
+    "Getaran diukur dengan frekuensi (f), periode (T), dan amplitudo.",
+    "Gelombang merambatkan energi; dibedakan menjadi transversal & longitudinal berdasarkan arah getarnya.",
+    "Bunyi adalah gelombang longitudinal mekanik dengan batas pendengaran manusia 20–20.000 Hz.",
+    "Cahaya merambat lurus, dipantulkan, dibiaskan, diuraikan, serta membentuk bayangan pada cermin, lensa, dan alat optik."
+  ],
+  "sumber": [
+    { "jenis": "buku", "judul": "Ilmu Pengetahuan Alam untuk SMP Kelas VIII", "penulis": "Okky Fajar Tri Maryana, Victoriani Inabuy, Cece Sutia, Budiyanti Dwi Hardanie, dan Sri Handayani Lestari", "penerbit": "Pusat Perbukuan, BSKAP, Kemendikbudristek", "tahun": 2021, "halaman": "107–146 (estimasi)", "url": "https://buku.kemdikbud.go.id" },
+    { "jenis": "regulasi", "judul": "Capaian Pembelajaran Fase D — Keputusan Kepala BSKAP No. 046/H/KR/2025", "penerbit": "Kemendikdasmen", "tahun": 2025, "halaman": "Lampiran IPA" },
+    { "jenis": "modul-lokal", "judul": "Modul pendamping Porong: belum tersedia", "penerbit": "Belum diunggah", "tahun": "-", "halaman": "-" }
+  ],
+  "gambar": [
+    {
+      "file": "/src/assets/images/ipa_gelombang_cahaya_1796569062128.jpg",
+      "caption": "Ilustrasi tiga konsep utama: (kiri) prisma kaca menguraikan cahaya putih menjadi spektrum warna (dispersi), (atas) bentuk gelombang transversal berbukit-lembah, dan (kanan bawah) garpu tala bergetar menghasilkan gelombang bunyi.",
+      "alt": "Ilustrasi prisma cahaya pelangi, gelombang transversal, dan garpu tala bergetar",
+      "prompt": "Clean semi-realistic educational textbook illustration on a pure white background, glass triangular prism refracting a beam of white light into a rainbow spectrum alongside a transverse sine wave and a tuning fork showing subtle sound wave ripples, crisp outlines, balanced bright colors, no text, no labels, no letters, no numbers, print-friendly for junior high school science.",
+      "model": "gemini-3.1-flash-lite-image",
+      "dibuatAI": true,
+      "statusCek": "ok",
+      "catatanCek": "Sudah diperiksa: bebas teks acak, spektrum warna rapi, latar putih bersih untuk cetak A4.",
+      "tersedia": true
+    }
+  ],
+  "pilgan": [
+    { "id": "ipa-4-1-pg1", "indikator": "Memahami pengertian getaran", "soal": "Gerak bolak-balik suatu benda secara periodik melalui titik kesetimbangan disebut ....", "pilihan": { "A": "getaran", "B": "gaya gesek", "C": "pembiasan", "D": "tekanan" }, "kunci": "A", "pembahasan": "Definisi getaran adalah gerak bolak-balik teratur di sekitar titik seimbang.", "level": "mudah" },
+    { "id": "ipa-4-1-pg2", "indikator": "Mengenal satuan frekuensi", "soal": "Satuan internasional (SI) untuk besaran frekuensi adalah ....", "pilihan": { "A": "sekon (s)", "B": "Hertz (Hz)", "C": "meter (m)", "D": "Newton (N)" }, "kunci": "B", "pembahasan": "Frekuensi diukur dalam Hertz (Hz), yaitu banyak getaran per sekon.", "level": "mudah" },
+    { "id": "ipa-4-1-pg3", "indikator": "Mengidentifikasi rentang audiosonik", "soal": "Gelombang bunyi yang dapat didengar oleh telinga manusia normal (audiosonik) memiliki frekuensi ....", "pilihan": { "A": "kurang dari 20 Hz", "B": "lebih dari 20.000 Hz", "C": "20 Hz sampai 20.000 Hz", "D": "1 Hz sampai 10 Hz" }, "kunci": "C", "pembahasan": "Batas pendengaran manusia normal adalah 20 Hz – 20.000 Hz (audiosonik).", "level": "mudah" },
+    { "id": "ipa-4-1-pg4", "indikator": "Memahami arti amplitudo", "soal": "Simpangan terjauh suatu benda yang bergetar dari titik kesetimbangannya disebut ....", "pilihan": { "A": "periode", "B": "frekuensi", "C": "panjang gelombang", "D": "amplitudo" }, "kunci": "D", "pembahasan": "Amplitudo menyatakan simpangan maksimum dari posisi setimbang.", "level": "mudah" },
+    { "id": "ipa-4-1-pg5", "indikator": "Mengenal contoh gelombang longitudinal", "soal": "Contoh gelombang longitudinal dalam kehidupan sehari-hari adalah ....", "pilihan": { "A": "gelombang bunyi", "B": "gelombang cahaya matahari", "C": "gelombang pada tali", "D": "riak permukaan air" }, "kunci": "A", "pembahasan": "Bunyi merambat melalui rapatan dan regangan sejajar arah rambat (longitudinal).", "level": "mudah" },
+    { "id": "ipa-4-1-pg6", "indikator": "Menghitung frekuensi getaran", "soal": "Sebuah bandul bergetar sebanyak 60 kali dalam waktu 15 sekon. Frekuensi getaran bandul adalah ....", "pilihan": { "A": "0,25 Hz", "B": "4 Hz", "C": "45 Hz", "D": "900 Hz" }, "kunci": "B", "pembahasan": "f = n / t = 60 / 15 = 4 Hz.", "level": "sedang" },
+    { "id": "ipa-4-1-pg7", "indikator": "Menghitung periode getaran", "soal": "Jika sebuah garpu tala bergetar dengan frekuensi 50 Hz, maka periodenya adalah ....", "pilihan": { "A": "50 sekon", "B": "0,5 sekon", "C": "0,02 sekon", "D": "0,2 sekon" }, "kunci": "C", "pembahasan": "T = 1 / f = 1 / 50 = 0,02 sekon.", "level": "sedang" },
+    { "id": "ipa-4-1-pg8", "indikator": "Menghitung cepat rambat gelombang", "soal": "Gelombang air di tambak memiliki panjang gelombang 0,5 m dan frekuensi 6 Hz. Cepat rambat gelombangnya adalah ....", "pilihan": { "A": "12 m/s", "B": "6,5 m/s", "C": "5,5 m/s", "D": "3 m/s" }, "kunci": "D", "pembahasan": "v = λ × f = 0,5 × 6 = 3 m/s.", "level": "sedang" },
+    { "id": "ipa-4-1-pg9", "indikator": "Memahami sifat gelombang transversal", "soal": "Satu panjang gelombang (1λ) pada gelombang transversal terdiri dari ....", "pilihan": { "A": "1 bukit dan 1 lembah", "B": "2 bukit dan 2 lembah", "C": "1 rapatan saja", "D": "setengah bukit saja" }, "kunci": "A", "pembahasan": "Pada gelombang transversal, 1λ = 1 bukit gelombang + 1 lembah gelombang.", "level": "sedang" },
+    { "id": "ipa-4-1-pg10", "indikator": "Mengidentifikasi fenomena pembiasan", "soal": "Sedotan di dalam gelas berisi air bening tampak seolah patah atau bengkok. Hal ini membuktikan cahaya dapat ....", "pilihan": { "A": "dipantulkan", "B": "dibiaskan (refraksi)", "C": "diserap habis", "D": "dihentikan total" }, "kunci": "B", "pembahasan": "Pembelokan cahaya dari udara ke air menyebabkan sedotan tampak bengkok (refraksi).", "level": "sedang" },
+    { "id": "ipa-4-1-pg11", "indikator": "Mengidentifikasi fenomena dispersi cahaya", "soal": "Terurainya cahaya putih matahari melalui prisma kaca atau titik air hujan menjadi warna pelangi disebut ....", "pilihan": { "A": "refleksi", "B": "resonansi", "C": "dispersi", "D": "gaung" }, "kunci": "C", "pembahasan": "Dispersi adalah penguraian cahaya polikromatik (putih) menjadi spektrum warna.", "level": "sedang" },
+    { "id": "ipa-4-1-pg12", "indikator": "Memahami pemanfaatan ultrasonik", "soal": "Hewan yang memanfaatkan gelombang ultrasonik (ekolokasi) untuk bernavigasi di malam hari adalah ....", "pilihan": { "A": "gajah", "B": "jangkrik", "C": "kucing kampung", "D": "kelelawar" }, "kunci": "D", "pembahasan": "Kelelawar dan lumba-lumba memancarkan dan menangkap pantulan ultrasonik (>20.000 Hz).", "level": "sedang" },
+    { "id": "ipa-4-1-pg13", "indikator": "Memahami sifat medium cahaya vs bunyi", "soal": "Para astronaut di luar angkasa (ruang hampa) tidak dapat mendengar suara langsung tanpa radio komunikasi karena ....", "pilihan": { "A": "bunyi merupakan gelombang mekanik yang memerlukan medium untuk merambat", "B": "cahaya matahari mematikan gelombang bunyi", "C": "telinga manusia tidak berfungsi di malam hari", "D": "bunyi merambat terlalu cepat di ruang hampa" }, "kunci": "A", "pembahasan": "Di ruang hampa tidak ada partikel udara/zat perantara sehingga bunyi tidak dapat merambat.", "level": "sedang" },
+    { "id": "ipa-4-1-pg14", "indikator": "Mengenal sifat bayangan cermin datar", "soal": "Bayangan yang dibentuk oleh cermin datar memiliki sifat ....", "pilihan": { "A": "nyata, terbalik, diperbesar", "B": "maya, tegak, sama besar", "C": "maya, terbalik, diperkecil", "D": "nyata, tegak, diperkecil" }, "kunci": "B", "pembahasan": "Cermin datar selalu membentuk bayangan maya, tegak, sama besar, dan jarak bayangan = jarak benda.", "level": "sedang" },
+    { "id": "ipa-4-1-pg15", "indikator": "Menghitung kedalaman air dengan sonar (HOTS)", "soal": "Sebuah kapal memancarkan gelombang sonar ke dasar perairan dengan cepat rambat bunyi di air 1.500 m/s. Pantulannya diterima kembali setelah 2 sekon. Kedalaman perairan tersebut adalah ....", "pilihan": { "A": "3.000 meter", "B": "750 meter", "C": "1.500 meter", "D": "375 meter" }, "kunci": "C", "pembahasan": "s = (v × t) / 2 = (1.500 × 2) / 2 = 1.500 meter (dibagi 2 karena bolak-balik).", "level": "sulit" },
+    { "id": "ipa-4-1-pg16", "indikator": "Menghitung jarak petir (HOTS)", "soal": "Di Porong saat hujan deras, Raka mendengar suara guruh 3 sekon setelah melihat kilat. Jika cepat rambat bunyi di udara 340 m/s, perkiraan jarak sumber petir adalah ....", "pilihan": { "A": "510 meter", "B": "680 meter", "C": "113 meter", "D": "1.020 meter" }, "kunci": "D", "pembahasan": "s = v × t = 340 × 3 = 1.020 meter (sekitar 1 km).", "level": "sulit" },
+    { "id": "ipa-4-1-pg17", "indikator": "Menghitung λ dari beberapa gelombang (HOTS)", "soal": "Pada seutas tali sepanjang 6 meter terbentuk 3 bukit dan 3 lembah gelombang dalam waktu 2 sekon. Cepat rambat gelombang tali tersebut adalah ....", "pilihan": { "A": "3 m/s", "B": "2 m/s", "C": "4 m/s", "D": "6 m/s" }, "kunci": "A", "pembahasan": "n = 3 gelombang. λ = 6/3 = 2 m. f = 3/2 = 1,5 Hz. v = λ × f = 2 × 1,5 = 3 m/s (atau langsung s/t = 6/2 = 3 m/s).", "level": "sulit" },
+    { "id": "ipa-4-1-pg18", "indikator": "Menganalisis perpindahan energi gelombang (HOTS)", "soal": "Sehelai daun mengapung di permukaan tambak yang tenang. Saat gelombang air lewat, daun hanya bergerak naik-turun di tempat. Hal ini membuktikan ....", "pilihan": { "A": "air sungai mengalir ke arah mundur", "B": "gelombang memindahkan energi, bukan memindahkan partikel mediumnya secara permanen", "C": "daun tidak memiliki massa", "D": "gelombang air adalah gelombang elektromagnetik" }, "kunci": "B", "pembahasan": "Partikel air hanya bergetar naik-turun di sekitar titik setimbang sambil meneruskan energi.", "level": "sulit" },
+    { "id": "ipa-4-1-pg19", "indikator": "Menganalisis gangguan mata & lensa kacamata (HOTS)", "soal": "Siswa yang menderita rabun jauh (miopi) kesulitan membaca tulisan di papan tulis karena bayangan jatuh di depan retina. Ia dapat dibantu dengan kacamata berlensa ....", "pilihan": { "A": "cembung (positif)", "B": "datar", "C": "cekung (negatif)", "D": "prisma segitiga" }, "kunci": "C", "pembahasan": "Lensa cekung (divergen/negatif) menyebarkan cahaya agar bayangan bergeser tepat jatuh di retina.", "level": "sulit" },
+    { "id": "ipa-4-1-pg20", "indikator": "Membedakan gema dan gaung (HOTS)", "soal": "Agar suara pembicara di aula sekolah tidak terganggu oleh gaung (bunyi pantul yang datang hampir bersamaan dengan bunyi asli), dinding aula biasanya dilapisi ....", "pilihan": { "A": "kaca tebal yang licin", "B": "pelat besi polos", "C": "keramik mengilap", "D": "bahan peredam bunyi seperti busa akustik, karpet, atau gabus" }, "kunci": "D", "pembahasan": "Bahan lunak dan berpori menyerap gelombang bunyi sehingga mengurangi pantulan gaung.", "level": "sulit" }
+  ],
+  "uraian": [
+    { "id": "ipa-4-1-u1", "indikator": "Menuliskan pengertian getaran, gelombang, cahaya", "soal": "Tuliskan kembali pengertian getaran, gelombang, dan cahaya beserta masing-masing 1 contoh nyata!", "skor": 12, "tulisKembali": true, "jumlahGaris": 5, "kunci": "Getaran: gerak bolak-balik periodik melalui titik seimbang (contoh: senar gitar). Gelombang: getaran yang merambat memindahkan energi (contoh: riak air Sungai Porong). Cahaya: gelombang elektromagnetik yang merambat tanpa medium (contoh: cahaya matahari).", "pedoman": "Masing-masing (arti 3 + contoh 1) = 4 poin." },
+    { "id": "ipa-4-1-u2", "indikator": "Menuliskan rumus getaran dan gelombang", "soal": "Tuliskan kembali rumus frekuensi (f), periode (T), hubungan f dan T, serta cepat rambat gelombang (v)!", "skor": 8, "tulisKembali": true, "jumlahGaris": 3, "kunci": "f = n/t, T = t/n, f = 1/T (atau T = 1/f), dan v = λ × f = λ / T.", "pedoman": "Masing-masing 2 poin." },
+    { "id": "ipa-4-1-u3", "indikator": "Membedakan gelombang transversal & longitudinal", "soal": "Tuliskan kembali 3 perbedaan gelombang transversal dan gelombang longitudinal (arah getar, bentuk 1λ, contoh)!", "skor": 12, "tulisKembali": true, "jumlahGaris": 4, "kunci": "Transversal: arah getar ⊥ arah rambat, 1λ = 1 bukit + 1 lembah, contoh tali/air/cahaya. Longitudinal: arah getar // arah rambat, 1λ = 1 rapatan + 1 regangan, contoh bunyi.", "pedoman": "Setiap aspek perbandingan tepat = 4 poin." },
+    { "id": "ipa-4-1-u4", "indikator": "Menyebutkan 3 kelompok bunyi", "soal": "Tuliskan kembali 3 jenis bunyi berdasarkan frekuensinya beserta batas frekuensinya!", "skor": 9, "tulisKembali": true, "jumlahGaris": 3, "kunci": "Infrasonik (< 20 Hz), Audiosonik (20–20.000 Hz, manusia), Ultrasonik (> 20.000 Hz).", "pedoman": "Masing-masing 3 poin." },
+    { "id": "ipa-4-1-u5", "indikator": "Menyebutkan 4 sifat cahaya", "soal": "Tuliskan kembali 4 sifat utama cahaya!", "skor": 8, "tulisKembali": true, "jumlahGaris": 3, "kunci": "(1) Merambat lurus, (2) Dapat dipantulkan, (3) Dapat dibiaskan, (4) Dapat diuraikan (dispersi) dan merambat tanpa medium.", "pedoman": "Masing-masing 2 poin." },
+    { "id": "ipa-4-1-u6", "indikator": "Menuliskan perbedaan medium bunyi dan cahaya", "soal": "Tuliskan kembali perbedaan kebutuhan medium antara bunyi dan cahaya!", "skor": 8, "tulisKembali": true, "jumlahGaris": 3, "kunci": "Bunyi adalah gelombang mekanik sehingga butuh medium (padat, cair, gas) untuk merambat. Cahaya adalah gelombang elektromagnetik sehingga dapat merambat di ruang hampa tanpa medium.", "pedoman": "Bunyi (4) + cahaya (4)." },
+    { "id": "ipa-4-1-u7", "indikator": "Menghitung f dan T bandul", "soal": "Sebuah bandul melakukan 120 getaran dalam 30 sekon. Hitunglah frekuensi (f) dan periode (T) bandul tersebut!", "skor": 10, "tulisKembali": false, "jumlahGaris": 4, "kunci": "f = n/t = 120/30 = 4 Hz. T = t/n = 30/120 = 0,25 sekon.", "pedoman": "f benar + langkah (5), T benar + langkah (5)." },
+    { "id": "ipa-4-1-u8", "indikator": "Menghitung cepat rambat gelombang", "soal": "Sebuah gelombang memiliki 2 bukit dan 2 lembah sepanjang 8 meter. Jika frekuensinya 5 Hz, hitung panjang gelombang (λ) dan cepat rambatnya (v)!", "skor": 11, "tulisKembali": false, "jumlahGaris": 4, "kunci": "n = 2 gelombang. λ = 8/2 = 4 m. v = λ × f = 4 × 5 = 20 m/s.", "pedoman": "n=2 (2), λ=4 m (4), v=20 m/s (5)." },
+    { "id": "ipa-4-1-u9", "indikator": "Menghitung kedalaman laut (sonar)", "soal": "Kapal mengirim bunyi sonar (v = 1.400 m/s) dan menerima pantulannya 4 sekon kemudian. Berapa kedalaman laut di titik tersebut?", "skor": 11, "tulisKembali": false, "jumlahGaris": 4, "kunci": "s = (v × t)/2 = (1.400 × 4)/2 = 2.800 meter.", "pedoman": "Rumus bagi 2 (4), substitusi (3), hasil 2.800 m (4)." },
+    { "id": "ipa-4-1-u10", "indikator": "Menjelaskan kilat lebih cepat dari guruh", "soal": "Jelaskan secara ilmiah mengapa kita selalu melihat kilat petir lebih dahulu dibandingkan mendengar suara guruhnya!", "skor": 11, "tulisKembali": false, "jumlahGaris": 3, "kunci": "Karena kecepatan rambat cahaya (sekitar 300.000 km/s) jauh lebih besar daripada kecepatan rambat bunyi di udara (sekitar 340 m/s), meskipun kilat dan guruh terjadi bersamaan.", "pedoman": "Menjelaskan perbandingan cepat rambat cahaya & bunyi secara akurat = 11 poin." }
+  ],
+  "suaraPengantar": "Dari senar gitar yang bergetar sampai pelangi dari prisma kaca, semua berkaitan dengan getaran, gelombang, bunyi, dan cahaya. Ayo pelajari rumus dan sifat-sifatnya!"
+}

@@ -1,0 +1,166 @@
+{
+  "id": "pai-9-1",
+  "mapel": "pai",
+  "mapelNama": "Pendidikan Agama Islam dan Budi Pekerti",
+  "babNo": 9,
+  "babJudul": "Menjadi Pribadi yang Dapat Dipercaya serta Terhindar dari Riba dalam Jual Beli dan Hutang Piutang",
+  "subBabNo": 1,
+  "subBabJudul": "Ketentuan Jual Beli, Hutang Piutang, dan Larangan Riba dalam Islam",
+  "verifikasi": false,
+  "modulPorong": "Modul pendamping Porong: belum tersedia (mengacu SIBI Kemendikbudristek 2021 + contoh lokal Sidoarjo/Porong)",
+  "cp": [
+    "Memahami ketentuan muamalah (jual beli, hutang piutang, dan riba) dalam Islam serta menerapkannya secara jujur dan amanah."
+  ],
+  "atp": [
+    "Menjelaskan pengertian, hukum, rukun, dan syarat sah jual beli serta khiyar.",
+    "Menjelaskan ketentuan dan adab hutang piutang (qardh) sebagai bentuk tolong-menolong.",
+    "Menjelaskan pengertian, macam-macam, dan bahaya riba serta cara menghindarinya."
+  ],
+  "kataKunci": [
+    { "istilah": "Ba'i (Jual Beli)", "arti": "Menukar suatu barang dengan barang lain atau uang dengan akad suka sama suka sesuai syariat.", "contohKalimat": "Jual beli di Pasar Porong wajib menggunakan timbangan yang jujur." },
+    { "istilah": "Khiyar", "arti": "Hak memilih bagi penjual atau pembeli untuk meneruskan atau membatalkan akad jual beli karena alasan tertentu.", "contohKalimat": "Pembeli berhak meminta khiyar aib jika barang yang diterima cacat." },
+    { "istilah": "Qardh (Hutang Piutang)", "arti": "Memberikan pinjaman harta kepada orang lain untuk dikembalikan dengan nilai yang sama tanpa tambahan yang disyaratkan.", "contohKalimat": "Hutang piutang sebaiknya dicatat agar tidak terjadi perselisihan." },
+    { "istilah": "Riba", "arti": "Tambahan atau kelebihan pengembalian yang disyaratkan dalam transaksi utang piutang atau tukar-menukar barang ribawi secara tidak sah.", "contohKalimat": "Allah menghalalkan jual beli dan mengharamkan riba (Q.S. al-Baqarah/2:275)." }
+  ],
+  "pemantik": [
+    "Apa perbedaan antara mengambil keuntungan dari jual beli dan mengambil bunga tambahan dari utang piutang (riba)?",
+    "Mengapa kita wajib mencatat perjanjian utang piutang meski dengan teman akrab?"
+  ],
+  "pengertian": {
+    "istilah": "Muamalah Jual Beli, Hutang Piutang, dan Riba",
+    "definisi": "Aturan syariat Islam yang mengatur interaksi ekonomi antarmanusia agar berlangsung adil, jujur, saling rela ('an taradhin), saling menolong dalam kebaikan, serta bebas dari kecurangan dan penindasan (riba).",
+    "contoh": [
+      "Pedagang bandeng presto di Pasar Baru Porong menimbang ikan tepat 1 kg tanpa mengurangi timbangan.",
+      "Siswa membeli alat tulis di koperasi sekolah secara jujur dan membayar sesuai harga yang tertera.",
+      "Tetangga di Sidoarjo meminjamkan uang Rp100.000 kepada kerabatnya dan dikembalikan tepat Rp100.000 tanpa syarat bunga.",
+      "Pelaku UMKM tas Tanggulangin menghindari pinjaman ilegal (pinjol berbunga mencekik) yang mengandung riba."
+    ],
+    "penerapan": "Membiasakan kejujuran saat bertransaksi di kantin, jual beli daring, menepati janji membayar utang, dan menjauhi transaksi berbunga tidak adil.",
+    "kaitanKonsep": "Berkaitan dengan materi Perdagangan & Lembaga Keuangan pada IPS serta sifat Siddiq dan Amanah pada PAI Bab 7."
+  },
+  "materi": [
+    {
+      "tipe": "subjudul",
+      "judul": "A. Ketentuan Jual Beli (Al-Ba'i)"
+    },
+    {
+      "tipe": "paragraf",
+      "isi": "Hukum asal jual beli adalah mubah (halal), berdasarkan Q.S. al-Baqarah/2:275: 'Wa ahallallahul-bai'a wa harramar-riba' (Allah telah menghalalkan jual beli dan mengharamkan riba)."
+    },
+    {
+      "tipe": "daftar",
+      "judul": "Rukun Jual Beli",
+      "items": [
+        "Penjual dan pembeli (baligh, berakal sehat, suka sama suka, tidak dipaksa).",
+        "Barang yang diperjualbelikan (suci, bermanfaat, milik sah, jelas wujud/ukurannya, dapat diserahterimakan).",
+        "Alat tukar / harga (uang atau barang lain yang jelas nilainya).",
+        "Ijab dan qabul (kesepakatan serah terima, baik lisan, tulisan, maupun tombol transaksi daring)."
+      ]
+    },
+    {
+      "tipe": "daftar",
+      "judul": "Macam-Macam Khiyar (Hak Memilih)",
+      "items": [
+        "Khiyar Majelis: hak memilih selama penjual dan pembeli masih berada di satu tempat transaksi.",
+        "Khiyar Syarat: hak memilih dalam batas waktu yang disepakati (maksimal 3 hari).",
+        "Khiyar Aib: hak mengembalikan barang jika ditemukan cacat tersembunyi."
+      ]
+    },
+    {
+      "tipe": "subjudul",
+      "judul": "B. Ketentuan Hutang Piutang (Al-Qardh)"
+    },
+    {
+      "tipe": "paragraf",
+      "isi": "Memberi utang kepada orang yang benar-benar membutuhkan hukumnya sunnah (bahkan bisa wajib jika darurat) karena bernilai sedekah tolong-menolong. Sebaliknya, bagi peminjam, hukum membayar utang tepat waktu adalah wajib. Allah memerintahkan agar utang piutang dicatat dan disaksikan (Q.S. al-Baqarah/2:282)."
+    },
+    {
+      "tipe": "subjudul",
+      "judul": "C. Pengertian & Macam-Macam Riba"
+    },
+    {
+      "tipe": "tabel",
+      "judul": "4 Macam Riba dalam Fiqih Muamalah",
+      "header": ["Jenis Riba", "Pengertian Singkat", "Contoh"],
+      "rows": [
+        ["Riba Fadhl", "Tukar-menukar barang ribawi sejenis dengan takaran/berat berbeda", "Menukar 1 kg beras bagus dengan 1,5 kg beras biasa secara langsung"],
+        ["Riba Qardhi", "Pinjaman uang/barang dengan syarat ada tambahan saat pengembalian", "Pinjam Rp500.000 wajib kembali Rp600.000"],
+        ["Riba Yad", "Tukar barang ribawi namun salah satu pihak berpisah sebelum serah terima", "Beli emas secara kredit tanpa serah terima tunai"],
+        ["Riba Nasi'ah", "Tambahan akibat penundaan/keterlambatan pembayaran utang", "Denda bertambah setiap hari karena telat melunasi utang"]
+      ]
+    },
+    {
+      "tipe": "kotakFakta",
+      "judul": "Dampak Buruk Riba",
+      "isi": "Riba menimbulkan kesenjangan sosial, memberatkan orang yang sedang kesusahan, merusak semangat tolong-menolong, dan menghilangkan keberkahan harta."
+    }
+  ],
+  "hafalkan": [
+    "Q.S. al-Baqarah/2:275: Allah menghalalkan jual beli dan mengharamkan riba.",
+    "Rukun jual beli: (1) penjual & pembeli, (2) barang, (3) harga/alat tukar, (4) ijab qabul.",
+    "3 jenis khiyar: Khiyar Majelis, Khiyar Syarat, dan Khiyar Aib.",
+    "Membayar utang hukumnya wajib; perjanjian utang dianjurkan dicatat (Q.S. al-Baqarah/2:282).",
+    "4 jenis riba: Fadhl (lebih takaran), Qardhi (syarat tambahan utang), Yad (pisah sebelum serah terima), Nasi'ah (tambahan karena penundaan)."
+  ],
+  "tahukahKamu": "Surah al-Baqarah ayat 282 yang membahas kewajiban mencatat transaksi utang piutang merupakan ayat terpanjang di dalam seluruh Al-Qur'an! Ini menunjukkan betapa Islam sangat menjaga keadilan dan kejelasan administrasi keuangan.",
+  "rangkuman": [
+    "Jual beli sah apabila memenuhi rukun dan syarat, dilakukan atas dasar suka sama suka tanpa penipuan.",
+    "Khiyar melindungi hak penjual dan pembeli agar tidak ada pihak yang dirugikan.",
+    "Hutang piutang bertujuan tolong-menolong, bukan mencari keuntungan dari kesulitan orang lain.",
+    "Riba dalam segala bentuknya hukumnya haram karena mengandung unsur ketidakadilan."
+  ],
+  "sumber": [
+    {
+      "jenis": "buku",
+      "judul": "Pendidikan Agama Islam dan Budi Pekerti untuk SMP Kelas VIII",
+      "penulis": "Tatik Pudjiani dan Bagus Mustakim",
+      "penerbit": "Pusat Perbukuan, BSKAP, Kemendikbudristek",
+      "tahun": 2021,
+      "halaman": "Bab 9, hlm. 201–226 (estimasi)",
+      "url": "https://buku.kemdikbud.go.id"
+    },
+    {
+      "jenis": "regulasi",
+      "judul": "Keputusan Kepala BSKAP No. 046/H/KR/2025 tentang Capaian Pembelajaran Fase D",
+      "penerbit": "Kemendikdasmen RI",
+      "tahun": 2025,
+      "halaman": "Elemen Fikih"
+    }
+  ],
+  "gambar": [],
+  "pilgan": [
+    { "id": "pai-9-1-pg1", "indikator": "Menentukan dalil halal jual beli & haram riba", "soal": "Dalil Al-Qur'an yang menegaskan bahwa Allah menghalalkan jual beli dan mengharamkan riba terdapat pada ....", "pilihan": { "A": "Q.S. al-Baqarah/2:275", "B": "Q.S. al-Fatihah/1:5", "C": "Q.S. al-Kafirun/109:6", "D": "Q.S. al-Ikhlas/112:1" }, "kunci": "A", "pembahasan": "Q.S. al-Baqarah/2:275: 'Wa ahallallahul-bai'a wa harramar-riba'.", "level": "mudah" },
+    { "id": "pai-9-1-pg2", "indikator": "Mengenal hukum asal jual beli", "soal": "Hukum asal jual beli menurut syariat Islam adalah ....", "pilihan": { "A": "wajib", "B": "mubah (boleh/halal)", "C": "makruh", "D": "haram" }, "kunci": "B", "pembahasan": "Jual beli pada dasarnya mubah (halal) selama tidak melanggar aturan syariat.", "level": "mudah" },
+    { "id": "pai-9-1-pg3", "indikator": "Mengidentifikasi rukun jual beli", "soal": "Berikut ini yang BUKAN termasuk rukun jual beli adalah ....", "pilihan": { "A": "penjual dan pembeli", "B": "barang yang diperjualbelikan", "C": "hadiah undian", "D": "ijab dan qabul" }, "kunci": "C", "pembahasan": "Rukun jual beli terdiri atas penjual-pembeli, barang, harga/nilai tukar, dan ijab-qabul.", "level": "mudah" },
+    { "id": "pai-9-1-pg4", "indikator": "Mengenal arti khiyar", "soal": "Hak memilih bagi penjual atau pembeli untuk meneruskan atau membatalkan jual beli disebut ....", "pilihan": { "A": "qardh", "B": "riba", "C": "ijarah", "D": "khiyar" }, "kunci": "D", "pembahasan": "Khiyar berarti hak memilih demi kemaslahatan dan kerelaan kedua belah pihak.", "level": "mudah" },
+    { "id": "pai-9-1-pg5", "indikator": "Menentukan jenis khiyar aib", "soal": "Jika pembeli menemukan cacat tersembunyi pada sepatu yang baru dibeli, ia berhak menukar atau membatalkannya. Hak ini disebut ....", "pilihan": { "A": "khiyar aib", "B": "khiyar majelis", "C": "khiyar syarat", "D": "khiyar sunnah" }, "kunci": "A", "pembahasan": "Aib berarti cacat; khiyar aib melindungi pembeli dari barang cacat.", "level": "mudah" },
+    { "id": "pai-9-1-pg6", "indikator": "Menentukan hukum membayar utang", "soal": "Bagi orang yang meminjam uang (berutang), hukum melunasi utangnya sesuai kesepakatan adalah ....", "pilihan": { "A": "sunnah", "B": "wajib", "C": "mubah", "D": "makruh" }, "kunci": "B", "pembahasan": "Memberi pinjaman hukumnya sunnah, sedangkan membayar utang hukumnya wajib.", "level": "mudah" },
+    { "id": "pai-9-1-pg7", "indikator": "Mengenal ayat terpanjang tentang utang", "soal": "Perintah mencatat transaksi utang piutang secara tertib dijelaskan dalam ....", "pilihan": { "A": "Q.S. an-Nas ayat 1", "B": "Q.S. al-Ma'un ayat 3", "C": "Q.S. al-Baqarah ayat 282", "D": "Q.S. al-Asr ayat 2" }, "kunci": "C", "pembahasan": "Q.S. al-Baqarah/2:282 adalah ayat terpanjang dalam Al-Qur'an yang memerintahkan pencatatan utang.", "level": "mudah" },
+    { "id": "pai-9-1-pg8", "indikator": "Menentukan hukum riba", "soal": "Hukum mempraktikkan riba dalam ajaran Islam adalah ....", "pilihan": { "A": "mubah", "B": "sunnah", "C": "makruh", "D": "haram" }, "kunci": "D", "pembahasan": "Riba diharamkan secara tegas dalam Al-Qur'an dan hadis.", "level": "mudah" },
+    { "id": "pai-9-1-pg9", "indikator": "Membedakan khiyar majelis", "soal": "Selama penjual dan pembeli masih berada di tempat transaksi sebelum berpisah, keduanya memiliki hak ....", "pilihan": { "A": "khiyar majelis", "B": "khiyar syarat", "C": "khiyar aib", "D": "khiyar qardh" }, "kunci": "A", "pembahasan": "Majelis berarti tempat duduk/berlangsungnya akad.", "level": "sedang" },
+    { "id": "pai-9-1-pg10", "indikator": "Mengidentifikasi riba qardhi", "soal": "Bu Sinta meminjamkan uang Rp200.000 dengan syarat bulan depan harus dikembalikan Rp250.000. Tambahan Rp50.000 tersebut termasuk ....", "pilihan": { "A": "riba fadhl", "B": "riba qardhi", "C": "sedekah wajib", "D": "khiyar syarat" }, "kunci": "B", "pembahasan": "Riba qardhi adalah tambahan pengembalian yang disyaratkan pada akad pinjaman.", "level": "sedang" },
+    { "id": "pai-9-1-pg11", "indikator": "Mengidentifikasi riba fadhl", "soal": "Menukar 2 kg beras putih dengan 2,5 kg beras yang berbeda kualitas secara langsung (sejenis beda takaran) termasuk ....", "pilihan": { "A": "jual beli jujur", "B": "riba nasi'ah", "C": "riba fadhl", "D": "qardh hasan" }, "kunci": "C", "pembahasan": "Riba fadhl terjadi saat menukar barang ribawi sejenis dengan takaran berbeda. Solusinya: jual beras lama dengan uang, lalu beli beras baru.", "level": "sedang" },
+    { "id": "pai-9-1-pg12", "indikator": "Mengidentifikasi riba nasi'ah", "soal": "Tambahan denda yang terus bertambah karena peminjam terlambat membayar utang dari jatuh tempo disebut ....", "pilihan": { "A": "riba fadhl", "B": "riba yad", "C": "khiyar aib", "D": "riba nasi'ah" }, "kunci": "D", "pembahasan": "Nasi'ah berarti penundaan waktu pembayaran yang disertai tambahan beban.", "level": "sedang" },
+    { "id": "pai-9-1-pg13", "indikator": "Menentukan syarat sah barang jual beli", "soal": "Berikut ini merupakan transaksi jual beli yang TIDAK sah menurut Islam karena tidak memenuhi syarat barang, yaitu ....", "pilihan": { "A": "menjual ikan yang masih bebas berenang di Sungai Porong", "B": "menjual bandeng presto yang sudah ditimbang jelas", "C": "menjual buku tulis di koperasi sekolah", "D": "menjual tas kulit Tanggulangin dengan harga pasti" }, "kunci": "A", "pembahasan": "Barang harus milik sah, jelas wujudnya, dan dapat diserahterimakan; ikan bebas di sungai mengandung ketidakjelasan (gharar).", "level": "sedang" },
+    { "id": "pai-9-1-pg14", "indikator": "Mengenal adab pemberi utang", "soal": "Jika orang yang berutang benar-benar sedang mengalami kesulitan ekonomi saat jatuh tempo, sikap terpuji bagi pemberi utang adalah ....", "pilihan": { "A": "mempermalukannya di media sosial", "B": "memberi kelonggaran waktu pembayaran", "C": "melipatgandakan jumlah utangnya", "D": "menyita barang sekolah anaknya" }, "kunci": "B", "pembahasan": "Q.S. al-Baqarah/2:280 menganjurkan memberi tangguh bagi orang yang kesulitan, bahkan menyedekahkannya lebih baik.", "level": "sedang" },
+    { "id": "pai-9-1-pg15", "indikator": "Membedakan jual beli dan riba (HOTS)", "soal": "Mengapa mengambil keuntungan Rp5.000 dari menjual kue seharga Rp20.000 halal, sedangkan meminta tambahan Rp5.000 dari meminjamkan uang Rp20.000 haram?", "pilihan": { "A": "karena menjual kue tidak butuh modal", "B": "karena jumlah uangnya berbeda", "C": "dalam jual beli ada barang, usaha, risiko, dan kerelaan; dalam riba tidak ada pertukaran barang/jasa melainkan membebani peminjam", "D": "karena utang tidak boleh dilakukan sesama teman" }, "kunci": "C", "pembahasan": "Jual beli bersifat produktif (ada objek, usaha, dan risiko), sedangkan riba memeras pihak yang butuh pertolongan.", "level": "sulit" },
+    { "id": "pai-9-1-pg16", "indikator": "Menganalisis kasus terima kasih utang (HOTS)", "soal": "Rina meminjam uang Rp50.000 kepada Dina tanpa syarat tambahan apa pun. Saat melunasi, Rina secara sukarela memberi sekotak kue sebagai ucapan terima kasih. Hukum hal tersebut adalah ....", "pilihan": { "A": "haram karena termasuk riba qardhi", "B": "tidak sah utangnya", "C": "wajib dikembalikan beserta denda", "D": "diperbolehkan karena tidak disyaratkan di awal akad dan murni sukarela" }, "kunci": "D", "pembahasan": "Tambahan yang tidak disyaratkan di awal dan murni kebaikan peminjam saat melunasi dibolehkan (husnul qadha).", "level": "sulit" },
+    { "id": "pai-9-1-pg17", "indikator": "Menganalisis praktik timbangan curang (HOTS)", "soal": "Seorang pedagang menyembunyikan buah busuk di bagian bawah keranjang dan meletakkan buah segar di atasnya. Dalam Islam, transaksi ini dilarang karena mengandung unsur ....", "pilihan": { "A": "penipuan (tadlis) yang merugikan pembeli", "B": "khiyar majelis", "C": "sedekah tersembunyi", "D": "tolong-menolong (ta'awun)" }, "kunci": "A", "pembahasan": "Rasulullah saw. bersabda: 'Barang siapa menipu kami, maka ia bukan termasuk golongan kami.'", "level": "sulit" },
+    { "id": "pai-9-1-pg18", "indikator": "Menerapkan solusi menghindari riba fadhl (HOTS)", "soal": "Pak Hasan ingin menukar 10 kg beras biasa dengan beras pandan wangi yang lebih mahal agar terhindar dari riba fadhl. Cara yang tepat sesuai tuntunan Rasulullah saw. adalah ....", "pilihan": { "A": "langsung menukar 10 kg beras biasa dengan 7 kg beras pandan wangi", "B": "menjual beras biasa terlebih dahulu dengan uang, lalu uangnya dipakai membeli beras pandan wangi", "C": "menukar secara sembunyi-sembunyi tanpa ditimbang", "D": "menambahkan denda keterlambatan" }, "kunci": "B", "pembahasan": "Memisahkan dua akad jual beli dengan uang menghindarkan dari riba fadhl.", "level": "sulit" },
+    { "id": "pai-9-1-pg19", "indikator": "Menyikapi pinjaman online ilegal (HOTS)", "soal": "Langkah bijak untuk melindungi keluarga dari jerat pinjaman online (pinjol) ilegal yang mengandung riba adalah ....", "pilihan": { "A": "mengambil pinjol baru untuk menutup pinjol lama", "B": "membeli barang mewah dengan utang berbunga tinggi", "C": "hidup hemat sesuai kemampuan, menabung, dan jika butuh modal memilih lembaga syariah resmi berizin", "D": "mengklik semua iklan pinjaman cepat di media sosial" }, "kunci": "C", "pembahasan": "Gaya hidup qana'ah (sederhana), menabung, dan literasi keuangan syariah mencegah jerat riba.", "level": "sulit" },
+    { "id": "pai-9-1-pg20", "indikator": "Memahami hikmah larangan riba", "soal": "Tujuan utama syariat Islam melarang riba dalam perekonomian adalah ....", "pilihan": { "A": "menghentikan semua aktivitas perdagangan", "B": "melarang orang menabung", "C": "menguntungkan pemberi utang saja", "D": "mewujudkan keadilan ekonomi, kasih sayang, dan melindungi masyarakat lemah dari penindasan" }, "kunci": "D", "pembahasan": "Syariat Islam melindungi keadilan sosial agar harta tidak hanya berputar pada golongan kaya dengan menindas yang lemah.", "level": "sulit" }
+  ],
+  "uraian": [
+    { "id": "pai-9-1-u1", "indikator": "Menuliskan pengertian jual beli", "soal": "Tuliskan kembali pengertian jual beli (al-ba'i) beserta hukum asalnya dalam Islam!", "skor": 10, "tulisKembali": true, "jumlahGaris": 3, "kunci": "Jual beli adalah menukar barang dengan barang lain atau uang dengan akad suka sama suka sesuai syariat. Hukum asalnya mubah (halal) berdasarkan Q.S. al-Baqarah/2:275.", "pedoman": "Pengertian (6) + hukum asal (4)." },
+    { "id": "pai-9-1-u2", "indikator": "Menyebutkan 4 rukun jual beli", "soal": "Tuliskan kembali 4 rukun jual beli!", "skor": 12, "tulisKembali": true, "jumlahGaris": 3, "kunci": "1. Penjual dan pembeli; 2. Barang yang diperjualbelikan; 3. Harga/alat tukar; 4. Ijab dan qabul.", "pedoman": "Masing-masing 3 poin." },
+    { "id": "pai-9-1-u3", "indikator": "Menyebutkan 3 macam khiyar", "soal": "Tuliskan kembali 3 macam khiyar (hak memilih) beserta artinya!", "skor": 12, "tulisKembali": true, "jumlahGaris": 4, "kunci": "1. Khiyar Majelis: hak memilih selama masih di tempat transaksi. 2. Khiyar Syarat: hak memilih dalam batas waktu yang disepakati. 3. Khiyar Aib: hak mengembalikan barang jika ada cacat tersembunyi.", "pedoman": "Masing-masing 4 poin." },
+    { "id": "pai-9-1-u4", "indikator": "Menuliskan pengertian hutang piutang", "soal": "Tuliskan kembali pengertian hutang piutang (al-qardh) serta hukum bagi pemberi dan penerima utang!", "skor": 10, "tulisKembali": true, "jumlahGaris": 3, "kunci": "Al-qardh adalah meminjamkan harta kepada orang lain untuk dikembalikan dengan nilai sama tanpa syarat tambahan. Hukum memberi utang sunnah (tolong-menolong), sedangkan membayar utang wajib.", "pedoman": "Pengertian (4) + hukum pemberi (3) + hukum penerima (3)." },
+    { "id": "pai-9-1-u5", "indikator": "Menuliskan pengertian riba", "soal": "Tuliskan kembali pengertian riba dan hukumnya dalam Islam!", "skor": 8, "tulisKembali": true, "jumlahGaris": 2, "kunci": "Riba adalah tambahan/kelebihan yang disyaratkan dalam transaksi utang piutang atau tukar barang ribawi secara tidak sah. Hukumnya haram.", "pedoman": "Pengertian (6) + hukum haram (2)." },
+    { "id": "pai-9-1-u6", "indikator": "Menyebutkan 4 jenis riba", "soal": "Tuliskan kembali 4 macam riba beserta pengertian singkatnya!", "skor": 12, "tulisKembali": true, "jumlahGaris": 4, "kunci": "1. Riba Fadhl (beda takaran barang sejenis); 2. Riba Qardhi (syarat tambahan utang); 3. Riba Yad (berpisah sebelum serah terima); 4. Riba Nasi'ah (tambahan karena penundaan waktu).", "pedoman": "Masing-masing 3 poin." },
+    { "id": "pai-9-1-u7", "indikator": "Menjelaskan syarat sah barang", "soal": "Sebutkan 3 syarat sah barang yang diperjualbelikan!", "skor": 9, "tulisKembali": false, "jumlahGaris": 3, "kunci": "Suci (tidak najis), bermanfaat, milik sah penjual, jelas wujud/ukurannya, dan dapat diserahterimakan (pilih 3).", "pedoman": "Masing-masing 3 poin." },
+    { "id": "pai-9-1-u8", "indikator": "Membedakan jual beli dan riba", "soal": "Jelaskan mengapa keuntungan jual beli halal sedangkan tambahan yang disyaratkan pada utang (riba) haram!", "skor": 9, "tulisKembali": false, "jumlahGaris": 3, "kunci": "Dalam jual beli terjadi pertukaran barang/jasa nyata dengan usaha, risiko, dan kerelaan; dalam riba tidak ada pertukaran barang melainkan mengambil kelebihan dari kesulitan peminjam.", "pedoman": "Penjelasan runtut & tepat (9)." },
+    { "id": "pai-9-1-u9", "indikator": "Menjelaskan manfaat mencatat utang", "soal": "Mengapa Islam menganjurkan agar transaksi utang piutang dicatat (Q.S. al-Baqarah/2:282)? Sebutkan 2 alasannya!", "skor": 8, "tulisKembali": false, "jumlahGaris": 2, "kunci": "1. Mencegah lupa jumlah atau tanggal jatuh tempo; 2. Menjadi bukti sah untuk menghindari perselisihan di kemudian hari.", "pedoman": "Masing-masing 4 poin." },
+    { "id": "pai-9-1-u10", "indikator": "Menyebutkan cara menghindari riba", "soal": "Sebutkan 2 cara yang dapat dilakukan pelajar dan keluarga agar terhindar dari praktik riba di era modern!", "skor": 10, "tulisKembali": false, "jumlahGaris": 3, "kunci": "1. Membiasakan hidup hemat (qana'ah) dan menabung; 2. Menjauhi pinjaman ilegal berbunga dan menggunakan lembaga keuangan syariah yang sah jika membutuhkan.", "pedoman": "Masing-masing 5 poin." }
+  ],
+  "suaraPengantar": "Yuk belajar Bab 9 PAI! Kita akan memahami aturan jual beli yang jujur, adab hutang piutang sebagai bentuk tolong-menolong, serta bahaya dan macam-macam riba yang wajib kita hindari."
+}

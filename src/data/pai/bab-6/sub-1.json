@@ -1,0 +1,571 @@
+{
+  "id": "pai-6-1",
+  "mapel": "pai",
+  "mapelNama": "Pendidikan Agama Islam dan Budi Pekerti",
+  "babNo": 6,
+  "babJudul": "Inspirasi Al-Qur'an: Indahnya Beragama Secara Moderat",
+  "subBabNo": 1,
+  "subBabJudul": "Moderasi Beragama dalam Q.S. al-Baqarah/2:143 & Tajwid",
+  "verifikasi": false,
+  "modulPorong": "Modul pendamping Porong: belum tersedia",
+  "cp": [
+    "Memahami ayat Al-Qur'an dan hadis tentang moderasi beragama (wasatiyah), membaca sesuai kaidah tajwid (hukum nun sukun/tanwin dan mim sukun), serta menerapkannya dalam kehidupan bermasyarakat."
+  ],
+  "atp": [
+    "Menjelaskan makna ummatan wasathan dalam Q.S. al-Baqarah/2:143 dengan bahasa sendiri.",
+    "Mengidentifikasi empat prinsip utama moderasi beragama beserta contohnya di lingkungan sekolah dan masyarakat Sidoarjo.",
+    "Membedakan hukum bacaan nun sukun/tanwin (izhar, idgam, iqlab, ikhfa) dan mim sukun (ikhfa syafawi, idgam mimi, izhar syafawi)."
+  ],
+  "kataKunci": [
+    {
+      "istilah": "Wasatiyah",
+      "arti": "Sikap jalan tengah, adil, dan seimbang; tidak berlebihan dan tidak meremehkan.",
+      "contohKalimat": "Islam mengajarkan wasatiyah agar umatnya hidup damai dan adil."
+    },
+    {
+      "istilah": "Ummatan Wasathan",
+      "arti": "Umat pertengahan yang menjadi teladan kebaikan dan keadilan bagi sesama.",
+      "contohKalimat": "Dalam Q.S. al-Baqarah/2:143, umat Islam disebut sebagai ummatan wasathan."
+    },
+    {
+      "istilah": "Tasamuh",
+      "arti": "Sikap toleran, lapang dada, dan menghargai perbedaan pendapat maupun keyakinan.",
+      "contohKalimat": "Siswa di Porong menerapkan tasamuh saat berdiskusi kelompok."
+    },
+    {
+      "istilah": "Tawazun",
+      "arti": "Keseimbangan antara urusan dunia dan akhirat, hak dan kewajiban.",
+      "contohKalimat": "Mengatur waktu ibadah, belajar, dan istirahat adalah wujud tawazun."
+    },
+    {
+      "istilah": "I'tidal",
+      "arti": "Sikap tegak lurus, adil, dan proporsional menempatkan sesuatu pada tempatnya.",
+      "contohKalimat": "Ketua kelas bersikap i'tidal saat membagi jadwal piket."
+    },
+    {
+      "istilah": "Tajwid",
+      "arti": "Ilmu tentang tata cara membaca Al-Qur'an dengan baik dan benar sesuai makhraj dan sifat huruf.",
+      "contohKalimat": "Mempelajari tajwid membantu kita menjaga ketepatan makna ayat."
+    }
+  ],
+  "pemantik": [
+    "Pernahkah kamu melihat perbedaan pendapat saat menentukan kegiatan kelas di sekolahmu di Porong? Bagaimana cara menyelesaikannya tanpa bertengkar?",
+    "Mengapa sikap terlalu berlebihan maupun terlalu lalai sama-sama tidak dianjurkan dalam beragama?",
+    "Apa bedanya cara membaca huruf nun sukun ketika bertemu huruf ba dengan ketika bertemu huruf ha?"
+  ],
+  "pengertian": {
+    "istilah": "Moderasi Beragama (Wasatiyah)",
+    "definisi": "Moderasi beragama adalah cara pandang, sikap, dan perilaku beragama yang mengambil jalan tengah, berlaku adil, seimbang, menghargai perbedaan, serta menolak sikap ekstrem (berlebihan) maupun sikap meremehkan ajaran agama.",
+    "contoh": [
+      "Di rumah (Porong): menjaga keseimbangan antara melaksanakan salat tepat waktu, belajar pelajaran sekolah, membantu orang tua, dan beristirahat cukup.",
+      "Di sekolah: menghargai teman yang berbeda latar belakang tradisi keagamaan atau organisasi masyarakat (seperti perbedaan cara berdoa atau jumlah rakaat tarawih) tanpa saling mengejek.",
+      "Di masyarakat Sidoarjo: ikut kerja bakti membersihkan saluran air kampung bersama seluruh warga lintas latar belakang menjelang musim hujan."
+    ],
+    "penerapan": "Dalam kehidupan remaja kelas VIII, moderasi beragama diterapkan juga di media sosial dengan menyaring informasi sebelum menyebarkan, tidak menulis komentar kasar, serta mengutamakan musyawarah.",
+    "kaitanKonsep": "Konsep wasatiyah berkaitan erat dengan nilai persatuan dalam Pendidikan Pancasila (Bhineka Tunggal Ika) dan sikap toleransi antarumat beragama."
+  },
+  "materi": [
+    {
+      "tipe": "subjudul",
+      "isi": "1. Pesan Utama Q.S. al-Baqarah/2:143"
+    },
+    {
+      "tipe": "paragraf",
+      "isi": "Ayo kita belajar pesan mulia dalam Q.S. al-Baqarah ayat 143. Pada ayat tersebut Allah Swt. berfirman bahwa umat Islam dijadikan sebagai ummatan wasathan, yaitu umat pertengahan atau umat pilihan yang adil dan seimbang. Ayat ini juga menjelaskan peristiwa pengalihan kiblat dari Baitul Maqdis ke Ka'bah di Masjidil Haram sebagai ujian ketaatan bagi orang-orang beriman. Dengan menjadi umat pertengahan, kaum muslimin diharapkan menjadi saksi (teladan) kebaikan bagi seluruh manusia."
+    },
+    {
+      "tipe": "paragraf",
+      "isi": "Penting dipahami bahwa moderasi beragama bukan berarti mencampuradukkan keyakinan atau mengurangi kewajiban ibadah. Ibadah wajib seperti salat lima waktu tetap dijalankan dengan sungguh-sungguh. Yang dimoderasi adalah cara bersikap terhadap sesama: lembut, santun, adil, tidak mudah menyalahkan orang lain, dan selalu mengedepankan kemaslahatan bersama."
+    },
+    {
+      "tipe": "subjudul",
+      "isi": "2. Empat Indikator Moderasi Beragama"
+    },
+    {
+      "tipe": "tabel",
+      "header": ["Prinsip / Indikator", "Penjelasan Singkat", "Contoh Nyata Pelajar"],
+      "rows": [
+        ["Komitmen Kebangsaan", "Menerima Pancasila, UUD 1945, dan NKRI sebagai kesepakatan bersama.", "Mengikuti upacara bendera dengan khidmat dan mematuhi tata tertib sekolah."],
+        ["Toleransi (Tasamuh)", "Menghormati perbedaan pendapat, suku, dan keyakinan orang lain.", "Tidak mengganggu teman yang sedang beribadah atau berbeda pendapat saat diskusi."],
+        ["Anti Kekerasan", "Menyelesaikan persoalan lewat dialog dan musyawarah, bukan fisik atau perundungan.", "Menolak aksi tawuran dan melaporkan perundungan kepada guru BK."],
+        ["Ramah Budaya Lokal", "Menghargai tradisi lokal selama tidak bertentangan dengan ajaran agama.", "Menjaga sopan santun unggah-ungguh Jawa dan tradisi kenduri/gotong royong kampung."]
+      ]
+    },
+    {
+      "tipe": "subjudul",
+      "isi": "3. Ilmu Tajwid: Hukum Nun Sukun / Tanwin"
+    },
+    {
+      "tipe": "paragraf",
+      "isi": "Agar bacaan Q.S. al-Baqarah ayat 143 tepat dan indah, kita perlu menguasai hukum bacaan nun sukun (نْ) atau tanwin (ً ٍ ٌ) ketika bertemu huruf hijaiyah. Terdapat empat kelompok utama yang wajib dihafalkan, yakni Izhar Halqi, Idgam (Bigunnah dan Bilagunnah), Iqlab, serta Ikhfa Haqiqi."
+    },
+    {
+      "tipe": "tabel",
+      "header": ["Hukum Bacaan", "Huruf yang Ditemui", "Cara Membaca", "Contoh Transliterasi"],
+      "rows": [
+        ["Izhar Halqi", "ء هـ ع ح غ خ (6 huruf)", "Dibaca jelas tanpa dengung.", "min khaufin, 'aliman hakima"],
+        ["Idgam Bigunnah", "ي ن م و (4 huruf)", "Melebur disertai dengung 2 harakat.", "ummatan wasathan (diucapkan ummatawwasathan)"],
+        ["Idgam Bilagunnah", "ل ر (2 huruf)", "Melebur tanpa dengung.", "min rabbihim (mirrabbihim)"],
+        ["Iqlab", "ب (1 huruf)", "Bunyi nun/tanwin berubah menjadi mim berdengung.", "min ba'di (mimba'di)"],
+        ["Ikhfa Haqiqi", "15 huruf selain di atas (ت ث ج د ذ ز س ش ص ض ط ظ ف ق ك)", "Dibaca samar dengan dengung 2 harakat.", "min qablu, anfusahum"]
+      ]
+    },
+    {
+      "tipe": "subjudul",
+      "isi": "4. Ilmu Tajwid: Hukum Mim Sukun"
+    },
+    {
+      "tipe": "tabel",
+      "header": ["Hukum Bacaan", "Huruf Setelah Mim Sukun (مْ)", "Cara Membaca", "Contoh Transliterasi"],
+      "rows": [
+        ["Ikhfa Syafawi", "ب (ba)", "Samar di bibir disertai dengung.", "tarmihim bihijaratin"],
+        ["Idgam Mimi (Mutamasilain)", "م (mim)", "Melebur ke mim berikutnya dengan dengung.", "lahum magfiratun"],
+        ["Izhar Syafawi", "Semua huruf selain م dan ب (26 huruf)", "Dibaca jelas di bibir tanpa dengung.", "ja'alnakum ummatan, 'alaihim"]
+      ]
+    },
+    {
+      "tipe": "kotakFakta",
+      "judul": "Catatan Kaidah Visual Pendidikan Agama",
+      "isi": "Sesuai pedoman buku PAI, pembelajaran tajwid dan akhlak lebih akurat menggunakan tabel huruf dan latihan pelafalan langsung bersama guru atau orang tua. Penulisan huruf Arab sebaiknya dicek langsung pada mushaf Al-Qur'an standar Kementerian Agama RI."
+    }
+  ],
+  "hafalkan": [
+    "Q.S. al-Baqarah/2:143 menegaskan umat Islam sebagai ummatan wasathan (umat pertengahan yang adil dan seimbang).",
+    "Moderasi beragama adalah sikap beragama di jalan tengah: tidak ekstrem berlebihan dan tidak meremehkan kewajiban.",
+    "Empat indikator moderasi beragama: (1) komitmen kebangsaan, (2) toleransi, (3) anti kekerasan, (4) ramah budaya lokal.",
+    "Nilai pendukung wasatiyah: tawazun (seimbang), i'tidal (adil/lurus), dan tasamuh (toleran).",
+    "Hukum nun sukun/tanwin: Izhar Halqi (6 huruf: ء هـ ع ح غ خ), Idgam Bigunnah (ي ن م و), Idgam Bilagunnah (ل ر), Iqlab (ب), Ikhfa Haqiqi (15 huruf).",
+    "Hukum mim sukun: Ikhfa Syafawi (ب), Idgam Mimi (م), Izhar Syafawi (selain م dan ب).",
+    "Lafal 'ummatan wasathan' pada Q.S. al-Baqarah/2:143 mengandung hukum bacaan Idgam Bigunnah (tanwin bertemu wawu)."
+  ],
+  "tahukahKamu": "Lafal Q.S. al-Baqarah/2:143 berada tepat di bagian tengah Surah al-Baqarah yang seluruhnya berjumlah 286 ayat (286 : 2 = 143). Banyak ulama memandang hal ini sebagai keunikan yang selaras dengan pesannya tentang umat pertengahan!",
+  "rangkuman": [
+    "Q.S. al-Baqarah/2:143 mengajarkan umat Islam menjadi ummatan wasathan yang adil, seimbang, dan menjadi teladan kebaikan.",
+    "Moderasi beragama tidak mengubah pokok akidah dan ibadah wajib, melainkan menata cara bersikap agar damai, toleran, dan anti kekerasan.",
+    "Penerapan moderasi di sekolah meliputi musyawarah, menghargai perbedaan teman, bijak bermedia sosial, dan menjaga tradisi lokal yang baik.",
+    "Penguasaan hukum nun sukun/tanwin dan mim sukun menjaga ketepatan bacaan dan makna ayat Al-Qur'an."
+  ],
+  "sumber": [
+    {
+      "jenis": "buku",
+      "judul": "Pendidikan Agama Islam dan Budi Pekerti untuk SMP Kelas VIII",
+      "penulis": "Tatik Pudjiani dan Bagus Mustakim",
+      "penerbit": "Pusat Perbukuan, BSKAP, Kemendikbudristek",
+      "tahun": 2021,
+      "halaman": "127–148 (estimasi)",
+      "url": "https://buku.kemdikbud.go.id"
+    },
+    {
+      "jenis": "regulasi",
+      "judul": "Capaian Pembelajaran Fase D — Keputusan Kepala BSKAP No. 046/H/KR/2025",
+      "penerbit": "Kemendikdasmen",
+      "tahun": 2025,
+      "halaman": "Lampiran PAI SMP"
+    },
+    {
+      "jenis": "modul-lokal",
+      "judul": "Modul pendamping Porong: belum tersedia",
+      "penerbit": "Belum diunggah",
+      "tahun": "-",
+      "halaman": "-"
+    }
+  ],
+  "gambar": [
+    {
+      "file": "",
+      "caption": "Ilustrasi kegiatan musyawarah dan gotong royong siswa SMP lintas latar belakang di halaman sekolah yang bersih (mengacu kaidah tanpa menggambarkan tokoh suci).",
+      "alt": "Rencana ilustrasi siswa SMP berdiskusi santun di sekolah",
+      "prompt": "Clean semi-realistic educational illustration of diverse Indonesian junior high school students discussing politely at a tidy wooden school table surrounded by green trees, warm daylight, pure white background, no text, no logos, no religious figures.",
+      "model": "gemini-3.1-flash-lite-image",
+      "dibuatAI": true,
+      "statusCek": "belum-dibuat",
+      "catatanCek": "Dapat dibuat dengan menjalankan scripts/generate-images.mjs; untuk huruf Arab tajwid gunakan tabel HTML/mushaf resmi agar bebas salah ketik AI.",
+      "tersedia": false
+    }
+  ],
+  "pilgan": [
+    {
+      "id": "pai-6-1-pg1",
+      "indikator": "Mengidentifikasi rujukan ayat tentang moderasi beragama",
+      "soal": "Istilah ummatan wasathan yang menegaskan umat Islam sebagai umat pertengahan terdapat dalam Al-Qur'an surah ....",
+      "pilihan": {
+        "A": "Q.S. al-Baqarah/2:143",
+        "B": "Q.S. al-Baqarah/2:183",
+        "C": "Q.S. ar-Rum/30:41",
+        "D": "Q.S. Ibrahim/14:32"
+      },
+      "kunci": "A",
+      "pembahasan": "Q.S. al-Baqarah ayat 143 secara tegas menyebut umat Islam sebagai ummatan wasathan (umat pertengahan).",
+      "level": "mudah"
+    },
+    {
+      "id": "pai-6-1-pg2",
+      "indikator": "Menjelaskan arti istilah wasatiyah",
+      "soal": "Secara sederhana, makna istilah wasatiyah dalam ajaran Islam adalah sikap ....",
+      "pilihan": {
+        "A": "mengikuti semua keinginan sendiri tanpa aturan",
+        "B": "mengambil jalan tengah, adil, dan seimbang",
+        "C": "meninggalkan urusan dunia sepenuhnya",
+        "D": "menolak seluruh tradisi masyarakat sekitar"
+      },
+      "kunci": "B",
+      "pembahasan": "Wasatiyah berarti jalan tengah, adil, dan seimbang; tidak ekstrem berlebihan dan tidak pula meremehkan.",
+      "level": "mudah"
+    },
+    {
+      "id": "pai-6-1-pg3",
+      "indikator": "Mengenal nilai pendukung moderasi beragama",
+      "soal": "Sikap lapang dada dan menghargai perbedaan pendapat atau keyakinan orang lain disebut ....",
+      "pilihan": {
+        "A": "tawazun",
+        "B": "i'tidal",
+        "C": "tasamuh",
+        "D": "tawakal"
+      },
+      "kunci": "C",
+      "pembahasan": "Tasamuh berarti toleransi atau sikap lapang dada menghormati perbedaan dengan sesama.",
+      "level": "mudah"
+    },
+    {
+      "id": "pai-6-1-pg4",
+      "indikator": "Mengidentifikasi huruf Iqlab",
+      "soal": "Hukum bacaan Iqlab terjadi apabila nun sukun atau tanwin bertemu dengan satu huruf, yaitu ....",
+      "pilihan": {
+        "A": "mim (م)",
+        "B": "wawu (و)",
+        "C": "lam (ل)",
+        "D": "ba (ب)"
+      },
+      "kunci": "D",
+      "pembahasan": "Huruf Iqlab hanya satu, yaitu ba (ب). Bunyi nun sukun/tanwin berubah menjadi bunyi mim berdengung.",
+      "level": "mudah"
+    },
+    {
+      "id": "pai-6-1-pg5",
+      "indikator": "Mengidentifikasi huruf Idgam Bilagunnah",
+      "soal": "Huruf yang termasuk hukum bacaan Idgam Bilagunnah (melebur tanpa dengung) adalah ....",
+      "pilihan": {
+        "A": "lam (ل) dan ra (ر)",
+        "B": "ya (ي) dan nun (ن)",
+        "C": "mim (م) dan wawu (و)",
+        "D": "ha (هـ) dan kha (خ)"
+      },
+      "kunci": "A",
+      "pembahasan": "Idgam Bilagunnah memiliki dua huruf, yaitu lam (ل) dan ra (ر), dibaca melebur tanpa dengung.",
+      "level": "mudah"
+    },
+    {
+      "id": "pai-6-1-pg6",
+      "indikator": "Menjelaskan peristiwa sejarah dalam Q.S. al-Baqarah/2:143",
+      "soal": "Selain membahas umat pertengahan, Q.S. al-Baqarah/2:143 juga berkaitan dengan peristiwa pengalihan arah kiblat umat Islam dari Baitul Maqdis menuju ....",
+      "pilihan": {
+        "A": "Masjid Nabawi di Madinah",
+        "B": "Ka'bah di Masjidil Haram Makkah",
+        "C": "Masjid Quba di pinggir Madinah",
+        "D": "Jabal Rahmah di Padang Arafah"
+      },
+      "kunci": "B",
+      "pembahasan": "Ayat tersebut menjelaskan perpindahan kiblat dari Baitul Maqdis ke Ka'bah di Masjidil Haram sebagai ujian ketaatan.",
+      "level": "sedang"
+    },
+    {
+      "id": "pai-6-1-pg7",
+      "indikator": "Membedakan konsep tawazun dan i'tidal",
+      "soal": "Rafi selalu membagi waktunya dengan baik antara salat lima waktu, belajar Matematika, membantu orang tua berjualan kerupuk udang di Porong, dan beristirahat. Sikap Rafi mencerminkan nilai ....",
+      "pilihan": {
+        "A": "fanatisme",
+        "B": "riya",
+        "C": "tawazun",
+        "D": "israf"
+      },
+      "kunci": "C",
+      "pembahasan": "Tawazun adalah keseimbangan antara urusan ibadah, belajar, sosial/keluarga, dan kesehatan diri.",
+      "level": "sedang"
+    },
+    {
+      "id": "pai-6-1-pg8",
+      "indikator": "Mengidentifikasi empat indikator moderasi beragama",
+      "soal": "Berikut ini yang BUKAN termasuk empat indikator utama moderasi beragama adalah ....",
+      "pilihan": {
+        "A": "komitmen kebangsaan",
+        "B": "toleransi terhadap perbedaan",
+        "C": "anti kekerasan",
+        "D": "menyamakan semua tata cara ibadah agama"
+      },
+      "kunci": "D",
+      "pembahasan": "Moderasi beragama tidak mencampuradukkan atau menyamakan tata cara ibadah, melainkan menghormati perbedaan dengan damai.",
+      "level": "sedang"
+    },
+    {
+      "id": "pai-6-1-pg9",
+      "indikator": "Menerapkan tajwid pada potongan ayat Q.S. al-Baqarah/2:143",
+      "soal": "Pada lafal 'ummatan wasathan' terdapat tanwin bertemu huruf wawu (و). Hukum bacaan tajwidnya adalah ....",
+      "pilihan": {
+        "A": "Idgam Bigunnah",
+        "B": "Izhar Halqi",
+        "C": "Ikhfa Haqiqi",
+        "D": "Iqlab"
+      },
+      "kunci": "A",
+      "pembahasan": "Wawu (و) termasuk huruf Idgam Bigunnah (ي ن م و), sehingga tanwin melebur disertai dengung 2 harakat.",
+      "level": "sedang"
+    },
+    {
+      "id": "pai-6-1-pg10",
+      "indikator": "Mengidentifikasi hukum bacaan mim sukun",
+      "soal": "Pada lafal 'ja'alnakum ummatan' terdapat mim sukun (مْ) bertemu huruf hamzah/alif. Hukum bacaannya adalah ....",
+      "pilihan": {
+        "A": "Ikhfa Syafawi",
+        "B": "Izhar Syafawi",
+        "C": "Idgam Mimi",
+        "D": "Idgam Bilagunnah"
+      },
+      "kunci": "B",
+      "pembahasan": "Mim sukun bertemu huruf selain mim dan ba dibaca jelas di bibir tanpa dengung, disebut Izhar Syafawi.",
+      "level": "sedang"
+    },
+    {
+      "id": "pai-6-1-pg11",
+      "indikator": "Mengidentifikasi hukum bacaan Idgam Mimi",
+      "soal": "Apabila mim sukun bertemu dengan huruf mim berharakat seperti pada lafal 'lahum magfiratun', maka cara membacanya adalah ....",
+      "pilihan": {
+        "A": "jelas tanpa dengung",
+        "B": "dipantulkan kuat",
+        "C": "melebur disertai dengung",
+        "D": "dibaca panjang enam harakat"
+      },
+      "kunci": "C",
+      "pembahasan": "Pertemuan mim sukun dan mim disebut Idgam Mimi (Mutamasilain), dibaca melebur disertai dengung.",
+      "level": "sedang"
+    },
+    {
+      "id": "pai-6-1-pg12",
+      "indikator": "Mengidentifikasi contoh Izhar Halqi",
+      "soal": "Pasangan transliterasi yang mengandung hukum bacaan Izhar Halqi adalah ....",
+      "pilihan": {
+        "A": "min ba'di dan anfusahum",
+        "B": "min rabbihim dan min qablu",
+        "C": "ummatan wasathan dan min ladunhu",
+        "D": "min khaufin dan 'aliman hakima"
+      },
+      "kunci": "D",
+      "pembahasan": "Huruf kha (خ) dan ha (ح) termasuk 6 huruf tenggorokan (Izhar Halqi), sehingga nun sukun/tanwin dibaca jelas.",
+      "level": "sedang"
+    },
+    {
+      "id": "pai-6-1-pg13",
+      "indikator": "Menerapkan sikap i'tidal di sekolah",
+      "soal": "Sebagai ketua OSIS, Nadia membagi tugas panitia lomba kebersihan kelas sesuai kemampuan teman-temannya tanpa memihak sahabat dekatnya. Perilaku Nadia menunjukkan sikap ....",
+      "pilihan": {
+        "A": "i'tidal (adil dan proporsional)",
+        "B": "ekstremisme beragama",
+        "C": "acuh tak acuh",
+        "D": "sombong dalam memimpin"
+      },
+      "kunci": "A",
+      "pembahasan": "I'tidal berarti menempatkan sesuatu pada tempatnya secara adil, lurus, dan tidak pilih kasih.",
+      "level": "sedang"
+    },
+    {
+      "id": "pai-6-1-pg14",
+      "indikator": "Menghitung jumlah huruf hukum nun sukun",
+      "soal": "Jumlah huruf Ikhfa Haqiqi pada hukum nun sukun dan tanwin adalah ....",
+      "pilihan": {
+        "A": "6 huruf",
+        "B": "15 huruf",
+        "C": "4 huruf",
+        "D": "26 huruf"
+      },
+      "kunci": "B",
+      "pembahasan": "Dari 28 huruf hijaiyah: 6 Izhar Halqi, 4 Idgam Bigunnah, 2 Idgam Bilagunnah, 1 Iqlab, sisanya 15 huruf adalah Ikhfa Haqiqi.",
+      "level": "sedang"
+    },
+    {
+      "id": "pai-6-1-pg15",
+      "indikator": "Menganalisis kasus moderasi di media sosial (HOTS)",
+      "soal": "Di grup obrolan kelas beredar pesan berantai yang menjelekkan tradisi kampung lain tanpa sumber jelas. Sikap pelajar yang menerapkan moderasi beragama adalah ....",
+      "pilihan": {
+        "A": "langsung meneruskan pesan agar semua teman tahu",
+        "B": "menambah komentar sindiran supaya grup ramai",
+        "C": "memeriksa kebenaran informasi dan mengajak teman menjaga perkataan santun",
+        "D": "keluar dari sekolah karena tidak suka membaca pesan"
+      },
+      "kunci": "C",
+      "pembahasan": "Ciri sikap moderat dan anti kekerasan verbal adalah tabayyun (cek fakta) serta menjaga lisan/tulisan agar tidak memicu perpecahan.",
+      "level": "sulit"
+    },
+    {
+      "id": "pai-6-1-pg16",
+      "indikator": "Mengevaluasi pemahaman yang keliru tentang moderasi (HOTS)",
+      "soal": "Seorang teman berkata, 'Beragama secara moderat berarti boleh meninggalkan salat wajib kalau sedang sibuk belajar.' Tanggapan yang paling tepat adalah ....",
+      "pilihan": {
+        "A": "setuju karena belajar jauh lebih penting dari kewajiban ibadah",
+        "B": "setuju asal salat diganti di akhir semester",
+        "C": "tidak perlu menanggapi dan ikut meninggalkan salat",
+        "D": "kurang tepat, karena moderasi tidak mengurangi ibadah wajib melainkan menyeimbangkan sikap dan waktu"
+      },
+      "kunci": "D",
+      "pembahasan": "Moderasi beragama tidak mengurangi kewajiban pokok seperti salat lima waktu; justru mendorong keseimbangan waktu antara ibadah dan belajar.",
+      "level": "sulit"
+    },
+    {
+      "id": "pai-6-1-pg17",
+      "indikator": "Menganalisis indikator ramah budaya lokal di Sidoarjo (HOTS)",
+      "soal": "Warga sebuah desa di Kecamatan Porong rutin mengadakan kerja bakti bersih lingkungan dan doa bersama lintas RT menjelang hari kemerdekaan. Sikap umat Islam yang ramah terhadap budaya lokal adalah ....",
+      "pilihan": {
+        "A": "ikut berpartisipasi aktif selama kegiatan tersebut tidak bertentangan dengan akidah Islam",
+        "B": "melarang seluruh warga mengadakan kerja bakti bersama",
+        "C": "hanya mau bekerja bakti dengan anggota keluarga sendiri",
+        "D": "menganggap semua tradisi daerah pasti salah"
+      },
+      "kunci": "A",
+      "pembahasan": "Tradisi gotong royong dan kebersamaan bernilai positif dan selaras dengan ajaran Islam tentang tolong-menolong.",
+      "level": "sulit"
+    },
+    {
+      "id": "pai-6-1-pg18",
+      "indikator": "Membandingkan Iqlab dan Ikhfa Syafawi (HOTS)",
+      "soal": "Persamaan antara hukum bacaan Iqlab dan Ikhfa Syafawi terletak pada ....",
+      "pilihan": {
+        "A": "keduanya diawali huruf mim sukun",
+        "B": "huruf yang ditemui setelahnya sama-sama huruf ba (ب) dan dibaca berdengung",
+        "C": "keduanya dibaca jelas tanpa dengung sama sekali",
+        "D": "keduanya memiliki 15 huruf hijaiyah"
+      },
+      "kunci": "B",
+      "pembahasan": "Iqlab (nun sukun/tanwin + ba) dan Ikhfa Syafawi (mim sukun + ba) sama-sama bertemu huruf ba (ب) dan menghasilkan bunyi bibir berdengung.",
+      "level": "sulit"
+    },
+    {
+      "id": "pai-6-1-pg19",
+      "indikator": "Menganalisis penyelesaian konflik perbedaan pendapat (HOTS)",
+      "soal": "Saat rapat ekstrakurikuler Rohis, dua kelompok siswa berbeda pendapat soal konsep acara santunan yatim. Salah satu siswa mulai membentak. Langkah paling mencerminkan indikator anti kekerasan dan musyawarah adalah ....",
+      "pilihan": {
+        "A": "membalas dengan suara lebih keras agar rapat cepat selesai",
+        "B": "membatalkan acara santunan selamanya",
+        "C": "menenangkan suasana, mendengarkan kedua usulan, lalu mengambil keputusan bersama secara adil",
+        "D": "memutuskan sepihak tanpa bertanya kepada peserta rapat"
+      },
+      "kunci": "C",
+      "pembahasan": "Menenangkan suasana, mendengar adil, dan bermusyawarah mencerminkan anti kekerasan, i'tidal, dan tasamuh.",
+      "level": "sulit"
+    },
+    {
+      "id": "pai-6-1-pg20",
+      "indikator": "Menyimpulkan keutamaan menjadi ummatan wasathan (HOTS)",
+      "soal": "Mengapa Al-Qur'an memerintahkan umat Islam menjadi ummatan wasathan sebelum berperan sebagai saksi (syuhada) bagi manusia?",
+      "pilihan": {
+        "A": "agar umat Islam merasa paling tinggi derajatnya dan merendahkan bangsa lain",
+        "B": "agar umat Islam bebas mengubah aturan hukum sesuka hati",
+        "C": "agar umat Islam tidak perlu belajar ilmu pengetahuan modern",
+        "D": "karena hanya orang yang adil dan seimbang yang layak dipercaya sebagai teladan kebaikan"
+      },
+      "kunci": "D",
+      "pembahasan": "Seorang saksi dan teladan harus bersikap adil, objektif, dan seimbang (wasathan) agar kesaksiannya dapat diterima semua pihak.",
+      "level": "sulit"
+    }
+  ],
+  "uraian": [
+    {
+      "id": "pai-6-1-u1",
+      "indikator": "Menuliskan pengertian moderasi beragama dan contohnya",
+      "soal": "Tuliskan kembali pengertian moderasi beragama (wasatiyah) serta berikan 3 contoh penerapannya di rumah, sekolah, dan masyarakat!",
+      "skor": 12,
+      "tulisKembali": true,
+      "jumlahGaris": 5,
+      "kunci": "Moderasi beragama adalah cara pandang, sikap, dan perilaku beragama yang mengambil jalan tengah, adil, seimbang, menghargai perbedaan, serta menolak sikap ekstrem maupun meremehkan ajaran agama. Contoh: (1) di rumah menyeimbangkan ibadah, belajar, dan istirahat; (2) di sekolah menghargai perbedaan pendapat/tradisi teman; (3) di masyarakat ikut kerja bakti kampung lintas latar belakang.",
+      "pedoman": "Pengertian lengkap & tepat (6 poin), 3 contoh nyata masing-masing 2 poin (6 poin). Total 12."
+    },
+    {
+      "id": "pai-6-1-u2",
+      "indikator": "Menjelaskan makna ummatan wasathan",
+      "soal": "Tuliskan kembali apa yang dimaksud dengan ummatan wasathan dalam Q.S. al-Baqarah/2:143!",
+      "skor": 8,
+      "tulisKembali": true,
+      "jumlahGaris": 3,
+      "kunci": "Ummatan wasathan berarti umat pertengahan atau umat pilihan yang bersikap adil, seimbang, tidak ekstrem, dan menjadi teladan/saksi kebaikan bagi seluruh manusia.",
+      "pedoman": "Menyebut umat pertengahan/pilihan (4 poin) dan sifat adil/seimbang/teladan (4 poin)."
+    },
+    {
+      "id": "pai-6-1-u3",
+      "indikator": "Menyebutkan 4 indikator moderasi beragama",
+      "soal": "Sebutkan dan jelaskan secara singkat 4 indikator utama moderasi beragama!",
+      "skor": 12,
+      "tulisKembali": true,
+      "jumlahGaris": 5,
+      "kunci": "(1) Komitmen kebangsaan: menerima Pancasila, UUD 1945, dan NKRI; (2) Toleransi (tasamuh): menghormati perbedaan; (3) Anti kekerasan: menyelesaikan masalah lewat dialog; (4) Ramah budaya lokal: menghargai tradisi baik yang tidak bertentangan dengan agama.",
+      "pedoman": "Setiap indikator beserta penjelasan benar bernilai 3 poin (4 x 3 = 12 poin)."
+    },
+    {
+      "id": "pai-6-1-u4",
+      "indikator": "Menjelaskan istilah tawazun, i'tidal, dan tasamuh",
+      "soal": "Tuliskan kembali arti dari istilah tawazun, i'tidal, dan tasamuh beserta masing-masing satu contoh singkat!",
+      "skor": 9,
+      "tulisKembali": true,
+      "jumlahGaris": 4,
+      "kunci": "Tawazun = seimbang (contoh: membagi waktu belajar dan ibadah). I'tidal = adil/lurus (contoh: membagi tugas piket secara adil). Tasamuh = toleran (contoh: menghargai pendapat teman saat diskusi).",
+      "pedoman": "Setiap istilah (arti 2 poin + contoh 1 poin) = 3 poin. Total 9 poin."
+    },
+    {
+      "id": "pai-6-1-u5",
+      "indikator": "Menyebutkan hukum bacaan nun sukun/tanwin",
+      "soal": "Tuliskan kembali 4 kelompok hukum bacaan nun sukun/tanwin beserta pembagian Idgam dan cara membacanya!",
+      "skor": 10,
+      "tulisKembali": true,
+      "jumlahGaris": 5,
+      "kunci": "(1) Izhar Halqi: dibaca jelas tanpa dengung; (2) Idgam Bigunnah: melebur dengan dengung & Idgam Bilagunnah: melebur tanpa dengung; (3) Iqlab: berubah menjadi bunyi mim berdengung; (4) Ikhfa Haqiqi: dibaca samar dengan dengung.",
+      "pedoman": "Masing-masing 5 jenis (Izhar, Idgam Bigunnah, Idgam Bilagunnah, Iqlab, Ikhfa) bernilai 2 poin."
+    },
+    {
+      "id": "pai-6-1-u6",
+      "indikator": "Menyebutkan hukum bacaan mim sukun",
+      "soal": "Tuliskan kembali 3 hukum bacaan mim sukun beserta huruf yang ditemuinya!",
+      "skor": 9,
+      "tulisKembali": true,
+      "jumlahGaris": 4,
+      "kunci": "(1) Ikhfa Syafawi: mim sukun bertemu ba (ب); (2) Idgam Mimi: mim sukun bertemu mim (م); (3) Izhar Syafawi: mim sukun bertemu semua huruf hijaiyah selain mim dan ba.",
+      "pedoman": "Setiap hukum bacaan + huruf benar bernilai 3 poin (3 x 3 = 9 poin)."
+    },
+    {
+      "id": "pai-6-1-u7",
+      "indikator": "Menjelaskan batasan moderasi beragama",
+      "soal": "Mengapa moderasi beragama tidak berarti mengurangi kewajiban ibadah atau mencampuradukkan keyakinan? Jelaskan alasanmu!",
+      "skor": 10,
+      "tulisKembali": false,
+      "jumlahGaris": 4,
+      "kunci": "Karena pokok akidah dan ibadah wajib (seperti salat lima waktu) sudah ditetapkan secara jelas dalam ajaran agama. Moderasi beragama berfokus pada cara bersikap yang adil, santun, seimbang, dan damai dalam bermasyarakat.",
+      "pedoman": "Menjelaskan ketetapan ibadah wajib/akidah (5 poin) dan fokus moderasi pada sikap bermasyarakat (5 poin)."
+    },
+    {
+      "id": "pai-6-1-u8",
+      "indikator": "Menganalisis contoh tajwid",
+      "soal": "Tentukan hukum bacaan dan cara membaca pada lafal: (a) 'ummatan wasathan', (b) 'min ba'di', dan (c) 'min rabbihim'!",
+      "skor": 9,
+      "tulisKembali": false,
+      "jumlahGaris": 4,
+      "kunci": "(a) Idgam Bigunnah — melebur dengan dengung 2 harakat; (b) Iqlab — bunyi nun berubah menjadi mim berdengung; (c) Idgam Bilagunnah — melebur tanpa dengung.",
+      "pedoman": "Setiap butir: nama hukum (2 poin) + cara baca (1 poin) = 3 poin. Total 9 poin."
+    },
+    {
+      "id": "pai-6-1-u9",
+      "indikator": "Menganalisis kasus perselisihan di kelas",
+      "soal": "Dua temanmu di kelas VIII bertengkar karena saling mengejek perbedaan tradisi perayaan hari besar di kampung masing-masing. Apa 3 langkah bijak yang akan kamu lakukan sebagai penengah?",
+      "skor": 11,
+      "tulisKembali": false,
+      "jumlahGaris": 4,
+      "kunci": "(1) Melerai dengan tenang agar tidak terjadi kekerasan; (2) Mendengarkan penjelasan keduanya secara adil tanpa memihak; (3) Mengingatkan pentingnya tasamuh dan menghargai keberagaman tradisi, lalu mengajak saling memaafkan (atau melibatkan guru BK bila perlu).",
+      "pedoman": "3 langkah konkret & relevan: 4 + 4 + 3 = 11 poin."
+    },
+    {
+      "id": "pai-6-1-u10",
+      "indikator": "Menjelaskan peristiwa pengalihan kiblat",
+      "soal": "Peristiwa besar apa yang juga disinggung dalam Q.S. al-Baqarah/2:143, dan apa hikmahnya bagi umat Islam?",
+      "skor": 10,
+      "tulisKembali": false,
+      "jumlahGaris": 4,
+      "kunci": "Peristiwa pengalihan kiblat dari Baitul Maqdis ke Ka'bah di Masjidil Haram. Hikmahnya adalah sebagai ujian ketaatan dan kesetiaan orang beriman dalam mengikuti perintah Allah Swt. dan Rasul-Nya.",
+      "pedoman": "Menyebut pengalihan kiblat dengan tepat (5 poin) dan hikmah ujian ketaatan (5 poin)."
+    }
+  ],
+  "suaraPengantar": "Halo! Di sub bab ini kita akan belajar indahnya beragama secara moderat dari Surah al-Baqarah ayat 143, lengkap dengan empat indikator moderasi dan tajwid nun sukun serta mim sukun."
+}

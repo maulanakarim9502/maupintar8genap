@@ -1,0 +1,154 @@
+{
+  "id": "informatika-6-1",
+  "mapel": "informatika",
+  "mapelNama": "Informatika",
+  "babNo": 6,
+  "babJudul": "Analisis Data (AD)",
+  "subBabNo": 1,
+  "subBabJudul": "Pencarian Data (VLOOKUP/HLOOKUP), Peringkasan, dan Visualisasi Grafik",
+  "verifikasi": false,
+  "modulPorong": "Modul pendamping Porong: belum tersedia (mengacu SIBI Kemendikbudristek 2021 + contoh lokal Sidoarjo/Porong)",
+  "cp": [
+    "Memahami cara mengakses, mengolah, mencari, meringkas, dan memvisualisasikan sekumpulan data menggunakan aplikasi lembar kerja (spreadsheet)."
+  ],
+  "atp": [
+    "Menggunakan fungsi pencarian data VLOOKUP, HLOOKUP, dan MATCH/INDEX sederhana.",
+    "Menggunakan fungsi peringkasan data bersyarat SUMIF/SUMIFS dan COUNTIF/COUNTIFS serta Pivot Table.",
+    "Memilih jenis grafik (batang, garis, lingkaran) yang tepat untuk memvisualisasikan data."
+  ],
+  "kataKunci": [
+    { "istilah": "Spreadsheet", "arti": "Aplikasi pengolah lembar kerja (seperti Excel, Google Sheets, LibreOffice Calc) berbentuk baris dan kolom.", "contohKalimat": "Guru merekap nilai ujian kelas VIII menggunakan spreadsheet." },
+    { "istilah": "VLOOKUP", "arti": "Vertical Lookup: fungsi mencari nilai pada kolom pertama tabel tegak (vertikal) lalu mengambil data di kolom sebelahnya.", "contohKalimat": "VLOOKUP memudahkan pencarian harga produk berdasarkan kode barang." },
+    { "istilah": "Pivot Table", "arti": "Fitur interaktif untuk meringkas, mengelompokkan, dan menghitung data besar secara cepat tanpa rumus panjang.", "contohKalimat": "Koperasi sekolah memakai Pivot Table untuk melihat total penjualan per bulan." },
+    { "istilah": "Visualisasi Data", "arti": "Penyajian data angka ke dalam bentuk grafik/diagram agar tren dan perbandingan mudah dibaca.", "contohKalimat": "Diagram garis cocok menampilkan perubahan suhu udara selama seminggu." }
+  ],
+  "pemantik": [
+    "Jika koperasi sekolah memiliki 500 daftar barang, bagaimana kasir menampilkan nama dan harga barang hanya dengan mengetik kodenya?",
+    "Grafik apa yang paling tepat untuk menampilkan persentase hobi siswa sekelas?"
+  ],
+  "pengertian": {
+    "istilah": "Analisis Data pada Lembar Kerja",
+    "definisi": "Proses mencari, mengelompokkan, meringkas, mengolah, dan memvisualisasikan data mentah menggunakan fungsi/rumus spreadsheet agar menghasilkan informasi yang akurat untuk pengambilan keputusan.",
+    "contoh": [
+      "Koperasi SMP di Porong memakai VLOOKUP untuk mencari otomatis harga buku dan alat tulis dari kode barang.",
+      "Ketua kelas memakai COUNTIF untuk menghitung berapa siswa yang hadir, izin, dan sakit dalam sebulan.",
+      "Petani tambak bandeng di Sidoarjo memakai SUMIFS untuk menghitung total hasil panen (kg) khusus bulan Maret di tambak A.",
+      "Membuat diagram batang jumlah pengunjung perpustakaan sekolah dari Januari hingga Juni."
+    ],
+    "penerapan": "Mengolah data nilai, daftar hadir, keuangan kas kelas, survei IPA/IPS, serta pencatatan penjualan UMKM lokal.",
+    "kaitanKonsep": "Berhubungan langsung dengan materi Statistika (mean, median, modus) di Matematika Bab 6."
+  },
+  "materi": [
+    {
+      "tipe": "subjudul",
+      "judul": "A. Fungsi Pencarian Data (Lookup & Reference)"
+    },
+    {
+      "tipe": "rumus",
+      "judul": "Sintaks VLOOKUP & HLOOKUP",
+      "simbol": "=VLOOKUP(nilai_kunci; tabel_referensi; nomor_kolom; FALSE)",
+      "keterangan": "VLOOKUP mencari secara vertikal (tabel tersusun per kolom). HLOOKUP mencari secara horizontal (tabel tersusun per baris). FALSE berarti pencarian persis sama (exact match)."
+    },
+    {
+      "tipe": "kotakFakta",
+      "judul": "Alamat Sel Absolut ($)",
+      "isi": "Gunakan tanda dolar ($) seperti $A$2:$C$20 saat menulis tabel referensi agar rentang tabel tidak bergeser ketika rumus disalin ke baris bawah (tekan F4)."
+    },
+    {
+      "tipe": "subjudul",
+      "judul": "B. Peringkasan Data Bersyarat & Pivot Table"
+    },
+    {
+      "tipe": "tabel",
+      "header": ["Fungsi", "Kegunaan", "Contoh Rumus"],
+      "rows": [
+        ["SUMIF", "Menjumlahkan data dengan 1 syarat", "=SUMIF(B2:B20; \"Laki-laki\"; C2:C20)"],
+        ["SUMIFS", "Menjumlahkan data dengan banyak syarat", "=SUMIFS(D2:D20; B2:B20; \"VIII-A\"; C2:C20; \"Lunas\")"],
+        ["COUNTIF", "Menghitung banyak sel dengan 1 syarat", "=COUNTIF(C2:C30; \"Hadir\")"],
+        ["COUNTIFS", "Menghitung banyak sel dengan banyak syarat", "=COUNTIFS(B2:B30; \"VIII-A\"; C2:C30; \">=75\")"],
+        ["Pivot Table", "Meringkas data besar secara otomatis (drag & drop)", "Area Rows, Columns, Values, Filters"]
+      ]
+    },
+    {
+      "tipe": "subjudul",
+      "judul": "C. Visualisasi Data (Memilih Grafik yang Tepat)"
+    },
+    {
+      "tipe": "tabel",
+      "header": ["Jenis Grafik", "Paling Cocok Untuk", "Contoh Kasus"],
+      "rows": [
+        ["Column / Bar (Batang)", "Membandingkan nilai antar kategori", "Jumlah siswa tiap ekstrakurikuler"],
+        ["Line (Garis)", "Menunjukkan tren/perubahan dari waktu ke waktu", "Perkembangan suhu harian / panen per bulan"],
+        ["Pie (Lingkaran)", "Menunjukkan proporsi/persentase terhadap total 100%", "Persentase jenis sampah di sekolah"],
+        ["Scatter (Sebaran)", "Melihat hubungan (korelasi) dua variabel angka", "Hubungan jam belajar dengan nilai ujian"]
+      ]
+    }
+  ],
+  "hafalkan": [
+    "VLOOKUP mencari data di tabel vertikal (kolom); HLOOKUP mencari di tabel horizontal (baris).",
+    "Parameter FALSE (atau 0) pada VLOOKUP menghasilkan pencarian persis sama (exact match).",
+    "Tanda $ ($A$1:$C$10) mengunci alamat sel (referensi absolut) agar tidak bergeser saat disalin.",
+    "COUNTIF menghitung BANYAK data bersyarat; SUMIF menjumlahkan NILAI data bersyarat.",
+    "Batang = perbandingan kategori; Garis = tren waktu; Lingkaran (Pie) = persentase total 100%."
+  ],
+  "tahukahKamu": "Jika rumus VLOOKUP memunculkan galat '#N/A', artinya nilai kunci yang kamu cari tidak ditemukan di kolom pertama tabel referensi (sering terjadi karena ada spasi berlebih atau salah ketik!).",
+  "rangkuman": [
+    "Fungsi pencarian (VLOOKUP/HLOOKUP) mempercepat pengambilan informasi dari tabel referensi besar.",
+    "Fungsi bersyarat (SUMIF/SUMIFS, COUNTIF/COUNTIFS) dan Pivot Table meringkas data secara cepat dan akurat.",
+    "Pemilihan jenis grafik yang sesuai membuat laporan data mudah dipahami pembaca dalam sekejap."
+  ],
+  "sumber": [
+    {
+      "jenis": "buku",
+      "judul": "Informatika untuk SMP Kelas VIII",
+      "penulis": "Vania Natali, Mewati Ayub, Maresha Caroline Wijanto, dkk.",
+      "penerbit": "Pusat Perbukuan, BSKAP, Kemendikbudristek",
+      "tahun": 2021,
+      "halaman": "Bab 6, hlm. 135–176 (estimasi)",
+      "url": "https://buku.kemdikbud.go.id"
+    },
+    {
+      "jenis": "regulasi",
+      "judul": "Keputusan Kepala BSKAP No. 046/H/KR/2025 tentang Capaian Pembelajaran Fase D",
+      "penerbit": "Kemendikdasmen RI",
+      "tahun": 2025,
+      "halaman": "Elemen Analisis Data"
+    }
+  ],
+  "gambar": [],
+  "pilgan": [
+    { "id": "inf-6-1-pg1", "indikator": "Mengenal kepanjangan VLOOKUP", "soal": "Huruf 'V' pada fungsi VLOOKUP di aplikasi lembar kerja merupakan singkatan dari ....", "pilihan": { "A": "Vertical", "B": "Visual", "C": "Value", "D": "Variable" }, "kunci": "A", "pembahasan": "VLOOKUP = Vertical Lookup (mencari data secara tegak/kolom).", "level": "mudah" },
+    { "id": "inf-6-1-pg2", "indikator": "Membedakan VLOOKUP dan HLOOKUP", "soal": "Jika tabel referensi disusun mendatar berdasarkan baris, fungsi pencarian yang tepat adalah ....", "pilihan": { "A": "VLOOKUP", "B": "HLOOKUP", "C": "SUM", "D": "AVERAGE" }, "kunci": "B", "pembahasan": "HLOOKUP = Horizontal Lookup untuk tabel referensi yang tersusun per baris.", "level": "mudah" },
+    { "id": "inf-6-1-pg3", "indikator": "Mengenal tanda awal rumus spreadsheet", "soal": "Setiap penulisan rumus atau fungsi pada spreadsheet (Excel / Google Sheets) wajib diawali dengan tanda ....", "pilihan": { "A": "#", "B": "@", "C": "=", "D": "*" }, "kunci": "C", "pembahasan": "Tanda sama dengan (=) menandakan bahwa isi sel adalah rumus yang harus dihitung.", "level": "mudah" },
+    { "id": "inf-6-1-pg4", "indikator": "Mengenal fungsi referensi absolut", "soal": "Tanda yang digunakan untuk mengunci alamat sel (referensi absolut) agar tidak berubah saat rumus disalin adalah ....", "pilihan": { "A": "%", "B": "&", "C": "!", "D": "$" }, "kunci": "D", "pembahasan": "Contoh: $A$2:$C$10 mengunci kolom dan baris.", "level": "mudah" },
+    { "id": "inf-6-1-pg5", "indikator": "Mengenal fungsi COUNTIF", "soal": "Untuk menghitung BANYAKNYA siswa yang berstatus 'Hadir' pada rentang sel C2:C35, rumus yang tepat adalah ....", "pilihan": { "A": "=COUNTIF(C2:C35; \"Hadir\")", "B": "=SUMIF(C2:C35; \"Hadir\")", "C": "=VLOOKUP(\"Hadir\"; C2:C35; 1; FALSE)", "D": "=MAX(C2:C35)" }, "kunci": "A", "pembahasan": "COUNTIF menghitung jumlah sel yang memenuhi satu kriteria tertentu.", "level": "mudah" },
+    { "id": "inf-6-1-pg6", "indikator": "Mengenal fungsi SUMIF", "soal": "Fungsi yang digunakan untuk MENJUMLAHKAN nilai angka berdasarkan satu syarat/kriteria tertentu adalah ....", "pilihan": { "A": "COUNT", "B": "SUMIF", "C": "MIN", "D": "TRIM" }, "kunci": "B", "pembahasan": "SUMIF menjumlahkan isi sel angka yang sesuai satu kriteria.", "level": "mudah" },
+    { "id": "inf-6-1-pg7", "indikator": "Memilih grafik tren waktu", "soal": "Jenis grafik yang paling tepat untuk menampilkan perubahan jumlah pengunjung perpustakaan dari bulan Januari hingga Desember adalah ....", "pilihan": { "A": "Pie Chart (lingkaran)", "B": "Scatter Plot", "C": "Line Chart (garis)", "D": "Radar Chart" }, "kunci": "C", "pembahasan": "Line chart paling jelas memperlihatkan tren naik/turun dari waktu ke waktu.", "level": "mudah" },
+    { "id": "inf-6-1-pg8", "indikator": "Memilih grafik persentase", "soal": "Untuk menampilkan persentase komposisi sampah (organik 60%, plastik 25%, kertas 15% = 100%), grafik yang paling tepat adalah ....", "pilihan": { "A": "Line Chart", "B": "Scatter Chart", "C": "Histogram", "D": "Pie Chart (diagram lingkaran)" }, "kunci": "D", "pembahasan": "Pie chart menampilkan proporsi bagian terhadap keseluruhan 100%.", "level": "mudah" },
+    { "id": "inf-6-1-pg9", "indikator": "Memahami parameter FALSE pada VLOOKUP", "soal": "Pada rumus =VLOOKUP(A2; $E$2:$G$10; 3; FALSE), arti angka '3' adalah ....", "pilihan": { "A": "mengambil data dari kolom ke-3 pada tabel referensi (kolom G)", "B": "mencari data sebanyak 3 kali", "C": "menjumlahkan 3 baris teratas", "D": "membulatkan angka hingga 3 desimal" }, "kunci": "A", "pembahasan": "Argumen ketiga (col_index_num) menunjukkan urutan kolom hasil di dalam tabel referensi.", "level": "sedang" },
+    { "id": "inf-6-1-pg10", "indikator": "Memahami arti exact match", "soal": "Parameter FALSE (atau 0) pada bagian akhir rumus VLOOKUP berarti pencarian dilakukan secara ....", "pilihan": { "A": "kira-kira mendekati", "B": "persis sama (exact match)", "C": "acak", "D": "terbalik dari bawah" }, "kunci": "B", "pembahasan": "FALSE memastikan hasil hanya muncul jika nilai kunci benar-benar cocok persis.", "level": "sedang" },
+    { "id": "inf-6-1-pg11", "indikator": "Membedakan SUMIF dan SUMIFS", "soal": "Jika kamu ingin menjumlahkan uang kas dengan DUA syarat sekaligus (Kelas = 'VIII-A' DAN Status = 'Lunas'), fungsi yang harus dipakai adalah ....", "pilihan": { "A": "SUM", "B": "COUNTIF", "C": "SUMIFS", "D": "HLOOKUP" }, "kunci": "C", "pembahasan": "Akhiran 'S' pada SUMIFS / COUNTIFS menandakan syarat jamak (lebih dari satu kriteria).", "level": "sedang" },
+    { "id": "inf-6-1-pg12", "indikator": "Mengenal kegunaan Pivot Table", "soal": "Fitur pada spreadsheet yang memungkinkan pengguna meringkas ribuan baris data transaksi hanya dengan menyeret (drag and drop) kolom tanpa menulis rumus manual adalah ....", "pilihan": { "A": "Mail Merge", "B": "WordArt", "C": "Spell Check", "D": "Pivot Table" }, "kunci": "D", "pembahasan": "Pivot Table adalah alat peringkasan data dinamis paling kuat di spreadsheet.", "level": "sedang" },
+    { "id": "inf-6-1-pg13", "indikator": "Memahami galat #N/A", "soal": "Rumus =VLOOKUP(\"B099\"; $A$2:$C$10; 2; FALSE) menampilkan hasil error #N/A. Penyebab paling mungkin adalah ....", "pilihan": { "A": "kode 'B099' tidak ditemukan pada kolom A2:A10", "B": "komputer tidak terhubung internet", "C": "warna teks sel sama dengan latar", "D": "ukuran kolom terlalu sempit" }, "kunci": "A", "pembahasan": "#N/A (Not Available) muncul ketika nilai kunci tidak ada di kolom pertama tabel referensi.", "level": "sedang" },
+    { "id": "inf-6-1-pg14", "indikator": "Memilih grafik perbandingan kategori", "soal": "Untuk membandingkan jumlah anggota dari 6 ekstrakurikuler berbeda (Pramuka, PMR, Futsal, Tari, KIR, Paskibra), grafik yang paling mudah dibaca adalah ....", "pilihan": { "A": "Scatter Plot", "B": "Column / Bar Chart (diagram batang)", "C": "Line Chart", "D": "Stock Chart" }, "kunci": "B", "pembahasan": "Diagram batang sangat efektif membandingkan besaran antar kategori diskrit.", "level": "sedang" },
+    { "id": "inf-6-1-pg15", "indikator": "Menganalisis kesalahan lupa tanda $ (HOTS)", "soal": "Riko menulis =VLOOKUP(A2; E2:F10; 2; FALSE) tanpa tanda $, lalu menyalinnya ke baris A3, A4, dst. Akibat yang terjadi adalah ....", "pilihan": { "A": "komputer langsung mati", "B": "semua data otomatis tersimpan ke PDF", "C": "rentang tabel referensi ikut bergeser menjadi E3:F11, E4:F12 sehingga sebagian data gagal ditemukan (#N/A)", "D": "rumus berubah menjadi grafik" }, "kunci": "C", "pembahasan": "Tanpa referensi absolut ($E$2:$F$10), alamat sel relatif ikut bergeser saat di-autofill.", "level": "sulit" },
+    { "id": "inf-6-1-pg16", "indikator": "Menyusun rumus COUNTIFS (HOTS)", "soal": "Pada tabel nilai: kolom B berisi Kelas, kolom D berisi Nilai Matematika. Rumus yang benar untuk menghitung banyak siswa kelas 'VIII-B' yang nilainya >= 80 adalah ....", "pilihan": { "A": "=SUMIF(B2:B40; \"VIII-B\"; D2:D40)", "B": "=COUNTIF(D2:D40; \">=80\")", "C": "=AVERAGE(B2:D40)", "D": "=COUNTIFS(B2:B40; \"VIII-B\"; D2:D40; \">=80\")" }, "kunci": "D", "pembahasan": "Ada dua kriteria (Kelas VIII-B dan Nilai >= 80) dan yang dicari 'banyak siswa', maka gunakan COUNTIFS.", "level": "sulit" },
+    { "id": "inf-6-1-pg17", "indikator": "Menentukan area Pivot Table (HOTS)", "soal": "Dalam membuat Pivot Table total penjualan UMKM Sidoarjo per jenis produk (Bandeng, Kerupuk, Petis), field 'Total Penjualan (Rp)' diletakkan pada kotak ....", "pilihan": { "A": "Values", "B": "Rows", "C": "Filters", "D": "Pages" }, "kunci": "A", "pembahasan": "Data angka yang akan dihitung (Sum/Count/Average) diletakkan di area Values; nama kategori di Rows.", "level": "sulit" },
+    { "id": "inf-6-1-pg18", "indikator": "Mengevaluasi visualisasi yang menyesatkan (HOTS)", "soal": "Mengapa Pie Chart (diagram lingkaran) TIDAK disarankan jika kamu memiliki 25 kategori dengan persentase sangat kecil?", "pilihan": { "A": "karena Pie Chart hanya boleh untuk nilai negatif", "B": "karena irisan lingkaran menjadi terlalu sempit, berdesakan, dan sulit dibedakan pembaca", "C": "karena spreadsheet tidak bisa mewarnai lingkaran", "D": "karena total persentasenya selalu nol" }, "kunci": "B", "pembahasan": "Pie chart ideal untuk 2–6 kategori. Jika banyak kategori, gunakan horizontal bar chart.", "level": "sulit" },
+    { "id": "inf-6-1-pg19", "indikator": "Memahami syarat kolom pertama VLOOKUP (HOTS)", "soal": "Sebuah tabel barang memiliki urutan kolom: Kolom A = Nama Barang, Kolom B = Kode Barang, Kolom C = Harga. Jika ingin mencari Harga memakai Kode Barang dengan VLOOKUP, rentang tabel referensi yang benar adalah ....", "pilihan": { "A": "$A$2:$C$20 dengan col_index = 3", "B": "$A$2:$B$20 dengan col_index = 1", "C": "$B$2:$C$20 dengan col_index = 2", "D": "$C$2:$C$20 dengan col_index = 2" }, "kunci": "C", "pembahasan": "Nilai kunci (Kode Barang) HARUS berada di kolom paling kiri dari rentang referensi ($B$2:$C$20), sehingga Harga ada di kolom ke-2.", "level": "sulit" },
+    { "id": "inf-6-1-pg20", "indikator": "Mengenali fungsi pembersihan data (HOTS)", "soal": "Data kode ' B01 ' gagal ditemukan oleh VLOOKUP karena ada spasi tersembunyi di depan/belakang teks. Fungsi untuk menghapus spasi berlebih adalah ....", "pilihan": { "A": "SUM", "B": "MAX", "C": "ROUND", "D": "TRIM" }, "kunci": "D", "pembahasan": "TRIM() menghapus spasi ekstra di awal, akhir, dan ganda di tengah teks.", "level": "sulit" }
+  ],
+  "uraian": [
+    { "id": "inf-6-1-u1", "indikator": "Menjelaskan perbedaan VLOOKUP & HLOOKUP", "soal": "Tuliskan kembali perbedaan antara fungsi VLOOKUP dan HLOOKUP!", "skor": 10, "tulisKembali": true, "jumlahGaris": 3, "kunci": "VLOOKUP (Vertical Lookup) mencari data pada tabel referensi yang tersusun vertikal (per kolom), sedangkan HLOOKUP (Horizontal Lookup) mencari pada tabel yang tersusun horizontal (per baris).", "pedoman": "VLOOKUP (5) + HLOOKUP (5)." },
+    { "id": "inf-6-1-u2", "indikator": "Menuliskan sintaks VLOOKUP", "soal": "Tuliskan kembali bentuk umum (sintaks) rumus VLOOKUP beserta arti 4 argumennya!", "skor": 12, "tulisKembali": true, "jumlahGaris": 4, "kunci": "=VLOOKUP(nilai_kunci; tabel_referensi; nomor_kolom; FALSE/TRUE). nilai_kunci = data yang dicari; tabel_referensi = rentang tabel sumber; nomor_kolom = urutan kolom hasil; FALSE = cocok persis.", "pedoman": "Sintaks (4) + 4 arti argumen (8)." },
+    { "id": "inf-6-1-u3", "indikator": "Menjelaskan fungsi tanda dolar ($)", "soal": "Tuliskan kembali fungsi tanda dolar ($) pada penulisan alamat sel seperti $A$2:$C$15!", "skor": 8, "tulisKembali": true, "jumlahGaris": 2, "kunci": "Sebagai referensi absolut untuk mengunci kolom dan baris agar rentang tabel tidak ikut bergeser saat rumus disalin ke sel lain.", "pedoman": "Penjelasan tepat (8)." },
+    { "id": "inf-6-1-u4", "indikator": "Membedakan SUMIF, SUMIFS, COUNTIF, COUNTIFS", "soal": "Tuliskan kembali perbedaan kegunaan SUMIF, SUMIFS, COUNTIF, dan COUNTIFS!", "skor": 12, "tulisKembali": true, "jumlahGaris": 4, "kunci": "SUMIF = menjumlahkan nilai dengan 1 syarat; SUMIFS = menjumlahkan nilai dengan banyak syarat; COUNTIF = menghitung banyak sel dengan 1 syarat; COUNTIFS = menghitung banyak sel dengan banyak syarat.", "pedoman": "Masing-masing 3 poin." },
+    { "id": "inf-6-1-u5", "indikator": "Menjelaskan fungsi Pivot Table", "soal": "Tuliskan kembali pengertian Pivot Table dan 4 area utamanya!", "skor": 10, "tulisKembali": true, "jumlahGaris": 3, "kunci": "Pivot Table adalah fitur meringkas dan mengelompokkan data besar secara otomatis. 4 area utamanya: Rows, Columns, Values, dan Filters.", "pedoman": "Pengertian (6) + 4 area (4)." },
+    { "id": "inf-6-1-u6", "indikator": "Menjelaskan 3 jenis grafik utama", "soal": "Tuliskan kembali kegunaan utama diagram batang (bar/column), diagram garis (line), dan diagram lingkaran (pie)!", "skor": 9, "tulisKembali": true, "jumlahGaris": 3, "kunci": "Batang = membandingkan antar kategori; Garis = melihat tren dari waktu ke waktu; Lingkaran = menunjukkan persentase/proporsi dari total 100%.", "pedoman": "Masing-masing 3 poin." },
+    { "id": "inf-6-1-u7", "indikator": "Menulis rumus COUNTIF", "soal": "Kolom C2:C32 berisi keterangan kehadiran siswa ('Hadir', 'Izin', 'Sakit'). Tuliskan rumus spreadsheet untuk menghitung jumlah siswa yang 'Sakit'!", "skor": 9, "tulisKembali": false, "jumlahGaris": 2, "kunci": "=COUNTIF(C2:C32; \"Sakit\")", "pedoman": "Fungsi, rentang, tanda kutip tepat (9)." },
+    { "id": "inf-6-1-u8", "indikator": "Menulis rumus SUMIF", "soal": "Kolom A2:A20 berisi nama produk ('Bandeng', 'Petis', 'Kerupuk') dan kolom B2:B20 berisi hasil penjualan (Rp). Tuliskan rumus untuk menjumlahkan total penjualan 'Bandeng'!", "skor": 10, "tulisKembali": false, "jumlahGaris": 2, "kunci": "=SUMIF(A2:A20; \"Bandeng\"; B2:B20)", "pedoman": "Fungsi dan urutan argumen tepat (10)." },
+    { "id": "inf-6-1-u9", "indikator": "Mendiagnosis error #N/A", "soal": "Sebutkan 2 penyebab umum munculnya error #N/A pada rumus VLOOKUP!", "skor": 10, "tulisKembali": false, "jumlahGaris": 3, "kunci": "1. Nilai kunci memang tidak ada di kolom pertama tabel referensi (salah ketik / ada spasi ekstra). 2. Lupa mengunci tabel referensi dengan $ sehingga rentang bergeser saat disalin.", "pedoman": "Masing-masing 5 poin." },
+    { "id": "inf-6-1-u10", "indikator": "Memilih grafik sesuai kasus", "soal": "Tentukan jenis grafik paling cocok untuk: (a) perubahan curah hujan Porong selama 12 bulan, (b) persentase jenis transportasi siswa ke sekolah!", "skor": 10, "tulisKembali": false, "jumlahGaris": 2, "kunci": "(a) Diagram garis (line chart) karena tren waktu; (b) Diagram lingkaran (pie chart) karena proporsi persentase.", "pedoman": "Masing-masing 5 poin." }
+  ],
+  "suaraPengantar": "Halo sobat digital! Di Bab 6 Informatika kita akan menguasai Analisis Data di spreadsheet: VLOOKUP, HLOOKUP, SUMIFS, COUNTIFS, Pivot Table, serta memilih grafik yang paling tepat!"
+}

@@ -1,0 +1,170 @@
+{
+  "id": "pai-7-1",
+  "mapel": "pai",
+  "mapelNama": "Pendidikan Agama Islam dan Budi Pekerti",
+  "babNo": 7,
+  "babJudul": "Meyakini Nabi dan Rasul Allah: Menjadi Generasi Digital yang Berkarakter",
+  "subBabNo": 1,
+  "subBabJudul": "Iman kepada Nabi & Rasul, Sifat-Sifatnya, Rasul Ulul 'Azmi, dan Teladan di Era Digital",
+  "verifikasi": false,
+  "modulPorong": "Modul pendamping Porong: belum tersedia (mengacu SIBI Kemendikbudristek 2021 + contoh lokal Sidoarjo/Porong)",
+  "cp": [
+    "Memahami hakikat iman kepada nabi dan rasul Allah Swt. sebagai rukun iman keempat serta meneladani akhlaknya dalam kehidupan sehari-hari dan ruang digital."
+  ],
+  "atp": [
+    "Membedakan pengertian nabi dan rasul serta menyebutkan tugas utama para rasul.",
+    "Menguraikan sifat wajib, mustahil, dan jaiz bagi rasul Allah Swt.",
+    "Menyebutkan 5 Rasul Ulul 'Azmi beserta keteladanannya.",
+    "Menerapkan sifat siddiq, amanah, tabligh, dan fathanah dalam bermedia sosial di era digital."
+  ],
+  "kataKunci": [
+    { "istilah": "Nabi", "arti": "Manusia pilihan Allah yang diberi wahyu untuk dirinya sendiri dan tidak wajib menyampaikan kepada umatnya.", "contohKalimat": "Semua rasul adalah nabi, tetapi tidak semua nabi adalah rasul." },
+    { "istilah": "Rasul", "arti": "Manusia pilihan Allah yang diberi wahyu untuk dirinya sendiri sekaligus wajib menyampaikan kepada umatnya.", "contohKalimat": "Umat Islam wajib meyakini 25 nabi dan rasul yang disebut dalam Al-Qur'an." },
+    { "istilah": "Ulul 'Azmi", "arti": "Gelar bagi rasul yang memiliki keteguhan hati, kesabaran, dan ketabahan luar biasa dalam berdakwah.", "contohKalimat": "Nabi Muhammad saw. termasuk salah satu dari lima Rasul Ulul 'Azmi." },
+    { "istilah": "Tabligh", "arti": "Sifat wajib rasul yang berarti menyampaikan wahyu dengan jujur dan terbuka.", "contohKalimat": "Di era digital, meneladani tabligh berarti membagikan informasi yang benar dan bermanfaat." }
+  ],
+  "pemantik": [
+    "Mengapa kita wajib menyaring berita sebelum membagikannya di grup WhatsApp kelas?",
+    "Bagaimana cara meneladani sifat jujur dan cerdas para nabi saat menggunakan internet?"
+  ],
+  "pengertian": {
+    "istilah": "Iman kepada Nabi dan Rasul Allah Swt.",
+    "definisi": "Meyakini dengan sepenuh hati, mengucapkan dengan lisan, dan membuktikan dengan perbuatan bahwa Allah Swt. telah mengutus manusia-manusia pilihan sebagai pembawa wahyu dan teladan hidup bagi umat manusia (Rukun Iman ke-4).",
+    "contoh": [
+      "Siswa SMP di Porong tidak menyontek saat ujian daring maupun tatap muka sebagai teladan sifat siddiq (jujur).",
+      "Ketua OSIS di Sidoarjo menjaga amanah dana bakti sosial untuk warga terdampak banjir dengan laporan transparan (amanah).",
+      "Remaja masjid di Kecamatan Porong menyebarkan poster jadwal kajian dan ajakan sedekah yang valid melalui media sosial (tabligh).",
+      "Pelajar memeriksa fakta (tabayyun) sebelum meneruskan kabar hoaks di grup media sosial (fathanah)."
+    ],
+    "penerapan": "Menjadikan sifat wajib rasul (siddiq, amanah, tabligh, fathanah) sebagai pedoman etika pergaulan nyata maupun jejak digital sehari-hari.",
+    "kaitanKonsep": "Berhubungan erat dengan materi Dampak Sosial Informatika (anti-hoaks & etika digital) serta Moderasi Beragama pada Bab 6."
+  },
+  "materi": [
+    {
+      "tipe": "subjudul",
+      "judul": "A. Perbedaan Nabi dan Rasul serta Tugasnya"
+    },
+    {
+      "tipe": "paragraf",
+      "isi": "Allah Swt. mengutus nabi dan rasul dari kalangan laki-laki terbaik untuk membimbing manusia ke jalan yang lurus. Jumlah nabi sangat banyak, sedangkan yang wajib diketahui dan disebut namanya dalam Al-Qur'an berjumlah 25 nabi dan rasul, diawali Nabi Adam a.s. dan ditutup Nabi Muhammad saw. (Khatamul Anbiya)."
+    },
+    {
+      "tipe": "daftar",
+      "judul": "Tugas Utama Para Rasul Allah",
+      "items": [
+        "Menyampaikan ajaran tauhid (mengesakan Allah Swt.) dan menjauhi syirik.",
+        "Memberi kabar gembira (basyiran) bagi orang beriman dan peringatan (nadziran) bagi yang ingkar.",
+        "Menjadi suri teladan (uswatun hasanah) dalam akhlak, ibadah, dan muamalah.",
+        "Menyempurnakan akhlak mulia manusia dan membimbing umat menuju kebahagiaan dunia akhirat."
+      ]
+    },
+    {
+      "tipe": "subjudul",
+      "judul": "B. Sifat Wajib, Mustahil, dan Jaiz bagi Rasul"
+    },
+    {
+      "tipe": "tabel",
+      "judul": "Sifat Wajib dan Sifat Mustahil bagi Rasul",
+      "header": ["Sifat Wajib", "Arti", "Sifat Mustahil", "Arti", "Teladan di Era Digital"],
+      "rows": [
+        ["Siddiq", "Jujur / benar", "Kidzib", "Dusta / bohong", "Tidak membuat akun palsu atau menyebar hoaks"],
+        ["Amanah", "Dapat dipercaya", "Khianat", "Tidak dapat dipercaya", "Menjaga privasi teman dan tidak membocorkan data"],
+        ["Tabligh", "Menyampaikan wahyu", "Kitman", "Menyembunyikan", "Berbagi konten positif, dakwah santun, dan ilmu"],
+        ["Fathanah", "Cerdas / bijaksana", "Baladah", "Bodoh", "Kritis menyaring informasi & memanfaatkan teknologi"]
+      ]
+    },
+    {
+      "tipe": "paragraf",
+      "isi": "Selain 4 sifat wajib dan 4 sifat mustahil, rasul memiliki 1 sifat jaiz, yaitu A'radhul Basyariyah — artinya memiliki sifat-sifat kemanusiaan biasa seperti makan, minum, tidur, lapar, sedih, dan berkeluarga, selama tidak mengurangi martabat kerasulannya."
+    },
+    {
+      "tipe": "subjudul",
+      "judul": "C. Lima Rasul Ulul 'Azmi"
+    },
+    {
+      "tipe": "tabel",
+      "judul": "Daftar Rasul Ulul 'Azmi (Disingkat: N-I-M-I-M)",
+      "header": ["No", "Nama Rasul", "Mukjizat Utama", "Keteladanan"],
+      "rows": [
+        ["1", "Nabi Nuh a.s.", "Membuat bahtera besar selamat dari banjir bandang", "Sabar berdakwah ratusan tahun"],
+        ["2", "Nabi Ibrahim a.s.", "Tidak terbakar api Raja Namrud", "Teguh dalam tauhid & rela berkorban"],
+        ["3", "Nabi Musa a.s.", "Tongkat berubah ular & membelah Laut Merah", "Berani menegakkan kebenaran"],
+        ["4", "Nabi Isa a.s.", "Menyembuhkan orang buta & menghidupkan orang mati atas izin Allah", "Kasih sayang & teguh berdakwah"],
+        ["5", "Nabi Muhammad saw.", "Al-Qur'an (mukjizat terbesar sepanjang masa)", "Rahmatan lil 'alamin & akhlak sempurna"]
+      ]
+    },
+    {
+      "tipe": "kotakFakta",
+      "judul": "Dalil Naqli Tugas Rasul",
+      "isi": "Dalam Q.S. al-Ahzab/33:21 Allah menegaskan bahwa pada diri Rasulullah saw. terdapat suri teladan yang baik (uswatun hasanah) bagi orang yang mengharap rahmat Allah."
+    }
+  ],
+  "hafalkan": [
+    "Iman kepada nabi dan rasul adalah Rukun Iman ke-4; jumlah yang wajib diketahui 25 orang.",
+    "4 sifat wajib rasul: Siddiq (jujur), Amanah (dipercaya), Tabligh (menyampaikan), Fathanah (cerdas).",
+    "4 sifat mustahil rasul: Kidzib (bohong), Khianat (ingkar), Kitman (menyembunyikan), Baladah (bodoh).",
+    "Sifat jaiz rasul: A'radhul Basyariyah (sifat manusiawi biasa yang tidak menurunkan martabat).",
+    "5 Rasul Ulul 'Azmi (N-I-M-I-M): Nuh, Ibrahim, Musa, Isa, dan Muhammad saw."
+  ],
+  "tahukahKamu": "Al-Qur'an adalah satu-satunya mukjizat nabi yang bersifat kekal dan dapat dibaca serta dipelajari oleh manusia lintas zaman hingga hari kiamat, berbeda dengan mukjizat fisik yang hanya disaksikan umat pada masanya.",
+  "rangkuman": [
+    "Nabi menerima wahyu untuk dirinya sendiri, sedangkan rasul wajib menyampaikannya kepada umat.",
+    "Setiap rasul memiliki 4 sifat wajib, 4 sifat mustahil, dan 1 sifat jaiz.",
+    "Lima Rasul Ulul 'Azmi memiliki ketabahan luar biasa dalam menghadapi tantangan dakwah.",
+    "Menjadi generasi digital berkarakter berarti menerapkan kejujuran, amanah, penyebaran kebaikan, dan kecerdasan literasi digital."
+  ],
+  "sumber": [
+    {
+      "jenis": "buku",
+      "judul": "Pendidikan Agama Islam dan Budi Pekerti untuk SMP Kelas VIII",
+      "penulis": "Tatik Pudjiani dan Bagus Mustakim",
+      "penerbit": "Pusat Perbukuan, BSKAP, Kemendikbudristek",
+      "tahun": 2021,
+      "halaman": "Bab 7, hlm. 149–174 (estimasi)",
+      "url": "https://buku.kemdikbud.go.id"
+    },
+    {
+      "jenis": "regulasi",
+      "judul": "Keputusan Kepala BSKAP No. 046/H/KR/2025 tentang Capaian Pembelajaran Fase D",
+      "penerbit": "Kemendikdasmen RI",
+      "tahun": 2025,
+      "halaman": "Elemen Akidah"
+    }
+  ],
+  "gambar": [],
+  "pilgan": [
+    { "id": "pai-7-1-pg1", "indikator": "Menentukan urutan rukun iman", "soal": "Iman kepada nabi dan rasul Allah Swt. merupakan rukun iman yang ke-....", "pilihan": { "A": "empat", "B": "dua", "C": "tiga", "D": "lima" }, "kunci": "A", "pembahasan": "Urutan rukun iman: (1) Allah, (2) Malaikat, (3) Kitab, (4) Nabi dan Rasul, (5) Hari Kiamat, (6) Qada dan Qadar.", "level": "mudah" },
+    { "id": "pai-7-1-pg2", "indikator": "Menyebutkan jumlah nabi dan rasul wajib diketahui", "soal": "Jumlah nabi dan rasul yang wajib diketahui namanya sebagaimana tercantum dalam Al-Qur'an adalah ....", "pilihan": { "A": "10 orang", "B": "25 orang", "C": "15 orang", "D": "30 orang" }, "kunci": "B", "pembahasan": "Ada 25 nabi dan rasul yang wajib diketahui, dimulai dari Nabi Adam a.s. hingga Nabi Muhammad saw.", "level": "mudah" },
+    { "id": "pai-7-1-pg3", "indikator": "Membedakan nabi dan rasul", "soal": "Perbedaan utama antara nabi dan rasul terletak pada ....", "pilihan": { "A": "asal keturunannya", "B": "usia ketika wafat", "C": "kewajiban menyampaikan wahyu kepada umatnya", "D": "tempat tinggalnya" }, "kunci": "C", "pembahasan": "Nabi diberi wahyu untuk dirinya sendiri, sedangkan rasul wajib menyampaikan wahyu kepada umatnya.", "level": "mudah" },
+    { "id": "pai-7-1-pg4", "indikator": "Mengenal arti sifat siddiq", "soal": "Sifat wajib rasul yang berarti jujur atau benar dalam perkataan dan perbuatan adalah ....", "pilihan": { "A": "amanah", "B": "tabligh", "C": "fathanah", "D": "siddiq" }, "kunci": "D", "pembahasan": "Siddiq = benar/jujur, Amanah = dapat dipercaya, Tabligh = menyampaikan, Fathanah = cerdas.", "level": "mudah" },
+    { "id": "pai-7-1-pg5", "indikator": "Mengenal arti sifat amanah", "soal": "Lawan kata (sifat mustahil) dari sifat amanah adalah ....", "pilihan": { "A": "khianat", "B": "kidzib", "C": "kitman", "D": "baladah" }, "kunci": "A", "pembahasan": "Amanah (dapat dipercaya) berlawanan dengan khianat (tidak dapat dipercaya).", "level": "mudah" },
+    { "id": "pai-7-1-pg6", "indikator": "Mengenal sifat mustahil kitman", "soal": "Seorang rasul mustahil menyembunyikan wahyu dari Allah Swt. Sifat mustahil ini disebut ....", "pilihan": { "A": "kidzib", "B": "kitman", "C": "baladah", "D": "khianat" }, "kunci": "B", "pembahasan": "Kitman berarti menyembunyikan wahyu, lawan dari sifat wajib tabligh (menyampaikan).", "level": "mudah" },
+    { "id": "pai-7-1-pg7", "indikator": "Mengenal sifat mustahil baladah", "soal": "Sifat mustahil baladah yang berarti bodoh merupakan lawan dari sifat wajib ....", "pilihan": { "A": "siddiq", "B": "amanah", "C": "fathanah", "D": "tabligh" }, "kunci": "C", "pembahasan": "Fathanah berarti cerdas/bijaksana, lawannya baladah (bodoh).", "level": "mudah" },
+    { "id": "pai-7-1-pg8", "indikator": "Mengenal nabi penutup", "soal": "Gelar Khatamul Anbiya yang berarti penutup para nabi disandang oleh ....", "pilihan": { "A": "Nabi Ibrahim a.s.", "B": "Nabi Musa a.s.", "C": "Nabi Isa a.s.", "D": "Nabi Muhammad saw." }, "kunci": "D", "pembahasan": "Nabi Muhammad saw. adalah nabi dan rasul terakhir; tidak ada nabi setelah beliau.", "level": "mudah" },
+    { "id": "pai-7-1-pg9", "indikator": "Memahami sifat jaiz rasul", "soal": "A'radhul Basyariyah sebagai sifat jaiz rasul berarti rasul ....", "pilihan": { "A": "memiliki sifat kemanusiaan biasa seperti makan, minum, dan tidur", "B": "memiliki sayap seperti malaikat", "C": "tidak pernah merasakan lelah atau sakit", "D": "selalu mengetahui semua hal gaib tanpa wahyu" }, "kunci": "A", "pembahasan": "Rasul adalah manusia biasa yang makan, minum, beristirahat, dan berkeluarga tanpa mengurangi kemuliaannya.", "level": "sedang" },
+    { "id": "pai-7-1-pg10", "indikator": "Mengidentifikasi Rasul Ulul 'Azmi", "soal": "Berikut ini yang merupakan urutan 5 Rasul Ulul 'Azmi yang benar adalah ....", "pilihan": { "A": "Adam, Nuh, Ibrahim, Musa, Muhammad", "B": "Nuh, Ibrahim, Musa, Isa, Muhammad", "C": "Nuh, Hud, Saleh, Ibrahim, Muhammad", "D": "Ibrahim, Ismail, Yusuf, Musa, Isa" }, "kunci": "B", "pembahasan": "Lima Rasul Ulul 'Azmi disingkat N-I-M-I-M: Nuh, Ibrahim, Musa, Isa, dan Muhammad saw.", "level": "sedang" },
+    { "id": "pai-7-1-pg11", "indikator": "Menghubungkan rasul dengan mukjizatnya", "soal": "Nabi yang diberi mukjizat tidak terbakar ketika dilempar ke dalam api oleh Raja Namrud adalah ....", "pilihan": { "A": "Nabi Nuh a.s.", "B": "Nabi Musa a.s.", "C": "Nabi Ibrahim a.s.", "D": "Nabi Sulaiman a.s." }, "kunci": "C", "pembahasan": "Atas izin Allah, api menjadi dingin dan menyelamatkan Nabi Ibrahim a.s.", "level": "sedang" },
+    { "id": "pai-7-1-pg12", "indikator": "Memahami arti uswatun hasanah", "soal": "Ungkapan 'uswatun hasanah' dalam Q.S. al-Ahzab/33:21 memiliki arti ....", "pilihan": { "A": "kabar gembira", "B": "peringatan keras", "C": "pemimpin perang", "D": "suri teladan yang baik" }, "kunci": "D", "pembahasan": "Uswatun hasanah berarti teladan yang baik pada diri Rasulullah saw.", "level": "sedang" },
+    { "id": "pai-7-1-pg13", "indikator": "Memahami tugas rasul basyiran wa nadziran", "soal": "Rasul diutus sebagai 'basyiran wa nadziran', artinya pembawa ....", "pilihan": { "A": "kabar gembira dan peringatan", "B": "harta dan kekuasaan", "C": "ilmu sihir dan ramalan", "D": "perang dan permusuhan" }, "kunci": "A", "pembahasan": "Basyiran = kabar gembira bagi orang bertakwa; nadziran = peringatan bagi orang yang ingkar.", "level": "sedang" },
+    { "id": "pai-7-1-pg14", "indikator": "Menentukan mukjizat terbesar", "soal": "Mukjizat terbesar Nabi Muhammad saw. yang berlaku kekal hingga akhir zaman adalah ....", "pilihan": { "A": "membelah Laut Merah", "B": "kitab suci Al-Qur'an", "C": "membuat bahtera besar", "D": "berbicara dengan burung" }, "kunci": "B", "pembahasan": "Al-Qur'an adalah mukjizat abadi yang dapat dibaca dan dibuktikan sepanjang masa.", "level": "sedang" },
+    { "id": "pai-7-1-pg15", "indikator": "Menerapkan sifat siddiq di era digital (HOTS)", "soal": "Raka menemukan foto lama banjir di kota lain, lalu temannya mengajak mengedit keterangan seolah terjadi hari ini di Porong agar viral. Sikap Raka yang meneladani sifat siddiq adalah ....", "pilihan": { "A": "ikut mengunggah agar mendapat banyak pengikut", "B": "mengirimkannya diam-diam ke grup kelas", "C": "menolak ajakan itu dan menjelaskan bahwa menyebar hoaks adalah perbuatan dusta", "D": "membuat akun palsu untuk mengunggahnya" }, "kunci": "C", "pembahasan": "Siddiq berarti jujur. Menolak menyebar berita palsu (kidzib/hoaks) adalah teladan nyata sifat siddiq di era digital.", "level": "sulit" },
+    { "id": "pai-7-1-pg16", "indikator": "Menerapkan sifat amanah di ruang digital (HOTS)", "soal": "Bendahara kelas VIII memegang catatan iuran kas dan nomor telepon teman-temannya. Bentuk perilaku amanah di ruang digital yang tepat adalah ....", "pilihan": { "A": "membagikan nomor telepon teman ke grup umum tanpa izin", "B": "mengubah catatan kas untuk kepentingan pribadi", "C": "mengunggah kata sandi akun kelas di status media sosial", "D": "menjaga kerahasiaan data pribadi teman dan melaporkan kas secara jujur" }, "kunci": "D", "pembahasan": "Menjaga privasi data orang lain dan jujur mengelola titipan merupakan wujud amanah.", "level": "sulit" },
+    { "id": "pai-7-1-pg17", "indikator": "Menerapkan sifat fathanah saat menerima info (HOTS)", "soal": "Ketika menerima pesan berantai berhadiah kuota gratis yang meminta klik tautan mencurigakan, sikap pelajar yang meneladani sifat fathanah adalah ....", "pilihan": { "A": "memeriksa kebenaran sumber (tabayyun) dan tidak mengklik tautan asing", "B": "langsung memasukkan kata sandi email demi hadiah", "C": "meneruskan ke 10 grup supaya cepat dapat kuota", "D": "memarahi pengirim dengan kata-kata kasar" }, "kunci": "A", "pembahasan": "Fathanah berarti cerdas dan bijak; memeriksa sumber mencegah penipuan digital (phishing).", "level": "sulit" },
+    { "id": "pai-7-1-pg18", "indikator": "Menerapkan sifat tabligh di media sosial (HOTS)", "soal": "Contoh penerapan sifat tabligh yang bijak bagi siswa SMP di media sosial adalah ....", "pilihan": { "A": "membagikan rahasia aib teman sekelas", "B": "membuat konten ringkasan pelajaran dan pengingat ibadah dengan bahasa santun", "C": "menghina pendapat orang lain di kolom komentar", "D": "menyembunyikan informasi tugas kelompok dari anggota lain" }, "kunci": "B", "pembahasan": "Tabligh berarti menyampaikan kebenaran/kebaikan secara santun dan bermanfaat.", "level": "sulit" },
+    { "id": "pai-7-1-pg19", "indikator": "Menganalisis hikmah beriman kepada rasul (HOTS)", "soal": "Salah satu hikmah terbesar beriman kepada Rasul Ulul 'Azmi bagi pelajar yang sedang menghadapi kegagalan lomba adalah ....", "pilihan": { "A": "menyalahkan panitia dan berhenti belajar", "B": "merasa iri terhadap pemenang", "C": "bersabar, mengevaluasi diri, dan terus berusaha tanpa putus asa", "D": "menghapus semua teman dari media sosial" }, "kunci": "C", "pembahasan": "Rasul Ulul 'Azmi mencontohkan keteguhan hati, kesabaran, dan pantang menyerah saat diuji.", "level": "sulit" },
+    { "id": "pai-7-1-pg20", "indikator": "Mengenal sifat mustahil kidzib dalam keseharian", "soal": "Mengaku sudah salat atau sudah mengerjakan PR padahal belum dilakukan merupakan perilaku tercela yang mencerminkan sifat ....", "pilihan": { "A": "amanah", "B": "tabligh", "C": "fathanah", "D": "kidzib" }, "kunci": "D", "pembahasan": "Kidzib artinya berbohong/dusta, sifat yang mustahil ada pada rasul dan wajib dijauhi umat Islam.", "level": "sulit" }
+  ],
+  "uraian": [
+    { "id": "pai-7-1-u1", "indikator": "Menuliskan pengertian iman kepada nabi & rasul", "soal": "Tuliskan kembali pengertian iman kepada nabi dan rasul Allah Swt.!", "skor": 10, "tulisKembali": true, "jumlahGaris": 3, "kunci": "Meyakini dengan sepenuh hati, mengucapkan dengan lisan, dan membuktikan dengan perbuatan bahwa Allah Swt. mengutus manusia-manusia pilihan sebagai pembawa wahyu dan teladan hidup (Rukun Iman ke-4).", "pedoman": "Memuat keyakinan hati, lisan, perbuatan, dan rukun iman ke-4 (10)." },
+    { "id": "pai-7-1-u2", "indikator": "Membedakan nabi dan rasul", "soal": "Tuliskan kembali perbedaan antara nabi dan rasul!", "skor": 10, "tulisKembali": true, "jumlahGaris": 3, "kunci": "Nabi adalah manusia pilihan Allah yang menerima wahyu untuk dirinya sendiri dan tidak wajib menyampaikan kepada umatnya, sedangkan rasul menerima wahyu dan wajib menyampaikannya kepada umatnya.", "pedoman": "Pengertian nabi (5) + pengertian rasul (5)." },
+    { "id": "pai-7-1-u3", "indikator": "Menyebutkan 4 sifat wajib rasul", "soal": "Tuliskan kembali 4 sifat wajib bagi rasul beserta artinya!", "skor": 12, "tulisKembali": true, "jumlahGaris": 4, "kunci": "1. Siddiq = benar/jujur; 2. Amanah = dapat dipercaya; 3. Tabligh = menyampaikan wahyu; 4. Fathanah = cerdas/bijaksana.", "pedoman": "Masing-masing 3 poin." },
+    { "id": "pai-7-1-u4", "indikator": "Menyebutkan 4 sifat mustahil rasul", "soal": "Tuliskan kembali 4 sifat mustahil bagi rasul beserta artinya!", "skor": 12, "tulisKembali": true, "jumlahGaris": 4, "kunci": "1. Kidzib = bohong/dusta; 2. Khianat = tidak dapat dipercaya; 3. Kitman = menyembunyikan; 4. Baladah = bodoh.", "pedoman": "Masing-masing 3 poin." },
+    { "id": "pai-7-1-u5", "indikator": "Menyebutkan 5 Rasul Ulul 'Azmi", "soal": "Tuliskan kembali nama 5 Rasul Ulul 'Azmi beserta arti gelar Ulul 'Azmi!", "skor": 10, "tulisKembali": true, "jumlahGaris": 3, "kunci": "Ulul 'Azmi adalah rasul yang memiliki keteguhan hati dan kesabaran luar biasa. Kelimanya: Nabi Nuh a.s., Nabi Ibrahim a.s., Nabi Musa a.s., Nabi Isa a.s., dan Nabi Muhammad saw.", "pedoman": "Arti (5) + 5 nama benar (5)." },
+    { "id": "pai-7-1-u6", "indikator": "Menjelaskan sifat jaiz rasul", "soal": "Tuliskan kembali pengertian sifat jaiz bagi rasul (A'radhul Basyariyah) dan berikan 2 contohnya!", "skor": 8, "tulisKembali": true, "jumlahGaris": 3, "kunci": "Sifat kemanusiaan biasa yang dimiliki rasul tanpa mengurangi martabat kerasulannya. Contoh: makan, minum, tidur, lapar, dan berkeluarga.", "pedoman": "Pengertian (4) + 2 contoh (4)." },
+    { "id": "pai-7-1-u7", "indikator": "Menyebutkan tugas utama rasul", "soal": "Sebutkan 3 tugas utama diutusnya para rasul Allah Swt. ke muka bumi!", "skor": 9, "tulisKembali": false, "jumlahGaris": 3, "kunci": "1. Menyampaikan ajaran tauhid; 2. Memberi kabar gembira (basyiran) dan peringatan (nadziran); 3. Menjadi suri teladan (uswatun hasanah) dan menyempurnakan akhlak manusia.", "pedoman": "Masing-masing 3 poin." },
+    { "id": "pai-7-1-u8", "indikator": "Menerapkan sifat rasul di era digital", "soal": "Berikan masing-masing 1 contoh cara meneladani sifat siddiq, amanah, dan fathanah saat menggunakan media sosial!", "skor": 12, "tulisKembali": false, "jumlahGaris": 4, "kunci": "Siddiq: tidak membuat hoaks/akun palsu. Amanah: menjaga privasi data teman. Fathanah: memeriksa kebenaran berita (tabayyun) sebelum membagikan.", "pedoman": "Masing-masing 4 poin." },
+    { "id": "pai-7-1-u9", "indikator": "Menjelaskan keistimewaan Al-Qur'an", "soal": "Mengapa Al-Qur'an disebut sebagai mukjizat terbesar Nabi Muhammad saw. dibanding mukjizat nabi sebelumnya?", "skor": 8, "tulisKembali": false, "jumlahGaris": 3, "kunci": "Karena Al-Qur'an bersifat kekal sepanjang masa hingga hari kiamat, dijaga keasliannya oleh Allah, dan dapat dipelajari serta diamalkan oleh seluruh umat manusia.", "pedoman": "Alasan logis & tepat = 8 poin." },
+    { "id": "pai-7-1-u10", "indikator": "Menjelaskan hikmah iman kepada rasul", "soal": "Jelaskan 3 hikmah beriman kepada nabi dan rasul bagi dirimu sebagai pelajar SMP!", "skor": 9, "tulisKembali": false, "jumlahGaris": 3, "kunci": "1. Mendorong perilaku jujur dan bertanggung jawab; 2. Melatih kesabaran saat menghadapi kesulitan belajar; 3. Memiliki teladan akhlak mulia dalam pergaulan nyata dan digital.", "pedoman": "Masing-masing 3 poin." }
+  ],
+  "suaraPengantar": "Assalamualaikum! Di Bab 7 PAI ini kita akan mengenal iman kepada nabi dan rasul Allah, sifat wajib dan mustahilnya, lima Rasul Ulul Azmi, serta cara menjadi generasi digital yang jujur dan cerdas."
+}

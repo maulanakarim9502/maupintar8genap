@@ -1,0 +1,537 @@
+{
+  "id": "ips-4-2",
+  "mapel": "ips",
+  "mapelNama": "Ilmu Pengetahuan Sosial (IPS)",
+  "babNo": 4,
+  "babJudul": "Tema 4: Pembangunan Perekonomian Indonesia",
+  "subBabNo": 2,
+  "subBabJudul": "Lembaga Keuangan, Dinamika Penduduk, dan Bonus Demografi",
+  "verifikasi": false,
+  "modulPorong": "Modul pendamping Porong: belum tersedia (mengacu Buku Siswa IPS SMP Kelas VIII SIBI Kemendikbudristek 2021)",
+  "cp": [
+    "Memahami peran lembaga keuangan bank dan bukan bank (termasuk koperasi) dalam mendukung pembangunan ekonomi masyarakat.",
+    "Menganalisis dinamika penduduk Indonesia (kelahiran, kematian, migrasi), piramida penduduk, dan strategi memanfaatkan bonus demografi."
+  ],
+  "atp": [
+    "Membedakan fungsi lembaga keuangan bank (bank sentral, bank umum, BPR) dan lembaga keuangan bukan bank (koperasi, pegadaian, asuransi, pasar modal).",
+    "Menjelaskan tiga faktor dinamika penduduk (natalitas, mortalitas, migrasi) serta dampak kepadatan penduduk.",
+    "Menjelaskan pengertian bonus demografi dan upaya peningkatan kualitas SDM bagi pelajar SMP."
+  ],
+  "kataKunci": [
+    {
+      "istilah": "Lembaga Keuangan Bank",
+      "arti": "Badan usaha yang menghimpun dana dari masyarakat dalam bentuk simpanan dan menyalurkannya kembali dalam bentuk kredit/pinjaman serta layanan pembayaran.",
+      "contohKalimat": "Bank Indonesia berperan sebagai bank sentral yang menjaga kestabilan nilai rupiah."
+    },
+    {
+      "istilah": "OJK (Otoritas Jasa Keuangan)",
+      "arti": "Lembaga negara independen yang mengatur dan mengawasi seluruh kegiatan sektor jasa keuangan (bank, asuransi, pinjaman daring resmi, pasar modal).",
+      "contohKalimat": "Sebelum menggunakan layanan keuangan digital, masyarakat harus memastikan izinnya terdaftar di OJK."
+    },
+    {
+      "istilah": "Dinamika Penduduk",
+      "arti": "Perubahan jumlah, komposisi, dan persebaran penduduk dari waktu ke waktu akibat kelahiran, kematian, dan perpindahan (migrasi).",
+      "contohKalimat": "Pertumbuhan kawasan industri di Sidoarjo mendorong dinamika penduduk melalui migrasi masuk."
+    },
+    {
+      "istilah": "Urbanisasi",
+      "arti": "Perpindahan penduduk dari wilayah desa menuju wilayah kota untuk mencari pekerjaan, pendidikan, atau fasilitas lebih lengkap.",
+      "contohKalimat": "Urbanisasi yang terlalu padat tanpa penataan dapat menimbulkan kemacetan dan permukiman kumuh."
+    },
+    {
+      "istilah": "Bonus Demografi",
+      "arti": "Kondisi ketika jumlah penduduk usia produktif (15–64 tahun) jauh lebih besar (lebih dari 60%) dibandingkan penduduk usia nonproduktif.",
+      "contohKalimat": "Siswa SMP kelas VIII saat ini akan menjadi tulang punggung bonus demografi Indonesia menuju Indonesia Emas 2045."
+    }
+  ],
+  "pemantik": [
+    "Apa bedanya menabung di bank dengan menjadi anggota koperasi sekolah?",
+    "Mengapa Kabupaten Sidoarjo menjadi salah satu daerah dengan pertumbuhan penduduk cukup tinggi di Jawa Timur?",
+    "Apa yang harus disiapkan remaja Indonesia agar bonus demografi menjadi berkah, bukan beban pengangguran?"
+  ],
+  "pengertian": {
+    "istilah": "Lembaga Keuangan & Dinamika Penduduk",
+    "definisi": "Lembaga keuangan adalah badan usaha yang mengumpulkan dan menyalurkan dana masyarakat untuk mendukung aktivitas ekonomi (terdiri atas bank dan lembaga keuangan bukan bank/LKBB). Dinamika penduduk adalah perubahan jumlah dan susunan penduduk yang dipengaruhi kelahiran (natalitas), kematian (mortalitas), dan perpindahan penduduk (migrasi).",
+    "contoh": [
+      "Pelaku UMKM kerupuk udang dan tambak di Porong memanfaatkan Kredit Usaha Rakyat (KUR) dari bank umum atau pinjaman koperasi simpan pinjam.",
+      "Siswa SMP menabung secara rutin di tabungan pelajar (SimPel) bank resmi atau koperasi sekolah.",
+      "Banyak pekerja dari berbagai daerah datang dan menetap di Sidoarjo karena dekat Surabaya dan memiliki banyak pabrik/industri (migrasi masuk)."
+    ],
+    "penerapan": "Literasi keuangan sejak SMP melindungi keluarga dari pinjaman online (pinjol) ilegal dan penipuan investasi bodong. Pemahaman bonus demografi memotivasi pelajar meningkatkan kualitas diri (ilmu, karakter, keterampilan digital).",
+    "kaitanKonsep": "Melengkapi materi perekonomian nasional dan ekspor–impor di IPS Sub-bab 4.1 serta etika jual beli/anti-riba di PAI Bab 9."
+  },
+  "materi": [
+    {
+      "tipe": "subjudul",
+      "judul": "1. Lembaga Keuangan Bank dan Bukan Bank (LKBB)"
+    },
+    {
+      "tipe": "tabel",
+      "judul": "Jenis dan Peran Lembaga Keuangan di Indonesia",
+      "header": ["Kategori", "Jenis", "Tugas / Layanan Utama"],
+      "rows": [
+        ["Bank", "Bank Sentral (Bank Indonesia / BI)", "Menjaga kestabilan nilai rupiah, mencetak/mengedarkan uang, mengatur sistem pembayaran."],
+        ["Bank", "Bank Umum (BRI, BNI, Mandiri, BCA, BSI, Bank Jatim)", "Menghimpun tabungan/deposito, menyalurkan kredit/pembiayaan (KUR), transfer, QRIS."],
+        ["Bank", "BPR (Bank Perekonomian Rakyat)", "Melayani simpanan & pinjaman UMKM/masyarakat lokal (tidak melayani lalu lintas giro/valas penuh)."],
+        ["LKBB", "Koperasi Simpan Pinjam", "Berasaskan kekeluargaan dan gotong royong; SHU (Sisa Hasil Usaha) dibagi kepada anggota."],
+        ["LKBB", "Pegadaian", "Memberikan pinjaman dengan jaminan (gadai) barang berharga seperti emas/kendaraan."],
+        ["LKBB", "Asuransi (termasuk BPJS)", "Memberikan perlindungan finansial terhadap risiko sakit, kecelakaan, atau jiwa."],
+        ["LKBB", "Pasar Modal (Bursa Efek Indonesia)", "Tempat jual beli saham, obligasi, dan reksa dana jangka panjang."]
+      ]
+    },
+    {
+      "tipe": "subjudul",
+      "judul": "2. Dinamika Penduduk & Piramida Penduduk"
+    },
+    {
+      "tipe": "daftar",
+      "judul": "Tiga Faktor Utama Pertumbuhan Penduduk",
+      "items": [
+        "Kelahiran (Natalitas): menambah jumlah penduduk.",
+        "Kematian (Mortalitas): mengurangi jumlah penduduk.",
+        "Perpindahan (Migrasi): imigrasi (masuk dari luar negeri), emigrasi (keluar ke luar negeri), urbanisasi (desa ke kota), transmigrasi (dari pulau padat ke pulau jarang penduduk)."
+      ]
+    },
+    {
+      "tipe": "rumus",
+      "judul": "Rumus Pertumbuhan Penduduk Total",
+      "simbol": "P = (L − M) + (I − E)",
+      "keterangan": "L = jumlah kelahiran, M = jumlah kematian, I = imigrasi (masuk), E = emigrasi (keluar). Bagian (L − M) disebut pertumbuhan penduduk alami."
+    },
+    {
+      "tipe": "subjudul",
+      "judul": "3. Tiga Bentuk Piramida Penduduk & Bonus Demografi"
+    },
+    {
+      "tipe": "tabel",
+      "judul": "Mengenal Piramida Penduduk",
+      "header": ["Bentuk Piramida", "Ciri Komposisi Usia", "Kondisi Negara"],
+      "rows": [
+        ["Ekspansif (Limas / Muda)", "Dasar lebar, puncak runcing (banyak penduduk muda/kelahiran tinggi).", "Negara berkembang dengan pertumbuhan cepat."],
+        ["Stasioner (Granat / Dewasa)", "Bagian bawah dan tengah seimbang (kelahiran ≈ kematian).", "Pertumbuhan penduduk stabil/tetap."],
+        ["Konstruktif (Batu Nisan / Tua)", "Dasar menyempit, puncak lebar (sedikit anak, banyak lansia).", "Contoh: Jepang dan sebagian negara Eropa."]
+      ]
+    },
+    {
+      "tipe": "kotakFakta",
+      "judul": "Menyambut Bonus Demografi Menuju Indonesia Emas 2045",
+      "isi": "Indonesia mengalami puncak bonus demografi sekitar 2020–2035 (mayoritas penduduk usia produktif 15–64 tahun). Agar menjadi berkah kemajuan ekonomi, kualitas SDM harus ditingkatkan melalui: (1) Pendidikan bermutu & literasi digital, (2) Kesehatan & gizi baik (cegah stunting), (3) Pelatihan keterampilan kerja & kewirausahaan, (4) Pembukaan lapangan kerja seluas-luasnya."
+    }
+  ],
+  "hafalkan": [
+    "Bank Indonesia = bank sentral (kestabilan rupiah); OJK = pengawas lembaga jasa keuangan; LPS = penjamin simpanan nasabah.",
+    "Contoh LKBB: Koperasi, Pegadaian, Asuransi, Dana Pensiun, Pasar Modal, Lembaga Pembiayaan (leasing).",
+    "Rumus pertumbuhan penduduk total: P = (L − M) + (I − E). Alami: Pa = L − M.",
+    "Bonus demografi = proporsi penduduk usia produktif (15–64 tahun) jauh lebih besar daripada usia nonproduktif (0–14 dan 65+)."
+  ],
+  "tahukahKamu": "Pada 12 Juli diperingati Hari Koperasi Indonesia, dan Drs. Mohammad Hatta dijuluki sebagai Bapak Koperasi Indonesia! Semangat koperasi sesuai dengan Pasal 33 ayat (1) UUD NRI 1945 tentang asas kekeluargaan.",
+  "rangkuman": [
+    "Lembaga keuangan (bank dan LKBB) berperan menghimpun dan menyalurkan dana untuk menggerakkan perekonomian serta diawasi oleh OJK.",
+    "Dinamika penduduk dipengaruhi oleh kelahiran (natalitas), kematian (mortalitas), dan migrasi (urbanisasi, transmigrasi, imigrasi, emigrasi).",
+    "Bonus demografi akan mendorong Indonesia menjadi negara maju apabila diimbangi pendidikan bermutu, kesehatan, dan penciptaan lapangan kerja."
+  ],
+  "sumber": [
+    {
+      "jenis": "buku",
+      "judul": "Ilmu Pengetahuan Sosial untuk SMP Kelas VIII",
+      "penulis": "Supardi, Mohammad Rizky Satria, Sari Oktafiana, dan M. Nursa'ban",
+      "penerbit": "Pusat Perbukuan, BSKAP, Kemendikbudristek",
+      "tahun": 2021,
+      "halaman": "240–272 (estimasi Tema 4 bagian B–C)",
+      "url": "https://buku.kemdikbud.go.id"
+    },
+    {
+      "jenis": "modul-lokal",
+      "judul": "Modul Pendamping Siswa IPS Kelas VIII Kecamatan Porong",
+      "penerbit": "MGMP Kecamatan Porong, Kabupaten Sidoarjo",
+      "tahun": "-",
+      "halaman": "Belum tersedia (perlu verifikasi guru)"
+    }
+  ],
+  "gambar": [],
+  "pilgan": [
+    {
+      "id": "ips-4-2-pg01",
+      "indikator": "Mengidentifikasi peran Bank Indonesia",
+      "soal": "Lembaga yang berperan sebagai bank sentral di Indonesia untuk menjaga kestabilan nilai rupiah adalah ....",
+      "pilihan": {
+        "A": "Bank Indonesia (BI)",
+        "B": "Pegadaian",
+        "C": "Koperasi Unit Desa",
+        "D": "Bursa Efek Indonesia"
+      },
+      "kunci": "A",
+      "pembahasan": "Bank Indonesia (BI) adalah bank sentral RI yang bertugas menjaga stabilitas nilai rupiah dan sistem pembayaran.",
+      "level": "mudah"
+    },
+    {
+      "id": "ips-4-2-pg02",
+      "indikator": "Mengidentifikasi fungsi OJK",
+      "soal": "Lembaga negara independen yang bertugas mengatur dan mengawasi seluruh lembaga jasa keuangan (bank, asuransi, pasar modal, fintech legal) adalah ....",
+      "pilihan": {
+        "A": "KPK",
+        "B": "OJK (Otoritas Jasa Keuangan)",
+        "C": "BPS",
+        "D": "BMKG"
+      },
+      "kunci": "B",
+      "pembahasan": "OJK mengatur dan mengawasi kegiatan jasa keuangan agar aman, transparan, dan melindungi konsumen.",
+      "level": "mudah"
+    },
+    {
+      "id": "ips-4-2-pg03",
+      "indikator": "Membedakan bank dan LKBB",
+      "soal": "Kelompok berikut yang SEMUANYA termasuk Lembaga Keuangan Bukan Bank (LKBB) adalah ....",
+      "pilihan": {
+        "A": "Bank Mandiri, BRI, dan BNI",
+        "B": "Bank Indonesia, BPR, dan BCA",
+        "C": "Koperasi Simpan Pinjam, Pegadaian, dan Asuransi",
+        "D": "Bank Jatim, BSI, dan Pegadaian"
+      },
+      "kunci": "C",
+      "pembahasan": "Koperasi, Pegadaian, Asuransi, Dana Pensiun, dan Pasar Modal merupakan Lembaga Keuangan Bukan Bank (LKBB).",
+      "level": "mudah"
+    },
+    {
+      "id": "ips-4-2-pg04",
+      "indikator": "Mengidentifikasi asas koperasi",
+      "soal": "Sesuai Pasal 33 ayat (1) UUD NRI Tahun 1945, koperasi disusun sebagai usaha bersama berdasar atas asas ....",
+      "pilihan": {
+        "A": "monopoli",
+        "B": "persaingan bebas",
+        "C": "individualisme",
+        "D": "kekeluargaan"
+      },
+      "kunci": "D",
+      "pembahasan": "Koperasi berlandaskan asas kekeluargaan dan gotong royong untuk menyejahterakan anggota.",
+      "level": "mudah"
+    },
+    {
+      "id": "ips-4-2-pg05",
+      "indikator": "Mengidentifikasi Bapak Koperasi Indonesia",
+      "soal": "Tokoh proklamator yang dijuluki sebagai Bapak Koperasi Indonesia adalah ....",
+      "pilihan": {
+        "A": "Ki Hajar Dewantara",
+        "B": "Drs. Mohammad Hatta",
+        "C": "Ir. Djuanda",
+        "D": "Dr. Soetomo"
+      },
+      "kunci": "B",
+      "pembahasan": "Drs. Mohammad Hatta ditetapkan sebagai Bapak Koperasi Indonesia pada Kongres Koperasi II tahun 1953.",
+      "level": "mudah"
+    },
+    {
+      "id": "ips-4-2-pg06",
+      "indikator": "Memahami layanan Pegadaian",
+      "soal": "Bu Rina pengusaha katering di Porong membutuhkan modal cepat dengan menjaminkan perhiasan emas miliknya agar bisa ditebus kembali bulan depan. Lembaga resmi yang paling sesuai adalah ....",
+      "pilihan": {
+        "A": "Pegadaian",
+        "B": "perusahaan asuransi jiwa",
+        "C": "dana pensiun",
+        "D": "pinjaman online ilegal"
+      },
+      "kunci": "A",
+      "pembahasan": "Pegadaian menyalurkan pinjaman resmi berdasarkan hukum gadai dengan jaminan barang berharga.",
+      "level": "mudah"
+    },
+    {
+      "id": "ips-4-2-pg07",
+      "indikator": "Memahami kewaspadaan terhadap pinjol ilegal",
+      "soal": "Ciri utama pinjaman online (pinjol) ilegal yang HARUS dihindari masyarakat adalah ....",
+      "pilihan": {
+        "A": "terdaftar dan diawasi resmi oleh OJK",
+        "B": "memiliki kantor jelas dan bunga transparan sesuai aturan",
+        "C": "menjaga kerahasiaan data pribadi nasabah",
+        "D": "tidak terdaftar di OJK, bunga sangat tinggi, dan menagih dengan intimidasi"
+      },
+      "kunci": "D",
+      "pembahasan": "Pinjol ilegal tidak berizin OJK, mengenakan bunga/denda mencekik, dan menyalahgunakan data kontak pengguna.",
+      "level": "sedang"
+    },
+    {
+      "id": "ips-4-2-pg08",
+      "indikator": "Mengidentifikasi tiga faktor dinamika penduduk",
+      "soal": "Tiga faktor utama yang menyebabkan terjadinya dinamika penduduk suatu wilayah adalah ....",
+      "pilihan": {
+        "A": "inflasi, ekspor, dan impor",
+        "B": "suhu, curah hujan, dan angin",
+        "C": "kelahiran (natalitas), kematian (mortalitas), dan migrasi",
+        "D": "produksi, distribusi, dan konsumsi"
+      },
+      "kunci": "C",
+      "pembahasan": "Dinamika penduduk dipengaruhi natalitas (L), mortalitas (M), dan migrasi (I & E).",
+      "level": "mudah"
+    },
+    {
+      "id": "ips-4-2-pg09",
+      "indikator": "Menghitung pertumbuhan penduduk alami",
+      "soal": "Di suatu kecamatan pada tahun 2025 tercatat 450 kelahiran dan 170 kematian. Pertumbuhan penduduk ALAMI kecamatan tersebut adalah ....",
+      "pilihan": {
+        "A": "620 jiwa",
+        "B": "320 jiwa",
+        "C": "280 jiwa",
+        "D": "180 jiwa"
+      },
+      "kunci": "C",
+      "pembahasan": "Pertumbuhan alami Pa = L − M = 450 − 170 = 280 jiwa.",
+      "level": "sedang"
+    },
+    {
+      "id": "ips-4-2-pg10",
+      "indikator": "Menghitung pertumbuhan penduduk total",
+      "soal": "Suatu daerah mencatat kelahiran 500 jiwa, kematian 200 jiwa, migrasi masuk 120 jiwa, dan migrasi keluar 70 jiwa. Pertumbuhan penduduk TOTALnya adalah ....",
+      "pilihan": {
+        "A": "300 jiwa",
+        "B": "420 jiwa",
+        "C": "250 jiwa",
+        "D": "350 jiwa"
+      },
+      "kunci": "D",
+      "pembahasan": "P = (L − M) + (I − E) = (500 − 200) + (120 − 70) = 300 + 50 = 350 jiwa.",
+      "level": "sedang"
+    },
+    {
+      "id": "ips-4-2-pg11",
+      "indikator": "Membedakan jenis migrasi",
+      "soal": "Perpindahan penduduk dari desa ke kota untuk mencari pekerjaan atau melanjutkan pendidikan disebut ....",
+      "pilihan": {
+        "A": "urbanisasi",
+        "B": "transmigrasi",
+        "C": "emigrasi",
+        "D": "remigrasi"
+      },
+      "kunci": "A",
+      "pembahasan": "Urbanisasi adalah perpindahan dari desa ke kota; transmigrasi adalah perpindahan dari pulau padat ke pulau jarang penduduk.",
+      "level": "mudah"
+    },
+    {
+      "id": "ips-4-2-pg12",
+      "indikator": "Memahami transmigrasi",
+      "soal": "Program perpindahan penduduk dari pulau berpenduduk padat (seperti Jawa) ke pulau yang lebih jarang penduduknya (seperti Kalimantan/Sumatra/Sulawesi) disebut ....",
+      "pilihan": {
+        "A": "urbanisasi",
+        "B": "transmigrasi",
+        "C": "imigrasi",
+        "D": "komutasi"
+      },
+      "kunci": "B",
+      "pembahasan": "Transmigrasi bertujuan meratakan persebaran penduduk dan membuka sentra ekonomi baru di luar Jawa.",
+      "level": "mudah"
+    },
+    {
+      "id": "ips-4-2-pg13",
+      "indikator": "Mengidentifikasi rentang usia produktif",
+      "soal": "Dalam ilmu kependudukan (demografi), rentang usia penduduk PRODUKTIF adalah ....",
+      "pilihan": {
+        "A": "0–14 tahun",
+        "B": "5–25 tahun",
+        "C": "65 tahun ke atas",
+        "D": "15–64 tahun"
+      },
+      "kunci": "D",
+      "pembahasan": "Usia produktif adalah 15–64 tahun; sedangkan 0–14 tahun dan 65+ tahun tergolong usia belum/tidak produktif.",
+      "level": "mudah"
+    },
+    {
+      "id": "ips-4-2-pg14",
+      "indikator": "Mengidentifikasi piramida penduduk konstruktif",
+      "soal": "Negara maju seperti Jepang yang memiliki tingkat kelahiran sangat rendah dan banyak penduduk lanjut usia memiliki piramida penduduk berbentuk ....",
+      "pilihan": {
+        "A": "ekspansif (limas)",
+        "B": "segitiga sama sisi",
+        "C": "konstruktif (batu nisan / tua)",
+        "D": "kerucut terbalik tajam"
+      },
+      "kunci": "C",
+      "pembahasan": "Piramida konstruktif (batu nisan) berdasar sempit (sedikit anak) dan melebar di atas (banyak lansia).",
+      "level": "sedang"
+    },
+    {
+      "id": "ips-4-2-pg15",
+      "indikator": "Mengidentifikasi piramida penduduk ekspansif",
+      "soal": "Piramida penduduk yang bagian alasnya (usia muda) sangat lebar dan puncaknya runcing disebut piramida ....",
+      "pilihan": {
+        "A": "stasioner",
+        "B": "ekspansif (muda)",
+        "C": "konstruktif",
+        "D": "statis"
+      },
+      "kunci": "B",
+      "pembahasan": "Piramida ekspansif menunjukkan angka kelahiran tinggi dan dominasi penduduk usia muda.",
+      "level": "sedang"
+    },
+    {
+      "id": "ips-4-2-pg16",
+      "indikator": "Memahami arti bonus demografi",
+      "soal": "Kondisi ketika jumlah penduduk usia produktif (15–64 tahun) jauh lebih besar daripada penduduk usia nonproduktif disebut ....",
+      "pilihan": {
+        "A": "bonus demografi",
+        "B": "ledakan inflasi",
+        "C": "krisis moneter",
+        "D": "resesi penduduk"
+      },
+      "kunci": "A",
+      "pembahasan": "Bonus demografi adalah peluang emas ketika proporsi usia kerja (15–64 tahun) mendominasi struktur penduduk.",
+      "level": "mudah"
+    },
+    {
+      "id": "ips-4-2-pg17",
+      "indikator": "Menganalisis risiko jika bonus demografi tidak siap",
+      "soal": "Apabila bonus demografi TIDAK diimbangi pendidikan bermutu dan ketersediaan lapangan kerja, risiko terbesar yang dapat terjadi adalah ....",
+      "pilihan": {
+        "A": "tingginya angka pengangguran dan beban sosial",
+        "B": "kekurangan tenaga kerja usia muda",
+        "C": "penurunan jumlah sekolah dasar secara drastis",
+        "D": "meningkatnya ekspor secara otomatis"
+      },
+      "kunci": "A",
+      "pembahasan": "Tanpa keterampilan dan lapangan kerja, melimpahnya usia produktif justru berubah menjadi beban pengangguran.",
+      "level": "sulit"
+    },
+    {
+      "id": "ips-4-2-pg18",
+      "indikator": "Mengidentifikasi lembaga penjamin simpanan",
+      "soal": "Lembaga yang bertugas menjamin simpanan nasabah di bank resmi Indonesia sesuai ketentuan agar masyarakat aman menabung adalah ....",
+      "pilihan": {
+        "A": "KPU",
+        "B": "LPS (Lembaga Penjamin Simpanan)",
+        "C": "BPOM",
+        "D": "BUMN"
+      },
+      "kunci": "B",
+      "pembahasan": "LPS menjamin simpanan nasabah bank (tabungan, giro, deposito) sesuai syarat yang ditetapkan.",
+      "level": "sedang"
+    },
+    {
+      "id": "ips-4-2-pg19",
+      "indikator": "Mengidentifikasi manfaat asuransi",
+      "soal": "Keuntungan utama mengikuti program jaminan kesehatan seperti BPJS Kesehatan adalah ....",
+      "pilihan": {
+        "A": "mendapatkan keuntungan saham harian",
+        "B": "memperoleh pinjaman dengan jaminan emas",
+        "C": "meringankan risiko biaya pengobatan saat mengalami sakit/kecelakaan",
+        "D": "bebas membayar pajak kendaraan"
+      },
+      "kunci": "C",
+      "pembahasan": "Asuransi/jaminan sosial mengalihkan dan meringankan risiko biaya finansial akibat sakit atau musibah.",
+      "level": "mudah"
+    },
+    {
+      "id": "ips-4-2-pg20",
+      "indikator": "Menyimpulkan peran pelajar menyongsong Indonesia Emas 2045",
+      "soal": "Langkah paling tepat yang dapat dilakukan siswa SMP kelas VIII sekarang untuk menyambut bonus demografi dan Indonesia Emas 2045 adalah ....",
+      "pilihan": {
+        "A": "menunggu lulus kuliah baru mulai belajar disiplin",
+        "B": "menghabiskan seluruh waktu untuk bermain gim tanpa batas",
+        "C": "menolak perkembangan ilmu pengetahuan dan teknologi",
+        "D": "meningkatkan prestasi belajar, keterampilan digital, kesehatan, dan akhlak mulia"
+      },
+      "kunci": "D",
+      "pembahasan": "Kualitas SDM unggul dibangun sejak usia sekolah melalui ilmu, keterampilan, kesehatan, dan karakter Pancasila.",
+      "level": "mudah"
+    }
+  ],
+  "uraian": [
+    {
+      "id": "ips-4-2-u01",
+      "indikator": "Membedakan bank dan LKBB",
+      "soal": "Tulis kembali perbedaan utama lembaga keuangan bank dan lembaga keuangan bukan bank (LKBB), lalu berikan masing-masing 2 contohnya!",
+      "skor": 10,
+      "tulisKembali": true,
+      "jumlahGaris": 5,
+      "kunci": "Bank menghimpun dana langsung berupa simpanan (tabungan/giro/deposito) dan menyalurkan kredit serta jasa pembayaran (contoh: BRI, Bank Jatim, BPR). LKBB menghimpun/mengelola dana non-tabungan bank seperti gadai, premi, saham, atau simpanan anggota (contoh: Pegadaian, Koperasi, Asuransi, Pasar Modal).",
+      "pedoman": "Skor 6 perbedaan, skor 4 untuk contoh."
+    },
+    {
+      "id": "ips-4-2-u02",
+      "indikator": "Menjelaskan peran BI, OJK, dan LPS",
+      "soal": "Tulis kembali tugas singkat dari: (a) Bank Indonesia (BI), (b) OJK, dan (c) LPS!",
+      "skor": 12,
+      "tulisKembali": true,
+      "jumlahGaris": 5,
+      "kunci": "(a) BI: menjaga kestabilan nilai rupiah & sistem pembayaran. (b) OJK: mengatur dan mengawasi seluruh lembaga jasa keuangan. (c) LPS: menjamin simpanan nasabah di bank.",
+      "pedoman": "Skor 4 per lembaga."
+    },
+    {
+      "id": "ips-4-2-u03",
+      "indikator": "Menjelaskan asas dan keistimewaan koperasi",
+      "soal": "Tulis kembali apa asas koperasi Indonesia, siapa Bapak Koperasi Indonesia, dan apa arti SHU (Sisa Hasil Usaha)?",
+      "skor": 9,
+      "tulisKembali": true,
+      "jumlahGaris": 4,
+      "kunci": "Asas kekeluargaan; Bapak Koperasi Indonesia adalah Drs. Mohammad Hatta; SHU adalah keuntungan bersih koperasi dalam satu tahun yang dibagikan kembali kepada para anggota sesuai jasanya.",
+      "pedoman": "Skor 3 per poin."
+    },
+    {
+      "id": "ips-4-2-u04",
+      "indikator": "Menyebutkan 3 faktor dinamika penduduk",
+      "soal": "Tulis kembali 3 faktor utama penyebab dinamika penduduk beserta rumus pertumbuhan penduduk total!",
+      "skor": 9,
+      "tulisKembali": true,
+      "jumlahGaris": 4,
+      "kunci": "1) Kelahiran (natalitas/L), 2) Kematian (mortalitas/M), 3) Migrasi (imigrasi/I dan emigrasi/E). Rumus: P = (L − M) + (I − E).",
+      "pedoman": "Skor 6 faktor, skor 3 rumus tepat."
+    },
+    {
+      "id": "ips-4-2-u05",
+      "indikator": "Menghitung pertumbuhan penduduk alami dan total",
+      "soal": "Di suatu kota pada tahun 2025 terjadi 1.250 kelahiran, 480 kematian, 320 migrasi masuk, dan 190 migrasi keluar. Hitunglah: (a) pertumbuhan penduduk alami, dan (b) pertumbuhan penduduk total!",
+      "skor": 10,
+      "tulisKembali": false,
+      "jumlahGaris": 5,
+      "kunci": "(a) Alami: Pa = 1.250 − 480 = 770 jiwa. (b) Total: P = 770 + (320 − 190) = 770 + 130 = 900 jiwa.",
+      "pedoman": "Skor 5 per jawaban lengkap langkah."
+    },
+    {
+      "id": "ips-4-2-u06",
+      "indikator": "Membedakan urbanisasi dan transmigrasi",
+      "soal": "Tulis kembali perbedaan urbanisasi dan transmigrasi, serta sebutkan 2 dampak negatif urbanisasi yang terlalu padat!",
+      "skor": 10,
+      "tulisKembali": true,
+      "jumlahGaris": 5,
+      "kunci": "Urbanisasi: perpindahan penduduk dari desa ke kota. Transmigrasi: perpindahan dari pulau padat ke pulau jarang penduduk. Dampak negatif urbanisasi berlebih: kemacetan, permukiman kumuh, pengangguran di kota, berkurangnya tenaga kerja muda di desa.",
+      "pedoman": "Skor 6 perbedaan, skor 4 dua dampak negatif."
+    },
+    {
+      "id": "ips-4-2-u07",
+      "indikator": "Menjelaskan 3 bentuk piramida penduduk",
+      "soal": "Tulis kembali 3 bentuk piramida penduduk (ekspansif, stasioner, konstruktif) dan ciri singkatnya!",
+      "skor": 12,
+      "tulisKembali": true,
+      "jumlahGaris": 6,
+      "kunci": "1) Ekspansif (limas/muda): alas lebar, banyak anak/kelahiran tinggi. 2) Stasioner (granat/dewasa): bawah dan tengah seimbang, pertumbuhan stabil. 3) Konstruktif (batu nisan/tua): alas sempit, banyak lansia.",
+      "pedoman": "Skor 4 per bentuk."
+    },
+    {
+      "id": "ips-4-2-u08",
+      "indikator": "Menjelaskan pengertian bonus demografi",
+      "soal": "Tulis kembali apa yang dimaksud dengan bonus demografi dan sebutkan rentang usia produktif!",
+      "skor": 8,
+      "tulisKembali": true,
+      "jumlahGaris": 4,
+      "kunci": "Bonus demografi adalah kondisi ketika jumlah penduduk usia produktif (15–64 tahun) jauh lebih besar (di atas 60%) dibandingkan penduduk usia nonproduktif (0–14 dan 65+ tahun).",
+      "pedoman": "Skor 5 definisi, skor 3 rentang 15–64 tahun."
+    },
+    {
+      "id": "ips-4-2-u09",
+      "indikator": "Menjelaskan cara menghindari pinjol ilegal",
+      "soal": "Sebutkan 3 cara bijak agar keluarga kita terhindar dari jeratan pinjaman online (pinjol) ilegal!",
+      "skor": 10,
+      "tulisKembali": false,
+      "jumlahGaris": 5,
+      "kunci": "1) Selalu cek legalitas aplikasi di daftar resmi OJK, 2) Mengelola pengeluaran sesuai kebutuhan dan menabung/dana darurat, 3) Tidak mengklik tautan mencurigakan atau memberi akses data pribadi/KTP sembarangan.",
+      "pedoman": "Skor 10 jika 3 cara logis dan praktis."
+    },
+    {
+      "id": "ips-4-2-u10",
+      "indikator": "Merumuskan strategi memanfaatkan bonus demografi",
+      "soal": "Mengapa bonus demografi dapat menjadi 'berkah' sekaligus 'ancaman'? Sebutkan 3 upaya agar bonus demografi Indonesia menjadi berkah!",
+      "skor": 10,
+      "tulisKembali": false,
+      "jumlahGaris": 5,
+      "kunci": "Menjadi berkah jika usia produktif berkualitas dan bekerja (ekonomi tumbuh pesat); menjadi ancaman jika pengangguran tinggi. Upaya: meningkatkan mutu pendidikan/vokasi, menjaga kesehatan & gizi (cegah stunting), memperluas lapangan kerja & mendukung UMKM.",
+      "pedoman": "Skor 4 penjelasan berkah vs ancaman, skor 6 tiga upaya."
+    }
+  ],
+  "suaraPengantar": "Yuk selesaikan Tema 4 IPS di sub bab kedua ini! Kita akan belajar tentang bank, OJK, koperasi, dinamika penduduk, piramida penduduk, dan cara menyambut bonus demografi Indonesia Emas 2045!"
+}

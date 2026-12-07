@@ -1,0 +1,153 @@
+{
+  "id": "seni-6-1",
+  "mapel": "seni",
+  "mapelNama": "Seni Budaya (Seni Rupa)",
+  "babNo": 6,
+  "babJudul": "Berkarya dengan Bahan Alam dan Daur Ulang",
+  "subBabNo": 1,
+  "subBabJudul": "Mengolah Pewarna Alam, Hiasan Daun Kering, dan Karya Daur Ulang",
+  "verifikasi": false,
+  "modulPorong": "Modul pendamping Porong: belum tersedia (mengacu Buku Seni Rupa VIII Kemendikbudristek 2021 + contoh lokal Sidoarjo/Porong)",
+  "cp": [
+    "Menciptakan karya seni rupa sederhana menggunakan bahan alam (pewarna alami, daun kering, ranting) dan bahan daur ulang yang ramah lingkungan."
+  ],
+  "atp": [
+    "Mengidentifikasi sumber bahan pewarna alami dari tumbuhan di sekitar rumah dan cara mengekstraknya.",
+    "Menjelaskan teknik kolase, mozaik, dan ecoprint sederhana menggunakan daun kering/bahan alam.",
+    "Merancang karya seni rupa fungsional atau hias dari bahan limbah daur ulang (kardus, botol plastik, kain perca)."
+  ],
+  "kataKunci": [
+    { "istilah": "Pewarna Alam", "arti": "Zat warna yang berasal dari bahan alami (tumbuhan, akar, daun, bunga, buah, atau tanah) tanpa bahan kimia sintetis berbahaya.", "contohKalimat": "Kunyit menghasilkan warna kuning cerah dan daun suji menghasilkan hijau." },
+    { "istilah": "Kolase", "arti": "Karya seni tempel yang memadukan berbagai jenis bahan berbeda (daun kering, biji, kain, kertas) pada satu bidang.", "contohKalimat": "Siswa membuat kolase kupu-kupu dari daun kering halaman sekolah." },
+    { "istilah": "Ecoprint", "arti": "Teknik mencetak motif dan warna alami daun/bunga langsung ke atas kain atau kertas (dengan cara dikukus atau dipukul/pounding).", "contohKalimat": "Teknik pounding ecoprint mudah dipraktikkan oleh siswa SMP." },
+    { "istilah": "Upcycling", "arti": "Mendaur ulang barang bekas menjadi produk baru yang memiliki nilai seni dan nilai guna lebih tinggi.", "contohKalimat": "Mengubah kardus bekas menjadi bingkai foto estetik termasuk upcycling." }
+  ],
+  "pemantik": [
+    "Tumbuhan dapur apa saja di rumahmu yang bisa menghasilkan warna kuning, hijau, merah/ungu, dan cokelat?",
+    "Bagaimana cara menyulap daun kering dan botol bekas di sekitar sekolah menjadi karya seni bernilai jual?"
+  ],
+  "pengertian": {
+    "istilah": "Seni Rupa Ramah Lingkungan (Bahan Alam & Daur Ulang)",
+    "definisi": "Proses berkarya seni rupa dengan memanfaatkan kekayaan bahan organik dari alam (pewarna tumbuhan, daun, ranting, biji-bijian) serta bahan limbah bekas layak pakai (kertas, kardus, botol plastik, kulit kerang) untuk mengurangi sampah sekaligus menumbuhkan kreativitas.",
+    "contoh": [
+      "Mengekstrak kunyit (kuning), daun pandan/suji (hijau), bunga telang (biru), dan buah naga/secang (merah) untuk melukis di atas kertas.",
+      "Membuat hiasan dinding kolase daun kering dan biji-bijian dari halaman SMP di Kecamatan Porong.",
+      "Membuat kerajinan figura atau lampu hias dari cangkang kerang/kupang pesisir Sidoarjo dan kardus bekas.",
+      "Praktik ecoprint teknik pukul (pounding) pada tote bag kain blacu menggunakan daun jati muda atau daun kenikir."
+    ],
+    "penerapan": "Menghasilkan karya kreatif berbiaya murah, aman bagi kesehatan, ramah lingkungan, dan berpotensi menjadi peluang ekonomi kreatif.",
+    "kaitanKonsep": "Berhubungan dengan pemisahan zat warna/filtrasi di IPA Bab 5, prinsip 3R di B. Inggris Chapter 3, dan pengolahan hasil samping di Prakarya."
+  },
+  "materi": [
+    {
+      "tipe": "subjudul",
+      "judul": "A. Sumber Pewarna Alami di Sekitar Kita"
+    },
+    {
+      "tipe": "tabel",
+      "header": ["Warna", "Bahan Alam Sumber", "Cara Ekstraksi Sederhana"],
+      "rows": [
+        ["Kuning / Oranye", "Kunyit (rimpang), wortel", "Parut/tumbuk halus, tambahkan sedikit air, peras/saring"],
+        ["Hijau", "Daun suji, daun pandan, bayam", "Tumbuk/blender dengan sedikit air, lalu saring"],
+        ["Biru / Ungu", "Bunga telang, kubis ungu", "Seduh air hangat (tetesi jeruk nipis → bunga telang berubah ungu!)"],
+        ["Merah / Merah Muda", "Buah naga merah, kayu secang, buah bit", "Rebus (secang) atau haluskan dan saring (buah naga/bit)"],
+        ["Cokelat", "Ampas kopi, teh pekat, kulit bawang merah, daun jati", "Seduh/rebus dengan air secukupnya hingga pekat"],
+        ["Hitam / Abu-abu", "Arang kayu halus, abu, tinta cumi", "Gerus halus lalu campur sedikit air dan perekat (lem tipis)"]
+      ]
+    },
+    {
+      "tipe": "subjudul",
+      "judul": "B. Perbedaan Kolase, Mozaik, dan Montase"
+    },
+    {
+      "tipe": "tabel",
+      "header": ["Teknik", "Bahan yang Ditempel", "Contoh"],
+      "rows": [
+        ["Kolase", "Beragam jenis bahan berbeda dalam satu karya", "Daun kering + ranting + biji jagung + benang"],
+        ["Mozaik", "Kepingan bahan SEJENIS berukuran kecil disusun rapat", "Pecahan kulit telur, potongan kertas warna, atau keramik"],
+        ["Montase", "Potongan gambar jadi dari majalah/koran digabung jadi adegan baru", "Menggabungkan foto gunung, rumah, dan anak dari majalah"]
+      ]
+    },
+    {
+      "tipe": "subjudul",
+      "judul": "C. Langkah Berkarya dengan Bahan Daur Ulang"
+    },
+    {
+      "tipe": "daftar",
+      "items": [
+        "1. Observasi & Pengumpulan: kumpulkan limbah bersih & aman (kardus, botol plastik, kaleng, kain perca, cangkang kerang).",
+        "2. Pembersihan: cuci dan keringkan bahan agar higienis dan lem menempel kuat.",
+        "3. Sketsa Desain: gambar rancangan bentuk, ukuran, fungsi (hias/pakai), dan komposisi warna.",
+        "4. Pembuatan (Eksekusi): potong, susun, rekatkan dengan hati-hati (perhatikan keselamatan gunting/cutter).",
+        "5. Finishing: rapikan sisa lem, beri pernis/pelapis bila perlu, dan evaluasi kerapian karya."
+      ]
+    }
+  ],
+  "hafalkan": [
+    "Pewarna alam: kunyit (kuning), daun suji/pandan (hijau), bunga telang (biru), secang/buah naga (merah), kopi/kulit bawang (cokelat).",
+    "Kolase = tempel bahan BERAGAM jenis; Mozaik = tempel kepingan SEJENIS; Montase = tempel potongan gambar jadi.",
+    "Ecoprint adalah teknik mencetak motif daun/bunga asli ke kain/kertas (teknik kukus atau pukul/pounding).",
+    "Upcycling mengubah barang bekas menjadi karya bernilai seni/ekonomi lebih tinggi.",
+    "Pengikat warna alami pada kain agar tidak mudah luntur disebut mordan (mis. tawas, cuka, kapur sirih)."
+  ],
+  "tahukahKamu": "Bunga telang (Clitoria ternatea) bertindak seperti indikator asam-basa alami! Air seduhan bunga telang berwarna biru, tetapi jika ditetesi perasan jeruk nipis (asam) warnanya seketika berubah menjadi ungu cerah!",
+  "rangkuman": [
+    "Unit IV Seni Rupa mendorong siswa berkarya kreatif menggunakan pewarna alam, daun kering, dan bahan daur ulang.",
+    "Kelebihan pewarna alam adalah ramah lingkungan, mudah ditemukan, dan aman, walau umumnya lebih lembut dan cepat memudar tanpa mordan.",
+    "Pemanfaatan limbah melalui upcycling mengurangi polusi sekaligus melatih jiwa wirausaha kreatif."
+  ],
+  "sumber": [
+    {
+      "jenis": "buku",
+      "judul": "Buku Panduan Guru Seni Rupa untuk SMP Kelas VIII",
+      "penulis": "Ardhana Riswarie dan Ratih Ayu Apsari (Tim Kemendikbudristek)",
+      "penerbit": "Pusat Perbukuan, BSKAP, Kemendikbudristek",
+      "tahun": 2021,
+      "halaman": "Unit 4 (Berkarya dengan Bahan Alam, estimasi)",
+      "url": "https://buku.kemdikbud.go.id"
+    },
+    {
+      "jenis": "regulasi",
+      "judul": "Keputusan Kepala BSKAP No. 046/H/KR/2025 tentang Capaian Pembelajaran Fase D",
+      "penerbit": "Kemendikdasmen RI",
+      "tahun": 2025,
+      "halaman": "Seni Rupa Fase D"
+    }
+  ],
+  "gambar": [],
+  "pilgan": [
+    { "id": "sr-6-1-pg1", "indikator": "Mengidentifikasi sumber warna kuning alami", "soal": "Bahan alam dapur yang paling umum digunakan untuk menghasilkan pewarna alami KUNING adalah ....", "pilihan": { "A": "kunyit (rimpang)", "B": "arang kayu", "C": "daun suji", "D": "bunga telang" }, "kunci": "A", "pembahasan": "Kunyit mengandung pigmen kurkumin berwarna kuning cerah.", "level": "mudah" },
+    { "id": "sr-6-1-pg2", "indikator": "Mengidentifikasi sumber warna hijau alami", "soal": "Pewarna alami warna HIJAU dapat diekstrak dari ....", "pilihan": { "A": "kayu secang", "B": "daun suji dan daun pandan", "C": "ampas kopi", "D": "kulit bawang merah" }, "kunci": "B", "pembahasan": "Daun suji, pandan, dan bayam kaya pigmen klorofil hijau.", "level": "mudah" },
+    { "id": "sr-6-1-pg3", "indikator": "Mengidentifikasi sumber warna biru alami", "soal": "Air seduhan bunga telang (Clitoria ternatea) menghasilkan warna alami ....", "pilihan": { "A": "kuning", "B": "cokelat", "C": "biru", "D": "hitam" }, "kunci": "C", "pembahasan": "Bunga telang menghasilkan warna biru alami (dan berubah ungu jika ditetesi asam/jeruk nipis).", "level": "mudah" },
+    { "id": "sr-6-1-pg4", "indikator": "Mengenal sumber warna cokelat", "soal": "Bahan alami yang dapat menghasilkan warna COKELAT hangat untuk melukis di kertas adalah ....", "pilihan": { "A": "bunga melati putih", "B": "air mineral", "C": "daun bayam", "D": "ampas kopi, teh pekat, atau kulit bawang merah" }, "kunci": "D", "pembahasan": "Kopi, teh pekat, dan rebusan kulit bawang merah menghasilkan warna cokelat alami.", "level": "mudah" },
+    { "id": "sr-6-1-pg5", "indikator": "Memahami pengertian kolase", "soal": "Karya seni tempel yang memadukan BERBAGAI jenis bahan berbeda (daun kering, ranting, biji-bijian, kain) dalam satu bidang disebut ....", "pilihan": { "A": "kolase", "B": "patung cor", "C": "fotografi", "D": "sablon digital" }, "kunci": "A", "pembahasan": "Kolase memadukan aneka material berbeda dalam satu komposisi.", "level": "mudah" },
+    { "id": "sr-6-1-pg6", "indikator": "Memahami pengertian mozaik", "soal": "Karya seni tempel yang disusun dari kepingan-kepingan kecil bahan SEJENIS (misalnya pecahan kulit telur saja) disebut ....", "pilihan": { "A": "montase", "B": "mozaik", "C": "sketsa", "D": "karikatur" }, "kunci": "B", "pembahasan": "Ciri khas mozaik adalah kepingan kecil material yang sejenis.", "level": "mudah" },
+    { "id": "sr-6-1-pg7", "indikator": "Mengenal teknik ecoprint", "soal": "Teknik mencetak motif dan warna alami langsung dari daun atau bunga asli ke atas kain/kertas disebut ....", "pilihan": { "A": "arsir silang", "B": "perspektif", "C": "ecoprint", "D": "fotokopi" }, "kunci": "C", "pembahasan": "Ecoprint memanfaatkan pigmen alami (tanin/klorofil) daun dengan teknik kukus atau pukul (pounding).", "level": "mudah" },
+    { "id": "sr-6-1-pg8", "indikator": "Mengenal pengertian upcycling", "soal": "Mengubah kardus bekas dan botol plastik menjadi kotak pensil atau lampu hias yang lebih bernilai seni disebut ....", "pilihan": { "A": "pembakaran sampah", "B": "penimbunan", "C": "pencemaran", "D": "upcycling (daur ulang bernilai tambah)" }, "kunci": "D", "pembahasan": "Upcycling menaikkan fungsi, estetika, dan nilai ekonomi barang bekas.", "level": "mudah" },
+    { "id": "sr-6-1-pg9", "indikator": "Memahami kelebihan pewarna alam", "soal": "Kelebihan utama penggunaan pewarna alami dibanding pewarna kimia sintetis adalah ....", "pilihan": { "A": "ramah lingkungan, mudah terurai, dan aman bagi kesehatan", "B": "warnanya selalu menyala neon permanen tanpa fiksasi", "C": "tidak perlu disaring sama sekali", "D": "tahan bertahun-tahun dalam botol tanpa pengawet" }, "kunci": "A", "pembahasan": "Limbah pewarna alami tidak mencemari air dan tanah serta relatif aman bagi kulit siswa.", "level": "sedang" },
+    { "id": "sr-6-1-pg10", "indikator": "Mengenal kelemahan pewarna alam", "soal": "Salah satu keterbatasan pewarna alami buatan sendiri yang perlu diperhatikan adalah ....", "pilihan": { "A": "mengandung plastik keras", "B": "cenderung cepat basi/berjamur jika disimpan lama dan warnanya dapat memudar jika tidak difiksasi", "C": "sangat beracun bagi tanaman", "D": "tidak bisa larut dalam air" }, "kunci": "B", "pembahasan": "Pewarna alam sebaiknya langsung dipakai saat segar dan difiksasi (dengan mordan) pada kain.", "level": "sedang" },
+    { "id": "sr-6-1-pg11", "indikator": "Mengenal zat fiksasi (mordan)", "soal": "Bahan pengikat warna alami pada kain ecoprint atau batik alam agar warna tidak mudah luntur disebut ....", "pilihan": { "A": "bensin", "B": "deterjen pemutih", "C": "mordan (seperti tawas, kapur sirih, atau tunjung)", "D": "minyak goreng" }, "kunci": "C", "pembahasan": "Tawas menjaga warna tetap cerah, kapur sirih mengarah lebih tua/kemerahan, tunjung menggelapkan warna.", "level": "sedang" },
+    { "id": "sr-6-1-pg12", "indikator": "Membedakan teknik ecoprint pounding", "soal": "Pada praktik ecoprint teknik POUNDING, cara memindahkan pigmen daun ke kain blacu adalah dengan ....", "pilihan": { "A": "membakar daun di atas kain", "B": "merendam kain di air es", "C": "menjemur tanpa menyentuh kain", "D": "memukul-mukul daun secara merata memakai palu kayu/karet di atas kain yang dilapisi plastik" }, "kunci": "D", "pembahasan": "Pounding = memukul lembut hingga getah/pigmen daun tercetak mengikuti tulang daun.", "level": "sedang" },
+    { "id": "sr-6-1-pg13", "indikator": "Memahami persiapan daun kering", "soal": "Agar daun kering tidak mudah remuk dan tampil rata saat dibuat kolase hiasan dinding, langkah persiapan yang baik adalah ....", "pilihan": { "A": "mengepres (menekan) daun di antara lembaran koran/buku tebal hingga kering rata", "B": "meremas-remas daun sampai hancur", "C": "mencuci daun dengan air mendidih", "D": "menjemurnya di atas kompor menyala" }, "kunci": "A", "pembahasan": "Teknik herbarium/pengepresan menjaga bentuk dan tulang daun tetap utuh dan rata.", "level": "sedang" },
+    { "id": "sr-6-1-pg14", "indikator": "Membedakan montase", "soal": "Siti menggunting gambar masjid, pohon, dan anak-anak dari beberapa majalah bekas lalu menempelkannya menjadi satu adegan cerita baru. Teknik ini disebut ....", "pilihan": { "A": "mozaik", "B": "montase", "C": "ecoprint", "D": "ukir" }, "kunci": "B", "pembahasan": "Montase menggabungkan potongan gambar jadi dari berbagai sumber cetak.", "level": "sedang" },
+    { "id": "sr-6-1-pg15", "indikator": "Menerapkan sains bunga telang (HOTS)", "soal": "Ketika melukis dengan sari bunga telang berwarna biru, Dani ingin mendapatkan warna UNGU tanpa membeli cat baru. Bahan dapur yang dapat diteteskan adalah ....", "pilihan": { "A": "garam dapur", "B": "minyak kelapa", "C": "air perasan jeruk nipis atau cuka (bersifat asam)", "D": "pasir halus" }, "kunci": "C", "pembahasan": "Pigmen antosianin pada bunga telang berubah dari biru menjadi ungu/merah muda dalam suasana asam.", "level": "sulit" },
+    { "id": "sr-6-1-pg16", "indikator": "Mengaitkan ekstraksi warna dengan IPA (HOTS)", "soal": "Setelah menumbuk daun suji dengan sedikit air, langkah menyaring ampasnya agar cat air halus tanpa gumpalan menerapkan metode pemisahan campuran ....", "pilihan": { "A": "sublimasi", "B": "sentrifugasi", "C": "distilasi", "D": "filtrasi (penyaringan)" }, "kunci": "D", "pembahasan": "Filtrasi memisahkan ampas padat daun dari ekstrak cairan warna.", "level": "sulit" },
+    { "id": "sr-6-1-pg17", "indikator": "Menentukan jenis kain untuk ecoprint (HOTS)", "soal": "Kain yang PALING baik menyerap zat warna alami pada teknik ecoprint adalah kain berserat alami, yaitu ....", "pilihan": { "A": "katun, blacu, linen, atau sutra", "B": "plastik terpal dan poliester murni", "C": "karet jas hujan", "D": "aluminium foil" }, "kunci": "A", "pembahasan": "Serat alami (selulosa/protein) mampu berikatan kuat dengan pigmen tumbuhan dan mordan.", "level": "sulit" },
+    { "id": "sr-6-1-pg18", "indikator": "Menerapkan keselamatan kerja daur ulang (HOTS)", "soal": "Saat memotong kardus tebal menggunakan pisau cutter untuk membuat bingkai foto daur ulang, prosedur keselamatan kerja yang benar adalah ....", "pilihan": { "A": "memotong ke arah jari tangan sendiri di atas paha", "B": "menggunakan alas potong (cutting mat/kardus bekas), penggaris besi, dan menarik cutter menjauhi jari", "C": "mengeluarkan seluruh mata pisau cutter sepanjang mungkin", "D": "bercanda sambil mengayunkan cutter" }, "kunci": "B", "pembahasan": "Alas potong, penggaris logam, dan arah potong menjauhi tubuh mencegah luka sayat.", "level": "sulit" },
+    { "id": "sr-6-1-pg19", "indikator": "Memanfaatkan limbah lokal Sidoarjo (HOTS)", "soal": "Di daerah pesisir Sidoarjo banyak dijumpai limbah cangkang kerang/kupang setelah diolah menjadi makanan. Contoh karya seni rupa bernilai ekonomi dari limbah tersebut adalah ....", "pilihan": { "A": "dibuang kembali ke saluran air", "B": "dibakar di depan kelas", "C": "dicuci bersih lalu dijadikan hiasan bingkai foto, tirai kerang, atau gantungan kunci", "D": "ditumbuk untuk tinta spidol" }, "kunci": "C", "pembahasan": "Cangkang kerang termasuk limbah keras organik yang indah dan awet setelah dibersihkan dan dipernis.", "level": "sulit" },
+    { "id": "sr-6-1-pg20", "indikator": "Memilih kertas yang tepat untuk cat alam (HOTS)", "soal": "Saat melukis menggunakan ekstrak pewarna alami cair (kunyit, kopi, teh), mengapa kertas gambar tebal (seperti 200 gsm) lebih baik daripada kertas HVS tipis?", "pilihan": { "A": "karena kertas tebal tidak bisa menyerap air sama sekali", "B": "karena HVS terlalu berat", "C": "karena kertas tebal hanya berwarna hitam", "D": "agar kertas tidak mudah sobek, tembus, atau melengkung/bergelombang saat terkena cairan pewarna" }, "kunci": "D", "pembahasan": "Gramatur kertas tinggi mampu menahan kadar air pewarna dengan hasil sapuan lebih rata.", "level": "sulit" }
+  ],
+  "uraian": [
+    { "id": "sr-6-1-u1", "indikator": "Menuliskan pengertian pewarna alam", "soal": "Tuliskan kembali pengertian pewarna alami beserta 2 kelebihan dan 1 kekurangannya!", "skor": 12, "tulisKembali": true, "jumlahGaris": 3, "kunci": "Pewarna alami = zat warna dari bahan alam (tumbuhan/tanah) tanpa bahan kimia sintetis. Kelebihan: ramah lingkungan & aman bagi kesehatan. Kekurangan: cepat basi jika disimpan lama / mudah pudar tanpa fiksasi.", "pedoman": "Pengertian (4) + 2 kelebihan (4) + 1 kekurangan (4)." },
+    { "id": "sr-6-1-u2", "indikator": "Menyebutkan 5 sumber pewarna alami", "soal": "Tuliskan kembali 5 bahan alam beserta warna yang dihasilkannya (kuning, hijau, biru, merah, cokelat)!", "skor": 10, "tulisKembali": true, "jumlahGaris": 4, "kunci": "Kuning: kunyit; Hijau: daun suji/pandan; Biru: bunga telang; Merah: buah naga/kayu secang; Cokelat: ampas kopi/teh pekat/kulit bawang merah.", "pedoman": "5 × 2 poin = 10." },
+    { "id": "sr-6-1-u3", "indikator": "Membedakan kolase, mozaik, montase", "soal": "Tuliskan kembali perbedaan antara teknik kolase, mozaik, dan montase!", "skor": 12, "tulisKembali": true, "jumlahGaris": 4, "kunci": "Kolase: menempel beragam jenis bahan berbeda. Mozaik: menempel kepingan kecil bahan sejenis. Montase: menempel potongan gambar jadi dari majalah/koran menjadi adegan baru.", "pedoman": "Masing-masing 4 poin." },
+    { "id": "sr-6-1-u4", "indikator": "Menjelaskan teknik ecoprint", "soal": "Tuliskan kembali pengertian ecoprint dan 2 teknik pembuatannya!", "skor": 10, "tulisKembali": true, "jumlahGaris": 3, "kunci": "Ecoprint adalah teknik mencetak motif dan warna alami daun/bunga langsung ke kain/kertas. Dua teknik: (1) teknik kukus (steaming) dan (2) teknik pukul (pounding).", "pedoman": "Pengertian (6) + 2 teknik (4)." },
+    { "id": "sr-6-1-u5", "indikator": "Menuliskan 5 langkah berkarya daur ulang", "soal": "Tuliskan kembali 5 langkah membuat karya seni rupa dari bahan daur ulang secara berurutan!", "skor": 10, "tulisKembali": true, "jumlahGaris": 3, "kunci": "1. Observasi & pengumpulan bahan; 2. Pembersihan & pengeringan; 3. Membuat sketsa desain; 4. Pembuatan/eksekusi; 5. Finishing & evaluasi.", "pedoman": "5 × 2 poin = 10." },
+    { "id": "sr-6-1-u6", "indikator": "Menjelaskan arti mordan & upcycling", "soal": "Tuliskan kembali arti istilah mordan (beserta 1 contohnya) dan upcycling!", "skor": 8, "tulisKembali": true, "jumlahGaris": 2, "kunci": "Mordan = bahan pengikat/fiksasi warna alami agar tidak mudah luntur (contoh: tawas, kapur sirih, cuka). Upcycling = mendaur ulang barang bekas menjadi produk bernilai seni/guna lebih tinggi.", "pedoman": "Masing-masing 4 poin." },
+    { "id": "sr-6-1-u7", "indikator": "Menjelaskan cara ekstraksi kunyit", "soal": "Jelaskan langkah singkat membuat cat air alami berwarna kuning dari rimpang kunyit!", "skor": 9, "tulisKembali": false, "jumlahGaris": 3, "kunci": "Kupas dan cuci bersih kunyit → parut atau tumbuk halus → beri sedikit air hangat → peras dan saring (filtrasi) untuk memisahkan ampasnya → siap dipakai melukis.", "pedoman": "Urutan logis & lengkap (9)." },
+    { "id": "sr-6-1-u8", "indikator": "Menjelaskan cara menyiapkan daun kering", "soal": "Bagaimana cara mengeringkan daun agar tetap rata, utuh, dan tidak mudah remuk untuk kolase?", "skor": 9, "tulisKembali": false, "jumlahGaris": 2, "kunci": "Bersihkan daun, selipkan mendatar di antara kertas koran/tisu, lalu tekan (pres) dengan tumpukan buku tebal selama beberapa hari hingga kering rata.", "pedoman": "Penjelasan tepat (9)." },
+    { "id": "sr-6-1-u9", "indikator": "Menjelaskan jenis kain ecoprint", "soal": "Mengapa kain katun/blacu lebih cocok untuk ecoprint daripada kain poliester/plastik?", "skor": 10, "tulisKembali": false, "jumlahGaris": 2, "kunci": "Karena katun/blacu terbuat dari serat alami (selulosa) yang mudah menyerap dan mengikat pigmen tumbuhan bersama mordan, sedangkan serat sintetis plastik menolak air/pewarna alam.", "pedoman": "Penjelasan tepat (10)." },
+    { "id": "sr-6-1-u10", "indikator": "Merancang karya daur ulang lokal", "soal": "Rancanglah 1 ide karya seni rupa dari bahan bekas yang ada di rumahmu (tuliskan: nama karya, bahan utama, alat, dan fungsinya)!", "skor": 10, "tulisKembali": false, "jumlahGaris": 3, "kunci": "Contoh: Kotak pensil meja. Bahan: kaleng/botol plastik bekas, tali rami/kain perca, lem. Alat: gunting, cutter, kuas. Fungsi: wadah alat tulis sekaligus hiasan meja belajar.", "pedoman": "4 unsur lengkap (nama, bahan, alat, fungsi) = 10 poin." }
+  ],
+  "suaraPengantar": "Yuk berkreasi di Bab 6 Seni Rupa! Kita akan memanfaatkan bahan alam seperti kunyit, daun suji, bunga telang, daun kering, dan barang daur ulang menjadi karya seni ramah lingkungan."
+}

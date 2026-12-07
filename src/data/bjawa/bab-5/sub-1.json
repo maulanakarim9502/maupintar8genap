@@ -1,0 +1,543 @@
+{
+  "id": "bjawa-5-1",
+  "mapel": "bjawa",
+  "mapelNama": "Bahasa Jawa (Muatan Lokal Jawa Timur)",
+  "babNo": 5,
+  "babJudul": "Wulangan 5: Kekeluargaan (Layang Pribadi)",
+  "subBabNo": 1,
+  "subBabJudul": "Struktur, Jinis, lan Unggah-Ungguh Layang Pribadi",
+  "verifikasi": false,
+  "modulPorong": "Modul pendamping Porong: belum tersedia (mengacu buku Kirtya Basa VIII Dinas Pendidikan Provinsi Jawa Timur)",
+  "cp": [
+    "Memahami struktur, isi, jenis, dan kaidah kebahasaan (unggah-ungguh basa) dalam teks surat pribadi (layang pribadi) berbahasa Jawa.",
+    "Menulis dan menyunting teks layang pribadi sederhana dengan memperhatikan struktur perangan layang dan tatakrama bahasa Jawa."
+  ],
+  "atp": [
+    "Menjelaskan pengertian dan macam-macam layang dalam tradisi Bahasa Jawa.",
+    "Mengidentifikasi sembilan perangan (bagian) struktur layang pribadi secara runtut.",
+    "Menentukan ragam basa (ngoko lugu, ngoko alus, krama lugu, krama alus) yang tepat sesuai penerima surat.",
+    "Menyusun contoh layang pribadi untuk orang tua, kakek-nenek, atau sahabat."
+  ],
+  "kataKunci": [
+    {
+      "istilah": "Layang iber-iber",
+      "arti": "Surat pribadi berbahasa Jawa yang dikirim untuk menyampaikan kabar, salam rindu, atau keperluan kekeluargaan.",
+      "contohKalimat": "Rani nulis layang iber-iber kanggo simbahe sing manggon ing desa cedhak Porong."
+    },
+    {
+      "istilah": "Adangiyah",
+      "arti": "Salam pembuka sekaligus ungkapan hormat pada bagian awal surat Jawa sebelum kalimat pembuka.",
+      "contohKalimat": "Adangiyah 'Sembah pangabekti' dienggo menawa ngirim layang marang wong tuwa."
+    },
+    {
+      "istilah": "Surasa basa",
+      "arti": "Bagian isi pokok surat yang memuat maksud, kabar, atau tujuan pengiriman surat.",
+      "contohKalimat": "Ing surasa basa, Dimas nyritakake yen dheweke menang lomba maca geguritan ing Sidoarjo."
+    },
+    {
+      "istilah": "Wasana basa",
+      "arti": "Bagian penutup surat yang berisi ucapan terima kasih, permohonan maaf, dan harapan.",
+      "contohKalimat": "Wasana basa biasane diwiwiti nganggo ukara 'Cekap semanten atur kula'."
+    },
+    {
+      "istilah": "Titi mangsa",
+      "arti": "Keterangan tempat dan tanggal saat surat tersebut ditulis.",
+      "contohKalimat": "Titi mangsa layang iku katulis 'Porong, 14 Februari 2026'."
+    }
+  ],
+  "pemantik": [
+    "Pernahkah kamu mengirim pesan atau surat kepada kakek, nenek, atau saudara jauh menggunakan bahasa Jawa yang sopan?",
+    "Mengapa sapaan untuk teman sebaya berbeda dengan sapaan untuk orang tua atau guru dalam surat berbahasa Jawa?",
+    "Bagaimana cara menjaga rasa kekeluargaan melalui tulisan yang santun di era pesan singkat digital?"
+  ],
+  "pengertian": {
+    "istilah": "Layang Pribadi (Layang Iber-iber)",
+    "definisi": "Layang pribadi utawa layang iber-iber yaiku tulisan kang dikirim saka wong siji marang wong liya kanthi ancas menehi kabar, salam kangen, njaluk donga pangestu, utawa keperluan pribadi/kekeluargaan, ora asifat resmi/kedinasan, lan nganggo unggah-ungguh basa miturut sapa sing dikirimi.",
+    "contoh": [
+      "Layang anak SMP ing Kecamatan Porong marang simbahe ing Malang kanggo nyuwun donga pangestu sadurunge ujian semester genap.",
+      "Layang kanca sakelas ing SMP Sidoarjo kanggo kanca lawas sing pindhah omah menyang Surabaya kanggo takon kabar.",
+      "Layang pamit ora mlebu sekolah (layang ijin) saka wong tuwa marang wali kelas amarga siswa lagi lara."
+    ],
+    "penerapan": "Keterampilan menulis layang pribadi melatih kesantunan berbahasa (unggah-ungguh basa) yang juga berguna saat mengirim pesan WhatsApp, surat elektronik (surel), atau kartu ucapan kepada orang tua, guru, dan kerabat.",
+    "kaitanKonsep": "Berkaitan langsung dengan penguasaan unggah-ungguh basa Jawa (ngoko lan krama) serta pelestarian tata krama kekeluargaan masyarakat Jawa Timur."
+  },
+  "materi": [
+    {
+      "tipe": "subjudul",
+      "judul": "1. Jinis-Jinis Layang ing Basa Jawa"
+    },
+    {
+      "tipe": "paragraf",
+      "isi": "Ing masyarakat Jawa, layang ora mung siji jinise. Saben jinis layang duwe ancas (tujuan) lan wujud kang beda-beda. Ing wulangan iki, kita sinau nem jinis layang kang paling umum dikenal."
+    },
+    {
+      "tipe": "tabel",
+      "judul": "Enem Jinis Layang Basa Jawa",
+      "header": ["Jinis Layang", "Tegese (Arti)", "Tuladha (Contoh)"],
+      "rows": [
+        ["Layang iber-iber", "Layang pribadi sing isine kabar, salam, utawa keperluan kekeluargaan.", "Layang marang simbah, wong tuwa, utawa kanca."],
+        ["Layang ulem", "Layang undangan kanggo nekani acara hajatan utawa upacara.", "Undangan mantenan, sunatan, utawa syukuran."],
+        ["Layang kitir", "Layang cekak (ringkas) sing isine pesen penting utawa ijin.", "Layang ijin ora mlebu sekolah, memo singkat."],
+        ["Layang lelayu", "Layang kabar kesripahan (ana wong kang seda/meninggal donya).", "Pengumuman warga kang seda ing kampung Porong."],
+        ["Layang paturan", "Layang pengumuman utawa kabar saka pihak tartamtu marang wong akeh.", "Pengumuman kerja bakti RT utawa lomba 17 Agustus."],
+        ["Layang dhawuh", "Layang prentah saka pimpinan marang andhahan (resmi).", "Surat tugas saka kepala sekolah marang guru."]
+      ]
+    },
+    {
+      "tipe": "subjudul",
+      "judul": "2. Perangan (Struktur) Layang Pribadi"
+    },
+    {
+      "tipe": "daftar",
+      "judul": "Sanga (9) Perangan Layang Iber-iber kang Runtut",
+      "items": [
+        "Satata basa (alamat tujuan): nyebutake sapa lan ing ngendi panggonane wong sing dikirimi layang. Tuladha: Katur dhumateng Simbah Kakung ing Malang.",
+        "Adangiyah (salam pambuka/panyapa): tembung pakurmatan miturut umur lan kalungguhan. Tuladha: Sembah pangabekti, Ingkang salam taklim, utawa Salam kangen.",
+        "Purwaka basa (pambuka): ukara takon kabar lan atur syukur marang Gusti Kang Maha Agung. Tuladha: Kanthi serat punika kula ngaturi pirsa bilih kula sakulawarga ing Porong tansah pinaringan rahayu wilujeng.",
+        "Surasa basa (isi): pokok kabar, maksud, utawa tujuan kirim layang. Tuladha: nyritakake kahanan sekolah, nyuwun donga pangestu ujian, utawa rencana dolan nalika preinan.",
+        "Wasana basa (panutup): panuwun, nyuwun pangapura yen ana kaluputan tembung, lan pangarep-arep. Tuladha: Cekap semanten atur kula, menawi wonten lepatipun nyuwun pangapunten.",
+        "Titi mangsa (papan lan tanggal): nyebutake jeneng kutha/desa lan tanggal nulis layang. Tuladha: Porong, 10 Maret 2026.",
+        "Paprenahan (sesambungan/asal pengirim): nuduhake hubungan pengirim karo penerima. Tuladha: Ingkang wayah, Ingkang putra, utawa Kancamu lawas.",
+        "Tapak asma (tanda tangan): tanda tangane wong sing nulis layang.",
+        "Asma terang (jeneng genep): jeneng cetha pengirim layang ing sangisore tapak asma."
+      ]
+    },
+    {
+      "tipe": "subjudul",
+      "judul": "3. Pilihan Adangiyah lan Unggah-Ungguh Basa"
+    },
+    {
+      "tipe": "tabel",
+      "judul": "Milih Adangiyah lan Ragam Basa kang Trep",
+      "header": ["Penerima Layang", "Ragam Basa", "Tuladha Adangiyah", "Paprenahan"],
+      "rows": [
+        ["Wong tuwa / Simbah / Guru", "Krama alus (inggil)", "Sembah pangabekti / Sembah sungkem", "Ingkang putra / Ingkang wayah / Ingkang siswa"],
+        ["Sedulur luwih tuwa (mas/mbak)", "Krama alus / Ngoko alus", "Taklim kula / Rinengga salam taklim", "Rayinipun / Adhimu"],
+        ["Kanca raket / sapantaran", "Ngoko lugu", "Salam kangen / Salam rahayu", "Kancamu / Sahabatmu"],
+        ["Adhi / wong luwih enom", "Ngoko lugu / Ngoko alus", "Salam taklim / Kangmasmu kang tresna", "Kangmasmu / Mbakmu"]
+      ]
+    },
+    {
+      "tipe": "kotakFakta",
+      "judul": "Tuladha Cekak Layang Pribadi (Krama Alus)",
+      "isi": "Katur dhumateng Eyang Putri ing Blitar. || Sembah pangabekti, || Mugi-mugi Eyang tansah pinaringan kasarasan saha karaharjan saking Gusti Allah. Kula sakulawarga ing Porong ugi tansah wilujeng. || Eyang, lumantar serat punika kula badhe ngaturi pirsa bilih wulan Juni ngajeng kula badhe nglampahi ujian akhir semester genap. Kula nyuwun tambahing donga pangestu supados saged nggarap soal kanthi lancar lan pikantuk biji ingkang sae. Menawi sampun preinan sekolah, kula lan Bapak Ibu rencananipun badhe sowan dhateng Blitar. || Cekap semanten atur kula. Mbokbilih wonten kalepatan atur, kula nyuwun agunging pangapunten. || Porong, 12 Mei 2026 || Ingkang wayah, (tapak asma) Bima Pratama."
+    }
+  ],
+  "hafalkan": [
+    "Layang iber-iber = layang pribadi; layang ulem = undangan; layang kitir = pesen cekak/ijin; layang lelayu = kabar wong seda.",
+    "Urutan perangan layang: Satata basa -> Adangiyah -> Purwaka basa -> Surasa basa -> Wasana basa -> Titi mangsa -> Paprenahan -> Tapak asma -> Asma terang.",
+    "Kirim layang marang wong tuwa/simbah nganggo basa krama alus lan adangiyah 'Sembah pangabekti' utawa 'Sembah sungkem'.",
+    "Kirim layang marang kanca sebaya cukup nganggo basa ngoko lugu lan adangiyah 'Salam kangen'."
+  ],
+  "tahukahKamu": "Ing jaman biyen sadurunge ana telepon genggam, warga Jawa Timur tansah nunggu Pak Pos teka nggawa layang iber-iber saka sanak sedulur. Nganti saiki, struktur layang Jawa isih digunakake ing layang ulem mantenan lan layang lelayu ing desa-desa Kecamatan Porong lan Sidoarjo.",
+  "rangkuman": [
+    "Layang ing Basa Jawa dumadi saka sawetara jinis, yaiku iber-iber, ulem, kitir, lelayu, paturan, lan dhawuh.",
+    "Struktur layang pribadi (iber-iber) nduweni 9 perangan: satata basa, adangiyah, purwaka basa, surasa basa, wasana basa, titi mangsa, paprenahan, tapak asma, lan asma terang.",
+    "Unggah-ungguh basa lan adangiyah kudu dicocogake karo umur sarta sesambungan antarane pengirim lan penerima layang."
+  ],
+  "sumber": [
+    {
+      "jenis": "buku",
+      "judul": "Kirtya Basa Kanggo SMP/MTs Kelas VIII",
+      "penulis": "Tim MGMP Bahasa Jawa Provinsi Jawa Timur",
+      "penerbit": "Dinas Pendidikan Provinsi Jawa Timur",
+      "tahun": 2015,
+      "halaman": "83–100 (estimasi Wulangan 5)",
+      "url": "https://dindik.jatimprov.go.id"
+    },
+    {
+      "jenis": "modul-lokal",
+      "judul": "Modul Pendamping Siswa Bahasa Jawa Kelas VIII Kecamatan Porong",
+      "penerbit": "MGMP Kecamatan Porong, Kabupaten Sidoarjo",
+      "tahun": "-",
+      "halaman": "Belum tersedia (perlu verifikasi guru)",
+      "catatan": "Menunggu unggahan berkas modul resmi lokal."
+    }
+  ],
+  "gambar": [],
+  "pilgan": [
+    {
+      "id": "bj-5-1-pg01",
+      "indikator": "Mengidentifikasi pengertian layang iber-iber",
+      "soal": "Layang pribadi ing basa Jawa kang isine menehi kabar, salam kangen, utawa keperluan kekeluargaan diarani ....",
+      "pilihan": {
+        "A": "layang iber-iber",
+        "B": "layang lelayu",
+        "C": "layang dhawuh",
+        "D": "layang paturan"
+      },
+      "kunci": "A",
+      "pembahasan": "Layang iber-iber yaiku layang pribadi sing isine kabar, salam, utawa keperluan pribadi lan kekeluargaan.",
+      "level": "mudah"
+    },
+    {
+      "id": "bj-5-1-pg02",
+      "indikator": "Membedakan jenis layang Jawa",
+      "soal": "Pak RT ing Desa Kebonagung, Porong, nggawe layang kabar menawa salah siji wargane nembe seda (meninggal donya). Layang kasebut kalebu jinis ....",
+      "pilihan": {
+        "A": "layang ulem",
+        "B": "layang lelayu",
+        "C": "layang kitir",
+        "D": "layang dhawuh"
+      },
+      "kunci": "B",
+      "pembahasan": "Layang lelayu yaiku layang kang isine kabar kesripahan utawa ana wong kang seda.",
+      "level": "mudah"
+    },
+    {
+      "id": "bj-5-1-pg03",
+      "indikator": "Mengidentifikasi layang ulem",
+      "soal": "Kulawargane Bu Sari arep mantu lan ngirim layang undangan marang tangga teparo. Ing basa Jawa, layang undangan hajatan diarani ....",
+      "pilihan": {
+        "A": "layang kitir",
+        "B": "layang dhawuh",
+        "C": "layang ulem",
+        "D": "layang paturan"
+      },
+      "kunci": "C",
+      "pembahasan": "Layang ulem tegese layang undangan kanggo nekani acara hajatan kayata mantenan, sunatan, utawa syukuran.",
+      "level": "mudah"
+    },
+    {
+      "id": "bj-5-1-pg04",
+      "indikator": "Mengidentifikasi layang kitir",
+      "soal": "Surat ijin ora mlebu sekolah kang cekak lan ringkas kalebu jinis ....",
+      "pilihan": {
+        "A": "layang ulem",
+        "B": "layang lelayu",
+        "C": "layang paturan",
+        "D": "layang kitir"
+      },
+      "kunci": "D",
+      "pembahasan": "Layang kitir yaiku layang cekak/ringkas kayata layang ijin ora mlebu sekolah utawa pesen memo.",
+      "level": "mudah"
+    },
+    {
+      "id": "bj-5-1-pg05",
+      "indikator": "Mengidentifikasi layang dhawuh",
+      "soal": "Kepala sekolah ngetokake surat tugas marang guru supaya ndampingi siswa lomba ing Sidoarjo. Layang prentah saka pimpinan marang andhahan diarani ....",
+      "pilihan": {
+        "A": "layang iber-iber",
+        "B": "layang dhawuh",
+        "C": "layang ulem",
+        "D": "layang lelayu"
+      },
+      "kunci": "B",
+      "pembahasan": "Layang dhawuh yaiku layang prentah resmi saka pimpinan marang andhahan.",
+      "level": "sedang"
+    },
+    {
+      "id": "bj-5-1-pg06",
+      "indikator": "Menentukan perangan satata basa",
+      "soal": "Ukara 'Katur dhumateng Simbah Kakung ing Malang' ing struktur layang pribadi mapan ing perangan ....",
+      "pilihan": {
+        "A": "satata basa",
+        "B": "wasana basa",
+        "C": "titi mangsa",
+        "D": "paprenahan"
+      },
+      "kunci": "A",
+      "pembahasan": "Satata basa yaiku perangan layang sing nyebutake alamat lan wong sing dikirimi layang.",
+      "level": "mudah"
+    },
+    {
+      "id": "bj-5-1-pg07",
+      "indikator": "Menentukan perangan titi mangsa",
+      "soal": "Tulisan 'Porong, 18 Maret 2026' ing layang pribadi diarani ....",
+      "pilihan": {
+        "A": "adangiyah",
+        "B": "surasa basa",
+        "C": "tapak asma",
+        "D": "titi mangsa"
+      },
+      "kunci": "D",
+      "pembahasan": "Titi mangsa nuduhake papan (panggonan) lan tanggal nalika layang ditulis.",
+      "level": "mudah"
+    },
+    {
+      "id": "bj-5-1-pg08",
+      "indikator": "Menentukan perangan surasa basa",
+      "soal": "Perangan layang kang ngemot maksud, pokok kabar, utawa tujuan kirim layang diarani ....",
+      "pilihan": {
+        "A": "purwaka basa",
+        "B": "wasana basa",
+        "C": "surasa basa",
+        "D": "satata basa"
+      },
+      "kunci": "C",
+      "pembahasan": "Surasa basa yaiku bagean isi pokok layang kang njlentrehake tujuan pengiriman layang.",
+      "level": "mudah"
+    },
+    {
+      "id": "bj-5-1-pg09",
+      "indikator": "Menentukan perangan wasana basa",
+      "soal": "Gatekna ukara iki: 'Cekap semanten atur kula, mbokbilih wonten kalepatan atur nyuwun agunging pangapunten.' Ukara kasebut kalebu ....",
+      "pilihan": {
+        "A": "adangiyah",
+        "B": "purwaka basa",
+        "C": "wasana basa",
+        "D": "surasa basa"
+      },
+      "kunci": "C",
+      "pembahasan": "Wasana basa yaiku panutup layang sing isine panuwun lan panyuwunan pangapura.",
+      "level": "sedang"
+    },
+    {
+      "id": "bj-5-1-pg10",
+      "indikator": "Menentukan perangan adangiyah",
+      "soal": "Sembah pangabekti, rinengga salam taklim, lan salam kangen iku tuladhane perangan ....",
+      "pilihan": {
+        "A": "titi mangsa",
+        "B": "paprenahan",
+        "C": "asma terang",
+        "D": "adangiyah"
+      },
+      "kunci": "D",
+      "pembahasan": "Adangiyah yaiku salam pambuka utawa tembung pakurmatan ing wiwitan layang.",
+      "level": "sedang"
+    },
+    {
+      "id": "bj-5-1-pg11",
+      "indikator": "Memilih ragam basa untuk orang tua",
+      "soal": "Menawa siswa kelas VIII nulis layang pribadi marang wong tuwa utawa simbah, ragam basa kang paling trep yaiku ....",
+      "pilihan": {
+        "A": "krama alus",
+        "B": "ngoko lugu",
+        "C": "basa dialek kasar",
+        "D": "basa campuran bebas"
+      },
+      "kunci": "A",
+      "pembahasan": "Marang wong sing luwih tuwa lan diajeni (wong tuwa, simbah, guru), kudu nggunakake basa krama alus (inggil).",
+      "level": "mudah"
+    },
+    {
+      "id": "bj-5-1-pg12",
+      "indikator": "Memilih paprenahan yang tepat",
+      "soal": "Putu (cucu) sing nulis layang marang simbahe, ing perangan paprenahan becike nulis ....",
+      "pilihan": {
+        "A": "Ingkang rama",
+        "B": "Ingkang wayah",
+        "C": "Kancamu lawas",
+        "D": "Kangmasmu"
+      },
+      "kunci": "B",
+      "pembahasan": "'Wayah' ing basa krama tegese putu (cucu). Dadi paprenahan putu marang simbah yaiku 'Ingkang wayah'.",
+      "level": "sedang"
+    },
+    {
+      "id": "bj-5-1-pg13",
+      "indikator": "Memilih adangiyah untuk teman sebaya",
+      "soal": "Sinta arep nulis layang kanggo Nisa, kanca rakete wiwit SD. Adangiyah kang cocog dienggo yaiku ....",
+      "pilihan": {
+        "A": "Sembah sungkem",
+        "B": "Sembah pangabekti",
+        "C": "Kanthi pangapunten",
+        "D": "Salam kangen"
+      },
+      "kunci": "D",
+      "pembahasan": "Kanggo kanca raket/sapantaran, adangiyah sing trep lan akrab yaiku 'Salam kangen' utawa 'Salam rahayu'.",
+      "level": "mudah"
+    },
+    {
+      "id": "bj-5-1-pg14",
+      "indikator": "Mengidentifikasi purwaka basa",
+      "soal": "Ukara ing ngisor iki kang paling cocog kanggo purwaka basa layang marang simbah yaiku ....",
+      "pilihan": {
+        "A": "Sesuk aku arep njaluk dhuwit sangu akeh.",
+        "B": "Cekap semanten serat saking kula, matur nuwun.",
+        "C": "Kanthi serat punika kula ngaturi pirsa bilih kula ing Porong tansah wilujeng.",
+        "D": "Porong, 20 April 2026, saking wayahipun."
+      },
+      "kunci": "C",
+      "pembahasan": "Purwaka basa isine pambuka, atur syukur, lan menehi/nakokake kabar kaslametan kanthi sopan.",
+      "level": "sedang"
+    },
+    {
+      "id": "bj-5-1-pg15",
+      "indikator": "Membedakan tapak asma dan asma terang",
+      "soal": "Perangan layang pribadi kang ditulis paling pungkasan ing sangisore tapak asma yaiku ....",
+      "pilihan": {
+        "A": "satata basa",
+        "B": "asma terang",
+        "C": "titi mangsa",
+        "D": "purwaka basa"
+      },
+      "kunci": "B",
+      "pembahasan": "Tapak asma yaiku tanda tangan, dene ing sangisore ditulis asma terang (jeneng genep pengirim).",
+      "level": "mudah"
+    },
+    {
+      "id": "bj-5-1-pg16",
+      "indikator": "Memahami arti kosakata krama dalam surat",
+      "soal": "Ing ukara 'Kula badhe sowan dhateng dalemipun Eyang', tembung 'sowan' tegese ....",
+      "pilihan": {
+        "A": "teka / dolan kanthi ngurmati (marang wong luwih tuwa)",
+        "B": "mulih menyang omah dhewe",
+        "C": "turu awan ing kamar",
+        "D": "mangan bareng kanca"
+      },
+      "kunci": "A",
+      "pembahasan": "Tembung 'sowan' (krama inggil/andhap) tegese teka utawa marani wong sing luwih tuwa/diajeni.",
+      "level": "sedang"
+    },
+    {
+      "id": "bj-5-1-pg17",
+      "indikator": "Menyunting kesalahan unggah-ungguh basa",
+      "soal": "Ukara 'Mbah, aku arep mangan ing omahmu sesuk' yen diowahi dadi krama alus kang bener yaiku ....",
+      "pilihan": {
+        "A": "Eyang, benjang kula badhe nedha wonten dalemipun Eyang.",
+        "B": "Eyang, benjang kula badhe dhahar wonten griyanipun Eyang.",
+        "C": "Eyang, sesuk sampeyan badhe nedha ing omahku.",
+        "D": "Mbah, kula arep dhahar ing dalemku benjang."
+      },
+      "kunci": "A",
+      "pembahasan": "Kanggo awake dhewe nganggo tembung krama lugu 'nedha' (dudu 'dhahar' kang krama inggil kanggo wong liya sing diajeni), lan omah simbah nganggo 'dalemipun'.",
+      "level": "sulit"
+    },
+    {
+      "id": "bj-5-1-pg18",
+      "indikator": "Mengurutkan struktur layang",
+      "soal": "Urutan papat perangan pungkasan ing layang pribadi kang runtut yaiku ....",
+      "pilihan": {
+        "A": "wasana basa - asma terang - titi mangsa - tapak asma",
+        "B": "titi mangsa - paprenahan - tapak asma - asma terang",
+        "C": "paprenahan - titi mangsa - asma terang - tapak asma",
+        "D": "tapak asma - titi mangsa - paprenahan - asma terang"
+      },
+      "kunci": "B",
+      "pembahasan": "Sawise wasana basa, papat perangan pungkasan yaiku titi mangsa, paprenahan, tapak asma, lan asma terang.",
+      "level": "sulit"
+    },
+    {
+      "id": "bj-5-1-pg19",
+      "indikator": "Menganalisis isi layang paturan",
+      "soal": "Pengurus OSIS nggawe pengumuman babagan jadwal lomba kebersihan kelas kang ditempel ing mading. Ing klasifikasi layang Jawa, pengumuman kasebut padha karo ....",
+      "pilihan": {
+        "A": "layang lelayu",
+        "B": "layang ulem",
+        "C": "layang paturan",
+        "D": "layang iber-iber"
+      },
+      "kunci": "C",
+      "pembahasan": "Layang paturan yaiku layang pengumuman utawa kabar resmi/umum sing ditujokake marang wong akeh.",
+      "level": "sedang"
+    },
+    {
+      "id": "bj-5-1-pg20",
+      "indikator": "Menerapkan etika pesan singkat modern berbasis layang Jawa",
+      "soal": "Nalika siswa arep ngirim pesan WhatsApp marang guru basa Jawa kanggo takon tugas, sikap kang nggambarake tata krama layang pribadi yaiku ....",
+      "pilihan": {
+        "A": "langsung nulis 'P, tugase apa?' tanpa salam",
+        "B": "ngirim pesen jam 12 bengi nganggo huruf kapital kabeh",
+        "C": "ora nyebutake jeneng lan kelas supaya guru nebak dhewe",
+        "D": "ngucapake salam, nyebutake jeneng/kelas, nganggo basa krama alus, lan matur nuwun"
+      },
+      "kunci": "D",
+      "pembahasan": "Prinsip unggah-ungguh layang pribadi (salam/adangiyah, identitas, isi sopan, panutup) tetep relevan kanggo komunikasi digital.",
+      "level": "sedang"
+    }
+  ],
+  "uraian": [
+    {
+      "id": "bj-5-1-u01",
+      "indikator": "Menjelaskan pengertian layang iber-iber",
+      "soal": "Tulis kembali dengan kata-katamu sendiri, apa kang diarani layang pribadi (layang iber-iber) lan apa tujuane?",
+      "skor": 8,
+      "tulisKembali": true,
+      "jumlahGaris": 4,
+      "kunci": "Layang iber-iber yaiku layang pribadi sing dikirim marang kulawarga, sedulur, utawa kanca kanggo menehi kabar, salam kangen, njaluk donga pangestu, utawa keperluan pribadi (ora resmi).",
+      "pedoman": "Skor 8 jika definisi dan minimal 2 tujuan lengkap; skor 4 jika hanya salah satu."
+    },
+    {
+      "id": "bj-5-1-u02",
+      "indikator": "Menyebutkan jenis-jenis layang Jawa",
+      "soal": "Tulis kembali lan sebutna 4 jinis layang ing basa Jawa saliyane layang iber-iber, banjur terangna tegese kanthi cekak!",
+      "skor": 10,
+      "tulisKembali": true,
+      "jumlahGaris": 6,
+      "kunci": "1) Layang ulem (undangan hajatan), 2) Layang kitir (layang cekak/ijin), 3) Layang lelayu (kabar kesripahan/wong seda), 4) Layang paturan (pengumuman), 5) Layang dhawuh (prentah pimpinan).",
+      "pedoman": "Skor 2,5 per jenis layang beserta arti yang tepat (maksimal 10)."
+    },
+    {
+      "id": "bj-5-1-u03",
+      "indikator": "Mengurutkan 9 perangan layang",
+      "soal": "Tulis kembali kanthi runtut 9 perangan (struktur) layang pribadi basa Jawa saka wiwitan nganti pungkasan!",
+      "skor": 12,
+      "tulisKembali": true,
+      "jumlahGaris": 6,
+      "kunci": "1. Satata basa, 2. Adangiyah, 3. Purwaka basa, 4. Surasa basa, 5. Wasana basa, 6. Titi mangsa, 7. Paprenahan, 8. Tapak asma, 9. Asma terang.",
+      "pedoman": "Skor 12 jika lengkap 9 dan urut; skor 8 jika 7–8 benar; skor 5 jika 5–6 benar."
+    },
+    {
+      "id": "bj-5-1-u04",
+      "indikator": "Membedakan purwaka, surasa, dan wasana basa",
+      "soal": "Tulis kembali bedane purwaka basa, surasa basa, lan wasana basa ing layang pribadi!",
+      "skor": 10,
+      "tulisKembali": true,
+      "jumlahGaris": 5,
+      "kunci": "Purwaka basa yaiku pambuka (takon kabar/syukur); surasa basa yaiku isi pokok/maksud layang; wasana basa yaiku panutup (panuwun lan njaluk pangapura).",
+      "pedoman": "Skor 3–4 per bagian yang dijelaskan tepat."
+    },
+    {
+      "id": "bj-5-1-u05",
+      "indikator": "Menjelaskan fungsi adangiyah dan paprenahan",
+      "soal": "Tulis kembali apa bedane adangiyah lan paprenahan? Wenehana siji tuladha kanggo saben perangan!",
+      "skor": 10,
+      "tulisKembali": true,
+      "jumlahGaris": 5,
+      "kunci": "Adangiyah yaiku salam pambuka/pakurmatan (tuladha: Sembah pangabekti); paprenahan yaiku sesambungan pengirim karo penerima ing pungkasan layang (tuladha: Ingkang putra / Ingkang wayah).",
+      "pedoman": "Skor 5 untuk adangiyah + contoh, skor 5 untuk paprenahan + contoh."
+    },
+    {
+      "id": "bj-5-1-u06",
+      "indikator": "Membedakan penggunaan ragam basa",
+      "soal": "Tulis kembali genea (mengapa) layang kanggo wong tuwa kudu nganggo basa krama alus, dene kanggo kanca raket kena nganggo ngoko lugu?",
+      "skor": 8,
+      "tulisKembali": true,
+      "jumlahGaris": 4,
+      "kunci": "Amarga ing budaya Jawa ana unggah-ungguh basa kanggo nuduhake rasa kurmat marang wong sing luwih tuwa (krama alus), dene ngoko lugu nuduhake rasa akrab lan raket marang kanca sapantaran.",
+      "pedoman": "Skor 8 jika alasan unggah-ungguh kedua ragam jelas."
+    },
+    {
+      "id": "bj-5-1-u07",
+      "indikator": "Menyunting kesalahan krama inggil untuk diri sendiri",
+      "soal": "Ing layang marang guru, ana ukara salah: 'Bu Guru, kula badhe dhahar rumiyin.' Apa salahe ukara iku lan owahana dadi bener!",
+      "skor": 10,
+      "tulisKembali": false,
+      "jumlahGaris": 4,
+      "kunci": "Tembung 'dhahar' iku krama inggil mung kanggo wong liya sing diajeni, ora oleh kanggo awake dhewe. Kang bener: 'Bu Guru, kula badhe nedha rumiyin.'",
+      "pedoman": "Skor 5 identifikasi kesalahan, skor 5 perbaikan benar."
+    },
+    {
+      "id": "bj-5-1-u08",
+      "indikator": "Menulis titi mangsa, paprenahan, dan asma terang",
+      "soal": "Tulis kembali tuladha perangan satata basa, titi mangsa, lan paprenahan yen kowe arep ngirim layang saka Porong marang bulikmu ing Kediri!",
+      "skor": 10,
+      "tulisKembali": true,
+      "jumlahGaris": 5,
+      "kunci": "Satata basa: Katur dhumateng Bulik Rina ing Kediri. Titi mangsa: Porong, 10 April 2026. Paprenahan: Ingkang keponakan.",
+      "pedoman": "Skor 3–4 per perangan yang benar dan sopan."
+    },
+    {
+      "id": "bj-5-1-u09",
+      "indikator": "Menyusun teks layang pribadi singkat",
+      "soal": "Gawea layang pribadi cekak (nganggo basa krama alus) kanggo simbahmu sing isine nyuwun donga pangestu sadurunge ujian semester genap!",
+      "skor": 12,
+      "tulisKembali": false,
+      "jumlahGaris": 8,
+      "kunci": "Memuat satata basa, adangiyah (Sembah pangabekti), purwaka basa (kabar sehat), surasa basa (nyuwun donga pangestu ujian), wasana basa (matur nuwun/nyuwun pangapura), titi mangsa, paprenahan (Ingkang wayah), lan asma terang.",
+      "pedoman": "Skor 6 kelengkapan struktur, skor 6 ketepatan unggah-ungguh basa."
+    },
+    {
+      "id": "bj-5-1-u10",
+      "indikator": "Menerapkan etika layang pada pesan digital",
+      "soal": "Tulisen tuladha pesen WhatsApp kang sopan nganggo basa Jawa krama alus marang wali kelasmu kanggo ijin ora mlebu sekolah amarga lara!",
+      "skor": 10,
+      "tulisKembali": false,
+      "jumlahGaris": 6,
+      "kunci": "Assalamualaikum/Sugeng enjang Bu/Pak Wali Kelas. Nyuwun pangapunten ngganggu wekdalipun. Kula [Jeneng], siswa kelas VIII-[...], badhe nyuwun ijin boten saged mlebet sekolah dinten punika amargi nembe sakit. Cekap semanten, matur nuwun.",
+      "pedoman": "Skor 4 salam & identitas, skor 3 isi jelas, skor 3 kesantunan basa krama."
+    }
+  ],
+  "suaraPengantar": "Sugeng sinau Wulangan lima! Ing sub bab iki awake dhewe bakal sinau carane nulis layang pribadi basa Jawa kanthi struktur sing runtut lan unggah-ungguh sing sopan."
+}

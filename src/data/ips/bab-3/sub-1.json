@@ -1,0 +1,136 @@
+{
+  "id": "ips-3-1",
+  "mapel": "ips",
+  "mapelNama": "Ilmu Pengetahuan Sosial (IPS)",
+  "babNo": 3,
+  "babJudul": "Tema 3: Nasionalisme dan Jati Diri Bangsa",
+  "subBabNo": 1,
+  "subBabJudul": "Kolonialisme, Pergerakan Nasional, dan Jati Diri Bangsa",
+  "verifikasi": false,
+  "modulPorong": "Modul pendamping Porong: belum tersedia",
+  "cp": [
+    "Menganalisis proses masuknya bangsa Barat, perlawanan rakyat, lahirnya pergerakan nasional Indonesia, Sumpah Pemuda, dan maknanya bagi jati diri bangsa."
+  ],
+  "atp": [
+    "Menjelaskan motivasi kedatangan bangsa Barat (3G: Gold, Glory, Gospel) serta dampak kolonialisme.",
+    "Membedakan strategi perjuangan sebelum tahun 1908 (bersifat kedaerahan) dan sesudah 1908 (organisasi modern & nasional).",
+    "Menyebutkan peran organisasi pergerakan nasional (Budi Utomo, Sarekat Islam, Indische Partij, PNI) dan makna Sumpah Pemuda 1928."
+  ],
+  "kataKunci": [
+    { "istilah": "Kolonialisme", "arti": "Penguasaan suatu wilayah atau negara oleh bangsa lain untuk mengambil kekayaan alam dan mengatur pemerintahannya.", "contohKalimat": "Kolonialisme bangsa Barat di Nusantara berawal dari pencarian rempah-rempah." },
+    { "istilah": "Semboyan 3G", "arti": "Gold (kekayaan/rempah), Glory (kejayaan/kekuasaan), dan Gospel (penyebaran agama).", "contohKalimat": "Motivasi 3G mendorong penjelajahan samudra bangsa Eropa pada abad ke-15–16." },
+    { "istilah": "Politik Etis", "arti": "Kebijakan balas budi Belanda (irigas, edukasi, emigrasi/transmigrasi) yang justru melahirkan kaum terpelajar Indonesia.", "contohKalimat": "Program edukasi dalam Politik Etis membuka kesadaran nasional pemuda Indonesia." },
+    { "istilah": "Nasionalisme", "arti": "Kesadaran dan semangat cinta tanah air serta tekad bersatu sebagai satu bangsa merdeka.", "contohKalimat": "Sumpah Pemuda 1928 menjadi puncak tumbuhnya nasionalisme pemuda." }
+  ],
+  "pemantik": [
+    "Tahukah kamu mengapa rempah-rempah Nusantara dulu sangat mahal hingga dicari pelaut Eropa melintasi samudra?",
+    "Mengapa perjuangan rakyat setelah tahun 1908 berubah dari perang kedaerahan menjadi organisasi persatuan nasional?"
+  ],
+  "pengertian": {
+    "istilah": "Pergerakan Nasional Indonesia",
+    "definisi": "Pergerakan nasional adalah perjuangan terorganisasi yang dilakukan bangsa Indonesia sejak awal abad ke-20 (ditandai berdirinya Budi Utomo 20 Mei 1908) menggunakan pendidikan, pers, diplomasi, dan organisasi modern untuk mencapai kemerdekaan Indonesia yang bersatu.",
+    "contoh": [
+      "Berdirinya Budi Utomo (20 Mei 1908) oleh dr. Sutomo dan mahasiswa STOVIA (diperingati sebagai Hari Kebangkitan Nasional).",
+      "Kongres Pemuda II yang melahirkan ikrar Sumpah Pemuda pada 28 Oktober 1928.",
+      "Pelestarian situs sejarah di Jawa Timur/Sidoarjo serta memperingati Hari Pahlawan 10 November untuk mengenang perjuangan arek-arek Surabaya dan sekitarnya."
+    ],
+    "penerapan": "Di masa kini, semangat pergerakan nasional diwujudkan dengan prestasi belajar, persatuan antarsiswa, literasi kritis, dan kontribusi positif bagi masyarakat Sidoarjo dan Indonesia.",
+    "kaitanKonsep": "Pergerakan nasional pada IPS berkaitan langsung dengan nilai persatuan NKRI dan Wawasan Nusantara pada Pendidikan Pancasila."
+  },
+  "materi": [
+    { "tipe": "subjudul", "isi": "1. Kedatangan Bangsa Barat & Perbedaan Strategi Perjuangan" },
+    {
+      "tipe": "paragraf",
+      "isi": "Penjelajahan samudra bangsa Eropa didorong oleh kebutuhan rempah-rempah setelah jatuhnya Konstantinopel (1453), perkembangan teknologi pelayaran (kompas, kapal karavel), serta semboyan 3G (Gold, Glory, Gospel). Di Nusantara, monopoli perdagangan VOC, sistem Tanam Paksa (Cultuurstelsel), dan kerja paksa menimbulkan penderitaan rakyat sekaligus memicu perlawanan di berbagai daerah."
+    },
+    {
+      "tipe": "tabel",
+      "header": ["Aspek", "Sebelum Tahun 1908", "Sesudah Tahun 1908 (Pergerakan Nasional)"],
+      "rows": [
+        ["Sifat perjuangan", "Kedaerahan (terpisah-pisah per wilayah).", "Nasional dan bersatu lintas daerah."],
+        ["Cara perjuangan", "Perlawanan fisik / bersenjata.", "Organisasi modern, pendidikan, pers, diplomasi."],
+        ["Kepemimpinan", "Raja, bangsawan, atau tokoh kharismatik lokal.", "Kaum terpelajar dan pengurus organisasi."],
+        ["Keberlanjutan", "Mudah padam bila pemimpin tertangkap.", "Terus berlanjut karena sistem organisasi."]
+      ]
+    },
+    { "tipe": "subjudul", "isi": "2. Organisasi Pergerakan Nasional Penting" },
+    {
+      "tipe": "tabel",
+      "header": ["Organisasi", "Tahun Berdiri", "Tokoh Utama", "Fokus Perjuangan"],
+      "rows": [
+        ["Budi Utomo", "20 Mei 1908", "dr. Sutomo, dr. Wahidin Sudirohusodo", "Pendidikan dan kebudayaan (tonggak Kebangkitan Nasional)."],
+        ["Sarekat Islam (SI)", "1911 / 1912", "H. Samanhudi, H.O.S. Tjokroaminoto", "Ekonomi pedagang pribumi, agama, dan kebangsaan."],
+        ["Indische Partij", "1912", "Tiga Serangkai (Douwes Dekker, Cipto Mangunkusumo, Ki Hajar Dewantara)", "Organisasi politik pertama yang tegas menuntut kemerdekaan."],
+        ["Taman Siswa", "1922", "Ki Hajar Dewantara", "Pendidikan nasional merdeka untuk semua rakyat."],
+        ["PNI", "1927", "Ir. Soekarno dkk.", "Mencapai Indonesia merdeka dengan prinsip nonkooperasi."]
+      ]
+    },
+    { "tipe": "subjudul", "isi": "3. Tiga Butir Sumpah Pemuda (28 Oktober 1928)" },
+    {
+      "tipe": "daftar",
+      "items": [
+        "Pertama: Bertumpah darah yang satu, tanah air Indonesia.",
+        "Kedua: Berbangsa yang satu, bangsa Indonesia.",
+        "Ketiga: Menjunjung bahasa persatuan, bahasa Indonesia."
+      ]
+    }
+  ],
+  "hafalkan": [
+    "Semboyan 3G kedatangan bangsa Barat: Gold (kekayaan), Glory (kejayaan), Gospel (penyebaran agama).",
+    "Trias Van Deventer (Politik Etis): Irigasi (pengairan), Edukasi (pendidikan), Emigrasi (perpindahan penduduk).",
+    "Perjuangan sebelum 1908: kedaerahan, fisik, bergantung pemimpin. Sesudah 1908: nasional, organisasi modern, dipimpin kaum terpelajar.",
+    "Budi Utomo berdiri 20 Mei 1908 (Hari Kebangkitan Nasional).",
+    "Tiga Serangkai pendiri Indische Partij: Douwes Dekker, dr. Cipto Mangunkusumo, dan Suwardi Suryaningrat (Ki Hajar Dewantara).",
+    "Sumpah Pemuda diikrarkan 28 Oktober 1928: satu tanah air, satu bangsa, satu bahasa persatuan (Bahasa Indonesia).",
+    "Pada Kongres Pemuda II 1928, lagu 'Indonesia Raya' ciptaan W.R. Supratman pertama kali diperdengarkan."
+  ],
+  "tahukahKamu": "Pada masa kolonial, wilayah Sidoarjo (termasuk sekitar Porong, Tulangan, dan Krembung) dikenal memiliki banyak pabrik gula dan jalur rel kereta api karena tanah Delta Brantas yang sangat subur untuk tanaman tebu!",
+  "rangkuman": [
+    "Kedatangan bangsa Barat dipicu kebutuhan rempah-rempah dan semboyan 3G.",
+    "Lahirnya kaum terpelajar dari kebijakan edukasi Politik Etis mengubah strategi perjuangan menjadi pergerakan nasional modern sejak 1908.",
+    "Sumpah Pemuda 28 Oktober 1928 meneguhkan jati diri satu tanah air, satu bangsa, dan bahasa persatuan Indonesia."
+  ],
+  "sumber": [
+    { "jenis": "buku", "judul": "Ilmu Pengetahuan Sosial untuk SMP Kelas VIII", "penulis": "Supardi, Mohammad Rizky Satria, Sari Oktafiana, dan M. Nursa'ban", "penerbit": "Pusat Perbukuan, BSKAP, Kemendikbudristek", "tahun": 2021, "halaman": "143–204 (estimasi)", "url": "https://buku.kemdikbud.go.id" },
+    { "jenis": "regulasi", "judul": "Capaian Pembelajaran Fase D — Keputusan Kepala BSKAP No. 046/H/KR/2025", "penerbit": "Kemendikdasmen", "tahun": 2025, "halaman": "Lampiran IPS" },
+    { "jenis": "modul-lokal", "judul": "Modul pendamping Porong: belum tersedia", "penerbit": "Belum diunggah", "tahun": "-", "halaman": "-" }
+  ],
+  "gambar": [
+    { "file": "", "caption": "Rencana ilustrasi umum rempah-rempah Nusantara (cengkeh, pala, lada) yang dulu menjadi daya tarik perdagangan dunia.", "alt": "Rencana ilustrasi rempah-rempah Nusantara", "prompt": "Clean semi-realistic educational illustration of Indonesian traditional spices including cloves, nutmeg, cinnamon sticks, and pepper in small woven bowls on a pure white background, crisp textbook vector style, no text, no labels.", "model": "gemini-3.1-flash-lite-image", "dibuatAI": true, "statusCek": "belum-dibuat", "tersedia": false }
+  ],
+  "pilgan": [
+    { "id": "ips-3-1-pg1", "indikator": "Memahami arti 3G", "soal": "Dalam semboyan 3G (Gold, Glory, Gospel), makna 'Gold' adalah keinginan bangsa Eropa untuk ....", "pilihan": { "A": "mencari kekayaan (rempah-rempah dan emas)", "B": "membangun sekolah rakyat", "C": "menggelar pesta olahraga", "D": "menghapus pajak perdagangan" }, "kunci": "A", "pembahasan": "Gold = kekayaan/ekonomi, Glory = kejayaan/kekuasaan, Gospel = penyebaran agama.", "level": "mudah" },
+    { "id": "ips-3-1-pg2", "indikator": "Mengenal tanggal berdirinya Budi Utomo", "soal": "Tanggal 20 Mei diperingati sebagai Hari Kebangkitan Nasional untuk mengenang berdirinya organisasi ....", "pilihan": { "A": "Sarekat Islam", "B": "Budi Utomo", "C": "Taman Siswa", "D": "Perhimpunan Indonesia" }, "kunci": "B", "pembahasan": "Budi Utomo didirikan pada 20 Mei 1908 oleh dr. Sutomo dan pelajar STOVIA.", "level": "mudah" },
+    { "id": "ips-3-1-pg3", "indikator": "Mengenal tanggal Sumpah Pemuda", "soal": "Ikrar Sumpah Pemuda dihasilkan pada Kongres Pemuda II tanggal ....", "pilihan": { "A": "20 Mei 1908", "B": "17 Agustus 1945", "C": "28 Oktober 1928", "D": "10 November 1945" }, "kunci": "C", "pembahasan": "Kongres Pemuda II berlangsung di Jakarta dan menghasilkan Sumpah Pemuda pada 28 Oktober 1928.", "level": "mudah" },
+    { "id": "ips-3-1-pg4", "indikator": "Mengenal pencipta lagu Indonesia Raya", "soal": "Lagu kebangsaan 'Indonesia Raya' yang pertama kali diperdengarkan pada Kongres Pemuda II diciptakan oleh ....", "pilihan": { "A": "Ismail Marzuki", "B": "C. Simanjuntak", "C": "Ibu Sud", "D": "W.R. Supratman" }, "kunci": "D", "pembahasan": "Wage Rudolf Supratman memainkan melodi 'Indonesia Raya' dengan biola pada 28 Oktober 1928.", "level": "mudah" },
+    { "id": "ips-3-1-pg5", "indikator": "Mengenal pendiri Taman Siswa", "soal": "Tokoh Bapak Pendidikan Nasional yang mendirikan Perguruan Taman Siswa tahun 1922 adalah ....", "pilihan": { "A": "Ki Hajar Dewantara", "B": "dr. Sutomo", "C": "H. Samanhudi", "D": "Pattimura" }, "kunci": "A", "pembahasan": "Ki Hajar Dewantara (R.M. Suwardi Suryaningrat) mendirikan Taman Siswa di Yogyakarta pada 3 Juli 1922.", "level": "mudah" },
+    { "id": "ips-3-1-pg6", "indikator": "Mengidentifikasi isi Politik Etis", "soal": "Tiga program utama Politik Etis (Trias Van Deventer) meliputi ....", "pilihan": { "A": "monopoli, kerja paksa, dan pajak", "B": "irigasi, edukasi, dan emigrasi", "C": "industri, militer, dan pelayaran", "D": "impor, ekspor, dan perbankan" }, "kunci": "B", "pembahasan": "Trias Van Deventer terdiri atas irigasi (pengairan), edukasi (pendidikan), dan emigrasi (transmigrasi).", "level": "sedang" },
+    { "id": "ips-3-1-pg7", "indikator": "Mengidentifikasi anggota Tiga Serangkai", "soal": "Tiga Serangkai pendiri Indische Partij adalah Douwes Dekker, dr. Cipto Mangunkusumo, dan ....", "pilihan": { "A": "Mohammad Hatta", "B": "Ir. Soekarno", "C": "Ki Hajar Dewantara (Suwardi Suryaningrat)", "D": "H.O.S. Tjokroaminoto" }, "kunci": "C", "pembahasan": "Indische Partij (1912) didirikan oleh Tiga Serangkai tersebut.", "level": "sedang" },
+    { "id": "ips-3-1-pg8", "indikator": "Membedakan ciri perjuangan sebelum 1908", "soal": "Berikut ini yang merupakan ciri perjuangan rakyat Indonesia SEBELUM tahun 1908 adalah ....", "pilihan": { "A": "dipimpin oleh organisasi modern tingkat nasional", "B": "mengutamakan diplomasi dan surat kabar", "C": "memiliki struktur pengurus yang mudah diganti", "D": "bersifat kedaerahan dan sangat bergantung pada satu pemimpin" }, "kunci": "D", "pembahasan": "Sebelum 1908 perjuangan bersifat lokal/kedaerahan, fisik, dan mudah meredup saat pemimpinnya tertangkap.", "level": "sedang" },
+    { "id": "ips-3-1-pg9", "indikator": "Memahami awal Sarekat Dagang Islam", "soal": "Awal mula Sarekat Dagang Islam (1911) yang didirikan H. Samanhudi bertujuan untuk ....", "pilihan": { "A": "melindungi dan memperkuat kerja sama pedagang batik pribumi", "B": "mendukung monopoli perdagangan Belanda", "C": "melatih tentara kolonial", "D": "menghapus pasar tradisional" }, "kunci": "A", "pembahasan": "SDI didirikan di Surakarta untuk membela kepentingan pedagang pribumi, lalu berkembang menjadi Sarekat Islam.", "level": "sedang" },
+    { "id": "ips-3-1-pg10", "indikator": "Mengidentifikasi faktor jatuhnya Konstantinopel", "soal": "Jatuhnya Kota Konstantinopel pada tahun 1453 mendorong bangsa Eropa mencari jalur laut ke Nusantara karena ....", "pilihan": { "A": "lautan Eropa menjadi beku", "B": "jalur perdagangan rempah-rempah darat ke Eropa terputus/mahal", "C": "penduduk Eropa tidak lagi menyukai makanan", "D": "semua kapal di Laut Tengah rusak" }, "kunci": "B", "pembahasan": "Terputusnya akses dagang rempah di Laut Tengah memaksa pelaut Eropa mencari langsung sumber rempah di Asia.", "level": "sedang" },
+    { "id": "ips-3-1-pg11", "indikator": "Mengenal isi butir ketiga Sumpah Pemuda", "soal": "Bunyi yang tepat mengenai bahasa pada butir ketiga Sumpah Pemuda adalah ....", "pilihan": { "A": "menghapus semua bahasa daerah di Nusantara", "B": "berbahasa yang satu tanpa bahasa lain", "C": "menjunjung bahasa persatuan, bahasa Indonesia", "D": "memakai bahasa Eropa untuk berdagang" }, "kunci": "C", "pembahasan": "Butir ketiga berbunyi 'menjunjung bahasa persatuan, bahasa Indonesia' — tetap menghormati bahasa daerah.", "level": "sedang" },
+    { "id": "ips-3-1-pg12", "indikator": "Mengenal sebutan sistem Tanam Paksa", "soal": "Kebijakan pemerintah kolonial Belanda yang mewajibkan petani menanam tanaman ekspor (kopi, tebu, nila) disebut ....", "pilihan": { "A": "Politik Etis", "B": "Romusha", "C": "Devide et Impera", "D": "Cultuurstelsel (Tanam Paksa)" }, "kunci": "D", "pembahasan": "Cultuurstelsel diperkenalkan Gubernur Jenderal Van den Bosch pada 1830.", "level": "sedang" },
+    { "id": "ips-3-1-pg13", "indikator": "Memahami arti devide et impera", "soal": "Strategi politik adu domba yang sering digunakan VOC dan Belanda untuk memecah belah kerajaan Nusantara disebut ....", "pilihan": { "A": "devide et impera", "B": "nonkooperasi", "C": "swasembada", "D": "globalisasi" }, "kunci": "A", "pembahasan": "Devide et impera berarti memecah belah lalu menguasai.", "level": "sedang" },
+    { "id": "ips-3-1-pg14", "indikator": "Mengenal semboyan pendidikan Ki Hajar Dewantara", "soal": "Semboyan Ki Hajar Dewantara 'Tut Wuri Handayani' memiliki arti ....", "pilihan": { "A": "di depan memberi contoh", "B": "di belakang memberi dorongan dan semangat", "C": "di tengah membangun kemauan", "D": "berjuang sendirian tanpa teman" }, "kunci": "B", "pembahasan": "Ing ngarsa sung tuladha (di depan memberi teladan), ing madya mangun karsa (di tengah membangun semangat), tut wuri handayani (di belakang memberi dorongan).", "level": "sedang" },
+    { "id": "ips-3-1-pg15", "indikator": "Menganalisis dampak tak terduga Politik Etis (HOTS)", "soal": "Mengapa program edukasi dalam Politik Etis justru disebut menjadi 'senjata makan tuan' bagi pemerintah kolonial Belanda?", "pilihan": { "A": "karena gedung sekolah tidak pernah dipakai", "B": "karena pelajar Indonesia berhenti membaca buku", "C": "karena melahirkan golongan terpelajar yang sadar pentingnya persatuan dan memimpin pergerakan kemerdekaan", "D": "karena Belanda memindahkan seluruh sekolah ke Eropa" }, "kunci": "C", "pembahasan": "Meski awalnya Belanda hanya ingin tenaga kerja terdidik murah, pendidikan membuka wawasan kaum muda untuk melawan penjajahan.", "level": "sulit" },
+    { "id": "ips-3-1-pg16", "indikator": "Menganalisis kegagalan perang sebelum 1908 (HOTS)", "soal": "Pahlawan daerah seperti Diponegoro, Imam Bonjol, dan Pattimura sangat gagah berani, namun perlawanan mereka sempat berhasil dipadamkan Belanda. Pelajaran terbesar dari peristiwa itu adalah ....", "pilihan": { "A": "rakyat daerah tidak mencintai tanah airnya", "B": "senjata modern tidak pernah dibutuhkan", "C": "pendidikan tidak berpengaruh pada perjuangan", "D": "persatuan nasional lintas daerah dan strategi terorganisasi jauh lebih kuat daripada berjuang sendiri-sendiri" }, "kunci": "D", "pembahasan": "Perjuangan yang terpecah per daerah mudah dipatahkan oleh politik adu domba (devide et impera).", "level": "sulit" },
+    { "id": "ips-3-1-pg17", "indikator": "Menganalisis keistimewaan Indische Partij (HOTS)", "soal": "Indische Partij (1912) dilarang Belanda hanya beberapa bulan setelah berdiri karena ....", "pilihan": { "A": "secara terbuka menuntut kemerdekaan Hindia (Indonesia) dari penjajahan Belanda", "B": "hanya bergerak di bidang olahraga sepak bola", "C": "menolak menerima anggota dari berbagai suku", "D": "tidak memiliki pengurus yang jelas" }, "kunci": "A", "pembahasan": "Indische Partij adalah partai politik pertama yang tegas menuntut Indonesia merdeka dan mempersatukan semua golongan.", "level": "sulit" },
+    { "id": "ips-3-1-pg18", "indikator": "Menghubungkan sejarah gula Sidoarjo dengan geografi (HOTS)", "soal": "Pada masa kolonial, banyak pabrik gula dibangun di wilayah Delta Sidoarjo (seperti sekitar Porong dan Tulangan). Faktor geografis utamanya adalah ....", "pilihan": { "A": "suhu dingin bersalju sepanjang tahun", "B": "tanah endapan aluvial subur, pengairan dari Sungai Brantas/Porong, dan akses transportasi mudah", "C": "wilayah pegunungan batu kapur yang tandus", "D": "jauh dari permukiman dan pelabuhan" }, "kunci": "B", "pembahasan": "Tebu tumbuh subur di dataran rendah beraliran sungai yang cukup air dan dekat jalur distribusi.", "level": "sulit" },
+    { "id": "ips-3-1-pg19", "indikator": "Mengevaluasi peran pers dalam pergerakan (HOTS)", "soal": "Apa peran penting surat kabar dan majalah (pers) pada masa pergerakan nasional Indonesia?", "pilihan": { "A": "menghibur tentara kolonial saja", "B": "menghentikan kegiatan belajar mengajar", "C": "menyebarluaskan gagasan persatuan, kritik terhadap ketidakadilan, dan kabar perjuangan antardaerah", "D": "menghapus penggunaan Bahasa Indonesia" }, "kunci": "C", "pembahasan": "Pers nasional menghubungkan pemikiran tokoh dan pemuda di seluruh Nusantara.", "level": "sulit" },
+    { "id": "ips-3-1-pg20", "indikator": "Meneladani Sumpah Pemuda di masa kini (HOTS)", "soal": "Pilihan kata 'menjunjung bahasa persatuan, bahasa Indonesia' dalam Sumpah Pemuda mengajarkan kepada pelajar masa kini bahwa ....", "pilihan": { "A": "bahasa Jawa dan bahasa daerah lain tidak boleh dipakai lagi", "B": "bahasa asing harus menggantikan bahasa Indonesia di sekolah", "C": "setiap provinsi wajib membuat bahasa resmi terpisah", "D": "Bahasa Indonesia dipakai sebagai pemersatu bangsa sambil tetap melestarikan bahasa daerah masing-masing" }, "kunci": "D", "pembahasan": "Semangat Sumpah Pemuda menyatukan bangsa tanpa mematikan kekayaan bahasa daerah.", "level": "sulit" }
+  ],
+  "uraian": [
+    { "id": "ips-3-1-u1", "indikator": "Menuliskan pengertian pergerakan nasional", "soal": "Tuliskan kembali pengertian pergerakan nasional Indonesia serta tanggal tonggak awalnya!", "skor": 10, "tulisKembali": true, "jumlahGaris": 4, "kunci": "Pergerakan nasional adalah perjuangan terorganisasi bangsa Indonesia sejak awal abad ke-20 menggunakan pendidikan, pers, diplomasi, dan organisasi modern untuk mencapai kemerdekaan. Tonggak awalnya adalah berdirinya Budi Utomo pada 20 Mei 1908.", "pedoman": "Pengertian (7) + tonggak 20 Mei 1908 (3)." },
+    { "id": "ips-3-1-u2", "indikator": "Menjelaskan semboyan 3G", "soal": "Tuliskan kembali kepanjangan dan arti semboyan 3G yang mendorong penjelajahan samudra bangsa Eropa!", "skor": 9, "tulisKembali": true, "jumlahGaris": 3, "kunci": "Gold = mencari kekayaan (rempah-rempah/emas); Glory = mencari kejayaan/kekuasaan; Gospel = menyebarkan agama.", "pedoman": "Masing-masing 3 poin." },
+    { "id": "ips-3-1-u3", "indikator": "Menyebutkan isi Politik Etis", "soal": "Tuliskan kembali 3 program Politik Etis (Trias Van Deventer) beserta artinya!", "skor": 9, "tulisKembali": true, "jumlahGaris": 3, "kunci": "(1) Irigasi: pengairan sawah; (2) Edukasi: pendidikan; (3) Emigrasi: perpindahan penduduk.", "pedoman": "Masing-masing 3 poin." },
+    { "id": "ips-3-1-u4", "indikator": "Membedakan perjuangan sebelum & sesudah 1908", "soal": "Tuliskan kembali 3 perbedaan perjuangan rakyat sebelum 1908 dan sesudah 1908!", "skor": 12, "tulisKembali": true, "jumlahGaris": 5, "kunci": "(1) Sifat: kedaerahan vs nasional; (2) Cara: senjata/fisik vs organisasi modern/pendidikan/pers/diplomasi; (3) Kepemimpinan: raja/tokoh lokal (mudah padam jika tertangkap) vs kaum terpelajar dalam organisasi berkelanjutan.", "pedoman": "Setiap perbedaan tepat = 4 poin." },
+    { "id": "ips-3-1-u5", "indikator": "Menuliskan 3 butir Sumpah Pemuda", "soal": "Tuliskan kembali isi pokok 3 butir ikrar Sumpah Pemuda 28 Oktober 1928!", "skor": 9, "tulisKembali": true, "jumlahGaris": 4, "kunci": "(1) Bertumpah darah yang satu, tanah air Indonesia; (2) Berbangsa yang satu, bangsa Indonesia; (3) Menjunjung bahasa persatuan, bahasa Indonesia.", "pedoman": "Masing-masing 3 poin." },
+    { "id": "ips-3-1-u6", "indikator": "Menyebutkan 3 organisasi pergerakan", "soal": "Tuliskan kembali 3 organisasi pergerakan nasional beserta tahun berdiri dan tokoh utamanya!", "skor": 9, "tulisKembali": true, "jumlahGaris": 4, "kunci": "Budi Utomo (1908, dr. Sutomo), Sarekat Islam (1911/1912, H. Samanhudi/Tjokroaminoto), Indische Partij (1912, Tiga Serangkai), Taman Siswa (1922, Ki Hajar Dewantara), atau PNI (1927, Ir. Soekarno) — pilih 3.", "pedoman": "Masing-masing 3 poin." },
+    { "id": "ips-3-1-u7", "indikator": "Menjelaskan dampak edukasi Politik Etis", "soal": "Mengapa program edukasi dalam Politik Etis sangat berpengaruh terhadap lahirnya nasionalisme Indonesia?", "skor": 10, "tulisKembali": false, "jumlahGaris": 3, "kunci": "Karena pendidikan melahirkan golongan terpelajar pribumi yang melek informasi, mampu mendirikan organisasi modern, menulis di pers, dan menyadari pentingnya persatuan untuk merdeka.", "pedoman": "Alur sebab-akibat jelas = 10 poin." },
+    { "id": "ips-3-1-u8", "indikator": "Menjelaskan bahaya devide et impera", "soal": "Jelaskan apa yang dimaksud dengan politik devide et impera dan mengapa rakyat Indonesia harus tetap mewaspadai bentuk barunya hari ini!", "skor": 10, "tulisKembali": false, "jumlahGaris": 4, "kunci": "Devide et impera adalah politik adu domba/pecah belah. Saat ini bentuk barunya bisa berupa hoaks dan provokasi SARA di media sosial yang dapat merusak persatuan bangsa.", "pedoman": "Pengertian (5) + relevansi masa kini (5)." },
+    { "id": "ips-3-1-u9", "indikator": "Menjelaskan semboyan Ki Hajar Dewantara", "soal": "Tuliskan 3 semboyan pendidikan Ki Hajar Dewantara beserta maknanya!", "skor": 12, "tulisKembali": false, "jumlahGaris": 4, "kunci": "Ing ngarsa sung tuladha (di depan memberi teladan), Ing madya mangun karsa (di tengah membangun semangat/kemauan), Tut wuri handayani (di belakang memberi dorongan).", "pedoman": "Masing-masing 4 poin." },
+    { "id": "ips-3-1-u10", "indikator": "Meneladani semangat pemuda 1928", "soal": "Sebutkan 2 cara sederhana yang bisa kamu lakukan sebagai pelajar SMP kelas VIII di Porong untuk meneruskan semangat Sumpah Pemuda!", "skor": 10, "tulisKembali": false, "jumlahGaris": 3, "kunci": "Contoh: Menggunakan Bahasa Indonesia yang baik tanpa melupakan Bahasa Jawa, berteman dengan semua siswa tanpa memandang asal suku/agama, aktif berprestasi, dan menolak perundungan/hoaks.", "pedoman": "2 cara konkret & relevan × 5 poin = 10 poin." }
+  ],
+  "suaraPengantar": "Mari menelusuri sejarah lahirnya nasionalisme Indonesia! Mulai dari semboyan 3G, perubahan strategi setelah 1908, organisasi pergerakan, hingga ikrar Sumpah Pemuda 1928."
+}

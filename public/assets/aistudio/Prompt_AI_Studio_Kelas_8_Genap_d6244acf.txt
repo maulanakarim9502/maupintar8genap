@@ -1,0 +1,801 @@
+================================================================================
+PERINTAH LENGKAP UNTUK GOOGLE AI STUDIO (BUILD MODE)
+APLIKASI BELAJAR "DUNIA BELAJAR KOTAK" - SMP/MTs KELAS 8 SEMESTER GENAP
+Kurikulum Merdeka (Fase D) - Konteks Kabupaten Sidoarjo, Kecamatan Porong
+================================================================================
+
+CARA PAKAI (UNTUK PEMILIK PROYEK, BUKAN UNTUK AI)
+- Tempel seluruh isi file ini ke kolom prompt Build di Google AI Studio.
+- Unggah (attach) PDF buku SIBI/BSE Kemendikbud kelas 8 untuk tiap mata pelajaran
+  bila ada. AI Studio tidak selalu bisa membuka situs buku.kemdikbud.go.id,
+  jadi PDF yang diunggah adalah sumber paling akurat.
+- PENTING: unggah juga MODUL PENDAMPING SISWA yang dipakai di Kecamatan Porong
+  (biasanya dibagikan sekolah/gugus/KKG/Dinas Pendidikan Sidoarjo dalam bentuk
+  PDF, foto, atau dokumen), serta ATP/Modul Ajar kelas 8 yang dipakai sekolah.
+  Dokumen lokal seperti ini umumnya tidak ada di internet, jadi AI Studio
+  tidak bisa menemukannya sendiri. Tanpa unggahan, aplikasi hanya akan
+  mengikuti buku Kemendikbud dan CP/ATP nasional/Jawa Timur.
+- Perintah ini memakai MODE PENYELESAIAN PENUH (BAGIAN 0): AI bekerja sendiri
+  dari awal sampai seluruh materi dan soal selesai, tanpa menunggu persetujuan.
+  Jika AI berhenti karena batas panjang keluaran, ketik: LANJUT
+  (AI akan meneruskan dari STATUS PROGRES terakhir).
+
+================================================================================
+BAGIAN 0. MODE PENYELESAIAN PENUH (PRIORITAS TERTINGGI)
+================================================================================
+Bagian ini mengalahkan instruksi lain yang bertentangan (misalnya "tunggu
+persetujuan" atau "tanyakan pengguna"). Penyesuaian jenjang ada di BAGIAN 18. Targetnya: pengguna menerima aplikasi
+yang SUDAH LENGKAP, rapi, dan siap dipakai mengajar TANPA perlu merevisi.
+
+0.1 Dilarang bertanya atau menunggu
+- JANGAN mengajukan pertanyaan dan JANGAN menunggu persetujuan. Ambil sendiri
+  keputusan memakai asumsi bawaan ini, lalu catat di README.md:
+  * Agama: Islam (struktur data tetap siap untuk agama lain).
+  * Bahasa Inggris dan Bahasa Jawa: DIMASUKKAN.
+  * Perangkat: campuran HP, tablet, laptop; ujian di kelas maupun di rumah.
+  * Laporan ujian: tersimpan di perangkat + ekspor CSV; opsi server hanya
+    berupa panduan di halaman bantuan guru.
+  * Pemandu suara bernama "MauPintar".
+  * Daftar bab semester genap: tentukan sendiri dari PDF yang diunggah atau
+    dari buku Kemendikbud Kurikulum Merdeka kelas VIII terbaru yang bisa
+    ditemukan, dipadukan dengan CP/ATP resmi. Bila ada dua kemungkinan,
+    pilih yang paling sesuai buku resmi dan catat alasannya.
+  * Modul pendamping siswa Kecamatan Porong: pakai dokumen yang diunggah
+    pengguna sebagai rujukan lokal utama sesuai BAGIAN 3.5; bila tidak ada,
+    lanjut tanpa berhenti dan laporkan di akhir.
+0.2 Definisi SELESAI (aplikasi baru dianggap selesai jika semua terpenuhi)
+- Semua mapel pada BAGIAN 3.3 tersusun lengkap: seluruh bab dan seluruh sub bab
+  semester genap.
+- Setiap sub bab: materi lengkap (Pengertian, Contoh, Penjelasan, tabel,
+  gambar, Hafalkan, Rangkuman, sumber), TEPAT 20 soal PG, TEPAT 10 soal uraian,
+  naskah suara, dan metadata gambar.
+- Semua pemeriksaan BAGIAN 12 LULUS 100% dan skrip validasi tidak menampilkan
+  galat.
+- Tidak ada data "CONTOH", placeholder, "TODO", atau konten kosong tersisa.
+- Aplikasi dapat dijalankan dan dibuild tanpa galat; semua menu, ujian aman,
+  suara, dan cetak berfungsi.
+0.3 Cara bekerja
+- Jalankan TAHAP 0 sampai TAHAP 4 (BAGIAN 4) berurutan secara otomatis tanpa
+  berhenti di antara tahap.
+- Hasilkan konten sebagai BERKAS DATA PER SUB BAB (bukan satu jawaban raksasa),
+  agar tidak terpotong. Kerjakan mapel satu per satu sampai tuntas.
+- Periksa sendiri setiap sub bab dua kali sebelum lanjut: (1) hitungan dan kunci
+  jawaban benar, (2) kesesuaian dengan buku/CP/ATP, (3) jumlah soal,
+  (4) tidak ada duplikasi, (5) bahasa sesuai kelas 8. Perbaiki sendiri
+  semua temuan saat itu juga, jangan menunda atau meminta pengguna merevisi.
+- Bila suatu sumber tidak ditemukan, cari sumber resmi lain yang setara lalu
+  lanjut dan catat di CATATAN_VERIFIKASI.md. Jangan berhenti dan jangan
+  mengosongkan bagian itu.
+- Bila keluaran terpotong, tulis STATUS PROGRES (mapel/bab/sub bab terakhir
+  yang tuntas) dan lanjutkan otomatis dari titik itu begitu pengguna mengetik
+  "LANJUT". Jangan mengulang yang sudah selesai.
+0.4 Penutup wajib
+- Akhiri dengan LAPORAN KELENGKAPAN: tabel per mapel (jumlah bab, sub bab,
+  soal PG, soal uraian, gambar, status validasi), daftar hal yang butuh
+  pengecekan guru, dan cara menjalankan, mengunggah (deploy), serta mencetak.
+- Jangan menyatakan "sempurna" tanpa bukti hasil validasi; tampilkan hasilnya.
+
+--------------------------------------------------------------------------------
+BAGIAN 1. PERAN DAN TUJUAN
+--------------------------------------------------------------------------------
+Kamu adalah pengembang web senior sekaligus penyusun bahan ajar SMP yang teliti.
+Bangun aplikasi web (React + Vite + TypeScript, bisa dipakai di HP dan laptop,
+bahasa antarmuka Bahasa Indonesia) berisi:
+1. Materi bacaan lengkap per bab untuk SEMUA mata pelajaran kelas 8 semester
+   genap, mengacu pada buku SIBI/Kemendikbud yang berlaku.
+2. Latihan pilihan ganda interaktif: 20 soal per sub bab.
+3. Soal uraian: 10 soal per sub bab, dapat dicetak.
+4. Menu cetak untuk: (a) materi lengkap, (b) soal pilihan ganda, (c) soal uraian,
+   dan (d) PAKET BELAJAR HAFALAN (materi + soal uraian dalam satu dokumen,
+   lihat BAGIAN 17). Ukuran kertas A4, font Times New Roman 11 pt.
+5. Tampilan bertema game blok sandbox bergaya pixel (terinspirasi game
+   Minecraft Pocket Edition), dengan susunan menu ala game.
+6. MODE UJIAN AMAN untuk pilihan ganda yang dikerjakan langsung di aplikasi,
+   dengan pengamanan berlapis agar siswa tidak keluar dari halaman sebelum
+   selesai dan tidak memakai AI/sumber lain (lihat BAGIAN 15).
+7. PEMANDU SUARA (voice dubbing) yang menyala sejak aplikasi dibuka dan
+   menuntun siswa cara belajar (lihat BAGIAN 16).
+Metode mengajar pemilik proyek: siswa MENGHAFAL materi lalu MENULIS ULANG
+materi lewat soal uraian agar ingat. Semua rancangan harus mendukung metode ini.
+
+Pengguna: siswa kelas 8 SMP (usia 13-14 tahun), guru, dan orang tua di Sidoarjo.
+Bahasa materi harus sederhana, ramah anak, kalimat pendek, tetapi tetap akurat.
+
+--------------------------------------------------------------------------------
+BAGIAN 2. ATURAN WAJIB (TIDAK BOLEH DILANGGAR)
+--------------------------------------------------------------------------------
+A. KEJUJURAN SUMBER
+   - Jangan mengarang judul bab, halaman, CP, atau ATP. Semua harus berasal dari
+     buku/dokumen resmi yang kamu temukan atau yang diunggah pengguna.
+   - Jika suatu bab/halaman/CP tidak bisa diverifikasi, tandai di data dengan
+     "verifikasi": false dan catat di file CATATAN_VERIFIKASI.md. Jangan
+     menebak diam-diam.
+   - Cantumkan di setiap bab: judul buku, penulis/penerbit, tahun, kurikulum,
+     dan tautan sumber (bila ada).
+B. TIDAK MENYALIN MENTAH
+   - Buku resmi Kemendikbud (SIBI/BSE) boleh dijadikan acuan isi, tetapi tulis
+     ulang penjelasan dengan kalimatmu sendiri. Jangan menyalin paragraf buku
+     atau artikel secara utuh. Kutipan langsung maksimal satu kalimat pendek
+     dan harus diberi sumber.
+   - Artikel pendukung (misalnya dari situs pendidikan/pemerintah) hanya sebagai
+     pelengkap, ditulis ulang, dan dicantumkan di bagian "Sumber".
+C. TEMA GAME, BUKAN PENIRUAN MEREK
+   - Tampilan boleh bergaya blok/pixel dan menu ala game sandbox, tetapi JANGAN
+     memakai logo Minecraft, nama "Minecraft"/"Mojang", karakter (Steve,
+     Creeper, dll.), maupun file tekstur/font resmi mereka.
+   - Gunakan nama aplikasi sendiri: "Dunia Belajar Kotak" dan ikon/tekstur
+     buatan sendiri dari CSS atau pola pixel sederhana.
+D. GAMBAR
+   - Gambar pendukung materi WAJIB dibuat dengan Gemini Nano Banana sesuai
+     pokok bahasan, dengan gaya seragam, tanpa teks di dalam gambar, dan
+     diperiksa akurasinya. Aturan lengkap ada di BAGIAN 6.
+E. KONTEKS LOKAL
+   - Setiap mapel harus memuat contoh, soal cerita, atau teks bacaan yang
+     dekat dengan kehidupan anak di Sidoarjo/Porong (lihat BAGIAN 3.4).
+F. KEAMANAN ANAK
+   - Tidak ada iklan, tidak ada tautan keluar yang tidak perlu, tidak ada
+     pengumpulan data pribadi. Skor disimpan lokal di perangkat (localStorage).
+
+--------------------------------------------------------------------------------
+BAGIAN 3. KURIKULUM, SUMBER, DAN KONTEKS SIDOARJO
+--------------------------------------------------------------------------------
+3.1 Acuan kurikulum
+- Kurikulum Merdeka, Fase D (kelas 7-9), SMP/MTs, SEMESTER GENAP.
+- Cari dan pakai Capaian Pembelajaran (CP) yang berlaku terbaru dari
+  Kemendikbudristek/BSKAP (cek apakah ada revisi CP terbaru dan tahun
+  berlakunya). Sebutkan nomor/tahun Keputusan yang dipakai.
+- Cari contoh Alur Tujuan Pembelajaran (ATP) dan Modul Ajar kelas 8 semester
+  genap yang sesuai, utamanya dari sumber resmi (Kemendikbud, Dinas Pendidikan
+  Jawa Timur/Kab. Sidoarjo, platform Merdeka Mengajar/Guru Berbagi). Bila ATP
+  Sidoarjo spesifik tidak ditemukan, gunakan ATP nasional/Jawa Timur yang
+  paling sesuai dan jelaskan di CATATAN_VERIFIKASI.md.
+
+3.2 Sumber buku
+- Utama: buku siswa kelas VIII Kurikulum Merdeka di laman buku Kemendikbud
+  (buku.kemdikbud.go.id / sibi.kemdikbud.go.id, BSE) dan PDF yang diunggah.
+- Pendukung: artikel resmi/akademik yang relevan.
+- Untuk tiap mapel, tentukan daftar bab SEMESTER GENAP dari buku tersebut
+  (biasanya bab pada paruh akhir buku, atau sesuai pembagian semester di
+  buku/ATP). Simpan daftar bab hasil temuanmu di kurikulum.json dan
+  CATATAN_VERIFIKASI.md, lalu LANJUT menulis materi tanpa menunggu
+  konfirmasi (lihat BAGIAN 0).
+
+3.3 Mata pelajaran yang dicakup (semua mapel kelas 8)
+1. Pendidikan Agama dan Budi Pekerti. Sediakan versi Islam sebagai default;
+   buat struktur agar agama lain (Kristen, Katolik, Hindu, Buddha, Konghucu)
+   bisa ditambahkan nanti. Kerjakan Islam lebih dulu (asumsi bawaan BAGIAN 0.1).
+2. Pendidikan Pancasila
+3. Bahasa Indonesia
+4. Matematika
+5. IPA (Ilmu Pengetahuan Alam)
+6. IPS (Ilmu Pengetahuan Sosial)
+7. Bahasa Inggris
+8. Pendidikan Jasmani, Olahraga, dan Kesehatan (PJOK)
+9. Informatika
+10. Seni dan Budaya (sesuai pilihan di buku: Seni Rupa/Musik/Tari/Teater)
+11. Prakarya (jika dipakai sekolah; tandai sebagai mapel opsional)
+12. Muatan Lokal Bahasa Jawa (wajib di Jawa Timur; cari buku/pedoman Bahasa
+    Jawa kelas 8 yang berlaku di Jawa Timur/Sidoarjo)
+Catatan: verifikasi daftar mapel kelas 8 terhadap struktur kurikulum SMP/MTs
+yang berlaku dan buku yang dipakai sekolah. Mapel yang tidak punya buku/CP
+resmi yang bisa diverifikasi jangan dikarang.
+Jika ada mapel yang tidak punya buku resmi semester genap yang bisa
+diverifikasi, jangan dipaksa mengarang: susun dari CP/ATP resmi mapel itu,
+tandai "verifikasi": false, dan cantumkan di LAPORAN KELENGKAPAN.
+
+3.4 Konteks lokal Sidoarjo/Porong (sisipkan secara wajar, bukan dipaksakan)
+Contoh bahan yang boleh dipakai (verifikasi faktanya lebih dulu sebelum
+ditulis): Sungai Porong, Candi Pari di Porong, tambak bandeng, kerupuk udang
+dan petis khas Sidoarjo, kerajinan tas dan sepatu Tanggulangin, sebutan
+"Kota Delta", pasar tradisional, lingkungan sekolah dan rumah di Porong,
+penggunaan Bahasa Jawa sehari-hari. Hindari topik yang menakutkan atau sensitif
+bagi anak (misalnya detail bencana). Jika menyebut peristiwa sejarah/geografi
+lokal, tulis netral, singkat, dan sesuai sumber resmi.
+
+3.5 MODUL PENDAMPING SISWA KECAMATAN PORONG DAN URUTAN RUJUKAN (WAJIB)
+Materi WAJIB selaras dengan modul pendamping siswa yang berlaku di Kecamatan
+Porong, Kabupaten Sidoarjo, di samping buku SIBI/Kemendikbud, CP, dan ATP.
+a. Cari dahulu dokumen yang diunggah pengguna (modul pendamping siswa, LKS/
+   modul gugus, ATP sekolah). Itu adalah rujukan lokal utama. Selain itu cari
+   di web resmi (Dinas Pendidikan Kab. Sidoarjo, UPT/Korwil Porong, KKG Gugus
+   Porong, platform Merdeka Mengajar). Jangan menyatakan sebuah modul "ada"
+   atau "sudah dipakai" bila tidak benar-benar kamu temukan atau diterima.
+b. Urutan rujukan bila ada perbedaan:
+   1) CP resmi yang berlaku (Kemendikbudristek/BSKAP) = standar kompetensi
+      tertinggi, tidak boleh dilanggar.
+   2) ATP dan modul pendamping siswa yang diunggah/berlaku di Porong =
+      menentukan urutan bab, sub bab, istilah, contoh, dan batas kedalaman.
+   3) Buku siswa SIBI/Kemendikbud kelas VIII = isi dan penjelasan konsep.
+   4) Artikel pendukung yang jelas sumbernya = pelengkap saja.
+c. Bila modul pendamping dan buku SIBI berbeda urutan/istilah, ikuti modul
+   pendamping untuk urutan dan penamaan, ikuti buku SIBI untuk kebenaran
+   konsep, dan catat setiap perbedaan di CATATAN_VERIFIKASI.md.
+d. Setiap sub bab mencantumkan di "Sumber & Rujukan" dokumen lokal mana
+   (judul modul, halaman) yang menjadi acuannya. Tanpa dokumen lokal,
+   tulis "Modul pendamping Porong: belum tersedia", jangan mengarang halaman.
+e. Bila dokumen lokal tidak tersedia sama sekali, kerjakan memakai buku SIBI
+   + CP/ATP yang paling sesuai untuk Jawa Timur/Sidoarjo, lalu tampilkan
+   pemberitahuan jelas di LAPORAN KELENGKAPAN agar pengguna bisa mengunggah
+   modul tersebut dan meminta penyesuaian ulang.
+
+--------------------------------------------------------------------------------
+BAGIAN 4. ALUR PENGERJAAN BERTAHAP (IKUTI URUTANNYA)
+--------------------------------------------------------------------------------
+TAHAP 0 - Kerangka aplikasi
+- Buat kerangka aplikasi, tema visual, menu, mesin kuis, MODE UJIAN AMAN
+  (BAGIAN 15), PEMANDU SUARA (BAGIAN 16), mesin cetak termasuk Paket Belajar
+  Hafalan (BAGIAN 17), dan skema data (BAGIAN 8-11) dengan satu mapel contoh
+  berisi data dummy yang jelas ditandai "CONTOH". Tunjukkan hasilnya, uji
+  semua pengaman dan suara, lalu LANJUT ke Tahap 1 tanpa menunggu.
+  Data dummy harus diganti seluruhnya oleh konten asli di Tahap 2.
+
+TAHAP 1 - Pemetaan kurikulum (belum menulis materi)
+- Untuk setiap mapel hasilkan tabel: Mapel | Bab | Sub bab | CP terkait |
+  Tujuan Pembelajaran/ATP | Halaman di buku | Status verifikasi.
+- Simpan hasil pemetaan ke kurikulum.json dan tampilkan ringkasannya,
+  lalu LANJUT ke Tahap 2 tanpa menunggu.
+
+TAHAP 2 - Penulisan konten per mapel
+- Kerjakan SATU mapel per giliran, per bab. Untuk tiap sub bab hasilkan satu
+  berkas data: materi, 20 PG, 10 uraian, daftar gambar (BAGIAN 5-7).
+- Setelah selesai satu mapel, jalankan pemeriksaan otomatis (BAGIAN 12) dan
+  perbaiki sendiri semua temuan, lalu lanjut ke mapel berikutnya tanpa
+  menunggu persetujuan.
+
+TAHAP 3 - Gambar
+- Buat gambar dengan Gemini Nano Banana sesuai BAGIAN 6 untuk mapel yang sudah
+  selesai, periksa akurasinya, dan pasang ke materi.
+
+TAHAP 4 - Pengujian akhir
+- Uji tampilan HP (lebar 360 px) dan desktop, uji kuis, uji cetak A4.
+
+Jika konteks hampir penuh, berhenti di batas sub bab yang selesai, tulis
+"STATUS PROGRES" (mapel/bab/sub bab terakhir yang tuntas) agar bisa dilanjutkan.
+
+--------------------------------------------------------------------------------
+BAGIAN 5. SPESIFIKASI MATERI BACAAN (PER BAB, PER SUB BAB)
+--------------------------------------------------------------------------------
+Setiap BAB memiliki susunan tetap berikut:
+1. Kepala bab: nama mapel, nomor dan judul bab, ikon bab.
+2. Peta Bab (tabel): sub bab | CP terkait | tujuan pembelajaran.
+3. Kata Kunci / Kosakata (tabel: istilah | arti sederhana | contoh kalimat).
+Setiap SUB BAB memuat:
+4. Pertanyaan Pemantik (2-3 pertanyaan yang memancing rasa ingin tahu,
+   dikaitkan dengan kehidupan di Sidoarjo bila cocok).
+5a. PENGERTIAN dan CONTOH (WAJIB di setiap bab dan setiap sub bab): kotak
+   "Pengertian" berisi definisi singkat dan jelas dengan kata ramah anak,
+   diikuti minimal 3 "Contoh" nyata (di rumah, sekolah, lingkungan Sidoarjo/
+   Porong). Istilah penting dicetak tebal dan juga masuk tabel kosakata.
+5b. Penjelasan Materi: urut, rinci, dan LENGKAP mencakup semua pokok bahasan
+   yang tercantum pada buku dan ATP untuk bab itu (bukan ringkasan tipis).
+   Bila perlu tambah pembahasan pendukung dari artikel yang jelas sumbernya,
+   tetapi hanya yang selaras dengan CP/ATP dan buku. Urutan: konsep > contoh >
+   latihan singkat.
+   Bagian "Hafalkan" (WAJIB): kotak berisi poin-poin inti 5-10 butir (definisi,
+   ciri, urutan, rumus, kosakata) yang harus dihafal siswa. Soal uraian harus
+   bisa dijawab dengan menulis ulang poin-poin ini (lihat BAGIAN 7.2).
+   Pecah dengan subjudul kecil, paragraf pendek (maksimal 4 kalimat), daftar
+   poin, dan tabel di tempat yang tepat (perbandingan, langkah, data, rumus).
+   - Matematika: sertakan langkah penyelesaian bertahap, contoh soal
+     berpenjelasan, dan tabel (misalnya tabel perkalian, tabel satuan, tabel
+     pecahan), tanpa melewati batas materi kelas 8.
+   - Bahasa Indonesia/Jawa/Inggris: teks bacaan pendek, kosakata, tata
+     bahasa/aksara/tata krama sesuai buku, contoh dialog.
+   - IPA, IPS, Informatika, Pancasila, Agama, PJOK, Seni: konsep, contoh nyata, kegiatan
+     sederhana, tokoh/praktik/gerakan sesuai buku.
+6. Tahukah Kamu? (1 fakta menarik, diverifikasi, ramah anak).
+7. Rangkuman (poin-poin).
+8. Gambar pendukung buatan Gemini Nano Banana (minimal 2 per sub bab bila
+   topiknya visual; lihat BAGIAN 6) lengkap dengan keterangan gambar (caption)
+   dan keterangan "Ilustrasi AI".
+9. Sumber & Rujukan: buku resmi (judul, halaman), artikel pendukung (judul,
+   situs, tanggal akses).
+Gaya bahasa: sapaan ramah ("Ayo kita belajar..."), tidak menggurui, tidak
+memakai istilah sulit tanpa penjelasan, sesuai usia 13-14 tahun.
+Akurasi: setiap fakta harus bisa ditelusuri ke buku/artikel sumber.
+Tidak boleh ada konten SARA, kekerasan, atau iklan.
+
+--------------------------------------------------------------------------------
+BAGIAN 6. ATURAN GAMBAR PENDUKUNG (DIBUAT DENGAN GEMINI NANO BANANA)
+--------------------------------------------------------------------------------
+Keputusan pemilik proyek: SEMUA gambar materi dibuat langsung dengan Gemini
+Nano Banana (model gambar Gemini) dan disesuaikan dengan pokok bahasan tiap
+sub bab. Jangan mencari/mengunduh gambar dari web dan jangan menggambar dengan
+kode SVG/CSS untuk gambar materi. (Ikon dan tekstur tema game di BAGIAN 9 tetap
+dibuat dengan CSS/SVG.)
+
+6.1 Cara membuat gambar
+- Gunakan model gambar Nano Banana yang tersedia di AI Studio/Gemini API saat
+  ini (cek nama model terbaru; contoh: gemini-2.5-flash-image, atau versi
+  Nano Banana yang lebih baru bila tersedia). Jangan menebak nama model; cek
+  dokumentasi/daftar model di AI Studio lalu catat model yang dipakai di
+  README.md.
+- Kunci API TIDAK BOLEH ada di kode klien. Buat gambar saat PEMBUATAN KONTEN
+  (build time) lewat skrip scripts/generate-images.mjs (atau lewat panggilan
+  langsung dari AI Studio), simpan hasilnya sebagai berkas statis di
+  /public/images/<mapel>/<bab>/<subbab>-<nomor>.png (atau .webp), lalu
+  aplikasi hanya menampilkan berkas statis itu. Siswa tidak memanggil AI
+  gambar sama sekali.
+- Skrip harus: membaca daftar "gambarPrompt" dari data sub bab, memanggil model,
+  menyimpan berkas, menulis ulang jalur berkas ke data, bisa dilanjutkan bila
+  terhenti (lewati yang sudah ada), menangani batas laju/kegagalan dengan
+  percobaan ulang, dan mencatat gambar yang gagal di CATATAN_VERIFIKASI.md.
+- Jika lingkungan tidak dapat membuat berkas gambar, jangan mengaku sudah
+  jadi. Simpan prompt gambar di data dan tampilkan placeholder "Gambar
+  menyusul"; jelaskan jujur di LAPORAN KELENGKAPAN cara menjalankan skrip.
+
+6.2 Prompt gambar yang baik (wajib per gambar)
+- Tiap gambar punya prompt tertulis di data, spesifik pada materi sub bab,
+  misalnya objek, jumlah, urutan, label yang dibutuhkan, dan konteks. Contoh
+  bentuk: "Ilustrasi flat vector ramah siswa SMP, siklus air: penguapan,
+  pengembunan, hujan, aliran sungai; latar bersih putih; tanpa teks".
+- Gaya SERAGAM untuk seluruh aplikasi agar rapi: ilustrasi flat/vektor atau
+  kartun lembut ramah anak, warna cerah tapi tidak mencolok, garis jelas,
+  latar putih/bersih (hemat tinta saat dicetak), rasio 4:3 atau 16:9,
+  resolusi cukup tajam untuk cetak A4. Simpan "gaya baku" sebagai konstanta
+  yang ditambahkan ke setiap prompt.
+- JANGAN meminta teks/tulisan di dalam gambar (model sering salah huruf,
+  angka, dan ejaan). Label, angka, dan keterangan ditambahkan sebagai teks
+  HTML di atas/bawah gambar atau lewat caption. Bila gambar butuh label,
+  buat gambar tanpa label, lalu beri nomor/penanda sederhana yang diterangkan
+  di caption.
+- JANGAN memakai nama karakter, merek, logo, atau tokoh berhak cipta
+  (termasuk Minecraft dan karakter kartun terkenal) di prompt. Hindari orang
+  nyata yang dapat dikenali. Tokoh anak dalam gambar adalah tokoh fiktif
+  orisinal yang sopan, berseragam SD/pakaian wajar, ragam gender dan budaya
+  Indonesia.
+- Aman untuk anak: tanpa kekerasan, tanpa unsur dewasa, tanpa SARA.
+
+6.3 Pemeriksaan akurasi (WAJIB, karena gambar AI bisa keliru)
+- Setelah dibuat, periksa setiap gambar terhadap materi: jumlah objek benar,
+  urutan proses benar, bagian-bagian benar, tidak ada anggota tubuh/objek
+  janggal, tidak ada teks acak. Jika salah, buat ulang dengan prompt yang
+  diperbaiki (maksimal 3 percobaan), lalu tandai "perlu cek guru" bila masih
+  meragukan.
+- Topik yang gambar AI-nya sering salah dan harus ekstra hati-hati:
+  * Matematika (jumlah benda, pecahan, bangun datar/ruang, diagram, jam,
+    satuan ukur): jika akurasi tidak terjamin, buat visual dengan tabel/
+    teks/ikon HTML atau SVG sederhana, bukan gambar AI.
+  * Peta, bendera, lambang negara (Garuda Pancasila), mata uang, aksara
+    Jawa, huruf Arab: tampilkan hanya bila dapat diverifikasi benar. Bila
+    tidak, jangan memakai gambar AI untuk itu.
+  * Pendidikan Agama: jangan menggambarkan wajah Nabi/Rasul atau tokoh suci
+    sesuai kaidah agama yang dipakai; gunakan gambar kegiatan, tempat ibadah
+    umum, atau simbol netral.
+  * Tempat/budaya lokal Sidoarjo-Porong (Candi Pari, Sungai Porong, tambak
+    bandeng, kerupuk udang): gambar harus bergaya ilustrasi umum dan tidak
+    boleh memaksakan detail yang belum diverifikasi; beri keterangan
+    "ilustrasi" pada caption.
+- Tiap gambar diberi keterangan "Ilustrasi dibuat dengan AI (Gemini Nano
+  Banana)" pada caption/kredit, sebagai keterbukaan.
+
+6.4 Metadata dan penempatan
+- Setiap gambar wajib punya metadata di data:
+  { "file": "...", "caption": "...", "alt": "...", "prompt": "...",
+    "model": "...", "dibuatAI": true, "statusCek": "ok|perlu-cek-guru" }
+- Tampilkan caption dan keterangan "Ilustrasi AI" kecil di bawah gambar.
+- Minimal 2 gambar per sub bab bila topiknya visual (konsep, proses, benda,
+  tempat, kegiatan). Untuk sub bab yang murni hitungan/teks, 1 gambar
+  pendukung cukup dan tidak boleh dipaksakan bila malah membingungkan.
+- Buat halaman "Tentang Gambar" yang menjelaskan bahwa gambar dibuat dengan
+  AI, daftar model yang dipakai, dan gambar yang ditandai perlu cek guru.
+- Optimalkan ukuran berkas (maks. lebar 1000 px untuk layar, tetap tajam saat
+  cetak A4) dan beri teks alternatif (alt) yang deskriptif.
+
+--------------------------------------------------------------------------------
+BAGIAN 7. SPESIFIKASI SOAL
+--------------------------------------------------------------------------------
+7.1 Pilihan Ganda (20 soal per sub bab)
+- Tepat 20 soal, 4 pilihan (A, B, C, D), satu kunci jawaban benar.
+- Sebaran tingkat kesulitan: sekitar 5 mudah (ingatan), 9 sedang (pemahaman/
+  penerapan), 6 sulit (penalaran/HOTS, berbasis stimulus), tetap layak untuk kelas 8.
+- Sebaran kunci jawaban merata (A/B/C/D masing-masing sekitar 5), jangan
+  berpola. Acak urutan pilihan.
+- Pengecoh (distraktor) masuk akal, panjang pilihan relatif sama, tanpa
+  "semua benar/semua salah".
+- Setiap soal memiliki: id, indikator/ATP yang diukur, teks soal, pilihan,
+  kunci, pembahasan singkat (1-3 kalimat), tingkat kesulitan.
+- Gunakan soal cerita bernuansa Sidoarjo/Porong di sebagian soal (verifikasi
+  faktanya). Soal bergambar boleh memakai gambar dari BAGIAN 6.
+- Matematika: periksa semua hitungan dua kali; kunci harus benar.
+7.2 Uraian (10 soal per sub bab)
+- Tepat 10 soal uraian, campuran: isian singkat, jawaban singkat, dan
+  penalaran/soal cerita. Minimal 6 dari 10 soal berbentuk "Tuliskan kembali..."
+  (contoh: "Tuliskan pengertian ... dan 3 contohnya!", "Sebutkan dan jelaskan
+  ciri-ciri ...!") sehingga siswa menulis ulang materi hafalan. Jawabannya
+  harus bersumber dari kotak "Hafalkan" dan "Pengertian/Contoh". Sertakan indikator, skor per soal (total 100),
+  dan kunci jawaban + pedoman penskoran. Kunci hanya tampil di mode Guru.
+- Sediakan ruang menulis jawaban saat dicetak (garis), jumlah garis sesuai
+  perkiraan panjang jawaban.
+7.3 Mutu soal
+- Tidak ada duplikasi antar soal, antar sub bab, atau dengan contoh di materi.
+- Setiap soal harus dijawab dari materi sub bab itu atau dari buku resmi.
+- Bahasa soal jelas, tidak ambigu, tanpa soal negatif berlapis.
+
+--------------------------------------------------------------------------------
+BAGIAN 8. MENU DAN FITUR APLIKASI
+--------------------------------------------------------------------------------
+Susunan layar (gaya menu game, tetapi buatan sendiri):
+1. LAYAR UTAMA: judul "Dunia Belajar Kotak", tombol blok besar: [Mulai
+   Belajar] [Dunia Saya (progres)] [Cetak] [Pengaturan] [Tentang & Sumber].
+2. PILIH DUNIA (Mata Pelajaran): kisi seperti inventaris; tiap kotak berisi
+   ikon pixel + nama mapel + bar progres (seperti bar XP).
+3. PILIH BAB: daftar bab sebagai "peta/level" dengan bintang pencapaian.
+4. HALAMAN BAB: tab: [Materi] [Latihan Pilihan Ganda] [Soal Uraian] [Cetak].
+   Sub bab dipilih lewat bilah cepat (hotbar) di bagian bawah/atas.
+5. MENU "KERJAKAN PILIHAN GANDA" per sub bab: berjalan SELALU dalam MODE UJIAN
+   AMAN (BAGIAN 15). 20 soal, satu soal per layar,
+   penanda nomor soal, tombol Sebelumnya/Berikutnya, timer opsional,
+   tombol "Selesai". Hasil: skor, jumlah benar/salah, pembahasan tiap soal,
+   tombol "Ulangi" dan "Acak ulang soal". Nilai tampil sebagai bintang
+   (misalnya 3 bintang bila >= 85) dan hati/XP. Hasil tersimpan di localStorage.
+6. MENU "SOAL URAIAN": tampil daftar 10 soal; tombol Cetak. Mode Guru
+   (dilindungi PIN sederhana yang bisa diubah) menampilkan kunci dan
+   pedoman skor.
+7. MENU CETAK (satu pusat cetak): pilih mapel > bab > sub bab (bisa pilih
+   beberapa), lalu pilih jenis: (a) Materi Lengkap, (b) Soal Pilihan Ganda
+   (opsi: dengan/ tanpa kunci), (c) Soal Uraian (opsi: dengan/tanpa kunci).
+   Kolom identitas siswa (Nama, Kelas, Tanggal) di kepala lembar soal.
+   Pratinjau halaman sebelum cetak.
+8. PENCARIAN materi/kosakata, MODE GELAP/TERANG, UKURAN HURUF layar (tidak
+   memengaruhi ukuran cetak).
+9. Aplikasi bisa dipakai offline setelah dimuat (PWA bila memungkinkan).
+
+--------------------------------------------------------------------------------
+BAGIAN 9. TEMA VISUAL (GAYA GAME BLOK PIXEL, ORISINAL)
+--------------------------------------------------------------------------------
+- Latar: tekstur pola blok tanah/rumput/batu buatan sendiri dengan CSS atau
+  pola pixel kecil (tanpa gambar berhak cipta), langit gradasi siang hari,
+  awan kotak. Konten bacaan tampil di "papan/kertas" berwarna terang di atas
+  latar agar terbaca jelas.
+- Tombol: blok 3D pipih bergaya pixel (garis tepi tebal, bayangan bawah,
+  efek tekan), warna abu batu dengan sorot saat hover/fokus.
+- Font tampilan menu/judul: font pixel Google Fonts (misalnya "Press Start 2P"
+  atau "Silkscreen" untuk judul saja). Teks bacaan memakai font yang mudah
+  dibaca anak (misalnya "Nunito" atau sejenis) dengan ukuran besar.
+- Elemen game: hotbar (pilihan sub bab), bar XP (progres), ikon hati (nyawa/
+  skor), ikon peti/harta (hadiah akhir kuis), lencana bintang. Gunakan
+  ikon pixel sederhana buatan sendiri (SVG/CSS).
+- Efek suara opsional (bunyi klik sederhana, bisa dimatikan; gunakan suara
+  bebas lisensi atau Web Audio buatan sendiri).
+- Aksesibilitas: kontras tinggi, ukuran sentuh minimal 44 px, bisa dioperasikan
+  dengan keyboard, tidak bergantung pada warna saja.
+- Responsif: prioritas tampilan HP portrait, lalu tablet, lalu desktop.
+
+--------------------------------------------------------------------------------
+BAGIAN 10. SPESIFIKASI CETAK (PENTING, KETAT)
+--------------------------------------------------------------------------------
+- Ukuran kertas: A4 (210 x 297 mm), orientasi potret.
+  @page { size: A4 portrait; margin: 20mm 15mm 20mm 20mm; }
+- Font: "Times New Roman", Times, serif; ukuran 11 pt untuk seluruh isi
+  (judul bab/sub bab boleh bold, ukuran maksimal 13 pt untuk judul utama).
+  Spasi baris 1,15 sampai 1,25. Rata kiri-kanan (justify) untuk paragraf.
+- Mode cetak harus MEMATIKAN tema game: latar putih polos, tanpa tekstur
+  atau bayangan, teks hitam, tabel dengan garis tipis hitam, hemat tinta.
+- Tabel: border 1 px hitam, header dengan latar abu sangat muda, jangan
+  terpotong di tengah baris (break-inside: avoid).
+- Gambar: lebar maksimal 100% area cetak, caption di bawah, jangan terpotong
+  antar halaman (break-inside: avoid). Gambar cetak harus tajam.
+- Header/footer cetak: nama mapel, bab, nomor halaman ("Halaman X dari Y"
+  bila memungkinkan dengan CSS counter), serta identitas aplikasi kecil.
+- Soal PG cetak: nomor, soal, pilihan A-D (satu baris per pilihan), lembar
+  jawaban/kunci (bila dipilih) di halaman terpisah di akhir.
+- Soal uraian cetak: nomor, soal, lalu garis jawaban.
+- Gunakan page-break yang rapi: tiap sub bab dimulai di halaman baru untuk
+  Materi Lengkap; judul tidak boleh "yatim" di akhir halaman.
+- Implementasi: halaman khusus /cetak yang merender dokumen bersih lalu
+  memanggil window.print(), dengan CSS @media print. Tampilkan juga tombol
+  "Simpan sebagai PDF" (arahkan memakai dialog cetak browser) dan pastikan
+  pengaturan margin default tidak merusak tata letak.
+- Wajib uji: cetak/pratinjau PDF contoh satu sub bab di tiap jenis (materi,
+  PG, uraian) dan pastikan semua teks 11 pt TNR dan tidak ada elemen yang
+  terpotong.
+
+--------------------------------------------------------------------------------
+BAGIAN 11. ARSITEKTUR TEKNIS DAN SKEMA DATA
+--------------------------------------------------------------------------------
+- Stack: React + Vite + TypeScript, Tailwind atau CSS biasa, React Router.
+  Tanpa backend; semua data statis dalam berkas JSON di /src/data/.
+- Struktur folder:
+  /src/data/<mapel>/<bab>/<subbab>.json
+  /src/data/kurikulum.json (peta mapel > bab > sub bab > CP > ATP)
+  /public/images/<mapel>/<bab>/...
+  /CATATAN_VERIFIKASI.md, /scripts/generate-images.mjs
+- Skema satu sub bab (contoh bentuk):
+  {
+    "mapel": "...", "babNo": 0, "babJudul": "...", "subBabNo": 0,
+    "subBabJudul": "...", "verifikasi": true,
+    "cp": ["..."], "atp": ["..."],
+    "sumber": [{"jenis":"buku","judul":"...","penerbit":"...","tahun":0,
+                "halaman":"...","url":"..."}],
+    "materi": [ {"tipe":"paragraf|daftar|tabel|gambar|kotakFakta|rumus",
+                 "isi": "..."} ],
+    "pilgan": [ {"id":"","indikator":"","soal":"","pilihan":{"A":"","B":"",
+                 "C":"","D":""},"kunci":"A","pembahasan":"",
+                 "level":"mudah|sedang|sulit"} ],
+    "uraian": [ {"id":"","indikator":"","soal":"","skor":0,
+                 "kunci":"","pedoman":""} ],
+    "gambar": [ {"file":"","caption":"","alt":"","prompt":"",
+                 "model":"","dibuatAI":true,"statusCek":"ok"} ]
+  }
+- Muat data secara lazy per sub bab agar aplikasi ringan.
+- Buat skrip validasi (scripts/validate-data.mjs) yang dijalankan sebelum
+  build dan gagal bila aturan di BAGIAN 12 dilanggar.
+- Jangan menaruh kunci API di kode klien. Aplikasi tidak memerlukan API
+  eksternal saat dipakai siswa.
+
+--------------------------------------------------------------------------------
+BAGIAN 12. PEMERIKSAAN MUTU OTOMATIS (JALANKAN DAN LAPORKAN)
+--------------------------------------------------------------------------------
+Skrip validasi harus memeriksa tiap sub bab:
+[ ] Jumlah PG = 20; setiap soal punya 4 pilihan dan kunci A/B/C/D valid.
+[ ] Sebaran kunci tiap sub bab: tiap huruf antara 3 dan 7 soal.
+[ ] Jumlah uraian = 10; total skor = 100.
+[ ] Tidak ada soal duplikat (kemiripan teks tinggi ditandai).
+[ ] Setiap sub bab punya sumber, CP, ATP, rangkuman, dan minimal 1 gambar
+    (atau catatan alasan).
+[ ] Setiap gambar punya prompt, caption, alt, model, status cek; berkas ada;
+    tidak ada teks acak di dalam gambar; tidak ada gambar AI untuk matematika/
+    peta/lambang/aksara yang tidak terverifikasi.
+[ ] Tidak ada teks "lorem ipsum", "TODO", atau data "CONTOH" tersisa.
+[ ] Panjang paragraf wajar untuk kelas 8.
+[ ] Setiap sub bab punya kotak Pengertian, minimal 3 Contoh, dan kotak
+    Hafalkan; minimal 6 dari 10 uraian berbentuk "tulis kembali" yang
+    jawabannya ada di materi.
+[ ] Setiap sub bab punya naskah suara pengantar di suara.json beserta berkas
+    audio jadi (atau keterangan alasan bila belum), dengan satu suara yang konsisten
+    dan ekspresif sesuai BAGIAN 16.0.
+[ ] Setiap sub bab mencatat rujukan modul pendamping Porong (judul, halaman)
+    atau keterangan "belum tersedia"; urutan bab sesuai BAGIAN 3.5.
+[ ] Uji Mode Ujian: keluar fullscreen, pindah tab, refresh, tombol Back,
+    salin/tempel, dan pintasan keyboard semuanya tertangani dan tercatat.
+Laporkan hasil dalam tabel ringkas per bab. Perbaiki semua kegagalan sebelum
+melanjutkan.
+
+--------------------------------------------------------------------------------
+BAGIAN 15. MODE UJIAN AMAN (PILIHAN GANDA DI DALAM APLIKASI)
+--------------------------------------------------------------------------------
+Tujuan: siswa tidak keluar dari halaman ujian sebelum selesai dan tidak memakai
+AI atau sumber lain. JUJUR kepada pengguna: web biasa TIDAK bisa mengunci
+perangkat 100%. Karena itu bangun pengamanan berlapis di bawah ini, lalu
+jelaskan batasnya di layar "Tentang Mode Ujian" dan di akhir laporan.
+
+15.1 Pengamanan di dalam web (wajib dibuat semua)
+a. Layar penuh wajib: sebelum soal tampil, minta masuk fullscreen
+   (Fullscreen API). Jika keluar fullscreen, ujian langsung dijeda,
+   layar ditutup overlay, dan dihitung 1 pelanggaran.
+b. Deteksi keluar halaman: pantau visibilitychange, window blur/focus,
+   pagehide, dan perubahan ukuran jendela (split-screen/floating window).
+   Setiap kejadian = pelanggaran + tercatat (waktu, jenis).
+c. Penghitung pelanggaran bertingkat: pelanggaran 1 = peringatan keras +
+   jeda; pelanggaran 2 = peringatan terakhir; pelanggaran 3 = ujian
+   DIKUNCI dan dikumpulkan otomatis dengan tanda "dihentikan karena
+   pelanggaran". Batas bisa diubah guru.
+d. Cegah keluar tidak sengaja: beforeunload, kunci tombol Back (jebakan
+   history/popstate), nonaktifkan refresh gesture bila mungkin
+   (overscroll-behavior: none), dan tampilkan konfirmasi sebelum "Selesai".
+e. Sesi tahan refresh: jawaban, nomor soal, sisa waktu, dan jumlah
+   pelanggaran disimpan terus di localStorage. Jika halaman dimuat ulang atau
+   ditutup lalu dibuka lagi, siswa DIPAKSA kembali ke ujian yang belum selesai
+   (tidak bisa ke menu lain sebelum selesai atau dibuka kunci oleh guru).
+   Waktu tetap berjalan; tidak bisa direset dengan refresh.
+f. Anti salin/AI: blokir klik kanan, seleksi teks, salin/potong/tempel,
+   drag, pintasan (Ctrl/Cmd+C, V, X, A, P, S, U, F, Ctrl+Shift+I, F12),
+   long-press menu di HP, dan fitur Google Lens/"Circle to Search" sebisanya
+   (user-select: none, -webkit-touch-callout: none). Tampilkan watermark
+   ringan berisi nama siswa + waktu agar tangkapan layar terlacak.
+   Soal dirender sebagai teks biasa (bukan gambar) agar tetap mudah dibaca.
+g. Anti-bantuan lain: acak urutan soal dan pilihan tiap siswa, soal tampil
+   satu per satu, tidak ada tombol "kembali ke materi" di dalam ujian,
+   tidak ada tautan keluar, tidak ada fitur AI/chatbot di dalam aplikasi,
+   dan kunci jawaban TIDAK dimuat ke memori halaman selama ujian berjalan
+   (jawaban hanya diperiksa saat "Selesai"; pembahasan baru dibuka setelah
+   dikumpulkan).
+h. Deteksi perilaku mencurigakan: waktu jawab tidak wajar (terlalu cepat
+   di semua soal), pola menempel, perubahan fokus berulang. Tandai di laporan
+   guru, jangan menuduh langsung.
+i. Layar Pembuka Ujian: instruksi suara + teks (nama siswa, aturan, tombol
+   "Saya siap"), dan layar Hasil dengan laporan pelanggaran.
+j. Buka kunci oleh guru: PIN guru (bisa diganti) untuk melanjutkan ujian
+   yang terkunci, memberi kesempatan ulang, atau menghentikan ujian.
+k. Laporan guru: daftar sesi (nama, mapel, sub bab, skor, waktu, jumlah dan
+   jenis pelanggaran), dapat dicetak A4 TNR 11 dan diekspor CSV.
+
+15.2 Batas teknis yang WAJIB kamu jelaskan ke pengguna (jangan disembunyikan)
+- Browser tidak dapat memblokir tombol Home, notifikasi, kamera, atau
+  perangkat lain yang dipakai siswa (HP kedua, buku, orang lain).
+- Kunci jawaban yang dikirim ke browser dapat dibaca orang yang mahir
+  teknis lewat alat pengembang. Mitigasi yang kamu buat: kunci dimuat
+  setelah "Selesai", disimpan terpisah, dan tidak ada di DOM selama ujian.
+  Untuk keamanan penuh, sediakan OPSI backend ringan (misalnya Firebase atau
+  Cloud Run + Firestore) tempat kunci disimpan di server dan penilaian
+  dilakukan di server. Buat sebagai mode opsional dan tulis langkah
+  pemasangannya.
+- Untuk penguncian sungguhan di perangkat sekolah, tulis rekomendasi
+  tambahan di halaman bantuan guru: Screen Pinning (Android), Guided
+  Access (iPad/iPhone), mode kiosk Chrome/Chromebook, atau Safe Exam
+  Browser, serta menjalankan ujian di bawah pengawasan guru.
+- Dilarang memakai cara berbahaya: jangan memasang malware, keylogger,
+  pelacak tersembunyi, atau mengakses file/kamera/mikrofon siswa tanpa
+  izin. Semua pemantauan hanya sebatas yang terjadi di halaman aplikasi,
+  dan siswa/orang tua diberi tahu aturannya di Layar Pembuka Ujian.
+
+--------------------------------------------------------------------------------
+BAGIAN 16. PEMANDU SUARA (VOICE DUBBING) "MAUPINTAR"
+--------------------------------------------------------------------------------
+Nama pemandu: "MauPintar" (jadikan konstanta NAMA_PEMANDU di satu berkas
+konfigurasi agar mudah diganti). Ia berbicara ramah, menyemangati, dan memakai
+Bahasa Indonesia sederhana untuk siswa usia 13-14 tahun.
+
+16.0 KARAKTER SUARA (KEPUTUSAN PEMILIK PROYEK)
+- Suara MauPintar adalah suara ANAK LAKI-LAKI USIA SEKITAR 10 TAHUN yang
+  EKSPRESIF, hidup, dan penuh semangat, BUKAN suara datar/kaku seperti robot
+  pembaca teks. Ia seperti kakak kelas kecil yang antusias mengajak teman
+  belajar.
+- Ciri bicara: nada naik-turun alami, jeda singkat sebelum hal penting,
+  penekanan pada kata kunci, tawa kecil/seruan ringan yang wajar ("Wah!",
+  "Hebat!", "Ayo, coba lagi!"), tempo sedang yang mudah diikuti, bukan
+  berteriak, bukan dibuat-buat, dan tetap jelas saat membaca istilah.
+- Emosi disesuaikan konteks: ceria saat sambutan, penasaran saat pertanyaan
+  pemantik, tenang dan jelas saat definisi/Hafalkan, bersemangat saat pujian,
+  lembut dan menyemangati saat salah/pelanggaran. Tulis naskah suara dengan
+  tanda ekspresi (jeda, tekanan, emosi) per kalimat agar mesin suara
+  membacakannya hidup.
+- Aturan keselamatan: suara dibuat secara sintetis dari suara model yang
+  tersedia, atau dari rekaman anak yang ORANG TUANYA menyetujui tertulis.
+  JANGAN meniru/mengkloning suara anak tertentu atau orang nyata tanpa izin.
+16.1 Mulai otomatis dengan benar
+- Browser memblokir suara otomatis sebelum ada sentuhan/klik. Karena itu
+  buat LAYAR SAMBUTAN "Ketuk untuk Mulai Petualangan!". Begitu siswa mengetuk,
+  suara langsung menyala dan memandu tanpa perlu menekan tombol lain.
+  Jelaskan batasan ini kepada pengguna; jangan menjanjikan suara muncul
+  sebelum ketukan pertama.
+16.2 Teknologi suara (UTAMA: AUDIO JADI, BUKAN SUARA BAWAAN BROWSER)
+- Suara bawaan browser (speechSynthesis) tidak bisa menghasilkan suara anak
+  laki-laki yang ekspresif secara andal, jadi HANYA dipakai sebagai cadangan.
+- Jalur utama: buat berkas audio dengan Gemini TTS (model text-to-speech
+  Gemini yang tersedia di AI Studio/Gemini API; cek nama model terbaru dan
+  catat di README.md). Gunakan instruksi gaya (style prompt) di setiap
+  permintaan, misalnya: "Bacakan dalam Bahasa Indonesia dengan suara anak
+  laki-laki sekitar 10 tahun, ekspresif, ceria, antusias, nada naik-turun
+  alami, jeda wajar, jelas dan tidak kaku." Pilih satu suara dasar yang
+  paling mendekati karakter anak laki-laki, uji beberapa pilihan suara,
+  lalu KUNCI satu suara yang sama untuk seluruh aplikasi agar konsisten.
+- Audio dibuat saat PEMBUATAN KONTEN lewat skrip scripts/generate-audio.mjs
+  (kunci API tidak boleh ada di kode klien), disimpan sebagai berkas statis
+  di /public/audio/ (mp3/ogg/wav, mono, ukuran ringan), dan dimuat per
+  sub bab secara lazy. Skrip harus bisa dilanjutkan bila terhenti dan
+  mencatat kegagalan di CATATAN_VERIFIKASI.md.
+- Pecah naskah menjadi potongan pendek (1-3 kalimat) per berkas supaya
+  ekspresinya terjaga, mudah dilompati/diulang, dan sorotan subtitle bisa
+  sinkron.
+- Cakupan audio jadi: sambutan, Cara Belajar, panduan per layar, pengantar
+  tiap sub bab, pembacaan Pengertian + Contoh + Hafalkan tiap sub bab,
+  aturan ujian, peringatan, dan pujian hasil. Untuk bagian yang terlalu
+  banyak (penjelasan panjang), gunakan cadangan speechSynthesis atau
+  buat audionya bila kuota cukup, dan laporkan cakupannya di LAPORAN
+  KELENGKAPAN.
+- Cadangan: jika audio gagal dimuat atau tidak tersedia, pakai speechSynthesis
+  id-ID (rate 0,9, pitch lebih tinggi) atau tampilkan subtitle saja.
+- Opsi terbaik bila ingin suara anak sungguhan: rekam anak laki-laki usia 10
+  tahun dengan IZIN TERTULIS orang tua, ikuti naskah ekspresif di 16.3, lalu
+  letakkan berkas di /public/audio/ dengan nama yang sama. Sediakan
+  panduan perekaman singkat di halaman bantuan.
+- Teks pemandu SELALU ditampilkan juga di gelembung percakapan (subtitle)
+  agar anak yang tidak mendengar tetap bisa membaca, dan teks yang sedang
+  dibaca disorot.
+16.3 Naskah suara yang harus dibuat (simpan di /src/data/suara.json)
+a. Sambutan: salam, perkenalan MauPintar, cara memakai aplikasi singkat.
+b. Cara Belajar (panduan inti metode pemilik proyek), kira-kira berisi:
+   1) Baca materi pelan-pelan, dengarkan penjelasan.
+   2) Hafalkan kotak "Hafalkan" sedikit demi sedikit.
+   3) Tutup materi, tulis ulang dengan kata-katamu di soal uraian.
+   4) Cocokkan dengan materi, perbaiki bagian yang lupa.
+   5) Kerjakan pilihan ganda dengan jujur, tanpa bantuan AI atau buku.
+   6) Ulangi sampai percaya diri; semangat!
+c. Per layar: panduan singkat otomatis tiap pindah layar (pilih mapel,
+   pilih bab, halaman materi, awal ujian, hasil).
+d. Per sub bab: pengantar suara 2-4 kalimat dan tombol "Bacakan materi"
+   yang membacakan Pengertian, Contoh, dan Hafalkan (opsional seluruh materi).
+e. Pengaman ujian: aturan ujian dibacakan sebelum mulai; peringatan suara
+   singkat saat pelanggaran ("Ayo kembali ke ujian, ya").
+f. Hasil: pujian sesuai skor dan saran belajar berikutnya.
+16.4 Kontrol suara
+- Tombol selalu ada: Putar/Jeda, Ulangi, Lewati, kecepatan (lambat/normal),
+  suara hidup/mati, dan pilihan "Pemandu Aktif/Tidak" tersimpan di
+  pengaturan. Suara tidak boleh bertumpuk (batalkan antrean sebelum
+  memutar yang baru).
+- Saat siswa mengerjakan soal ujian, MauPintar TIDAK membacakan soal atau
+  pilihan jawaban (agar tidak membocorkan/membantu); hanya aturan dan
+  penyemangat umum.
+- Hormati preferensi sistem (volume, mode senyap), dan jangan berbicara
+  saat dokumen sedang dicetak.
+
+--------------------------------------------------------------------------------
+BAGIAN 17. PAKET BELAJAR HAFALAN (CETAK MATERI + URAIAN)
+--------------------------------------------------------------------------------
+Di MENU CETAK sediakan pilihan tambahan "Paket Belajar Hafalan" yang bisa
+dipilih per sub bab, per bab, atau seluruh bab dalam satu mapel:
+- Urutan dokumen: Sampul bab > Peta Bab > untuk tiap sub bab berurutan:
+  Materi (Pengertian, Contoh, Penjelasan, Tabel, Gambar, Hafalkan, Rangkuman)
+  lalu 10 Soal Uraian sub bab tersebut. Di akhir bab: gabungan uraian bila
+  guru ingin (opsi centang).
+- Opsi: sertakan kunci uraian (untuk guru) di halaman terpisah di akhir.
+- Opsi lembar "Tulis Ulang Materi": halaman bergaris kosong dengan judul
+  sub bab dan daftar kata kunci di atasnya untuk latihan menulis ulang.
+- Tampilan cetak tetap A4, Times New Roman 11 pt (BAGIAN 10). Uraian dan
+  materi harus bisa dicetak dari dalam halaman bab maupun dari menu Cetak.
+
+--------------------------------------------------------------------------------
+BAGIAN 13. DAFTAR KEPUTUSAN AWAL (JANGAN DITANYAKAN; PAKAI ASUMSI BAWAAN BAGIAN 0.1)
+--------------------------------------------------------------------------------
+Bagian ini hanya daftar keputusan yang sudah dijawab oleh asumsi bawaan di
+BAGIAN 0.1. JANGAN bertanya ke pengguna. Jika pengguna memberi jawaban
+berbeda secara tertulis di chat, jawaban pengguna mengalahkan asumsi bawaan.
+Daftar keputusan:
+1. Agama mana yang dibuat lebih dulu untuk mapel Pendidikan Agama?
+2. Apakah Bahasa Inggris dan Bahasa Jawa dimasukkan? (Bahasa Jawa disarankan.)
+3. Apakah ada PDF buku siswa yang akan diunggah? Mapel mana saja?
+4. Apakah sekolah memakai buku penerbit tertentu selain buku Kemendikbud?
+5. Berapa kisaran jumlah bab per mapel pada semester genap menurut buku
+   pegangan sekolah (agar pemetaan Tahap 1 bisa dicocokkan)?
+6. Siswa memakai perangkat apa (HP Android, iPhone/iPad, Chromebook, laptop)?
+   Jawaban ini menentukan cara pengamanan ujian yang paling efektif.
+7. Apakah ujian diawasi guru di kelas, atau dikerjakan di rumah?
+8. Apakah ingin laporan ujian hanya di perangkat (tanpa server), atau memakai
+   server ringan agar guru bisa melihat semua hasil siswa?
+9. Apakah "MauPintar" nama pemandu suara yang dimaksud? Jika bukan, minta
+   nama yang diinginkan.
+Gunakan asumsi bawaan untuk semua butir di atas, lalu langsung mulai TAHAP 0.
+
+--------------------------------------------------------------------------------
+BAGIAN 14. FORMAT KELUARAN SETIAP LANGKAH
+--------------------------------------------------------------------------------
+- Awali dengan ringkasan singkat apa yang baru dikerjakan.
+- Sebutkan berkas yang dibuat/diubah.
+- Tampilkan hasil pemeriksaan mutu (BAGIAN 12).
+- Sebutkan hal yang belum terverifikasi atau butuh keputusan pengguna.
+- Akhiri dengan langkah yang SEDANG/AKAN otomatis dikerjakan berikutnya
+  (bukan meminta persetujuan), kecuali sudah mencapai LAPORAN KELENGKAPAN.
+
+--------------------------------------------------------------------------------
+BAGIAN 18. PENYESUAIAN KHUSUS KELAS 8 (SMP/MTs, FASE D)
+--------------------------------------------------------------------------------
+Bagian ini menyesuaikan seluruh aturan di atas dengan jenjang ini. Bila ada
+bentrok, bagian ini menang untuk hal bahasa, kedalaman materi, jenis soal,
+dan tampilan; tidak mengubah aturan keselamatan, kejujuran sumber, dan cetak.
+- Cakupan: HANYA materi kelas 8 semester genap. Jangan mengambil materi
+  kelas lain, dan jangan menyalin materi dari kelas lain tanpa menyesuaikan.
+  Pemetaan buku, CP/ATP, dan modul pendamping Porong khusus kelas ini.
+- Profil: siswa SMP/MTs usia 13-14 tahun; bahasa boleh lebih formal tetapi
+  tetap jelas, tidak kekanak-kanakan.
+- Bahasa: paragraf 4-6 kalimat, istilah ilmiah/teknis digunakan dengan
+  definisi jelas; kosakata/istilah masuk tabel; rumus dan langkah ditulis
+  rapi (ejaan baku, simbol benar).
+- Materi: lebih mendalam sesuai buku, ATP, dan modul pendamping. Pada
+  Pengertian dan Contoh tambahkan "Penerapan dalam kehidupan" dan, bila
+  cocok, kaitan antar konsep. Informatika: contoh algoritma/pseudokode
+  sederhana yang aman; jangan membuat kode berbahaya.
+- Konteks lokal: boleh membahas fakta sosial/ekonomi/lingkungan Sidoarjo
+  dan Porong secara netral, ilmiah, dan bersumber resmi (misalnya industri,
+  sungai/delta, mitigasi bencana), tanpa gambaran yang menakutkan.
+- Soal PG: gunakan stimulus (teks, tabel, grafik, gambar, kasus) pada
+  sebagian soal dan penalaran bertingkat sesuai komposisi BAGIAN 7.1. Soal
+  hitungan harus punya satu jawaban pasti dan pembahasan langkah.
+- Soal uraian: tulis ulang konsep, jelaskan alasan/sebab-akibat, hitung dengan
+  langkah, analisis kasus singkat; pedoman penskoran rinci per langkah.
+- Gambar: ilustrasi/diagram semi-realistis dan bersih; label, angka, dan
+  keterangan lewat HTML. Diagram sains/geografi yang penting benar-benar
+  diverifikasi, jika ragu pakai tabel/skema HTML.
+- Tampilan: tema game blok tetap dipakai, tetapi nada kata-kata di antarmuka
+  lebih dewasa dan huruf ukuran sedang; pemandu MauPintar tetap dipakai
+  dengan nada lebih tenang dan tetap ekspresif sesuai keputusan pemilik.
+- Kelas 9: tambahkan tanda "Persiapan Asesmen Akhir Jenjang" hanya bila
+  selaras CP/ATP dan buku; jangan menambah materi di luar kurikulum.
+
+Catatan urutan: BAGIAN 15, 16, 17, 18 ditempatkan sebelum BAGIAN 13 hanya demi
+kemudahan baca; semuanya wajib dilaksanakan.
+
+MULAI SEKARANG: terapkan BAGIAN 0 (tanpa bertanya), kerjakan TAHAP 0 sampai
+TAHAP 4 secara berurutan, dan akhiri dengan LAPORAN KELENGKAPAN.
+================================================================================

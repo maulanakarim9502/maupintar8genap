@@ -1,0 +1,521 @@
+{
+  "id": "pancasila-5-2",
+  "mapel": "pancasila",
+  "mapelNama": "Pendidikan Pancasila",
+  "babNo": 5,
+  "babJudul": "Merawat Keutuhan Bangsa dan Negaraku",
+  "subBabNo": 2,
+  "subBabJudul": "Pelaksanaan Wawasan Nusantara dan Tantangan Keutuhan NKRI",
+  "verifikasi": false,
+  "modulPorong": "Modul pendamping Porong: belum tersedia (mengacu Buku Siswa Pendidikan Pancasila SMP/MTs Kelas VIII SIBI Kemendikbudristek 2023)",
+  "cp": [
+    "Memahami pelaksanaan Wawasan Nusantara dalam bidang politik, ekonomi, sosial budaya, dan pertahanan keamanan.",
+    "Mengidentifikasi tantangan internal dan eksternal keutuhan NKRI serta menunjukkan perilaku aktif menjaga persatuan di lingkungan sekolah, masyarakat, dan dunia digital."
+  ],
+  "atp": [
+    "Menjelaskan empat perwujudan Wawasan Nusantara (kesatuan politik, ekonomi, sosial budaya, dan hankam).",
+    "Membedakan faktor pendorong dan tantangan (internal maupun eksternal) pelaksanaan Wawasan Nusantara.",
+    "Menunjukkan contoh nyata partisipasi pelajar SMP dalam menjaga keutuhan bangsa dan negara."
+  ],
+  "kataKunci": [
+    {
+      "istilah": "Kesatuan Politik",
+      "arti": "Seluruh wilayah Nusantara dengan segala isinya merupakan satu kesatuan hukum, falsafah Pancasila, dan pemerintahan NKRI.",
+      "contohKalimat": "Pemilihan umum yang damai dan jujur memperkuat kesatuan politik Indonesia."
+    },
+    {
+      "istilah": "Kesatuan Ekonomi",
+      "arti": "Kekayaan alam Nusantara adalah modal bersama bangsa dengan pembangunan yang adil dan merata di semua daerah.",
+      "contohKalimat": "Distribusi hasil tambak Sidoarjo ke daerah lain mencerminkan kesatuan ekonomi nasional."
+    },
+    {
+      "istilah": "Deklarasi Djuanda",
+      "arti": "Pernyataan pemerintah RI tanggal 13 Desember 1957 yang menegaskan laut di antara pulau-pulau Indonesia adalah pemersatu, bukan pemisah.",
+      "contohKalimat": "Deklarasi Djuanda menjadi tonggak lahirnya konsep negara kepulauan Indonesia."
+    },
+    {
+      "istilah": "Bela Negara",
+      "arti": "Sikap dan perilaku warga negara yang dijiwai kecintaan kepada NKRI berdasarkan Pancasila dan UUD 1945.",
+      "contohKalimat": "Belajar dengan tekun dan jujur adalah wujud bela negara bagi pelajar SMP."
+    },
+    {
+      "istilah": "Disintegrasi",
+      "arti": "Keadaan terpecah-belah atau hilangnya persatuan dalam suatu bangsa dan negara.",
+      "contohKalimat": "Penyebaran hoaks bermuatan SARA dapat memicu disintegrasi bangsa."
+    }
+  ],
+  "pemantik": [
+    "Mengapa laut di antara Pulau Jawa, Madura, Kalimantan, dan pulau lainnya disebut penghubung, bukan pemisah?",
+    "Bagaimana kabar bohong (hoaks) di media sosial bisa mengancam persatuan bangsa?",
+    "Apa bentuk bela negara paling sederhana yang bisa kamu lakukan hari ini di sekolah?"
+  ],
+  "pengertian": {
+    "istilah": "Pelaksanaan Wawasan Nusantara",
+    "definisi": "Pelaksanaan Wawasan Nusantara adalah penerapan cara pandang bangsa Indonesia sebagai satu kesatuan utuh (poleksosbudhankam: politik, ekonomi, sosial budaya, dan pertahanan keamanan) dalam kehidupan berbangsa dan bernegara demi merawat keutuhan NKRI.",
+    "contoh": [
+      "Kesatuan sosial budaya: siswa SMP di Porong berteman rukun tanpa membeda-bedakan suku, agama, atau latar belakang ekonomi.",
+      "Kesatuan ekonomi: kerja sama pemasaran produk lokal Sidoarjo (kerupuk udang, tas kulit Tanggulangin) ke seluruh provinsi Indonesia.",
+      "Kesatuan hankam: partisipasi warga dalam siskamling/ronda malam dan kepatuhan pelajar terhadap tata tertib serta hukum."
+    ],
+    "penerapan": "Pelajar menerapkan Wawasan Nusantara melalui upacara bendera yang khidmat, antikekerasan/antiperundungan, saring sebelum sharing di media sosial, bangga produk dalam negeri, serta kegiatan Pramuka dan Paskibra.",
+    "kaitanKonsep": "Melanjutkan konsep dasar Wawasan Nusantara di Sub-bab 5.1 dan terkait dengan materi konflik & integrasi sosial pada IPS Sub-bab 3.2."
+  },
+  "materi": [
+    {
+      "tipe": "subjudul",
+      "judul": "1. Empat Perwujudan Wawasan Nusantara (Poleksosbudhankam)"
+    },
+    {
+      "tipe": "tabel",
+      "judul": "Implementasi Wawasan Nusantara di Empat Bidang",
+      "header": ["Bidang", "Makna Kesatuan", "Contoh Pelaksanaan"],
+      "rows": [
+        ["Politik", "Satu wilayah, satu hukum nasional, satu dasar negara Pancasila & UUD 1945.", "Menjaga pemilu jujur dan adil, menaati hukum, musyawarah pemilihan ketua OSIS."],
+        ["Ekonomi", "Kekayaan Nusantara dikelola bersama secara merata dan berkeadilan.", "Program BBM satu harga, pembangunan tol/pelabuhan, mendukung UMKM lokal Sidoarjo."],
+        ["Sosial Budaya", "Masyarakat beragam namun satu bangsa dengan budaya serasi dan saling menghargai.", "Toleransi antarumat beragama, gotong royong, melestarikan bahasa & seni daerah."],
+        ["Pertahanan & Keamanan (Hankam)", "Ancaman terhadap satu pulau/daerah adalah ancaman terhadap seluruh NKRI.", "Sistem pertahanan keamanan rakyat semesta (Sishankamrata), TNI-Polri bersama warga menjaga keamanan."]
+      ]
+    },
+    {
+      "tipe": "subjudul",
+      "judul": "2. Tonggak Sejarah: Deklarasi Djuanda (13 Desember 1957)"
+    },
+    {
+      "tipe": "paragraf",
+      "isi": "Sebelum tahun 1957, aturan kolonial Belanda (TZMKO 1939) hanya mengakui laut wilayah selebar 3 mil dari pantai tiap pulau, sehingga laut di antara pulau-pulau Indonesia menjadi perairan bebas. Melalui Deklarasi Djuanda 13 Desember 1957 (dicetuskan Perdana Menteri Ir. Djuanda Kartawidjaja), Indonesia menyatakan seluruh laut di antara pulau-pulau merupakan satu kesatuan wilayah NKRI. Prinsip negara kepulauan ini diakui dunia dalam UNCLOS 1982."
+    },
+    {
+      "tipe": "subjudul",
+      "judul": "3. Tantangan Internal dan Eksternal Keutuhan NKRI"
+    },
+    {
+      "tipe": "daftar",
+      "judul": "Tantangan yang Harus Diwaspadai",
+      "items": [
+        "Tantangan Internal (dari dalam negeri): penyebaran hoaks dan ujaran kebencian SARA, korupsi, ketimpangan pembangunan antardaerah, sikap intoleran, tawuran pelajar, serta perundungan (bullying).",
+        "Tantangan Eksternal (dari luar negeri): pencurian ikan (illegal fishing) di perairan Indonesia, penyelundupan narkoba, serangan siber (cyber attack), serta pengaruh budaya asing yang tidak sesuai Pancasila."
+      ]
+    },
+    {
+      "tipe": "kotakFakta",
+      "judul": "Peran Nyata Pelajar Merawat Keutuhan NKRI (Pasal 27 ayat 3 & Pasal 30 ayat 1 UUD 1945)",
+      "isi": "1) Belajar giat dan jujur agar menjadi generasi cerdas. 2) Mengikuti upacara bendera dengan tertib dan hafal lagu nasional. 3) Menolak hoaks, cyberbullying, dan ujaran SARA di media sosial. 4) Aktif di kegiatan positif (Pramuka, PMR, OSIS, kerja bakti). 5) Menjaga kelestarian lingkungan sekitar seperti Sungai Porong dan kebersihan sekolah."
+    }
+  ],
+  "hafalkan": [
+    "4 bidang pelaksanaan Wawasan Nusantara: Politik, Ekonomi, Sosial Budaya, dan Pertahanan Keamanan (Poleksosbudhankam).",
+    "Deklarasi Djuanda: 13 Desember 1957 (laut sebagai pemersatu, bukan pemisah); diakui internasional melalui UNCLOS 1982.",
+    "Setiap tanggal 13 Desember diperingati sebagai Hari Nusantara.",
+    "Pasal 27 ayat (3) UUD 1945: Setiap warga negara berhak dan wajib ikut serta dalam upaya pembelaan negara."
+  ],
+  "tahukahKamu": "Berkat Deklarasi Djuanda 1957, luas wilayah Indonesia bertambah drastis sekitar 2,5 kali lipat dari ±2 juta km² menjadi ±5,1 juta km² (gabungan daratan dan lautan), menjadikan Indonesia negara kepulauan terbesar di dunia!",
+  "rangkuman": [
+    "Pelaksanaan Wawasan Nusantara diwujudkan secara terpadu di bidang politik, ekonomi, sosial budaya, serta pertahanan dan keamanan.",
+    "Deklarasi Djuanda 13 Desember 1957 menegaskan prinsip negara kepulauan yang kemudian diakui PBB dalam UNCLOS 1982.",
+    "Menjaga keutuhan NKRI bukan hanya tugas TNI-Polri, melainkan hak dan kewajiban seluruh warga negara termasuk pelajar SMP."
+  ],
+  "sumber": [
+    {
+      "jenis": "buku",
+      "judul": "Pendidikan Pancasila untuk SMP/MTs Kelas VIII",
+      "penulis": "Muhammad Sapei, Trezadigjaya, dan Prayogo",
+      "penerbit": "Pusat Perbukuan, BSKAP, Kemendikbudristek",
+      "tahun": 2023,
+      "halaman": "136–150 (estimasi Bab 5 bagian B–C)",
+      "url": "https://buku.kemdikbud.go.id"
+    },
+    {
+      "jenis": "regulasi",
+      "judul": "UUD NRI Tahun 1945 Pasal 25A, Pasal 27 ayat (3), dan Pasal 30 ayat (1)",
+      "penerbit": "Sekretariat Negara RI",
+      "tahun": 2002,
+      "halaman": "Bab IXA, Bab X, Bab XII"
+    }
+  ],
+  "gambar": [],
+  "pilgan": [
+    {
+      "id": "pnc-5-2-pg01",
+      "indikator": "Mengidentifikasi tanggal Deklarasi Djuanda",
+      "soal": "Deklarasi Djuanda yang menegaskan laut sebagai pemersatu wilayah kepulauan Indonesia dicetuskan pada tanggal ....",
+      "pilihan": {
+        "A": "13 Desember 1957",
+        "B": "17 Agustus 1945",
+        "C": "1 Juni 1945",
+        "D": "10 November 1945"
+      },
+      "kunci": "A",
+      "pembahasan": "Deklarasi Djuanda diumumkan pada 13 Desember 1957 oleh Perdana Menteri Ir. Djuanda Kartawidjaja, kini diperingati sebagai Hari Nusantara.",
+      "level": "mudah"
+    },
+    {
+      "id": "pnc-5-2-pg02",
+      "indikator": "Mengidentifikasi pengakuan internasional negara kepulauan",
+      "soal": "Konvensi Hukum Laut PBB yang mengakui prinsip negara kepulauan (archipelagic state) Indonesia adalah ....",
+      "pilihan": {
+        "A": "Piagam ASEAN 2007",
+        "B": "UNCLOS 1982",
+        "C": "Perjanjian Linggarjati 1946",
+        "D": "Konferensi Meja Bundar 1949"
+      },
+      "kunci": "B",
+      "pembahasan": "UNCLOS (United Nations Convention on the Law of the Sea) tahun 1982 mengakui secara resmi asas negara kepulauan Indonesia.",
+      "level": "sedang"
+    },
+    {
+      "id": "pnc-5-2-pg03",
+      "indikator": "Memahami pelaksanaan Wawasan Nusantara bidang ekonomi",
+      "soal": "Program BBM satu harga di seluruh Indonesia dan pembangunan infrastruktur di wilayah 3T merupakan perwujudan Wawasan Nusantara di bidang ....",
+      "pilihan": {
+        "A": "politik",
+        "B": "pertahanan keamanan",
+        "C": "ekonomi",
+        "D": "hukum pidana"
+      },
+      "kunci": "C",
+      "pembahasan": "Pemerataan harga dan pembangunan ekonomi antardaerah mencerminkan perwujudan kepulauan Nusantara sebagai satu kesatuan ekonomi.",
+      "level": "mudah"
+    },
+    {
+      "id": "pnc-5-2-pg04",
+      "indikator": "Memahami pelaksanaan Wawasan Nusantara bidang hankam",
+      "soal": "Prinsip bahwa ancaman terhadap satu pulau atau satu daerah pada hakikatnya merupakan ancaman terhadap seluruh bangsa Indonesia adalah makna kesatuan ....",
+      "pilihan": {
+        "A": "ekonomi",
+        "B": "bahasa",
+        "C": "pariwisata",
+        "D": "pertahanan dan keamanan"
+      },
+      "kunci": "D",
+      "pembahasan": "Dalam bidang hankam, seluruh wilayah adalah satu kesatuan sehingga ancaman di satu wilayah menjadi tanggung jawab seluruh bangsa.",
+      "level": "mudah"
+    },
+    {
+      "id": "pnc-5-2-pg05",
+      "indikator": "Mengidentifikasi landasan hukum bela negara",
+      "soal": "Hak dan kewajiban setiap warga negara untuk ikut serta dalam upaya pembelaan negara tercantum dalam UUD NRI Tahun 1945 ....",
+      "pilihan": {
+        "A": "Pasal 26 ayat (1)",
+        "B": "Pasal 27 ayat (3)",
+        "C": "Pasal 31 ayat (1)",
+        "D": "Pasal 34 ayat (1)"
+      },
+      "kunci": "B",
+      "pembahasan": "Pasal 27 ayat (3) UUD NRI 1945 berbunyi: Setiap warga negara berhak dan wajib ikut serta dalam upaya pembelaan negara.",
+      "level": "sedang"
+    },
+    {
+      "id": "pnc-5-2-pg06",
+      "indikator": "Membedakan tantangan internal keutuhan NKRI",
+      "soal": "Contoh tantangan INTERNAL (dari dalam negeri) terhadap keutuhan NKRI adalah ....",
+      "pilihan": {
+        "A": "penyebaran hoaks SARA, korupsi, dan sikap intoleransi",
+        "B": "pencurian ikan oleh kapal asing di Laut Natuna",
+        "C": "serangan siber dari kelompok luar negeri",
+        "D": "krisis ekonomi global di negara lain"
+      },
+      "kunci": "A",
+      "pembahasan": "Hoaks SARA, korupsi, intoleransi, dan tawuran berasal dari dalam negeri (internal).",
+      "level": "mudah"
+    },
+    {
+      "id": "pnc-5-2-pg07",
+      "indikator": "Membedakan tantangan eksternal keutuhan NKRI",
+      "soal": "Pencurian ikan oleh kapal nelayan asing (illegal fishing) di perairan Indonesia termasuk tantangan ....",
+      "pilihan": {
+        "A": "internal bidang seni",
+        "B": "internal bidang pendidikan",
+        "C": "tradisi lokal",
+        "D": "eksternal terhadap kedaulatan NKRI"
+      },
+      "kunci": "D",
+      "pembahasan": "Illegal fishing oleh kapal asing adalah ancaman eksternal karena melanggar kedaulatan wilayah laut Indonesia.",
+      "level": "mudah"
+    },
+    {
+      "id": "pnc-5-2-pg08",
+      "indikator": "Mengidentifikasi sistem pertahanan Indonesia",
+      "soal": "Sistem pertahanan dan keamanan Indonesia yang menempatkan TNI dan Polri sebagai kekuatan utama serta rakyat sebagai kekuatan pendukung disebut ....",
+      "pilihan": {
+        "A": "otonomi daerah",
+        "B": "demokrasi liberal",
+        "C": "Sishankamrata",
+        "D": "desentralisasi"
+      },
+      "kunci": "C",
+      "pembahasan": "Sishankamrata (Sistem Pertahanan dan Keamanan Rakyat Semesta) diatur dalam Pasal 30 ayat (2) UUD NRI 1945.",
+      "level": "sedang"
+    },
+    {
+      "id": "pnc-5-2-pg09",
+      "indikator": "Menerapkan Wawasan Nusantara di bidang politik sekolah",
+      "soal": "Contoh pelaksanaan Wawasan Nusantara bidang politik di lingkungan SMP adalah ....",
+      "pilihan": {
+        "A": "membeli jajanan sehat di kantin",
+        "B": "menampilkan tari tradisional saat pentas seni",
+        "C": "melaksanakan pemilihan ketua OSIS secara jujur, adil, dan demokratis",
+        "D": "mengikuti lomba lari antarkelas"
+      },
+      "kunci": "C",
+      "pembahasan": "Pemilihan ketua OSIS yang jujur dan adil melatih budaya politik demokratis dan persatuan.",
+      "level": "mudah"
+    },
+    {
+      "id": "pnc-5-2-pg10",
+      "indikator": "Menerapkan Wawasan Nusantara bidang sosial budaya",
+      "soal": "Bantuan kemanusiaan yang dikumpulkan siswa SMP Kecamatan Porong untuk korban bencana alam di provinsi lain merupakan wujud kesatuan ....",
+      "pilihan": {
+        "A": "moneter",
+        "B": "militer",
+        "C": "partai politik",
+        "D": "sosial budaya (solidaritas sebangsa)"
+      },
+      "kunci": "D",
+      "pembahasan": "Rasa senasib sepenanggungan membantu saudara sebangsa yang tertimpa bencana mencerminkan kesatuan sosial budaya.",
+      "level": "mudah"
+    },
+    {
+      "id": "pnc-5-2-pg11",
+      "indikator": "Memahami arti disintegrasi bangsa",
+      "soal": "Keadaan terpecah-belah atau pudarnya rasa persatuan dan kesatuan suatu bangsa disebut ....",
+      "pilihan": {
+        "A": "disintegrasi",
+        "B": "integrasi",
+        "C": "harmonisasi",
+        "D": "solidaritas"
+      },
+      "kunci": "A",
+      "pembahasan": "Disintegrasi adalah perpecahan, lawan kata dari integrasi (penyatuan).",
+      "level": "mudah"
+    },
+    {
+      "id": "pnc-5-2-pg12",
+      "indikator": "Mengidentifikasi peran pelajar menangkal hoaks",
+      "soal": "Ketika menerima pesan berantai di grup WhatsApp yang menjelekkan kelompok agama atau suku tertentu, tindakan pelajar yang menjaga persatuan adalah ....",
+      "pilihan": {
+        "A": "langsung meneruskan ke semua grup agar viral",
+        "B": "tidak menyebarkannya, memeriksa kebenaran informasi, dan mengingatkan agar tetap rukun",
+        "C": "menambahkan komentar kasar dan provokatif",
+        "D": "mempercayai begitu saja tanpa mengecek sumber"
+      },
+      "kunci": "B",
+      "pembahasan": "Prinsip 'saring sebelum sharing' memutus rantai hoaks dan ujaran kebencian SARA.",
+      "level": "mudah"
+    },
+    {
+      "id": "pnc-5-2-pg13",
+      "indikator": "Mengidentifikasi peringatan Hari Nusantara",
+      "soal": "Untuk mengenang lahirnya Deklarasi Djuanda, setiap tanggal 13 Desember di Indonesia diperingati sebagai ....",
+      "pilihan": {
+        "A": "Hari Pahlawan",
+        "B": "Hari Sumpah Pemuda",
+        "C": "Hari Pendidikan Nasional",
+        "D": "Hari Nusantara"
+      },
+      "kunci": "D",
+      "pembahasan": "Keputusan Presiden RI menetapkan 13 Desember sebagai Hari Nusantara.",
+      "level": "sedang"
+    },
+    {
+      "id": "pnc-5-2-pg14",
+      "indikator": "Memahami isi Pasal 25A UUD 1945",
+      "soal": "Pasal 25A UUD NRI Tahun 1945 menegaskan bahwa NKRI adalah ....",
+      "pilihan": {
+        "A": "negara serikat dengan pemerintahan terpisah",
+        "B": "negara daratan tanpa wilayah laut",
+        "C": "negara kepulauan yang berciri Nusantara dengan wilayah dan hak yang ditetapkan UU",
+        "D": "negara kerajaan konstitusional"
+      },
+      "kunci": "C",
+      "pembahasan": "Pasal 25A UUD 1945 menegaskan Indonesia sebagai negara kepulauan yang berciri Nusantara.",
+      "level": "sedang"
+    },
+    {
+      "id": "pnc-5-2-pg15",
+      "indikator": "Menentukan wujud bela negara bagi pelajar",
+      "soal": "Wujud bela negara yang paling tepat dan sesuai bagi siswa kelas VIII SMP adalah ....",
+      "pilihan": {
+        "A": "memanggul senjata di medan perang",
+        "B": "belajar dengan tekun, menaati tata tertib, jujur saat ujian, dan menjaga kerukunan",
+        "C": "membolos sekolah untuk bermain gim daring",
+        "D": "terlibat tawuran demi membela nama sekolah"
+      },
+      "kunci": "B",
+      "pembahasan": "Bagi pelajar, bela negara diwujudkan melalui pendidikan kewarganegaraan, prestasi belajar, disiplin, dan pengabdian sosial.",
+      "level": "mudah"
+    },
+    {
+      "id": "pnc-5-2-pg16",
+      "indikator": "Membandingkan aturan laut sebelum dan sesudah Deklarasi Djuanda",
+      "soal": "Kelemahan aturan kolonial Belanda (TZMKO 1939) sebelum Deklarasi Djuanda adalah ....",
+      "pilihan": {
+        "A": "laut wilayah hanya 3 mil dari pantai sehingga laut antarpulau menjadi perairan bebas",
+        "B": "Indonesia tidak memiliki pantai sama sekali",
+        "C": "nelayan Indonesia dilarang memiliki perahu kayu",
+        "D": "wilayah laut Indonesia terlalu luas untuk diukur"
+      },
+      "kunci": "A",
+      "pembahasan": "Menurut TZMKO 1939, lebar laut teritorial hanya 3 mil sehingga kapal asing bebas melintas di antara pulau-pulau Indonesia.",
+      "level": "sulit"
+    },
+    {
+      "id": "pnc-5-2-pg17",
+      "indikator": "Mengidentifikasi faktor pemersatu bangsa",
+      "soal": "Berikut ini yang merupakan empat konsensus dasar (pilar) pemersatu bangsa Indonesia adalah ....",
+      "pilihan": {
+        "A": "Pancasila, UUD NRI 1945, NKRI, dan Bhinneka Tunggal Ika",
+        "B": "Pancasila, hukum kolonial, pasar bebas, dan individualisme",
+        "C": "etnosentrisme, separatisme, korupsi, dan radikalisme",
+        "D": "bahasa asing, budaya impor, monopoli, dan oligarki"
+      },
+      "kunci": "A",
+      "pembahasan": "Empat konsensus kebangsaan: Pancasila, UUD NRI Tahun 1945, NKRI, dan Bhinneka Tunggal Ika.",
+      "level": "sedang"
+    },
+    {
+      "id": "pnc-5-2-pg18",
+      "indikator": "Menganalisis peran siskamling di desa",
+      "soal": "Kegiatan ronda malam (siskamling) yang dilakukan warga secara bergiliran di kampung-kampung Porong mendukung Wawasan Nusantara bidang ....",
+      "pilihan": {
+        "A": "ekspor impor",
+        "B": "keamanan dan ketertiban lingkungan (hankam)",
+        "C": "diplomasi luar negeri",
+        "D": "pembuatan undang-undang"
+      },
+      "kunci": "B",
+      "pembahasan": "Siskamling adalah partisipasi nyata warga menjaga keamanan lingkungan sesuai semangat Sishankamrata.",
+      "level": "mudah"
+    },
+    {
+      "id": "pnc-5-2-pg19",
+      "indikator": "Menganalisis hubungan ketimpangan ekonomi dan persatuan",
+      "soal": "Mengapa pemerataan pembangunan ekonomi hingga ke daerah terpencil penting bagi keutuhan NKRI?",
+      "pilihan": {
+        "A": "agar semua penduduk pindah ke ibu kota",
+        "B": "supaya daerah kaya tidak perlu membayar pajak",
+        "C": "karena rasa keadilan mencegah kecemburuan sosial dan keinginan memisahkan diri",
+        "D": "agar harga barang di daerah terpencil tetap sangat mahal"
+      },
+      "kunci": "C",
+      "pembahasan": "Pemerataan pembangunan menumbuhkan rasa keadilan dan memiliki terhadap NKRI sehingga memperkokoh persatuan.",
+      "level": "sulit"
+    },
+    {
+      "id": "pnc-5-2-pg20",
+      "indikator": "Mengidentifikasi sikap anti-perundungan di sekolah",
+      "soal": "Jika melihat teman baru yang berasal dari luar Pulau Jawa diejek logat bicaranya oleh siswa lain, sikap yang tepat adalah ....",
+      "pilihan": {
+        "A": "ikut menertawakan agar dianggap gaul",
+        "B": "merekam kejadian lalu mengunggahnya ke media sosial",
+        "C": "diam saja karena bukan urusan sendiri",
+        "D": "membela dengan santun, menasihati yang mengejek, dan melapor ke guru jika berlanjut"
+      },
+      "kunci": "D",
+      "pembahasan": "Menghargai keragaman logat dan menolak perundungan adalah wujud nyata menjaga persatuan di sekolah.",
+      "level": "mudah"
+    }
+  ],
+  "uraian": [
+    {
+      "id": "pnc-5-2-u01",
+      "indikator": "Menjelaskan 4 bidang pelaksanaan Wawasan Nusantara",
+      "soal": "Tulis kembali 4 bidang pelaksanaan Wawasan Nusantara (poleksosbudhankam) beserta masing-masing 1 contoh nyata!",
+      "skor": 12,
+      "tulisKembali": true,
+      "jumlahGaris": 6,
+      "kunci": "1) Politik (pemilu jujur/pemilihan OSIS demokratis), 2) Ekonomi (BBM satu harga/dukung UMKM), 3) Sosial budaya (toleransi agama/bantuan bencana), 4) Hankam (Sishankamrata/ronda malam).",
+      "pedoman": "Skor 3 per bidang + contoh."
+    },
+    {
+      "id": "pnc-5-2-u02",
+      "indikator": "Menjelaskan isi dan makna Deklarasi Djuanda",
+      "soal": "Tulis kembali kapan Deklarasi Djuanda dicetuskan, siapa pencetusnya, dan apa makna pentingnya bagi wilayah Indonesia?",
+      "skor": 10,
+      "tulisKembali": true,
+      "jumlahGaris": 5,
+      "kunci": "Dicetuskan 13 Desember 1957 oleh PM Ir. Djuanda Kartawidjaja. Maknanya: laut di antara pulau-pulau Indonesia bukan pemisah, melainkan pemersatu wilayah NKRI sebagai negara kepulauan.",
+      "pedoman": "Skor 10 jika tanggal, tokoh, dan makna lengkap."
+    },
+    {
+      "id": "pnc-5-2-u03",
+      "indikator": "Menuliskan isi Pasal 27 ayat (3) UUD 1945",
+      "soal": "Tulis kembali isi Pasal 27 ayat (3) UUD NRI Tahun 1945 dan jelaskan artinya bagi kita!",
+      "skor": 8,
+      "tulisKembali": true,
+      "jumlahGaris": 4,
+      "kunci": "Setiap warga negara berhak dan wajib ikut serta dalam upaya pembelaan negara. Artinya menjaga keutuhan NKRI adalah tanggung jawab semua warga, bukan hanya TNI-Polri.",
+      "pedoman": "Skor 4 bunyi pasal, skor 4 penjelasan."
+    },
+    {
+      "id": "pnc-5-2-u04",
+      "indikator": "Membedakan tantangan internal dan eksternal",
+      "soal": "Tulis kembali masing-masing 3 contoh tantangan INTERNAL dan EKSTERNAL terhadap keutuhan NKRI!",
+      "skor": 12,
+      "tulisKembali": true,
+      "jumlahGaris": 6,
+      "kunci": "Internal: hoaks/ujaran SARA, korupsi, ketimpangan pembangunan, intoleransi, tawuran. Eksternal: illegal fishing, penyelundupan narkoba, serangan siber, infiltrasi budaya negatif.",
+      "pedoman": "Skor 2 per contoh yang tepat (maksimal 12)."
+    },
+    {
+      "id": "pnc-5-2-u05",
+      "indikator": "Menjelaskan Sishankamrata",
+      "soal": "Tulis kembali apa yang dimaksud dengan Sishankamrata (Sistem Pertahanan dan Keamanan Rakyat Semesta)?",
+      "skor": 10,
+      "tulisKembali": true,
+      "jumlahGaris": 4,
+      "kunci": "Sistem pertahanan keamanan Indonesia yang melibatkan seluruh potensi nasional, dengan TNI dan Polri sebagai kekuatan utama serta rakyat sebagai kekuatan pendukung.",
+      "pedoman": "Skor 10 jika menyebut kekuatan utama (TNI-Polri) dan pendukung (rakyat)."
+    },
+    {
+      "id": "pnc-5-2-u06",
+      "indikator": "Menyebutkan 4 konsensus dasar bangsa",
+      "soal": "Tulis kembali 4 konsensus dasar (pilar) pemersatu bangsa Indonesia!",
+      "skor": 8,
+      "tulisKembali": true,
+      "jumlahGaris": 4,
+      "kunci": "1) Pancasila, 2) UUD NRI Tahun 1945, 3) Negara Kesatuan Republik Indonesia (NKRI), 4) Bhinneka Tunggal Ika.",
+      "pedoman": "Skor 2 per konsensus."
+    },
+    {
+      "id": "pnc-5-2-u07",
+      "indikator": "Menyebutkan peran pelajar menjaga NKRI",
+      "soal": "Tulis kembali 4 bentuk nyata peran pelajar SMP dalam merawat keutuhan bangsa dan negara!",
+      "skor": 10,
+      "tulisKembali": true,
+      "jumlahGaris": 5,
+      "kunci": "1) Belajar giat dan jujur, 2) Mengikuti upacara bendera dengan khidmat, 3) Menolak hoaks dan perundungan, 4) Berteman tanpa membedakan SARA / aktif di Pramuka-OSIS.",
+      "pedoman": "Skor 2,5 per contoh."
+    },
+    {
+      "id": "pnc-5-2-u08",
+      "indikator": "Menganalisis dampak aturan laut TZMKO 1939 vs UNCLOS 1982",
+      "soal": "Apa perbedaan wilayah laut Indonesia menurut aturan kolonial TZMKO 1939 dibandingkan setelah Deklarasi Djuanda diakui UNCLOS 1982?",
+      "skor": 10,
+      "tulisKembali": false,
+      "jumlahGaris": 5,
+      "kunci": "Menurut TZMKO 1939 laut wilayah hanya 3 mil dari pantai tiap pulau sehingga ada laut bebas di tengah pulau-pulau Indonesia. Setelah Deklarasi Djuanda & UNCLOS 1982, seluruh laut antarpulau menyatu menjadi wilayah kedaulatan Indonesia (luas naik dari ±2 juta menjadi ±5,1 juta km²).",
+      "pedoman": "Skor 5 penjelasan TZMKO 1939, skor 5 penjelasan setelah Deklarasi Djuanda/UNCLOS 1982."
+    },
+    {
+      "id": "pnc-5-2-u09",
+      "indikator": "Menganalisis bahaya hoaks di media sosial",
+      "soal": "Mengapa penyebaran hoaks dan ujaran kebencian di media sosial dapat mengancam keutuhan NKRI? Jelaskan dengan 2 alasan!",
+      "skor": 10,
+      "tulisKembali": false,
+      "jumlahGaris": 4,
+      "kunci": "1) Menimbulkan prasangka, permusuhan, dan konflik antarwarga/antarkelompok. 2) Menurunkan rasa saling percaya dan memecah belah persatuan bangsa.",
+      "pedoman": "Skor 5 per alasan yang logis."
+    },
+    {
+      "id": "pnc-5-2-u10",
+      "indikator": "Menyelesaikan studi kasus perundungan di sekolah",
+      "soal": "Di kelasmu ada teman pindahan dari daerah lain yang sering dijauhi karena perbedaan logat bicara. Sebagai pengurus kelas, langkah apa saja yang akan kamu lakukan?",
+      "skor": 10,
+      "tulisKembali": false,
+      "jumlahGaris": 5,
+      "kunci": "Mengajak teman baru bergabung dalam kelompok belajar/bermain, mengajak teman lain saling mengenal budaya daerahnya, menegur secara sopan bila ada yang mengejek, dan berkoordinasi dengan wali kelas/guru BK.",
+      "pedoman": "Skor 10 jika menyebutkan minimal 3 langkah empatik dan solutif."
+    }
+  ],
+  "suaraPengantar": "Ayo lanjut ke sub bab kedua Bab 5 Pendidikan Pancasila! Kita akan mempelajari pelaksanaan Wawasan Nusantara di empat bidang, Deklarasi Djuanda, dan cara menghadapi tantangan keutuhan NKRI."
+}

@@ -1,0 +1,159 @@
+{
+  "id": "bindo-6-1",
+  "mapel": "bindo",
+  "mapelNama": "Bahasa Indonesia",
+  "babNo": 6,
+  "babJudul": "Menulis Teks Pidato",
+  "subBabNo": 1,
+  "subBabJudul": "Struktur, Kaidah Kebahasaan, Metode, dan Menulis Teks Pidato Persuasif",
+  "verifikasi": false,
+  "modulPorong": "Modul pendamping Porong: belum tersedia (mengacu SIBI Kemendikbudristek 2021 + contoh lokal Sidoarjo/Porong)",
+  "cp": [
+    "Memahami gagasan, struktur, dan unsur kebahasaan teks pidato serta menulis dan menyampaikan pidato secara santun, runtut, dan persuasif."
+  ],
+  "atp": [
+    "Mengidentifikasi pengertian, tujuan, dan struktur teks pidato (pembukaan, isi, penutup).",
+    "Membedakan kalimat fakta, data, dan kata-kata ilmiah serta kalimat persuasif dalam pidato.",
+    "Mengenal empat metode berpidato (impromptu, manuskrip, memoriter, ekstemporan).",
+    "Menyusun kerangka dan naskah pidato bertema lingkungan/sekolah dengan bahasa efektif."
+  ],
+  "kataKunci": [
+    { "istilah": "Pidato", "arti": "Pengungkapan pikiran, gagasan, dan ajakan dalam bentuk kata-kata yang disampaikan di hadapan orang banyak.", "contohKalimat": "Pembina upacara menyampaikan pidato tentang disiplin belajar." },
+    { "istilah": "Persuasif", "arti": "Bersifat membujuk atau mengajak secara halus agar pendengar yakin dan mau melakukan suatu tindakan.", "contohKalimat": "Kalimat 'Mari kita pilah sampah sejak dari rumah!' bersifat persuasif." },
+    { "istilah": "Orator", "arti": "Orang yang ahli atau sedang menyampaikan pidato di depan umum.", "contohKalimat": "Ir. Soekarno dikenal sebagai orator ulung bangsa Indonesia." },
+    { "istilah": "Ekstemporan", "arti": "Metode berpidato dengan membawa catatan garis besar (poin-poin penting) lalu mengembangkannya secara alami.", "contohKalimat": "Ketua OSIS memakai metode ekstemporan agar pidatonya terasa akrab dan runtut." }
+  ],
+  "pemantik": [
+    "Pernahkah kamu mendengarkan pidato upacara yang membuatmu bersemangat menjaga kebersihan sekolah?",
+    "Mengapa pidato yang menyertakan fakta dan data terasa lebih meyakinkan daripada sekadar pendapat?"
+  ],
+  "pengertian": {
+    "istilah": "Teks Pidato",
+    "definisi": "Teks berisi gagasan, pendapat, pengetahuan, atau ajakan yang disusun secara sistematis (pembukaan, isi, penutup) untuk disampaikan secara lisan di depan khalayak umum dengan tujuan tertentu.",
+    "contoh": [
+      "Pidato Ketua OSIS SMP di Kecamatan Porong mengajak siswa mengurangi sampah plastik sekali pakai di kantin.",
+      "Amanat pembina upacara Senin pagi tentang pentingnya anti-perundungan dan sopan santun.",
+      "Sambutan lurah di Sidoarjo pada acara kerja bakti membersihkan saluran air menjelang musim hujan.",
+      "Pidato perpisahan perwakilan kelas VIII kepada kakak kelas IX."
+    ],
+    "penerapan": "Menyampaikan gagasan dengan percaya diri, santun, didukung fakta/data, intonasi jelas, serta kontak mata yang baik.",
+    "kaitanKonsep": "Melanjutkan keterampilan mengapresiasi teks pada Bab 4 (Ulasan Fiksi) dan Bab 5 (Puisi), serta berkaitan dengan literasi digital (fakta vs hoaks)."
+  },
+  "materi": [
+    {
+      "tipe": "subjudul",
+      "judul": "A. Struktur Teks Pidato"
+    },
+    {
+      "tipe": "tabel",
+      "judul": "Tiga Bagian Utama Teks Pidato",
+      "header": ["Struktur", "Unsur di Dalamnya", "Contoh Singkat"],
+      "rows": [
+        ["1. Pembukaan", "Salam pembuka, sapaan kehormatan (mulai dari yang tertinggi), ucapan syukur, pengantar topik", "Assalamualaikum wr. wb. Yang terhormat Ibu Kepala Sekolah, Bapak/Ibu Guru, dan teman-teman..."],
+        ["2. Isi Pidato", "Gagasan utama, fakta & data pendukung, argumen logis, contoh nyata, serta kalimat ajakan (persuasif)", "Data menunjukkan setiap hari kantin menghasilkan 5 kg sampah plastik. Mari kita bawa botol minum sendiri!"],
+        ["3. Penutup", "Simpulan singkat, harapan/ajakan ulang, permohonan maaf, ucapan terima kasih, salam penutup", "Demikian yang dapat saya sampaikan. Mohon maaf apabila ada salah kata. Wassalamualaikum wr. wb."]
+      ]
+    },
+    {
+      "tipe": "subjudul",
+      "judul": "B. Unsur Kebahasaan Teks Pidato"
+    },
+    {
+      "tipe": "daftar",
+      "items": [
+        "Kalimat fakta dan data (angka, hasil survei, peristiwa nyata yang dapat dibuktikan).",
+        "Kata-kata ilmiah sesuai bidang topik (misalnya: ekosistem, daur ulang, karbon, literasi, nutrisi).",
+        "Kalimat persuasif / ajakan: menggunakan kata 'mari', 'ayo', 'hendaknya', 'sebaiknya', 'marilah kita'.",
+        "Kalimat sapaan & kata ganti orang pertama/jamak: 'saya', 'kita', 'hadirin sekalian' untuk membangun kedekatan.",
+        "Ungkapan rasa peduli/simpati dan emosi positif agar menyentuh hati pendengar."
+      ]
+    },
+    {
+      "tipe": "subjudul",
+      "judul": "C. Empat Metode Berpidato"
+    },
+    {
+      "tipe": "tabel",
+      "header": ["Metode", "Cara Penyampaian", "Kelebihan / Cocok Untuk"],
+      "rows": [
+        ["Impromptu (Serta-merta)", "Berbicara spontan tanpa persiapan naskah tertulis", "Cocok untuk kondisi mendadak dan pembicara berpengalaman"],
+        ["Manuskrip (Naskah)", "Membaca naskah lengkap dari awal sampai akhir", "Sangat akurat; cocok untuk pidato kenegaraan/resmi"],
+        ["Memoriter (Menghafal)", "Menulis naskah lalu menghafalkannya kata demi kata", "Tanpa kertas, namun berisiko macet jika lupa satu kalimat"],
+        ["Ekstemporan (Catatan Poin)", "Membawa kerangka/poin penting dan mengembangkannya secara luwes", "Paling ideal untuk lomba/pelajar: runtut sekaligus komunikatif"]
+      ]
+    },
+    {
+      "tipe": "kotakFakta",
+      "judul": "Fakta vs Data dalam Pidato",
+      "isi": "Fakta adalah hal/peristiwa yang benar-benar terjadi (contoh: 'Sungai Porong mengalir di perbatasan selatan Kabupaten Sidoarjo'). Data adalah informasi terukur berupa angka, tabel, atau persentase (contoh: '80% siswa kelas VIII-A membawa tumbler sendiri ke sekolah')."
+    }
+  ],
+  "hafalkan": [
+    "3 struktur teks pidato: (1) Pembukaan, (2) Isi, (3) Penutup.",
+    "Urutan sapaan kehormatan selalu dimulai dari jabatan tertinggi ke yang lebih rendah.",
+    "Ciri kalimat persuasif: memakai kata ajakan seperti mari, ayo, hendaknya, marilah kita.",
+    "4 metode pidato: Impromptu (spontan), Manuskrip (baca naskah), Memoriter (hafalan), Ekstemporan (catatan poin).",
+    "Pidato yang kuat memadukan fakta, data, kosakata ilmiah yang tepat, dan bahasa santun."
+  ],
+  "tahukahKamu": "Dalam bahasa Indonesia baku, sapaan pembuka yang tepat adalah 'Yang terhormat Ibu Kepala Sekolah' (bukan 'Yang terhormat kepada Ibu Kepala Sekolah', dan 'hadirin' tidak perlu didahului 'para' karena sudah bermakna jamak!).",
+  "rangkuman": [
+    "Pidato adalah penyampaian gagasan lisan di depan umum untuk memberi informasi, menghibur, atau mengajak (persuasif).",
+    "Struktur pidato terdiri atas pembukaan (salam, sapaan, syukur), isi (fakta, data, ajakan), dan penutup (simpulan, maaf, salam).",
+    "Empat metode pidato dapat dipilih sesuai situasi; ekstemporan paling komunikatif bagi pelajar.",
+    "Penyampaian pidato yang efektif memperhatikan vokal/artikulasi, intonasi, ekspresi, gestur, dan kontak mata."
+  ],
+  "sumber": [
+    {
+      "jenis": "buku",
+      "judul": "Bahasa Indonesia untuk SMP Kelas VIII",
+      "penulis": "Maya Lestari Gusfitri dan Elly Delfia",
+      "penerbit": "Pusat Perbukuan, BSKAP, Kemendikbudristek",
+      "tahun": 2021,
+      "halaman": "Bab 6, hlm. 167–196 (estimasi)",
+      "url": "https://buku.kemdikbud.go.id"
+    },
+    {
+      "jenis": "regulasi",
+      "judul": "Keputusan Kepala BSKAP No. 046/H/KR/2025 tentang Capaian Pembelajaran Fase D",
+      "penerbit": "Kemendikdasmen RI",
+      "tahun": 2025,
+      "halaman": "Elemen Menulis & Berbicara"
+    }
+  ],
+  "gambar": [],
+  "pilgan": [
+    { "id": "bi-6-1-pg1", "indikator": "Menjelaskan pengertian pidato", "soal": "Kegiatan mengungkapkan pikiran, gagasan, dan ajakan dalam bentuk kata-kata secara lisan di depan banyak orang disebut ....", "pilihan": { "A": "pidato", "B": "puisi", "C": "resensi", "D": "catatan harian" }, "kunci": "A", "pembahasan": "Pidato adalah penyampaian gagasan secara lisan kepada khalayak ramai.", "level": "mudah" },
+    { "id": "bi-6-1-pg2", "indikator": "Menentukan struktur teks pidato", "soal": "Urutan struktur teks pidato yang tepat dari awal hingga akhir adalah ....", "pilihan": { "A": "isi – pembukaan – penutup", "B": "pembukaan – isi – penutup", "C": "penutup – isi – salam", "D": "orientasi – komplikasi – resolusi" }, "kunci": "B", "pembahasan": "Struktur pidato terdiri atas pembukaan, isi, dan penutup.", "level": "mudah" },
+    { "id": "bi-6-1-pg3", "indikator": "Mengenal istilah orator", "soal": "Orang yang ahli atau sedang menyampaikan pidato di hadapan umum disebut ....", "pilihan": { "A": "editor", "B": "kurator", "C": "orator", "D": "ilustrator" }, "kunci": "C", "pembahasan": "Orator adalah ahli pidato; orasi adalah pidato di depan umum.", "level": "mudah" },
+    { "id": "bi-6-1-pg4", "indikator": "Mengenali bagian pembukaan pidato", "soal": "Salam pembuka, sapaan kehormatan, dan ucapan puji syukur kepada Tuhan terdapat pada bagian ....", "pilihan": { "A": "penutup", "B": "simpulan", "C": "daftar pustaka", "D": "pembukaan" }, "kunci": "D", "pembahasan": "Pembukaan memuat salam, sapaan kehormatan, ucapan syukur, dan pengantar topik.", "level": "mudah" },
+    { "id": "bi-6-1-pg5", "indikator": "Mengenali tujuan pidato persuasif", "soal": "Tujuan utama dari pidato persuasif adalah ....", "pilihan": { "A": "meyakinkan dan mengajak pendengar melakukan suatu hal positif", "B": "menjelaskan langkah memasak kue secara detail", "C": "menceritakan kisah dongeng khayalan", "D": "menjual barang lewat iklan baris" }, "kunci": "A", "pembahasan": "Persuasif berarti membujuk atau mengajak secara halus dengan alasan logis.", "level": "mudah" },
+    { "id": "bi-6-1-pg6", "indikator": "Mengenali metode manuskrip", "soal": "Metode berpidato dengan cara membaca naskah lengkap dari awal sampai akhir (seperti pidato kenegaraan) disebut ....", "pilihan": { "A": "impromptu", "B": "manuskrip", "C": "memoriter", "D": "ekstemporan" }, "kunci": "B", "pembahasan": "Manuskrip = membaca naskah agar tidak ada satu pun kata/data penting yang keliru.", "level": "mudah" },
+    { "id": "bi-6-1-pg7", "indikator": "Mengenali metode impromptu", "soal": "Saat acara kampung, Pak RT tiba-tiba diminta memberi sambutan tanpa persiapan kertas sama sekali. Metode pidato tersebut adalah ....", "pilihan": { "A": "manuskrip", "B": "memoriter", "C": "impromptu", "D": "ekstemporan" }, "kunci": "C", "pembahasan": "Impromptu adalah metode pidato serta-merta/spontan tanpa persiapan tertulis.", "level": "mudah" },
+    { "id": "bi-6-1-pg8", "indikator": "Mengenali metode ekstemporan", "soal": "Metode berpidato dengan membawa catatan garis besar (poin-poin penting) lalu mengembangkannya secara alami disebut ....", "pilihan": { "A": "impromptu", "B": "manuskrip", "C": "memoriter", "D": "ekstemporan" }, "kunci": "D", "pembahasan": "Ekstemporan paling komunikatif karena pembicara tetap menatap audiens namun alur tetap runtut.", "level": "mudah" },
+    { "id": "bi-6-1-pg9", "indikator": "Mengidentifikasi kalimat persuasif", "soal": "Manakah di bawah ini yang merupakan kalimat persuasif dalam pidato?", "pilihan": { "A": "Marilah kita mulai memilah sampah organik dan anorganik dari ruang kelas kita sendiri!", "B": "Sampah organik adalah sampah yang berasal dari sisa makhluk hidup.", "C": "Kemarin pagi petugas kebersihan mengangkut sampah dari sekolah.", "D": "Di halaman sekolah terdapat empat tempat sampah berwarna hijau." }, "kunci": "A", "pembahasan": "Kata 'Marilah kita...' secara jelas menyatakan ajakan kepada pendengar.", "level": "sedang" },
+    { "id": "bi-6-1-pg10", "indikator": "Membedakan kalimat data", "soal": "Cuplikan pidato yang memuat DATA terukur adalah ....", "pilihan": { "A": "Membaca buku sangat baik untuk menambah wawasan.", "B": "Berdasarkan catatan perpustakaan, 75% siswa kelas VIII meminjam minimal 2 buku setiap bulan.", "C": "Ayo rajin berkunjung ke perpustakaan saat jam istirahat!", "D": "Terima kasih atas perhatian teman-teman semua." }, "kunci": "B", "pembahasan": "Data memuat angka/persentase terukur (75%, minimal 2 buku).", "level": "sedang" },
+    { "id": "bi-6-1-pg11", "indikator": "Mengidentifikasi kata ilmiah", "soal": "Dalam pidato bertema kesehatan lingkungan, manakah kelompok kata ilmiah yang tepat?", "pilihan": { "A": "main, tidur, jalan, jajan", "B": "indah, cantik, sedih, marah", "C": "ekosistem, sanitasi, polusi, biodegradabel", "D": "kemarin, besok, lusa, nanti" }, "kunci": "C", "pembahasan": "Ekosistem, sanitasi, polusi, dan biodegradabel merupakan istilah ilmiah bidang lingkungan.", "level": "sedang" },
+    { "id": "bi-6-1-pg12", "indikator": "Menyunting kalimat sapaan efektif", "soal": "Penulisan kalimat sapaan pembuka pidato yang paling efektif dan baku adalah ....", "pilihan": { "A": "Para hadirin sekalian yang berbahagia.", "B": "Yang terhormat kepada Bapak Kepala Sekolah.", "C": "Hadirin para bapak-bapak dan ibu-ibu semua.", "D": "Yang terhormat Bapak Kepala Sekolah, Bapak/Ibu Guru, dan teman-teman yang saya banggakan." }, "kunci": "D", "pembahasan": "'Hadirin' sudah bermakna jamak sehingga tidak perlu 'para/sekalian'; setelah 'Yang terhormat' tidak perlu kata 'kepada'.", "level": "sedang" },
+    { "id": "bi-6-1-pg13", "indikator": "Menentukan urutan sapaan kehormatan", "soal": "Dalam acara perpisahan sekolah, hadir Kepala Sekolah, Wakil Kepala Sekolah, Guru, dan Siswa. Urutan sapaan yang santun adalah ....", "pilihan": { "A": "Kepala Sekolah → Wakil Kepala Sekolah → Bapak/Ibu Guru → teman-teman siswa", "B": "Teman-teman siswa → Guru → Kepala Sekolah", "C": "Guru → Kepala Sekolah → Wakil Kepala Sekolah → siswa", "D": "Acak sesuai keinginan pembicara" }, "kunci": "A", "pembahasan": "Etika berpidato menyapa dari kedudukan/jabatan tertinggi hingga paling umum.", "level": "sedang" },
+    { "id": "bi-6-1-pg14", "indikator": "Mengenali kelemahan metode memoriter", "soal": "Kelemahan utama metode pidato memoriter (menghafal naskah penuh) adalah ....", "pilihan": { "A": "harus selalu membawa tumpukan kertas", "B": "pembicara berisiko kaku dan bingung jika lupa satu bagian kalimat", "C": "tidak perlu menulis kerangka sama sekali", "D": "tidak boleh digunakan di dalam ruangan" }, "kunci": "B", "pembahasan": "Hafalan penuh sering terdengar monoton dan rentan macet ketika gugup.", "level": "sedang" },
+    { "id": "bi-6-1-pg15", "indikator": "Menentukan gagasan utama cuplikan pidato (HOTS)", "soal": "Bacalah penggalan pidato: 'Setiap musim hujan, saluran air di sekitar pasar sering tersumbat botol plastik dan bungkus makanan. Padahal, butuh ratusan tahun bagi plastik untuk terurai. Oleh sebab itu, biasakan membawa tas belanja kain dari rumah.' Gagasan utama penggalan tersebut adalah ....", "pilihan": { "A": "cara membuat tas kain sendiri", "B": "keindahan pasar saat musim kemarau", "C": "bahaya sampah plastik menyumbat saluran air dan ajakan membawa tas kain", "D": "jadwal piket kebersihan pasar" }, "kunci": "C", "pembahasan": "Teks memaparkan masalah sampah plastik dan solusinya berupa membawa tas kain.", "level": "sulit" },
+    { "id": "bi-6-1-pg16", "indikator": "Melengkapi bagian penutup pidato (HOTS)", "soal": "'... Semoga kebiasaan membaca 15 menit setiap hari dapat kita jaga bersama. Atas perhatian hadirin, saya ucapkan terima kasih. Mohon maaf apabila ada tutur kata yang kurang berkenan.' Penggalan tersebut merupakan bagian ....", "pilihan": { "A": "salam pembuka", "B": "sapaan kehormatan", "C": "pemaparan data", "D": "penutup pidato" }, "kunci": "D", "pembahasan": "Memuat harapan, ucapan terima kasih, dan permohonan maaf — ciri khas penutup pidato.", "level": "sulit" },
+    { "id": "bi-6-1-pg17", "indikator": "Menyunting kalimat penutup baku (HOTS)", "soal": "Perbaikan yang tepat untuk kalimat tidak efektif 'Atas perhatiannya, saya ucapkan banyak-banyak terima kasih' adalah ....", "pilihan": { "A": "Atas perhatian hadirin, saya ucapkan terima kasih.", "B": "Atas perhatiannya semua, terima kasih banyak sekali.", "C": "Karena sudah mau dengar, makasih ya.", "D": "Untuk para hadirin perhatiannya saya ucapkan terima kasih." }, "kunci": "A", "pembahasan": "Kata ganti '-nya' kurang tepat untuk menyapa orang kedua jamak; ganti dengan 'hadirin/Bapak dan Ibu', serta hindari pengulangan 'banyak-banyak'.", "level": "sulit" },
+    { "id": "bi-6-1-pg18", "indikator": "Menganalisis fungsi kata ganti 'kita' (HOTS)", "soal": "Dalam pidato anti-perundungan, pembicara lebih sering memakai kata ganti 'kita' daripada 'kalian'. Efek penggunaan kata 'kita' adalah ....", "pilihan": { "A": "menyalahkan pendengar sepenuhnya", "B": "membangun kedekatan dan rasa tanggung jawab bersama antara pembicara dan pendengar", "C": "membuat pidato menjadi lebih panjang", "D": "menunjukkan bahwa pembicara tidak ikut bertanggung jawab" }, "kunci": "B", "pembahasan": "Kata 'kita' bersifat inklusif sehingga audiens merasa diajak, bukan digurui.", "level": "sulit" },
+    { "id": "bi-6-1-pg19", "indikator": "Menentukan teknik vokal berpidato", "soal": "Saat berpidato, kejelasan pengucapan setiap huruf dan suku kata disebut ....", "pilihan": { "A": "ekspresi", "B": "gestur", "C": "artikulasi", "D": "kontak mata" }, "kunci": "C", "pembahasan": "Artikulasi = kejelasan pelafalan; intonasi = naik-turunnya nada; gestur = gerak tubuh.", "level": "sulit" },
+    { "id": "bi-6-1-pg20", "indikator": "Menyusun langkah menulis pidato", "soal": "Langkah pertama yang paling tepat sebelum menulis naskah pidato adalah ....", "pilihan": { "A": "langsung menghafal salam penutup", "B": "memilih warna baju yang dipakai", "C": "membuat lelucon panjang", "D": "menentukan topik, tujuan pidato, dan menganalisis siapa pendengarnya" }, "kunci": "D", "pembahasan": "Topik, tujuan, dan profil audiens menentukan isi, data, dan gaya bahasa pidato.", "level": "sulit" }
+  ],
+  "uraian": [
+    { "id": "bi-6-1-u1", "indikator": "Menuliskan pengertian teks pidato", "soal": "Tuliskan kembali pengertian teks pidato beserta tujuan utamanya!", "skor": 10, "tulisKembali": true, "jumlahGaris": 3, "kunci": "Teks pidato adalah teks berisi gagasan, pendapat, pengetahuan, atau ajakan yang disusun sistematis untuk disampaikan lisan di depan umum. Tujuannya memberi informasi, menghibur, atau meyakinkan/mengajak (persuasif).", "pedoman": "Pengertian (6) + tujuan (4)." },
+    { "id": "bi-6-1-u2", "indikator": "Menyebutkan 3 struktur teks pidato", "soal": "Tuliskan kembali 3 struktur utama teks pidato beserta isi masing-masing bagian!", "skor": 12, "tulisKembali": true, "jumlahGaris": 4, "kunci": "1. Pembukaan (salam, sapaan kehormatan, puji syukur, pengantar). 2. Isi (gagasan, fakta, data, argumen, ajakan). 3. Penutup (simpulan, harapan, permintaan maaf, terima kasih, salam).", "pedoman": "Masing-masing 4 poin." },
+    { "id": "bi-6-1-u3", "indikator": "Menyebutkan 4 metode berpidato", "soal": "Tuliskan kembali 4 metode berpidato beserta pengertian singkatnya!", "skor": 12, "tulisKembali": true, "jumlahGaris": 4, "kunci": "1. Impromptu (spontan tanpa naskah); 2. Manuskrip (membaca naskah penuh); 3. Memoriter (menghafal naskah); 4. Ekstemporan (membawa catatan poin penting).", "pedoman": "Masing-masing 3 poin." },
+    { "id": "bi-6-1-u4", "indikator": "Menjelaskan perbedaan fakta dan data", "soal": "Tuliskan kembali perbedaan antara fakta dan data dalam teks pidato!", "skor": 10, "tulisKembali": true, "jumlahGaris": 3, "kunci": "Fakta adalah peristiwa atau keadaan yang benar-benar terjadi dan dapat dibuktikan, sedangkan data adalah informasi terukur berupa angka, persentase, atau tabel hasil pengamatan/survei.", "pedoman": "Fakta (5) + data (5)." },
+    { "id": "bi-6-1-u5", "indikator": "Menyebutkan kaidah kebahasaan pidato", "soal": "Tuliskan kembali 4 unsur kebahasaan teks pidato!", "skor": 8, "tulisKembali": true, "jumlahGaris": 3, "kunci": "1. Kalimat fakta dan data; 2. Kata-kata ilmiah; 3. Kalimat persuasif (mari, ayo, hendaknya); 4. Kata sapaan dan kata ganti orang (saya, kita, hadirin).", "pedoman": "Masing-masing 2 poin." },
+    { "id": "bi-6-1-u6", "indikator": "Menjelaskan arti persuasif & orator", "soal": "Tuliskan kembali arti dari istilah persuasif, orator, artikulasi, dan intonasi!", "skor": 8, "tulisKembali": true, "jumlahGaris": 3, "kunci": "Persuasif = bersifat mengajak/membujuk; orator = orang yang ahli berpidato; artikulasi = kejelasan pelafalan kata; intonasi = naik-turunnya lagu kalimat.", "pedoman": "Masing-masing 2 poin." },
+    { "id": "bi-6-1-u7", "indikator": "Menyunting kalimat sapaan tidak efektif", "soal": "Perbaikilah kalimat pembuka tidak efektif berikut menjadi kalimat baku: 'Kepada yang terhormat Bapak Kepala Sekolah dan para hadirin sekalian semua yang berbahagia.'", "skor": 10, "tulisKembali": false, "jumlahGaris": 2, "kunci": "Yang terhormat Bapak Kepala Sekolah serta hadirin yang berbahagia.", "pedoman": "Menghilangkan 'kepada' (5) + menghilangkan 'para/sekalian/semua' (5)." },
+    { "id": "bi-6-1-u8", "indikator": "Membuat kalimat persuasif", "soal": "Buatlah 2 kalimat persuasif (ajakan) untuk pidato bertema 'Menjaga Kebersihan Sungai dan Sekolah di Porong'!", "skor": 10, "tulisKembali": false, "jumlahGaris": 3, "kunci": "Contoh: (1) Marilah kita biasakan membawa botol minum sendiri agar sampah plastik berkurang! (2) Ayo jaga kebersihan selokan dan sungai dengan tidak membuang sampah sembarangan!", "pedoman": "Masing-masing 5 poin." },
+    { "id": "bi-6-1-u9", "indikator": "Memilih metode pidato yang tepat", "soal": "Jika kamu ditunjuk mewakili kelas dalam lomba pidato tingkat SMP, metode pidato apa yang paling kamu pilih? Jelaskan alasannya!", "skor": 8, "tulisKembali": false, "jumlahGaris": 3, "kunci": "Metode ekstemporan, karena dengan catatan poin-poin penting alur pidato tetap runtut sekaligus luwes, alami, dan tetap bisa menjaga kontak mata dengan juri dan penonton.", "pedoman": "Pilihan logis (3) + alasan tepat (5)." },
+    { "id": "bi-6-1-u10", "indikator": "Menulis paragraf pembuka pidato", "soal": "Tulislah 1 paragraf pembukaan pidato lengkap (salam, sapaan kehormatan, ucapan syukur, dan pengantar topik) bertema 'Bijak Menggunakan Ponsel'!", "skor": 12, "tulisKembali": false, "jumlahGaris": 4, "kunci": "Contoh: Assalamualaikum wr. wb. Yang terhormat Ibu Kepala Sekolah, Bapak/Ibu Guru, dan teman-teman yang saya banggakan. Pertama-tama marilah kita panjatkan puji syukur ke hadirat Tuhan Yang Maha Esa atas rahmat-Nya kita dapat berkumpul dengan sehat. Pada kesempatan ini, izinkan saya menyampaikan pidato singkat tentang bijak menggunakan ponsel bagi pelajar.", "pedoman": "Salam (2) + sapaan urut & baku (4) + syukur (3) + topik (3)." }
+  ],
+  "suaraPengantar": "Halo sobat literasi! Di Bab 6 Bahasa Indonesia, kita akan belajar menyusun dan menyampaikan teks pidato persuasif yang runtut, santun, dan meyakinkan dengan dukungan fakta dan data."
+}

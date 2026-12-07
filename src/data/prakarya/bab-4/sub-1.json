@@ -1,0 +1,132 @@
+{
+  "id": "prakarya-4-1",
+  "mapel": "prakarya",
+  "mapelNama": "Prakarya: Pengolahan (Opsional)",
+  "babNo": 4,
+  "babJudul": "Pengolahan Pangan Hasil Perikanan dan Produk Setengah Jadi",
+  "subBabNo": 1,
+  "subBabJudul": "Pengolahan Ikan & Udang menjadi Produk Bernilai Ekonomi",
+  "verifikasi": false,
+  "modulPorong": "Modul pendamping Porong: belum tersedia",
+  "cp": [
+    "Merancang, mengolah, menyajikan, dan mengemas produk pangan higienis dari bahan hasil perikanan dan peternakan sesuai potensi lokal daerah."
+  ],
+  "atp": [
+    "Mengidentifikasi ciri-ciri ikan bandeng dan udang yang masih segar.",
+    "Membedakan teknik pengolahan panas basah (merebus, mengukus, presto) dan panas kering/pengawetan (menggoreng, mengasap, mengeringkan).",
+    "Menyebutkan prinsip higiene/keamanan pangan serta syarat kemasan dan label produk."
+  ],
+  "kataKunci": [
+    { "istilah": "Produk Setengah Jadi", "arti": "Bahan pangan yang telah diolah tahap awal agar lebih awet dan siap diolah lanjut sebelum dikonsumsi (contoh: kerupuk udang mentah, filet beku).", "contohKalimat": "Kerupuk udang mentah kering khas Sidoarjo bisa disimpan berbulan-bulan." },
+    { "istilah": "Presto (Tekanan Tinggi)", "arti": "Teknik mengukus dengan panci bertekanan tinggi sehingga duri ikan bandeng menjadi lunak dan dapat dimakan.", "contohKalimat": "Bandeng presto banyak diminati karena bebas khawatir tersedak duri." },
+    { "istilah": "Pengasapan", "arti": "Teknik mematangkan sekaligus mengawetkan ikan menggunakan asap kayu/tempurung kelapa yang memberi aroma khas.", "contohKalimat": "Bandeng asap menjadi oleh-oleh favorit dari Sidoarjo." },
+    { "istilah": "Higiene & Sanitasi", "arti": "Upaya menjaga kebersihan bahan, alat, pekerja, dan ruang dapur agar makanan aman dari kuman.", "contohKalimat": "Mencuci tangan dengan sabun sebelum mengolah ikan adalah bagian dari higiene." },
+    { "istilah": "Kemasan Vakum", "arti": "Kemasan plastik kedap udara yang udaranya disedot keluar untuk memperlambat pertumbuhan bakteri pembusuk.", "contohKalimat": "Kemasan vakum menjaga bandeng presto tetap segar saat dikirim ke luar kota." }
+  ],
+  "pemantik": [
+    "Saat ikut ibu berbelanja ikan bandeng di Pasar Porong, bagaimana cara membedakan ikan yang masih segar dan yang sudah tidak segar?",
+    "Mengapa kerupuk udang mentah Sidoarjo tahan disimpan lama, sementara udang segar cepat sekali membusuk?"
+  ],
+  "pengertian": {
+    "istilah": "Pengolahan Pangan Hasil Perikanan",
+    "definisi": "Pengolahan pangan hasil perikanan adalah serangkaian proses memilih, membersihkan, memasak, mengawetkan, dan mengemas bahan baku ikan, udang, atau hasil perairan lain menjadi produk makanan siap konsumsi atau setengah jadi yang aman, bergizi, lezat, dan bernilai jual lebih tinggi.",
+    "contoh": [
+      "Bandeng presto dan bandeng asap khas Sidoarjo (hasil olahan ikan bandeng tambak).",
+      "Kerupuk udang (produk pangan setengah jadi kering berbahan udang dan tepung tapioka).",
+      "Petis udang (olahan sari rebusan udang yang dikentalkan dengan gula dan bumbu sebagai pelengkap rujak cingur, tahu tek, dan kupang lontong)."
+    ],
+    "penerapan": "Keterampilan pengolahan membantu keluarga menyediakan makanan kaya protein dan omega-3 yang aman, sekaligus membuka peluang kewirausahaan kuliner lokal bagi generasi muda.",
+    "kaitanKonsep": "Ikan dan udang merupakan sumber protein hewani penting (IPA), sedangkan pemasaran produk olahan mendukung UMKM daerah (IPS)."
+  },
+  "materi": [
+    { "tipe": "subjudul", "isi": "1. Ciri-Ciri Ikan Segar vs Tidak Segar" },
+    {
+      "tipe": "tabel",
+      "header": ["Bagian Ikan", "Ikan Segar (Layak Olah)", "Ikan Tidak Segar (Hindari)"],
+      "rows": [
+        ["Mata", "Jernih, cerah, cembung/menonjol.", "Keruh, kemerahan, cekung."],
+        ["Insang", "Merah cerah segar, tanpa lendir tebal.", "Pucat, kecokelatan/keabu-abuan, berlendir."],
+        ["Daging & Sisik", "Kenyal (kembali saat ditekan), sisik kuat mengilap.", "Lembek (berbekas saat ditekan), sisik mudah lepas."],
+        ["Aroma", "Segar khas ikan/air laut.", "Bau busuk/amonia menyengat."]
+      ]
+    },
+    { "tipe": "subjudul", "isi": "2. Teknik Pengolahan & Produk Khas Sidoarjo" },
+    {
+      "tipe": "tabel",
+      "header": ["Teknik", "Cara Kerja", "Contoh Produk"],
+      "rows": [
+        ["Mengukus (Steaming)", "Memasak dengan uap air panas.", "Otak-otak bandeng kukus, pepes bandeng."],
+        ["Presto (Autoklaf/Panci Tekan)", "Mengukus bertekanan tinggi hingga duri lunak.", "Bandeng presto (bandeng duri lunak)."],
+        ["Pengasapan (Smoking)", "Mematangkan & memberi aroma dengan asap.", "Bandeng asap khas Sidoarjo."],
+        ["Pengeringan (Drying)", "Mengurangi kadar air lewat penjemuran/oven.", "Kerupuk udang mentah, ikan asin/kering."],
+        ["Pengentalan / Perebusan", "Merebus sari udang hingga kental pekat.", "Petis udang Sidoarjo."]
+      ]
+    },
+    { "tipe": "subjudul", "isi": "3. Syarat Kemasan & Informasi Wajib pada Label Pangan" },
+    {
+      "tipe": "daftar",
+      "items": [
+        "Syarat kemasan: bahan food grade (aman untuk makanan), melindungi dari debu/air/serangga, kuat, tidak mengubah rasa/aroma, menarik, dan sebisa mungkin ramah lingkungan.",
+        "Informasi penting pada label: (1) Nama produk, (2) Daftar komposisi/bahan, (3) Berat bersih (netto), (4) Nama & alamat produsen, (5) Tanggal kedaluwarsa, (6) Nomor izin edar (PIRT/BPOM) & sertifikasi halal bila ada."
+      ]
+    }
+  ],
+  "hafalkan": [
+    "Ciri ikan segar: mata jernih menonjol, insang merah cerah, daging kenyal, sisik kuat mengilap, bau segar.",
+    "Produk pangan setengah jadi adalah olahan tahap awal agar awet (contoh: kerupuk udang mentah, filet ikan beku).",
+    "Bandeng presto dimasak dengan uap bertekanan tinggi sehingga durinya lunak.",
+    "Pengeringan memperpanjang masa simpan dengan cara mengurangi kadar air agar bakteri/jamur tidak mudah tumbuh.",
+    "Kemasan vakum menyedot udara keluar untuk memperlambat pembusukan.",
+    "Empat tahapan umum proyek Prakarya: Perencanaan → Persiapan → Pelaksanaan (pengolahan & pengemasan) → Evaluasi.",
+    "Label kemasan pangan memuat: nama produk, komposisi, berat bersih, nama/alamat produsen, tanggal kedaluwarsa, dan izin edar."
+  ],
+  "tahukahKamu": "Ikan bandeng (Chanos chanos) memiliki kandungan protein tinggi dan asam lemak omega-3 yang sangat baik untuk pertumbuhan serta perkembangan otak remaja SMP!",
+  "rangkuman": [
+    "Kualitas hasil olahan perikanan sangat ditentukan oleh kesegaran bahan baku (mata, insang, daging, aroma).",
+    "Beragam teknik (kukus, presto, asap, pengeringan) mengubah bandeng dan udang menjadi produk khas Sidoarjo bernilai jual tinggi.",
+    "Higiene sanitasi serta kemasan food grade berlabel lengkap menjamin keamanan konsumen."
+  ],
+  "sumber": [
+    { "jenis": "buku", "judul": "Buku Panduan Guru Prakarya: Pengolahan untuk SMP/MTs Kelas VIII", "penulis": "Tim Penulis Kemendikbudristek", "penerbit": "Pusat Perbukuan, BSKAP, Kemendikbudristek", "tahun": 2022, "halaman": "Semester Genap (estimasi)", "url": "https://buku.kemdikbud.go.id" },
+    { "jenis": "regulasi", "judul": "Capaian Pembelajaran Fase D — Keputusan Kepala BSKAP No. 046/H/KR/2025", "penerbit": "Kemendikdasmen", "tahun": 2025, "halaman": "Lampiran Prakarya (Opsional)" },
+    { "jenis": "modul-lokal", "judul": "Modul pendamping Porong: belum tersedia", "penerbit": "Belum diunggah", "tahun": "-", "halaman": "-" }
+  ],
+  "gambar": [
+    { "file": "", "caption": "Rencana ilustrasi produk olahan khas Sidoarjo: bandeng presto rapi di piring saji, kerupuk udang, dan toples kemasan berlabel bersih.", "alt": "Rencana ilustrasi olahan perikanan khas Sidoarjo", "prompt": "Clean semi-realistic educational illustration of Indonesian traditional culinary dishes inspired by Sidoarjo: steamed milkfish neatly plated with banana leaf, crispy prawn crackers in a woven basket, and a sealed food-grade jar on a pure white background, textbook vector style, no text, no logos.", "model": "gemini-3.1-flash-lite-image", "dibuatAI": true, "statusCek": "belum-dibuat", "tersedia": false }
+  ],
+  "pilgan": [
+    { "id": "pk-4-1-pg1", "indikator": "Mengidentifikasi ciri mata ikan segar", "soal": "Ciri mata pada ikan bandeng yang masih segar dan layak diolah adalah ....", "pilihan": { "A": "keruh dan cekung ke dalam", "B": "jernih, cerah, dan cembung/menonjol", "C": "berwarna hitam kusam berlendir", "D": "kering dan pecah" }, "kunci": "B", "pembahasan": "Ikan segar memiliki mata jernih, cerah, dan tampak cembung/menonjol.", "level": "mudah" },
+    { "id": "pk-4-1-pg2", "indikator": "Mengidentifikasi ciri insang ikan segar", "soal": "Warna insang pada ikan segar umumnya ....", "pilihan": { "A": "abu-abu pucat", "B": "cokelat tua berbau busuk", "C": "merah cerah segar", "D": "hijau kekuningan" }, "kunci": "C", "pembahasan": "Insang merah cerah menandakan ikan baru ditangkap atau disimpan dingin dengan baik.", "level": "mudah" },
+    { "id": "pk-4-1-pg3", "indikator": "Mengenal teknik presto", "soal": "Teknik memasak menggunakan uap air bertekanan tinggi sehingga duri ikan bandeng menjadi lunak disebut ....", "pilihan": { "A": "penjemuran", "B": "pemanggangan", "C": "penggorengan", "D": "presto" }, "kunci": "D", "pembahasan": "Panci presto menaikkan tekanan dan suhu uap sehingga melunakkan tulang/duri ikan.", "level": "mudah" },
+    { "id": "pk-4-1-pg4", "indikator": "Mengenal bahan baku petis udang", "soal": "Petis udang khas Sidoarjo dibuat dari pengolahan ....", "pilihan": { "A": "sari rebusan udang yang dikentalkan dengan gula dan bumbu", "B": "tepung terigu dan mentega saja", "C": "daun teh kering", "D": "air kelapa tanpa bumbu" }, "kunci": "A", "pembahasan": "Kaldu/sari rebusan udang diolah dan dikentalkan menjadi petis hitam kecokelatan yang gurih.", "level": "mudah" },
+    { "id": "pk-4-1-pg5", "indikator": "Mengenal arti food grade", "soal": "Istilah 'food grade' pada kemasan makanan berarti bahan kemasan tersebut ....", "pilihan": { "A": "harganya paling mahal", "B": "aman bersentuhan langsung dengan makanan dan tidak beracun", "C": "hanya boleh berwarna hitam", "D": "terbuat dari kertas koran bekas" }, "kunci": "B", "pembahasan": "Food grade menjamin tidak ada zat berbahaya yang berpindah ke makanan.", "level": "mudah" },
+    { "id": "pk-4-1-pg6", "indikator": "Mengenal contoh produk setengah jadi", "soal": "Berikut ini yang merupakan contoh produk pangan SETENGAH JADI dari hasil perikanan adalah ....", "pilihan": { "A": "nasi goreng siap makan", "B": "pepes bandeng hangat di piring", "C": "kerupuk udang mentah kering dan filet ikan beku", "D": "es teh manis" }, "kunci": "C", "pembahasan": "Produk setengah jadi masih memerlukan proses pemasakan akhir (digoreng/dimasak) sebelum dimakan.", "level": "sedang" },
+    { "id": "pk-4-1-pg7", "indikator": "Memahami prinsip pengeringan", "soal": "Pengeringan kerupuk udang mentah membuat produk tahan disimpan lama karena ....", "pilihan": { "A": "menambah banyak air di dalam adonan", "B": "mengubah udang menjadi logam", "C": "menghilangkan seluruh rasa gurih", "D": "mengurangi kadar air sehingga bakteri dan jamur sulit berkembang biak" }, "kunci": "D", "pembahasan": "Mikroba pembusuk memerlukan kadar air cukup untuk tumbuh; pengeringan menghambatnya.", "level": "sedang" },
+    { "id": "pk-4-1-pg8", "indikator": "Memahami manfaat kemasan vakum", "soal": "Bandeng presto yang dikirim dari Sidoarjo ke luar pulau sering dikemas vakum dengan tujuan ....", "pilihan": { "A": "mengeluarkan udara/oksigen agar pembusukan terhambat dan lebih awet", "B": "membuat ikan terasa lebih asin", "C": "menambah berat kotak pengiriman", "D": "membuat duri kembali keras" }, "kunci": "A", "pembahasan": "Menyedot oksigen memperlambat pertumbuhan bakteri aerob dan oksidasi lemak.", "level": "sedang" },
+    { "id": "pk-4-1-pg9", "indikator": "Mengenal teknik pengasapan", "soal": "Keunggulan khas teknik pengasapan pada bandeng asap Sidoarjo adalah ....", "pilihan": { "A": "ikan menjadi mentah kembali", "B": "ikan matang, lebih awet, serta memiliki aroma dan warna cokelat keemasan khas", "C": "kandungan air ikan meningkat drastis", "D": "tidak membutuhkan panas sama sekali" }, "kunci": "B", "pembahasan": "Panas dan senyawa alami asap mematangkan, mengawetkan, dan memberi aroma sedap.", "level": "sedang" },
+    { "id": "pk-4-1-pg10", "indikator": "Mengidentifikasi zat gizi utama ikan", "soal": "Ikan bandeng dan udang merupakan bahan pangan yang sangat kaya akan zat gizi ....", "pilihan": { "A": "serat selulosa saja", "B": "gula pasir murni", "C": "protein hewani dan asam lemak omega-3", "D": "pewarna sintetis" }, "kunci": "C", "pembahasan": "Protein berperan membangun jaringan tubuh dan omega-3 baik untuk kesehatan otak dan jantung.", "level": "sedang" },
+    { "id": "pk-4-1-pg11", "indikator": "Mengenal urutan tahapan proyek Prakarya", "soal": "Urutan empat tahapan pengolahan pangan dalam pelajaran Prakarya yang benar adalah ....", "pilihan": { "A": "evaluasi – pelaksanaan – perencanaan – persiapan", "B": "pelaksanaan – evaluasi – persiapan – perencanaan", "C": "persiapan – evaluasi – perencanaan – pelaksanaan", "D": "perencanaan – persiapan – pelaksanaan – evaluasi" }, "kunci": "D", "pembahasan": "Dimulai dari perencanaan (ide & resep), persiapan (alat/bahan), pelaksanaan (masak & kemas), lalu evaluasi.", "level": "sedang" },
+    { "id": "pk-4-1-pg12", "indikator": "Mengidentifikasi informasi label kemasan", "soal": "Informasi pada label kemasan yang menunjukkan batas waktu aman makanan dikonsumsi adalah ....", "pilihan": { "A": "tanggal kedaluwarsa (expired date)", "B": "warna tutup botol", "C": "tinggi kotak dus", "D": "nama pembeli pertama" }, "kunci": "A", "pembahasan": "Tanggal kedaluwarsa wajib dicantumkan demi keselamatan konsumen.", "level": "sedang" },
+    { "id": "pk-4-1-pg13", "indikator": "Memahami arti berat bersih (netto)", "soal": "Tulisan 'Netto: 250 gram' pada kemasan kerupuk udang menunjukkan ....", "pilihan": { "A": "berat plastik pembungkus saja", "B": "berat bersih isi makanan tanpa kemasan", "C": "jumlah keping kerupuk", "D": "harga jual dalam rupiah" }, "kunci": "B", "pembahasan": "Netto = berat bersih isi produk tanpa berat kemasan.", "level": "sedang" },
+    { "id": "pk-4-1-pg14", "indikator": "Mengenal praktik higiene dapur", "soal": "Untuk mencegah kontaminasi silang saat praktikum pengolahan ikan di sekolah, sebaiknya ....", "pilihan": { "A": "memotong buah siap makan di talenan bekas ikan mentah tanpa dicuci", "B": "tidak perlu mencuci tangan setelah menyentuh insang ikan", "C": "memisahkan talenan/pisau untuk ikan mentah dan bahan matang, lalu mencucinya bersih", "D": "membiarkan ikan mentah terbuka di bawah lalat" }, "kunci": "C", "pembahasan": "Memisahkan alat bahan mentah dan matang mencegah perpindahan bakteri patogen.", "level": "sedang" },
+    { "id": "pk-4-1-pg15", "indikator": "Menganalisis keamanan kertas koran sebagai bungkus (HOTS)", "soal": "Mengapa membungkus langsung gorengan atau ikan panas dengan kertas koran bekas tidak dianjurkan?", "pilihan": { "A": "karena kertas koran terlalu tebal", "B": "karena membuat makanan terlalu dingin", "C": "karena harganya sangat mahal", "D": "karena tinta cetak koran dapat luntur oleh minyak panas dan mencemari makanan" }, "kunci": "D", "pembahasan": "Kertas koran bukan bahan food grade; tinta cetaknya berbahaya jika masuk ke tubuh.", "level": "sulit" },
+    { "id": "pk-4-1-pg16", "indikator": "Menghitung harga jual sederhana UMKM (HOTS)", "soal": "Kelompok Prakarya kelas VIII mengeluarkan biaya bahan dan kemasan Rp100.000 untuk membuat 10 bungkus otak-otak bandeng. Jika ingin untung Rp3.000 per bungkus, harga jual per bungkus adalah ....", "pilihan": { "A": "Rp13.000", "B": "Rp10.000", "C": "Rp12.000", "D": "Rp15.000" }, "kunci": "A", "pembahasan": "Modal per bungkus = 100.000 / 10 = Rp10.000. Harga jual = 10.000 + 3.000 = Rp13.000.", "level": "sulit" },
+    { "id": "pk-4-1-pg17", "indikator": "Mengevaluasi kesegaran ikan di pasar (HOTS)", "soal": "Saat menekan punggung ikan di pasar, daging ikan terasa lembek dan bekas tekanan jari tidak kembali rata, meski sisiknya sedikit mengilap. Simpulan yang tepat adalah ....", "pilihan": { "A": "ikan sangat segar baru dipanen", "B": "ikan sudah mulai menurun kesegarannya sehingga sebaiknya memilih ikan lain yang kenyal", "C": "ikan pasti durinya sudah lunak", "D": "ikan cocok disimpan 1 minggu tanpa kulkas" }, "kunci": "B", "pembahasan": "Daging lembek dan tidak elastis adalah tanda awal kerusakan jaringan ikan.", "level": "sulit" },
+    { "id": "pk-4-1-pg18", "indikator": "Menganalisis keselamatan penggunaan panci presto (HOTS)", "soal": "Tindakan keselamatan WAJIB sebelum membuka tutup panci presto setelah api dimatikan adalah ....", "pilihan": { "A": "langsung mencongkel tutup panci sekuat tenaga", "B": "menyiram panci dengan minyak goreng", "C": "menunggu dan membuang uap tekanan hingga katup pengaman benar-benar turun/aman", "D": "mengguncang panci di atas kepala" }, "kunci": "C", "pembahasan": "Membuka panci presto saat tekanan masih tinggi sangat berbahaya karena uap panas dapat menyembur.", "level": "sulit" },
+    { "id": "pk-4-1-pg19", "indikator": "Memanfaatkan limbah pengolahan secara kreatif (HOTS)", "soal": "Saat mengolah udang untuk kerupuk, kepala dan kulit udang sering terbuang. Pemanfaatan ramah lingkungan yang bernilai ekonomi adalah ....", "pilihan": { "A": "membuangnya ke selokan depan rumah", "B": "menumpuknya di pinggir jalan raya", "C": "membakarnya bersama plastik", "D": "mengolahnya menjadi kaldu udang, bahan dasar petis, terasi, atau pupuk organik" }, "kunci": "D", "pembahasan": "Zero-waste: kepala dan kulit udang masih kaya rasa dan nutrisi untuk kaldu/petis/kompos.", "level": "sulit" },
+    { "id": "pk-4-1-pg20", "indikator": "Mengevaluasi kelengkapan label kemasan (HOTS)", "soal": "Kemasan kerupuk udang buatan siswa hanya menuliskan judul 'Kerupuk Enak' tanpa komposisi dan tanggal kedaluwarsa. Mengapa label tersebut perlu diperbaiki?", "pilihan": { "A": "konsumen berhak tahu bahan (misal alergi udang) dan batas aman konsumsi produk", "B": "agar tulisan menutupi seluruh kerupuk", "C": "supaya harga plastik lebih mahal", "D": "karena kerupuk tidak boleh memiliki nama merek" }, "kunci": "A", "pembahasan": "Label lengkap melindungi konsumen (termasuk yang alergi makanan laut) dan meningkatkan kepercayaan pasar.", "level": "sulit" }
+  ],
+  "uraian": [
+    { "id": "pk-4-1-u1", "indikator": "Menuliskan ciri-ciri ikan segar", "soal": "Tuliskan kembali 4 ciri ikan bandeng segar (dari mata, insang, daging/sisik, dan aroma)!", "skor": 12, "tulisKembali": true, "jumlahGaris": 4, "kunci": "(1) Mata jernih, cerah, cembung; (2) Insang merah cerah tanpa lendir tebal; (3) Daging kenyal & sisik kuat mengilap; (4) Aroma segar khas ikan, tidak busuk.", "pedoman": "Masing-masing 3 poin." },
+    { "id": "pk-4-1-u2", "indikator": "Menuliskan pengertian produk setengah jadi", "soal": "Tuliskan kembali pengertian produk pangan setengah jadi beserta 2 contoh dari hasil perikanan!", "skor": 9, "tulisKembali": true, "jumlahGaris": 3, "kunci": "Produk setengah jadi adalah bahan pangan yang telah diolah tahap awal agar lebih awet dan siap diolah lanjut sebelum dikonsumsi. Contoh: kerupuk udang mentah, filet ikan beku, ikan kering.", "pedoman": "Pengertian (5) + 2 contoh (4)." },
+    { "id": "pk-4-1-u3", "indikator": "Menjelaskan 3 teknik pengolahan ikan", "soal": "Tuliskan kembali perbedaan teknik mengukus, presto, dan pengasapan beserta masing-masing 1 contoh produknya!", "skor": 12, "tulisKembali": true, "jumlahGaris": 5, "kunci": "Mengukus: uap air biasa (otak-otak/pepes). Presto: uap bertekanan tinggi melunakkan duri (bandeng presto). Pengasapan: mematangkan & memberi aroma dengan asap (bandeng asap).", "pedoman": "Masing-masing 4 poin." },
+    { "id": "pk-4-1-u4", "indikator": "Menuliskan 4 tahapan proyek Prakarya", "soal": "Tuliskan kembali 4 tahapan proyek pengolahan pangan secara berurutan!", "skor": 8, "tulisKembali": true, "jumlahGaris": 3, "kunci": "(1) Perencanaan, (2) Persiapan, (3) Pelaksanaan (pengolahan & pengemasan), (4) Evaluasi.", "pedoman": "Masing-masing 2 poin." },
+    { "id": "pk-4-1-u5", "indikator": "Menyebutkan 5 informasi wajib label", "soal": "Tuliskan kembali minimal 5 informasi penting yang sebaiknya tercantum pada label kemasan pangan!", "skor": 10, "tulisKembali": true, "jumlahGaris": 4, "kunci": "Nama produk, daftar komposisi, berat bersih (netto), nama & alamat produsen, tanggal kedaluwarsa, nomor izin edar/halal (minimal 5).", "pedoman": "Masing-masing 2 poin." },
+    { "id": "pk-4-1-u6", "indikator": "Menjelaskan kemasan vakum & food grade", "soal": "Tuliskan kembali apa yang dimaksud dengan kemasan vakum dan bahan food grade!", "skor": 8, "tulisKembali": true, "jumlahGaris": 3, "kunci": "Kemasan vakum adalah kemasan kedap udara yang udaranya disedot keluar untuk memperlambat pembusukan. Food grade adalah bahan kemasan yang aman bersentuhan langsung dengan makanan.", "pedoman": "Masing-masing 4 poin." },
+    { "id": "pk-4-1-u7", "indikator": "Menjelaskan alasan pengeringan mengawetkan", "soal": "Jelaskan mengapa teknik pengeringan dapat memperpanjang masa simpan kerupuk udang mentah!", "skor": 9, "tulisKembali": false, "jumlahGaris": 3, "kunci": "Karena pengeringan mengurangi kadar air dalam bahan sehingga bakteri dan jamur penyebab pembusukan tidak dapat tumbuh dengan mudah.", "pedoman": "Penjelasan tepat = 9 poin." },
+    { "id": "pk-4-1-u8", "indikator": "Menghitung harga jual produk", "soal": "Untuk membuat 20 bungkus kerupuk udang, dibutuhkan biaya total Rp160.000. Jika diinginkan laba Rp2.500 per bungkus, berapa harga jual per bungkus dan total pendapatan jika semua terjual?", "skor": 12, "tulisKembali": false, "jumlahGaris": 4, "kunci": "Modal/bungkus = 160.000 : 20 = Rp8.000. Harga jual = 8.000 + 2.500 = Rp10.500. Total pendapatan = 20 × 10.500 = Rp210.000.", "pedoman": "Modal (4), harga jual (4), total pendapatan (4)." },
+    { "id": "pk-4-1-u9", "indikator": "Menjelaskan keselamatan kerja dapur", "soal": "Sebutkan 3 aturan keselamatan dan kebersihan (higiene) saat praktikum mengolah ikan di dapur sekolah!", "skor": 9, "tulisKembali": false, "jumlahGaris": 3, "kunci": "(1) Cuci tangan dengan sabun & pakai celemek; (2) Pisahkan talenan bahan mentah & matang; (3) Hati-hati memakai pisau tajam/kompor/panci presto dan bersihkan area setelah selesai.", "pedoman": "Masing-masing 3 poin." },
+    { "id": "pk-4-1-u10", "indikator": "Merancang ide produk inovasi lokal", "soal": "Rancanglah 1 ide produk olahan inovatif berbahan ikan bandeng atau udang khas Sidoarjo untuk teman sebayamu (sebutkan nama produk, teknik masak, dan jenis kemasannya)!", "skor": 11, "tulisKembali": false, "jumlahGaris": 4, "kunci": "Contoh: 'Nugget Bandeng Crispy Porong' — teknik kukus lalu goreng/frozen, kemasan pouch food grade berzipper/vakum lengkap dengan label kedaluwarsa.", "pedoman": "Nama kreatif (3), teknik tepat (4), kemasan higienis (4)." }
+  ],
+  "suaraPengantar": "Sidoarjo terkenal sebagai Kota Delta penghasil ikan bandeng dan udang. Yuk pelajari ciri ikan segar, teknik presto dan pengasapan, serta cara mengemas produk yang aman dan menarik!"
+}

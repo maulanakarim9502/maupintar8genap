@@ -1,0 +1,175 @@
+{
+  "id": "ipa-5-1",
+  "mapel": "ipa",
+  "mapelNama": "Ilmu Pengetahuan Alam (IPA)",
+  "babNo": 5,
+  "babJudul": "Unsur, Senyawa, dan Campuran",
+  "subBabNo": 1,
+  "subBabJudul": "Klasifikasi Materi: Unsur, Senyawa, Campuran, dan Pemisahan Campuran",
+  "verifikasi": false,
+  "modulPorong": "Modul pendamping Porong: belum tersedia (mengacu SIBI Kemendikbudristek 2021 + contoh lokal Sidoarjo/Porong)",
+  "cp": [
+    "Memahami klasifikasi materi berdasarkan sifat kimia dan fisika (unsur, senyawa, dan campuran) serta metode pemisahan campuran sederhana dalam kehidupan sehari-hari."
+  ],
+  "atp": [
+    "Membedakan unsur logam, nonlogam, dan metaloid serta menuliskan lambang unsur berdasarkan aturan Berzelius.",
+    "Membedakan sifat senyawa dengan unsur-unsur penyusunnya beserta contoh rumus kimia umum.",
+    "Membedakan campuran homogen (larutan) dan heterogen (suspensi/koloid).",
+    "Memilih metode pemisahan campuran yang tepat (filtrasi, evaporasi, distilasi, sentrifugasi, kromatografi, sublimasi)."
+  ],
+  "kataKunci": [
+    { "istilah": "Unsur", "arti": "Zat tunggal paling sederhana yang tidak dapat diuraikan lagi menjadi zat lain melalui reaksi kimia biasa.", "contohKalimat": "Oksigen (O), besi (Fe), dan emas (Au) adalah contoh unsur." },
+    { "istilah": "Senyawa", "arti": "Zat tunggal yang terbentuk dari dua atau lebih unsur melalui reaksi kimia dengan perbandingan tetap.", "contohKalimat": "Air (H₂O) adalah senyawa dari hidrogen dan oksigen." },
+    { "istilah": "Campuran", "arti": "Gabungan dua zat atau lebih tanpa reaksi kimia sehingga sifat masing-masing zat asalnya masih tampak.", "contohKalimat": "Air tambak, udara, dan es teh manis termasuk campuran." },
+    { "istilah": "Filtrasi", "arti": "Pemisahan campuran padat-cair berdasarkan perbedaan ukuran partikel menggunakan penyaring.", "contohKalimat": "Menyaring santan kelapa atau ampas kopi menggunakan teknik filtrasi." }
+  ],
+  "pemantik": [
+    "Garam dapur (NaCl) tersusun dari natrium yang mudah meledak di air dan klorin yang beracun—mengapa garam justru aman dimakan?",
+    "Bagaimana petani garam di pesisir Sidoarjo memisahkan garam dari air laut?"
+  ],
+  "pengertian": {
+    "istilah": "Unsur, Senyawa, dan Campuran",
+    "definisi": "Tiga golongan utama materi di alam: unsur dan senyawa termasuk zat tunggal (murni) dengan komposisi tetap, sedangkan campuran adalah gabungan beberapa zat secara fisika dengan komposisi tidak tetap.",
+    "contoh": [
+      "Petani garam di pesisir Sedati–Sidoarjo memanfaatkan metode penguapan (evaporasi) sinar matahari untuk memperoleh garam (NaCl) dari air laut.",
+      "Pembuatan jamu tradisional dan santan di rumah tangga Porong menggunakan penyaringan (filtrasi) untuk memisahkan ampas.",
+      "Air mineral murni mengandung senyawa H₂O; sendok aluminium tersusun dari unsur Al; kuah kupang lontong merupakan campuran heterogen.",
+      "Gas karbon dioksida (CO₂) yang diembuskan saat bernapas adalah senyawa dari karbon (C) dan oksigen (O)."
+    ],
+    "penerapan": "Penjernihan air bersih, pembuatan garam, penyulingan minyak atsiri/air tawar, analisis tinta/pewarna makanan, hingga pemilihan bahan logam untuk kabel listrik.",
+    "kaitanKonsep": "Berhubungan dengan pengolahan pangan di Prakarya, struktur mineral Bumi di IPA Bab 6, dan ilmuwan Jabir bin Hayyan di PAI Bab 10."
+  },
+  "materi": [
+    {
+      "tipe": "subjudul",
+      "judul": "A. Unsur dan Aturan Penulisan Lambang Unsur (Berzelius)"
+    },
+    {
+      "tipe": "paragraf",
+      "isi": "Setiap unsur dilambangkan dengan 1 atau 2 huruf dari nama Latinnya. Huruf pertama selalu KAPITAL, dan huruf kedua (jika ada) selalu huruf kecil. Contoh: Karbon (C), Oksigen (O), Hidrogen (H), Besi / Ferrum (Fe), Emas / Aurum (Au), Natrium (Na), Klorin (Cl), Tembaga / Cuprum (Cu)."
+    },
+    {
+      "tipe": "tabel",
+      "judul": "Perbedaan Unsur Logam, Nonlogam, dan Metaloid",
+      "header": ["Golongan", "Ciri Utama", "Contoh Unsur"],
+      "rows": [
+        ["Logam", "Mengilap, padat (kecuali raksa/Hg cair), penghantar panas & listrik baik (konduktor), dapat ditempa", "Besi (Fe), Emas (Au), Tembaga (Cu), Aluminium (Al)"],
+        ["Nonlogam", "Tidak mengilap, rapuh jika padat, isolator (kecuali grafit), wujud beragam (padat/cair/gas)", "Oksigen (O), Karbon (C), Nitrogen (N), Belerang (S)"],
+        ["Metaloid (Semilogam)", "Memiliki sifat peralihan antara logam dan nonlogam (semikonduktor)", "Silikon (Si), Boron (B), Germanium (Ge)"]
+      ]
+    },
+    {
+      "tipe": "subjudul",
+      "judul": "B. Senyawa dan Perbedaannya dengan Campuran"
+    },
+    {
+      "tipe": "tabel",
+      "judul": "Perbandingan Senyawa dan Campuran",
+      "header": ["Aspek", "Senyawa", "Campuran"],
+      "rows": [
+        ["Cara terbentuk", "Reaksi kimia", "Pencampuran fisika"],
+        ["Perbandingan massa", "Tetap dan tertentu", "Sembarang / tidak tetap"],
+        ["Sifat zat penyusun", "Berubah menjadi sifat baru (beda dari asalnya)", "Sifat zat asal masih ada"],
+        ["Cara pemisahan", "Hanya dengan reaksi kimia (mis. elektrolisis)", "Dengan cara fisika (saring, uapkan, suling)"],
+        ["Contoh", "Air (H₂O), Garam (NaCl), Gula (C₁₂H₂₂O₁₁), CO₂", "Air garam, sirup, udara, air lumpur, kuningan"]
+      ]
+    },
+    {
+      "tipe": "subjudul",
+      "judul": "C. Jenis Campuran: Larutan, Koloid, dan Suspensi"
+    },
+    {
+      "tipe": "daftar",
+      "items": [
+        "Campuran Homogen (Larutan): tercampur merata, jernih, tidak tampak batas pemisah, tidak mengendap. Contoh: larutan gula, larutan garam, udara bersih, cuka.",
+        "Koloid: tampak keruh/seragam sekilas, partikel sedang, tidak mudah mengendap, menghamburkan cahaya (efek Tyndall). Contoh: susu, santan, kabut, agar-agar.",
+        "Suspensi (Heterogen): partikel besar, keruh, tampak batas pemisah, mengendap jika didiamkan. Contoh: air sungai keruh/lumpur, campuran air dan pasir, kopi tubruk."
+      ]
+    },
+    {
+      "tipe": "subjudul",
+      "judul": "D. Metode Pemisahan Campuran (Secara Fisika)"
+    },
+    {
+      "tipe": "tabel",
+      "header": ["Metode", "Dasar Pemisahan", "Contoh Penerapan"],
+      "rows": [
+        ["Filtrasi (Penyaringan)", "Perbedaan ukuran partikel", "Menyaring santan, ampas kopi, penjernihan air"],
+        ["Evaporasi (Penguapan)", "Perbedaan kemampuan menguap", "Membuat garam dari air laut di pesisir Sidoarjo"],
+        ["Distilasi (Penyulingan)", "Perbedaan titik didih", "Memisahkan alkohol–air, menyuling minyak kayu putih, mengolah minyak bumi"],
+        ["Sublimasi", "Zat padat dapat menyublim langsung jadi gas", "Memurnikan kapur barus (kamper) dari pasir"],
+        ["Kromatografi", "Perbedaan kecepatan merambat zat pada medium", "Memisahkan zat warna pada tinta spidol atau pewarna makanan"],
+        ["Sentrifugasi", "Gaya putar (massa jenis partikel sangat halus)", "Memisahkan sel darah merah dari plasma darah di laboratorium"],
+        ["Dekantasi", "Pengendapan lalu menuang cairan perlahan", "Memisahkan air dari endapan pasir/beras"]
+      ]
+    }
+  ],
+  "hafalkan": [
+    "Aturan Berzelius: lambang unsur 1–2 huruf Latin; huruf pertama KAPITAL, huruf kedua kecil (Fe, Au, Na, Cl).",
+    "Air (H₂O), garam dapur (NaCl), karbon dioksida (CO₂), dan glukosa (C₆H₁₂O₆) adalah senyawa.",
+    "Larutan = homogen jernih; Suspensi = heterogen mengendap; Koloid = di antara keduanya (susu, santan).",
+    "Filtrasi (ukuran partikel), Evaporasi (menguap), Distilasi (titik didih), Kromatografi (kecepatan rambat), Sublimasi (menyublim).",
+    "Senyawa dipisahkan secara kimia dengan sifat baru; campuran dipisahkan secara fisika dengan sifat asal tetap."
+  ],
+  "tahukahKamu": "Chip prosesor di ponsel dan laptopmu terbuat dari unsur metaloid Silikon (Si) yang diperoleh dari pasir kuarsa murni karena sifat semikonduktornya mampu mengatur aliran sinyal listrik digital!",
+  "rangkuman": [
+    "Materi dikelompokkan menjadi zat tunggal (unsur & senyawa) dan campuran (homogen/larutan & heterogen/koloid–suspensi).",
+    "Unsur terbagi menjadi logam (konduktor, mengilap), nonlogam (isolator), dan metaloid (semikonduktor).",
+    "Senyawa terbentuk melalui reaksi kimia dengan sifat baru yang berbeda dari unsur penyusunnya.",
+    "Campuran dapat dipisahkan secara fisika berdasarkan perbedaan ukuran partikel, titik didih, kelarutan, atau sifat menyublim."
+  ],
+  "sumber": [
+    {
+      "jenis": "buku",
+      "judul": "Ilmu Pengetahuan Alam untuk SMP Kelas VIII",
+      "penulis": "Okky Fajar Tri Maryana, Victoriani Inabuy, Cece Sutia, dkk.",
+      "penerbit": "Pusat Perbukuan, BSKAP, Kemendikbudristek",
+      "tahun": 2021,
+      "halaman": "Bab 5, hlm. 147–182 (estimasi)",
+      "url": "https://buku.kemdikbud.go.id"
+    },
+    {
+      "jenis": "regulasi",
+      "judul": "Keputusan Kepala BSKAP No. 046/H/KR/2025 tentang Capaian Pembelajaran Fase D",
+      "penerbit": "Kemendikdasmen RI",
+      "tahun": 2025,
+      "halaman": "Elemen Pemahaman IPA"
+    }
+  ],
+  "gambar": [],
+  "pilgan": [
+    { "id": "ipa-5-1-pg1", "indikator": "Memahami pengertian unsur", "soal": "Zat tunggal paling sederhana yang tidak dapat diuraikan lagi menjadi zat lain melalui reaksi kimia biasa disebut ....", "pilihan": { "A": "unsur", "B": "senyawa", "C": "larutan", "D": "suspensi" }, "kunci": "A", "pembahasan": "Unsur adalah zat tunggal yang hanya tersusun dari satu jenis atom.", "level": "mudah" },
+    { "id": "ipa-5-1-pg2", "indikator": "Menuliskan lambang unsur Berzelius", "soal": "Lambang unsur besi (Ferrum), emas (Aurum), dan natrium (Natrium) yang benar menurut aturan Berzelius adalah ....", "pilihan": { "A": "Be, Em, Nt", "B": "Fe, Au, Na", "C": "Fr, Ag, N", "D": "Fi, Ar, Na" }, "kunci": "B", "pembahasan": "Menurut aturan Berzelius, lambang diambil dari nama Latin (huruf pertama kapital, huruf kedua kecil): Ferrum (Fe), Aurum (Au), Natrium (Na).", "level": "mudah" },
+    { "id": "ipa-5-1-pg3", "indikator": "Mengidentifikasi unsur logam cair", "soal": "Hampir semua unsur logam berwujud padat pada suhu kamar, KECUALI ....", "pilihan": { "A": "besi (Fe)", "B": "aluminium (Al)", "C": "raksa / merkuri (Hg)", "D": "tembaga (Cu)" }, "kunci": "C", "pembahasan": "Raksa (Hg) adalah satu-satunya logam yang berwujud cair pada suhu ruang.", "level": "mudah" },
+    { "id": "ipa-5-1-pg4", "indikator": "Mengenal rumus kimia air & garam", "soal": "Rumus kimia untuk air dan garam dapur secara berturut-turut adalah ....", "pilihan": { "A": "CO₂ dan O₂", "B": "NaCl dan H₂O", "C": "H₂ dan Cl₂", "D": "H₂O dan NaCl" }, "kunci": "D", "pembahasan": "Air = H₂O (hidrogen & oksigen); garam dapur = NaCl (natrium klorida).", "level": "mudah" },
+    { "id": "ipa-5-1-pg5", "indikator": "Mengelompokkan contoh senyawa", "soal": "Manakah kelompok zat berikut yang seluruhnya merupakan SENYAWA?", "pilihan": { "A": "Air (H₂O), garam dapur (NaCl), karbon dioksida (CO₂)", "B": "Oksigen (O₂), besi (Fe), emas (Au)", "C": "Air kopi, es teh, udara", "D": "Tembaga (Cu), sirup, pasir" }, "kunci": "A", "pembahasan": "H₂O, NaCl, dan CO₂ tersusun dari dua jenis unsur berbeda yang berikatan kimia.", "level": "mudah" },
+    { "id": "ipa-5-1-pg6", "indikator": "Mengelompokkan campuran homogen", "soal": "Contoh campuran homogen (larutan) dalam kehidupan sehari-hari adalah ....", "pilihan": { "A": "air dan pasir", "B": "larutan gula dan air garam", "C": "air dan minyak goreng", "D": "air sungai berlumpur" }, "kunci": "B", "pembahasan": "Larutan gula dan air garam tercampur merata tanpa batas pemisah yang terlihat.", "level": "mudah" },
+    { "id": "ipa-5-1-pg7", "indikator": "Mengenal unsur semikonduktor", "soal": "Unsur metaloid yang banyak digunakan untuk membuat chip komputer dan panel surya adalah ....", "pilihan": { "A": "oksigen (O)", "B": "emas (Au)", "C": "silikon (Si)", "D": "belerang (S)" }, "kunci": "C", "pembahasan": "Silikon (Si) adalah semilogam (metaloid) yang bersifat semikonduktor.", "level": "mudah" },
+    { "id": "ipa-5-1-pg8", "indikator": "Mengenal metode filtrasi", "soal": "Ibu memisahkan santan dari ampas parutan kelapa menggunakan saringan. Metode pemisahan ini disebut ....", "pilihan": { "A": "distilasi", "B": "sublimasi", "C": "kromatografi", "D": "filtrasi" }, "kunci": "D", "pembahasan": "Filtrasi (penyaringan) memisahkan padatan dari cairan berdasarkan ukuran partikel.", "level": "mudah" },
+    { "id": "ipa-5-1-pg9", "indikator": "Menentukan metode pembuatan garam", "soal": "Petani garam di pesisir Sidoarjo mendapatkan kristal garam dari air laut dengan memanfaatkan panas matahari. Metode tersebut adalah ....", "pilihan": { "A": "evaporasi (penguapan / kristalisasi)", "B": "kromatografi", "C": "sentrifugasi", "D": "sublimasi" }, "kunci": "A", "pembahasan": "Air menguap oleh panas matahari dan meninggalkan kristal garam NaCl.", "level": "sedang" },
+    { "id": "ipa-5-1-pg10", "indikator": "Menentukan dasar pemisahan distilasi", "soal": "Metode distilasi (penyulingan) untuk memisahkan campuran dua cairan (seperti air dan alkohol) bekerja berdasarkan perbedaan ....", "pilihan": { "A": "warna cairan", "B": "titik didih", "C": "ukuran wadah", "D": "bau zat" }, "kunci": "B", "pembahasan": "Zat dengan titik didih lebih rendah (alkohol 78°C) menguap lebih dulu lalu diembunkan kembali.", "level": "sedang" },
+    { "id": "ipa-5-1-pg11", "indikator": "Menentukan metode pemisahan tinta", "soal": "Untuk mengetahui apakah warna hitam pada spidol tersusun dari beberapa zat warna berbeda, kita menggunakan metode ....", "pilihan": { "A": "dekantasi", "B": "filtrasi", "C": "kromatografi kertas", "D": "magnetisasi" }, "kunci": "C", "pembahasan": "Kromatografi memisahkan zat warna berdasarkan perbedaan kecepatan rambat pada kertas/medium.", "level": "sedang" },
+    { "id": "ipa-5-1-pg12", "indikator": "Mengidentifikasi contoh koloid", "soal": "Pasangan zat berikut yang termasuk KOLOID (berada di antara larutan dan suspensi) adalah ....", "pilihan": { "A": "air garam dan cuka", "B": "air pasir dan kerikil", "C": "besi dan tembaga", "D": "susu dan santan" }, "kunci": "D", "pembahasan": "Susu, santan, kabut, dan agar-agar termasuk koloid yang menghamburkan cahaya (efek Tyndall).", "level": "sedang" },
+    { "id": "ipa-5-1-pg13", "indikator": "Menghitung jumlah atom dalam rumus senyawa", "soal": "Dalam satu molekul senyawa asam sulfat (H₂SO₄), jenis unsur penyusunnya ada ....", "pilihan": { "A": "3 jenis unsur (H, S, O)", "B": "2 jenis unsur", "C": "4 jenis unsur", "D": "7 jenis unsur" }, "kunci": "A", "pembahasan": "H₂SO₄ terdiri dari 3 jenis unsur: Hidrogen (2 atom), Sulfur/Belerang (1 atom), dan Oksigen (4 atom) — total 7 atom.", "level": "sedang" },
+    { "id": "ipa-5-1-pg14", "indikator": "Menentukan metode pemurnian kapur barus", "soal": "Kapur barus (kamper) yang tercampur kotoran pasir paling tepat dimurnikan dengan metode ....", "pilihan": { "A": "filtrasi", "B": "sublimasi", "C": "sentrifugasi", "D": "kromatografi" }, "kunci": "B", "pembahasan": "Kapur barus dapat menyublim (padat langsung menjadi gas) saat dipanaskan lalu mengkristal kembali, sedangkan pasir tertinggal.", "level": "sedang" },
+    { "id": "ipa-5-1-pg15", "indikator": "Menganalisis sifat senyawa vs unsur (HOTS)", "soal": "Gas hidrogen (H₂) mudah terbakar dan gas oksigen (O₂) membantu pembakaran. Namun ketika bereaksi membentuk air (H₂O), air justru dapat memadamkan api. Hal ini membuktikan bahwa ....", "pilihan": { "A": "air adalah campuran heterogen", "B": "sifat air sama persis dengan sifat oksigen", "C": "sifat senyawa berbeda dari sifat unsur-unsur penyusunnya", "D": "air dapat dipisahkan dengan kertas saring" }, "kunci": "C", "pembahasan": "Ciri utama senyawa adalah memiliki sifat baru yang berbeda sama sekali dari unsur pembentuknya.", "level": "sulit" },
+    { "id": "ipa-5-1-pg16", "indikator": "Memilih urutan pemisahan campuran kompleks (HOTS)", "soal": "Jika garam dapur (larut dalam air) tercampur dengan pasir (tidak larut), urutan pemisahan yang paling tepat untuk mendapatkan garam bersih kembali adalah ....", "pilihan": { "A": "distilasi → sublimasi", "B": "kromatografi → sentrifugasi", "C": "diuapkan langsung → disaring", "D": "dilarutkan dalam air → filtrasi (membuang pasir) → evaporasi (menguapkan air)" }, "kunci": "D", "pembahasan": "Pelarutan melarutkan garam saja, filtrasi menahan pasir, evaporasi mengkristalkan garam murni.", "level": "sulit" },
+    { "id": "ipa-5-1-pg17", "indikator": "Menentukan bahan kabel listrik (HOTS)", "soal": "Tembaga (Cu) dipilih sebagai inti kabel listrik, sedangkan plastik membungkus bagian luarnya. Alasan ilmiah yang tepat adalah ....", "pilihan": { "A": "tembaga adalah logam konduktor listrik yang baik & lentur, sedangkan plastik bersifat isolator", "B": "tembaga adalah nonlogam yang rapuh", "C": "plastik menghantarkan listrik lebih cepat dari tembaga", "D": "tembaga berwujud gas pada suhu ruang" }, "kunci": "A", "pembahasan": "Sifat logam konduktor menghantarkan arus, isolator plastik melindungi manusia dari sengatan listrik.", "level": "sulit" },
+    { "id": "ipa-5-1-pg18", "indikator": "Menganalisis pemisahan di lab medis (HOTS)", "soal": "Di laboratorium rumah sakit di Sidoarjo, petugas memisahkan sel darah dari plasma darah dengan memutar tabung reaksi berkecepatan tinggi. Teknik ini disebut ....", "pilihan": { "A": "evaporasi", "B": "sentrifugasi", "C": "sublimasi", "D": "dekantasi" }, "kunci": "B", "pembahasan": "Sentrifugasi memisahkan partikel padat sangat halus dalam cairan memakai gaya putar cepat.", "level": "sulit" },
+    { "id": "ipa-5-1-pg19", "indikator": "Membedakan perunggu/kuningan sebagai campuran", "soal": "Kuningan dibuat dengan meleburkan tembaga (Cu) dan seng (Zn) tanpa ikatan kimia dengan perbandingan yang bisa diubah-ubah. Kuningan termasuk ....", "pilihan": { "A": "unsur nonlogam", "B": "senyawa murni", "C": "campuran homogen padat (paduan logam / aloi)", "D": "suspensi gas" }, "kunci": "C", "pembahasan": "Paduan logam (aloi) seperti kuningan, perunggu, dan baja adalah larutan/campuran homogen padat.", "level": "sulit" },
+    { "id": "ipa-5-1-pg20", "indikator": "Menghitung total atom glukosa (HOTS)", "soal": "Jumlah total atom yang menyusun satu molekul glukosa (C₆H₁₂O₆) adalah ....", "pilihan": { "A": "3 atom", "B": "12 atom", "C": "18 atom", "D": "24 atom" }, "kunci": "D", "pembahasan": "6 atom C + 12 atom H + 6 atom O = 24 atom (dari 3 jenis unsur).", "level": "sulit" }
+  ],
+  "uraian": [
+    { "id": "ipa-5-1-u1", "indikator": "Menuliskan pengertian unsur, senyawa, campuran", "soal": "Tuliskan kembali pengertian unsur, senyawa, dan campuran!", "skor": 12, "tulisKembali": true, "jumlahGaris": 4, "kunci": "Unsur = zat tunggal paling sederhana (tidak bisa diuraikan lagi secara kimia biasa). Senyawa = zat tunggal hasil reaksi kimia 2 atau lebih unsur dengan perbandingan tetap. Campuran = gabungan 2 zat atau lebih secara fisika tanpa reaksi kimia.", "pedoman": "Masing-masing 4 poin." },
+    { "id": "ipa-5-1-u2", "indikator": "Menuliskan aturan lambang unsur", "soal": "Tuliskan kembali aturan penulisan lambang unsur menurut Berzelius beserta 4 contohnya!", "skor": 10, "tulisKembali": true, "jumlahGaris": 3, "kunci": "Lambang diambil dari 1 atau 2 huruf nama Latin unsur; huruf pertama KAPITAL, huruf kedua kecil. Contoh: O (Oksigen), C (Karbon), Fe (Besi), Au (Emas), Na (Natrium).", "pedoman": "Aturan (6) + 4 contoh (4)." },
+    { "id": "ipa-5-1-u3", "indikator": "Menyebutkan ciri logam dan nonlogam", "soal": "Tuliskan kembali 3 perbedaan ciri unsur logam dan nonlogam!", "skor": 9, "tulisKembali": true, "jumlahGaris": 3, "kunci": "Logam: mengilap, konduktor panas/listrik baik, dapat ditempa, umumnya padat. Nonlogam: tidak mengilap, isolator, rapuh jika padat, wujud beragam.", "pedoman": "3 pasang perbedaan × 3 poin." },
+    { "id": "ipa-5-1-u4", "indikator": "Membedakan senyawa dan campuran", "soal": "Tuliskan kembali 3 perbedaan antara senyawa dan campuran!", "skor": 9, "tulisKembali": true, "jumlahGaris": 3, "kunci": "1. Senyawa terbentuk secara kimia, campuran secara fisika. 2. Perbandingan senyawa tetap, campuran tidak tetap. 3. Sifat senyawa baru/berbeda dari asalnya, campuran masih menyimpan sifat asal (atau cara pemisahan kimia vs fisika).", "pedoman": "Masing-masing 3 poin." },
+    { "id": "ipa-5-1-u5", "indikator": "Membedakan larutan, koloid, suspensi", "soal": "Tuliskan kembali perbedaan larutan, koloid, dan suspensi beserta masing-masing 1 contohnya!", "skor": 12, "tulisKembali": true, "jumlahGaris": 4, "kunci": "Larutan: homogen jernih, tidak mengendap (air garam). Koloid: partikel sedang, keruh, tidak mudah mengendap (susu/santan). Suspensi: heterogen, partikel besar, mengendap (air lumpur/pasir).", "pedoman": "Masing-masing 4 poin." },
+    { "id": "ipa-5-1-u6", "indikator": "Menyebutkan 5 metode pemisahan campuran", "soal": "Tuliskan kembali 5 metode pemisahan campuran beserta dasar pemisahannya!", "skor": 10, "tulisKembali": true, "jumlahGaris": 4, "kunci": "1. Filtrasi (ukuran partikel); 2. Evaporasi (kemampuan menguap); 3. Distilasi (titik didih); 4. Sublimasi (sifat menyublim); 5. Kromatografi (kecepatan rambat zat).", "pedoman": "Masing-masing 2 poin." },
+    { "id": "ipa-5-1-u7", "indikator": "Mengelompokkan contoh zat", "soal": "Kelompokkan zat berikut ke dalam unsur, senyawa, atau campuran: (a) tembaga, (b) air gula, (c) CO₂, (d) udara!", "skor": 8, "tulisKembali": false, "jumlahGaris": 2, "kunci": "(a) tembaga = unsur; (b) air gula = campuran; (c) CO₂ = senyawa; (d) udara = campuran.", "pedoman": "Masing-masing 2 poin." },
+    { "id": "ipa-5-1-u8", "indikator": "Menghitung unsur & atom senyawa", "soal": "Tentukan jenis unsur dan jumlah masing-masing atom pada rumus kimia C₁₂H₂₂O₁₁ (gula sukrosa)!", "skor": 9, "tulisKembali": false, "jumlahGaris": 3, "kunci": "Ada 3 jenis unsur: Karbon (C) = 12 atom, Hidrogen (H) = 22 atom, Oksigen (O) = 11 atom. Total = 45 atom.", "pedoman": "3 unsur + jumlah benar (9)." },
+    { "id": "ipa-5-1-u9", "indikator": "Merancang pemisahan garam dan pasir", "soal": "Jelaskan urutan 3 langkah untuk memisahkan garam dapur yang kotor tercampur pasir hingga diperoleh garam bersih kembali!", "skor": 12, "tulisKembali": false, "jumlahGaris": 3, "kunci": "1. Larutkan campuran ke dalam air (garam larut, pasir tidak). 2. Saring (filtrasi) untuk memisahkan pasir. 3. Uapkan (evaporasi) air garam hingga terbentuk kristal garam bersih.", "pedoman": "Masing-masing langkah 4 poin." },
+    { "id": "ipa-5-1-u10", "indikator": "Menjelaskan proses garam pesisir Sidoarjo", "soal": "Mengapa pembuatan garam tradisional di pesisir Sidoarjo lebih cepat berhasil pada musim kemarau dibanding musim hujan?", "skor": 9, "tulisKembali": false, "jumlahGaris": 3, "kunci": "Karena pemisahan garam memakai metode evaporasi (penguapan) yang bergantung pada panas matahari; saat kemarau penguapan air laut berlangsung cepat dan tidak terencerkan air hujan.", "pedoman": "Penjelasan ilmiah tepat (9)." }
+  ],
+  "suaraPengantar": "Halo ilmuwan muda! Di Bab 5 IPA ini kita akan membongkar rahasia materi di sekitar kita: unsur, senyawa, campuran, serta cara memisahkan campuran seperti petani garam di pesisir Sidoarjo!"
+}

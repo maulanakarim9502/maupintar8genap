@@ -1,0 +1,535 @@
+{
+  "id": "bjawa-8-1",
+  "mapel": "bjawa",
+  "mapelNama": "Bahasa Jawa (Muatan Lokal Jawa Timur)",
+  "babNo": 8,
+  "babJudul": "Wulangan 8: Tata Krama (Unggah-Ungguh Basa lan Sandiwara)",
+  "subBabNo": 1,
+  "subBabJudul": "Unggah-Ungguh Basa (Pacelathon) lan Sandiwara Tradhisional",
+  "verifikasi": false,
+  "modulPorong": "Modul pendamping Porong: belum tersedia (mengacu buku Kirtya Basa VIII Dinas Pendidikan Provinsi Jawa Timur)",
+  "cp": [
+    "Memahami kaidah unggah-ungguh basa Jawa (ngoko lugu, ngoko alus, krama lugu, krama alus) dalam dialog (pacelathon) dan teks drama/sandiwara tradisional.",
+    "Menyajikan percakapan atau pementasan sandiwara pendek berbahasa Jawa dengan lafal, intonasi, ekspresi, dan tata krama (solah bawa) yang santun."
+  ],
+  "atp": [
+    "Membedakan empat tingkatan unggah-ungguh basa Jawa beserta contoh penggunaannya.",
+    "Mengubah kalimat pacelathon dari ngoko lugu ke krama alus atau sebaliknya dengan tepat.",
+    "Mengidentifikasi unsur dan contoh seni sandiwara tradisional Jawa Timur (ludruk lan kethoprak)."
+  ],
+  "kataKunci": [
+    {
+      "istilah": "Unggah-ungguh basa",
+      "arti": "Tata krama utawa undha-usuk (tingkatan) panganggone basa Jawa miturut umur, derajat, lan akrab orane wong sing diajak guneman.",
+      "contohKalimat": "Siswa SMP kudu kulina ngetrapake unggah-ungguh basa marang guru lan wong tuwa."
+    },
+    {
+      "istilah": "Pacelathon",
+      "arti": "Teks dialog utawa omong-omongan antarane wong loro utawa luwih.",
+      "contohKalimat": "Pacelathon antarane anak lan ibu becike nggunakake basa krama alus."
+    },
+    {
+      "istilah": "Ludruk",
+      "arti": "Kesenian sandiwara/drama tradhisional khas Jawa Timur (termasuk Sidoarjo lan Surabaya) kang nyritakake uripe rakyat saben dina, dibuka tari Remo lan kidungan.",
+      "contohKalimat": "Ludruk minangka kebanggaan seni tradhisional masyarakat Jawa Timur."
+    },
+    {
+      "istilah": "Kethoprak",
+      "arti": "Sandiwara tradhisional Jawa kang umume njupuk lakon sejarah kerajaan, babad, utawa legenda rakyat.",
+      "contohKalimat": "Lakon Andhe-Andhe Lumut lan Joko Tingkir asring dipentasake ing kethoprak."
+    },
+    {
+      "istilah": "Solah bawa",
+      "arti": "Gerak-gerik awak, sikap, lan tatakrama fisik nalika guneman utawa mentasake drama.",
+      "contohKalimat": "Nalika liwat ing ngarepe wong tuwa, becike mbungkuk sethithik lan ngucap 'nyuwun sewu'."
+    }
+  ],
+  "pemantik": [
+    "Apa bedane tembung 'mangan', 'nedha', lan 'dhahar' ing basa Jawa?",
+    "Pernahkah kamu menonton pertunjukan Ludruk khas Jawa Timur yang diawali Tari Remo dan dagelan?",
+    "Mengapa tata krama berbicara dan sikap tubuh (solah bawa) tetap penting bagi remaja masa kini?"
+  ],
+  "pengertian": {
+    "istilah": "Unggah-Ungguh Basa lan Sandiwara Tradhisional",
+    "definisi": "Unggah-ungguh basa yaiku pranataning basa miturut lungguhing tata krama kanggo ngajeni wong liya, dumadi saka ngoko lugu, ngoko alus, krama lugu, lan krama alus. Sandiwara tradhisional yaiku pementasan drama daerah (kayata ludruk lan kethoprak) kang nyuguhake pacelathon, akting, lan pesen moral nganggo basa Jawa.",
+    "contoh": [
+      "Pacelathon siswa karo kanca sakelas ing SMP Porong nganggo ngoko lugu: 'Kowe arep tuku buku ing endi?'",
+      "Pacelathon siswa karo guru nganggo krama alus: 'Pak, punapa Bapak badhe kondur sakmenika?'",
+      "Pementasan ludruk khas Sidoarjo/Surabaya kang diawiti Tari Remo, bedhayan, lawakan (dagelan), lan crita rakyat (tuladha: Sarip Tambak Oso saka Sidoarjo!)."
+    ],
+    "penerapan": "Unggah-ungguh basa diterapkan setiap hari saat berbicara dengan orang tua, guru, tetangga, dan teman. Berlatih sandiwara melatih percaya diri, olah vokal, kerja sama tim, dan cinta budaya Jawa Timur.",
+    "kaitanKonsep": "Sejalan dengan teks dialog dan drama dalam Bahasa Indonesia serta nilai pelestarian kearifan lokal Sidoarjo dalam Pendidikan Pancasila."
+  },
+  "materi": [
+    {
+      "tipe": "subjudul",
+      "judul": "1. Papat (4) Tingkatan Unggah-Ungguh Basa Jawa"
+    },
+    {
+      "tipe": "tabel",
+      "judul": "Bedane Ngoko Lugu, Ngoko Alus, Krama Lugu, lan Krama Alus",
+      "header": ["Ragam Basa", "Wujud Tembung", "Dienggo Sapa?", "Tuladha Ukara"],
+      "rows": [
+        ["Ngoko lugu", "Kabeh tembung ngoko, ora kecampuran krama.", "Kanca raket, wong tuwa marang bocah cilik.", "Ibu lunga menyang Pasar Porong tuku bandeng."],
+        ["Ngoko alus", "Ngoko kecampuran krama inggil (kanggo ngajeni).", "Wong tuwa marang wong enom sing diajeni, kanca akrab nanging ngajeni.", "Ibu tindak menyang Pasar Porong mundhut bandeng."],
+        ["Krama lugu", "Kabeh tembung krama madya/lugu (ater-ater/panambang krama).", "Marang wong sing durung pati akrab / padha drajate.", "Ibu kesah dhateng Pasar Porong tumbas bandeng."],
+        ["Krama alus", "Krama kecampuran krama inggil (kanggo wong liya) lan krama andhap.", "Anak marang wong tuwa, siswa marang guru, enom marang tuwa.", "Ibu tindak dhateng Pasar Porong mundhut bandeng."]
+      ]
+    },
+    {
+      "tipe": "subjudul",
+      "judul": "2. Kamus Cilik Tembung Ngoko – Krama Lugu – Krama Inggil"
+    },
+    {
+      "tipe": "tabel",
+      "judul": "Kosakata Penting Saben Dina",
+      "header": ["Tegese (Indo)", "Ngoko", "Krama Lugu (kanggo dhewe)", "Krama Inggil (kanggo wong diajeni)"],
+      "rows": [
+        ["Makan", "mangan", "nedha", "dhahar"],
+        ["Minum", "ngombe", "ngombe", "ngunjuk"],
+        ["Tidur", "turu", "tilem", "sare"],
+        ["Pergi", "lunga", "kesah", "tindak"],
+        ["Pulang", "mulih", "wangsul", "kondur"],
+        ["Rumah", "omah", "griya", "dalem"],
+        ["Membeli", "tuku", "tumbas", "mundhut"],
+        ["Melihat", "ndeleng", "ningali", "mirsani"]
+      ]
+    },
+    {
+      "tipe": "subjudul",
+      "judul": "3. Sandiwara Tradhisional Jawa Timur: Ludruk lan Kethoprak"
+    },
+    {
+      "tipe": "daftar",
+      "judul": "Struktur lan Ciri Khas Ludruk",
+      "items": [
+        "Ngremo (Tari Remo): tari pambuka kang gagah lan dinamis khas Jawa Timur.",
+        "Bedhayan / Kidungan Jula-Juli: tembang parikan (pantun Jawa) kang isine pitutur, kritik sosial, utawa guyonan.",
+        "Dagelan (Lawakan): adegan lucu kanggo nglelipur penonton sadurunge mlebu crita inti.",
+        "Lakon (Crita): nyritakake panguripan rakyat saben dina utawa pahlawan lokal (tuladha: Sarip Tambak Oso saka Desa Tambakoso, Waru, Sidoarjo!).",
+        "Iringan musik: gamelan laras slendro khas Jawa Timuran."
+      ]
+    },
+    {
+      "tipe": "kotakFakta",
+      "judul": "4 Bab Penting Nalika Mentasake Sandiwara",
+      "isi": "1) Olah swara/vokal (pocapan/lafal cetha, intonasi trep), 2) Ekspresi/mimik rai cocog karo swasana (seneng, sedhih, nesu), 3) Solah bawa/bloking (obahing awak wajar lan ora ngungkurake penonton), 4) Penghayatan watak paraga sarta unggah-ungguh basa."
+    }
+  ],
+  "hafalkan": [
+    "Mangan -> nedha (dhewe) -> dhahar (wong diajeni); Turu -> tilem -> sare; Mulih -> wangsul -> kondur; Lunga -> kesah -> tindak.",
+    "Krama inggil ora oleh kanggo awake dhewe! Tuladha bener: 'Bapak sampun dhahar, kula dereng nedha.'",
+    "Ludruk iku sandiwara khas Jawa Timur: dibuka Tari Remo, kidungan jula-juli (parikan), dagelan, banjur lakon rakyat.",
+    "Bedane Ludruk lan Kethoprak: Ludruk nyritakake rakyat biasa/pahlawan lokal (kaya Sarip Tambak Oso), dene Kethoprak umume babad/kerajaan."
+  ],
+  "tahukahKamu": "Lakon ludruk paling legendaris ing Jawa Timur yaiku 'Sarip Tambak Oso', crita pahlawan rakyat sing mbela warga miskin nglawan penjajah Walanda. Desa Tambakoso iku dumunung ing Kecamatan Waru, Kabupaten Sidoarjo!",
+  "rangkuman": [
+    "Unggah-ungguh basa Jawa dumadi saka 4 tingkatan: ngoko lugu, ngoko alus, krama lugu, lan krama alus.",
+    "Nalika nggunakake krama alus, tembung krama inggil mung dienggo kanggo ngajeni wong liya, dene kanggo awake dhewe nganggo krama lugu/andhap.",
+    "Ludruk lan kethoprak minangka warisan sandiwara tradhisional Jawa kang kebak piwulang tata krama, guyonan sehat, lan kritik sosial."
+  ],
+  "sumber": [
+    {
+      "jenis": "buku",
+      "judul": "Kirtya Basa Kanggo SMP/MTs Kelas VIII",
+      "penulis": "Tim MGMP Bahasa Jawa Provinsi Jawa Timur",
+      "penerbit": "Dinas Pendidikan Provinsi Jawa Timur",
+      "tahun": 2015,
+      "halaman": "143–164 (estimasi Wulangan 8)",
+      "url": "https://dindik.jatimprov.go.id"
+    },
+    {
+      "jenis": "modul-lokal",
+      "judul": "Modul Pendamping Siswa Bahasa Jawa Kelas VIII Kecamatan Porong",
+      "penerbit": "MGMP Kecamatan Porong, Kabupaten Sidoarjo",
+      "tahun": "-",
+      "halaman": "Belum tersedia (perlu verifikasi guru)"
+    }
+  ],
+  "gambar": [],
+  "pilgan": [
+    {
+      "id": "bj-8-1-pg01",
+      "indikator": "Memahami pengertian unggah-ungguh basa",
+      "soal": "Tata krama utawa undha-usuk (tingkatan) panganggone basa Jawa kanggo ngajeni wong sing diajak guneman diarani ....",
+      "pilihan": {
+        "A": "unggah-ungguh basa",
+        "B": "purwakanthi",
+        "C": "paribasan",
+        "D": "tembang dolanan"
+      },
+      "kunci": "A",
+      "pembahasan": "Unggah-ungguh basa yaiku aturan tingkatan basa Jawa (ngoko lan krama) miturut tata krama.",
+      "level": "mudah"
+    },
+    {
+      "id": "bj-8-1-pg02",
+      "indikator": "Memahami pengertian pacelathon",
+      "soal": "Teks omong-omongan (dialog) antarane wong loro utawa luwih ing basa Jawa diarani ....",
+      "pilihan": {
+        "A": "geguritan",
+        "B": "pacelathon",
+        "C": "pawarta",
+        "D": "pidhato"
+      },
+      "kunci": "B",
+      "pembahasan": "Pacelathon tegese dialog utawa percakapan antarane wong loro utawa luwih.",
+      "level": "mudah"
+    },
+    {
+      "id": "bj-8-1-pg03",
+      "indikator": "Menentukan krama inggil dari kata pulang",
+      "soal": "Krama inggile tembung 'mulih' (kanggo guru utawa wong tuwa) yaiku ....",
+      "pilihan": {
+        "A": "wangsul",
+        "B": "kesah",
+        "C": "kondur",
+        "D": "tilem"
+      },
+      "kunci": "C",
+      "pembahasan": "Mulih (ngoko) -> wangsul (krama lugu/dhewe) -> kondur (krama inggil/wong diajeni).",
+      "level": "mudah"
+    },
+    {
+      "id": "bj-8-1-pg04",
+      "indikator": "Menentukan krama lugu untuk diri sendiri",
+      "soal": "Ibu: 'Le, kowe wis mangan?' Anak: 'Sampun, Bu. Kula sampun ....'",
+      "pilihan": {
+        "A": "dhahar",
+        "B": "mangan",
+        "C": "ngunjuk",
+        "D": "nedha"
+      },
+      "kunci": "D",
+      "pembahasan": "Kanggo awake dhewe ora oleh nganggo 'dhahar', nanging nganggo krama lugu 'nedha'.",
+      "level": "sedang"
+    },
+    {
+      "id": "bj-8-1-pg05",
+      "indikator": "Menentukan krama inggil dari kata tidur",
+      "soal": "Ukara 'Simbah nembe ... wonten kamar' tembung kang trep kanggo ngisi ceceg-ceceg yaiku ....",
+      "pilihan": {
+        "A": "turu",
+        "B": "sare",
+        "C": "tilem",
+        "D": "mlampah"
+      },
+      "kunci": "B",
+      "pembahasan": "Turu (ngoko) -> tilem (krama lugu) -> sare (krama inggil kanggo simbah/wong tuwa).",
+      "level": "mudah"
+    },
+    {
+      "id": "bj-8-1-pg06",
+      "indikator": "Mengidentifikasi kalimat ngoko lugu",
+      "soal": "Ukara ing ngisor iki kang kalebu ragam ngoko lugu yaiku ....",
+      "pilihan": {
+        "A": "Aku sesuk arep dolan menyang omahmu.",
+        "B": "Bapak nembe tindak dhateng kantor.",
+        "C": "Ibu mundhut gendhis wonten peken.",
+        "D": "Pakdhe nembe sare ing kamar ngarep."
+      },
+      "kunci": "A",
+      "pembahasan": "Ngoko lugu kabeh tembunge ngoko tanpa campuran krama.",
+      "level": "mudah"
+    },
+    {
+      "id": "bj-8-1-pg07",
+      "indikator": "Mengidentifikasi kalimat ngoko alus",
+      "soal": "Ukara 'Pak Guru mau wis rawuh apa durung?' kalebu ragam basa ....",
+      "pilihan": {
+        "A": "krama alus",
+        "B": "krama lugu",
+        "C": "ngoko lugu",
+        "D": "ngoko alus"
+      },
+      "kunci": "D",
+      "pembahasan": "Ngoko alus yaiku basa ngoko (mau, wis, apa, durung) sing kecampuran tembung krama inggil (rawuh).",
+      "level": "sedang"
+    },
+    {
+      "id": "bj-8-1-pg08",
+      "indikator": "Mengidentifikasi kalimat krama alus yang benar",
+      "soal": "Ukara krama alus ing ngisor iki kang paling BENER unggah-ungguhe yaiku ....",
+      "pilihan": {
+        "A": "Kula badhe kondur rumiyin, Bapak sampun wangsul.",
+        "B": "Kula nembe dhahar, Ibu nembe nedha.",
+        "C": "Ibu nembe ngunjuk teh, kula nembe tilem.",
+        "D": "Dalem kula caket kaliyan griyanipun Pak Lurah."
+      },
+      "kunci": "C",
+      "pembahasan": "Ibu (diajeni) nganggo 'ngunjuk' (krama inggil), kula (awake dhewe) nganggo 'tilem' (krama lugu).",
+      "level": "sulit"
+    },
+    {
+      "id": "bj-8-1-pg09",
+      "indikator": "Mengidentifikasi tari pembuka ludruk",
+      "soal": "Pagelaran sandiwara tradhisional Ludruk khas Jawa Timur biasane dibuka nganggo tari ....",
+      "pilihan": {
+        "A": "Tari Kecak",
+        "B": "Tari Saman",
+        "C": "Tari Remo",
+        "D": "Tari Pendet"
+      },
+      "kunci": "C",
+      "pembahasan": "Tari Remo (Ngremo) yaiku tari pambuka khas pagelaran Ludruk Jawa Timur.",
+      "level": "mudah"
+    },
+    {
+      "id": "bj-8-1-pg10",
+      "indikator": "Mengidentifikasi lakon ludruk khas Sidoarjo",
+      "soal": "Lakon ludruk legendaris saka Kabupaten Sidoarjo kang nyritakake pahlawan rakyat mbela warga miskin yaiku ....",
+      "pilihan": {
+        "A": "Sangkuriang",
+        "B": "Malin Kundang",
+        "C": "Roro Jonggrang",
+        "D": "Sarip Tambak Oso"
+      },
+      "kunci": "D",
+      "pembahasan": "Sarip Tambak Oso asale saka Desa Tambakoso, Kecamatan Waru, Kabupaten Sidoarjo.",
+      "level": "mudah"
+    },
+    {
+      "id": "bj-8-1-pg11",
+      "indikator": "Membedakan ludruk dan kethoprak",
+      "soal": "Salah siji bedane Ludruk lan Kethoprak yaiku ....",
+      "pilihan": {
+        "A": "Ludruk umume nyritakake uripe rakyat saben dina/pahlawan lokal, dene Kethoprak njupuk crita kerajaan/babad",
+        "B": "Ludruk ora nganggo gamelan, dene Kethoprak nganggo gitar listrik",
+        "C": "Ludruk asale saka Bali, dene Kethoprak saka Sumatra",
+        "D": "Ludruk ora ana paraga lanang, dene Kethoprak ora ana dialog"
+      },
+      "kunci": "A",
+      "pembahasan": "Ludruk ngangkat tema panguripan rakyat lan kahanan sosial Jawa Timur; Kethoprak umume tema sejarah kerajaan/babad.",
+      "level": "sedang"
+    },
+    {
+      "id": "bj-8-1-pg12",
+      "indikator": "Mengidentifikasi kidungan jula-juli",
+      "soal": "Tembang khas ludruk kang isine parikan (pantun Jawa) wujud pitutur utawa guyonan diarani ....",
+      "pilihan": {
+        "A": "suluk",
+        "B": "kidungan jula-juli",
+        "C": "macapat sinom",
+        "D": "kakawin"
+      },
+      "kunci": "B",
+      "pembahasan": "Kidungan jula-juli yaiku tembang parikan khas ludruk Jawa Timur.",
+      "level": "sedang"
+    },
+    {
+      "id": "bj-8-1-pg13",
+      "indikator": "Mengidentifikasi bagian lawakan dalam ludruk",
+      "soal": "Adegan lucu ing ludruk sadurunge mlebu crita inti diarani ....",
+      "pilihan": {
+        "A": "prolog",
+        "B": "epilog",
+        "C": "ngremo",
+        "D": "dagelan"
+      },
+      "kunci": "D",
+      "pembahasan": "Dagelan yaiku adegan lawakan/guyonan kanggo nglelipur penonton ing pagelaran ludruk.",
+      "level": "mudah"
+    },
+    {
+      "id": "bj-8-1-pg14",
+      "indikator": "Menentukan krama inggil kata membeli",
+      "soal": "Ibu arep tuku petis udang ing Pasar Porong. Tembung 'tuku' yen didadekake krama inggil yaiku ....",
+      "pilihan": {
+        "A": "tumbas",
+        "B": "sade",
+        "C": "mundhut",
+        "D": "nyuwun"
+      },
+      "kunci": "C",
+      "pembahasan": "Tuku (ngoko) -> tumbas (krama lugu) -> mundhut (krama inggil).",
+      "level": "sedang"
+    },
+    {
+      "id": "bj-8-1-pg15",
+      "indikator": "Menerapkan tata krama solah bawa",
+      "soal": "Nalika mlaku liwat ing ngarepe guru utawa wong sing luwih tuwa, tata krama (solah bawa) kang becik yaiku ....",
+      "pilihan": {
+        "A": "mlayu banter tanpa nyapa",
+        "B": "mbungkuk sethithik, tangan ngapurancang/mudhun, lan ngucap 'nyuwun sewu'",
+        "C": "ndeleng HP karo masang earphone",
+        "D": "celuk-celuk kanthi swara seru"
+      },
+      "kunci": "B",
+      "pembahasan": "Mbungkuk sethithik lan ngucap 'nyuwun sewu' utawa 'ndherek langkung' minangka wujud tata krama Jawa.",
+      "level": "mudah"
+    },
+    {
+      "id": "bj-8-1-pg16",
+      "indikator": "Memahami arti parikan",
+      "soal": "Wacanen parikan ludruk iki: 'Tuku kupang ing Sidoarjo, aja lali karo lentho. Dadi murid kudu sregep sinau, supaya besuk uripe ....' Tembung kang trep kanggo ngisi yaiku ....",
+      "pilihan": {
+        "A": "mulya / maju",
+        "B": "kesed",
+        "C": "bingung",
+        "D": "turu"
+      },
+      "kunci": "A",
+      "pembahasan": "Parikan (pantun) ngemot pitutur becik lan rima/swara pungkasan sing selaras (sinau - maju/mulya).",
+      "level": "mudah"
+    },
+    {
+      "id": "bj-8-1-pg17",
+      "indikator": "Mengidentifikasi laras gamelan ludruk",
+      "soal": "Iringan gamelan ing pagelaran ludruk khas Jawa Timuran umume nganggo laras ....",
+      "pilihan": {
+        "A": "slendro",
+        "B": "diatonis mayor",
+        "C": "kromatis",
+        "D": "blues"
+      },
+      "kunci": "A",
+      "pembahasan": "Gamelan ludruk khas Jawa Timur nggunakake laras slendro kanthi irama rancak lan dinamis.",
+      "level": "sulit"
+    },
+    {
+      "id": "bj-8-1-pg18",
+      "indikator": "Menjelaskan istilah bloking dalam drama",
+      "soal": "Ing pementasan sandiwara, aturan posisi lan obahing pemain ing panggung supaya ora ngungkurake penonton diarani ....",
+      "pilihan": {
+        "A": "monolog",
+        "B": "bloking",
+        "C": "improvisasi",
+        "D": "properti"
+      },
+      "kunci": "B",
+      "pembahasan": "Bloking yaiku pengaturan posisi lan perpindahan pemain ing dhuwur panggung.",
+      "level": "sedang"
+    },
+    {
+      "id": "bj-8-1-pg19",
+      "indikator": "Menentukan krama inggil kata melihat",
+      "soal": "Krama inggile tembung 'ndeleng' (tuladha: Bapak nonton ludruk) yaiku ....",
+      "pilihan": {
+        "A": "ningali",
+        "B": "nggatekake",
+        "C": "mirsani",
+        "D": "mirengake"
+      },
+      "kunci": "C",
+      "pembahasan": "Ndeleng (ngoko) -> ningali (krama lugu) -> mirsani (krama inggil). Dene mirengake iku ngrungokake.",
+      "level": "sedang"
+    },
+    {
+      "id": "bj-8-1-pg20",
+      "indikator": "Menyimpulkan manfaat belajar unggah-ungguh basa",
+      "soal": "Manfaat utama ngetrapake unggah-ungguh basa ing panguripan saben dina yaiku ....",
+      "pilihan": {
+        "A": "nggawe kanca dadi wedi lan adoh",
+        "B": "mung kanggo entuk biji apik nalika ujian wae",
+        "C": "mbeda-mbedakake wong sugih lan wong miskin",
+        "D": "nuwuhake rasa saling ngajeni, rukun, lan njaga budi pekerti luhur"
+      },
+      "kunci": "D",
+      "pembahasan": "Unggah-ungguh basa iku sarana ngajeni sapadha-padha, nuwuhake kerukunan, lan nglestarekake budi pekerti.",
+      "level": "mudah"
+    }
+  ],
+  "uraian": [
+    {
+      "id": "bj-8-1-u01",
+      "indikator": "Menyebutkan 4 tingkatan unggah-ungguh basa",
+      "soal": "Tulis kembali 4 tingkatan unggah-ungguh basa Jawa lan sebutna marang sapa saben tingkatan iku digunakake!",
+      "skor": 12,
+      "tulisKembali": true,
+      "jumlahGaris": 6,
+      "kunci": "1) Ngoko lugu (kanca raket/wong tuwa marang bocah), 2) Ngoko alus (kanca akrab sing diajeni/wong tuwa marang enom sing diajeni), 3) Krama lugu (wong durung akrab/padha drajate), 4) Krama alus (enom marang wong tuwa/guru).",
+      "pedoman": "Skor 3 per tingkatan lengkap dengan penggunaan."
+    },
+    {
+      "id": "bj-8-1-u02",
+      "indikator": "Melengkapi tabel kosakata ngoko-krama",
+      "soal": "Tulis kembali krama lugu lan krama inggile tembung: (a) mangan, (b) turu, (c) lunga, (d) mulih, (e) tuku!",
+      "skor": 10,
+      "tulisKembali": true,
+      "jumlahGaris": 6,
+      "kunci": "(a) nedha / dhahar, (b) tilem / sare, (c) kesah / tindak, (d) wangsul / kondur, (e) tumbas / mundhut.",
+      "pedoman": "Skor 2 per baris lengkap (1 krama lugu, 1 krama inggil)."
+    },
+    {
+      "id": "bj-8-1-u03",
+      "indikator": "Menjelaskan aturan krama inggil untuk diri sendiri",
+      "soal": "Tulis kembali genea (mengapa) tembung krama inggil (kaya dhahar, sare, kondur) ora oleh digunakake kanggo awake dhewe?",
+      "skor": 8,
+      "tulisKembali": true,
+      "jumlahGaris": 4,
+      "kunci": "Amarga krama inggil gunane kanggo ngurmati wong liya sing luwih tuwa/diajeni. Yen kanggo awake dhewe tegese ngunggulake awake dhewe (ora andhap asor).",
+      "pedoman": "Skor 8 jika penjelasan prinsip andhap asor dan penghormatan tepat."
+    },
+    {
+      "id": "bj-8-1-u04",
+      "indikator": "Mengubah kalimat ngoko ke krama alus",
+      "soal": "Owahana ukara ngoko lugu iki dadi basa krama alus: 'Bapak lunga menyang Sidoarjo numpak sepur, dene aku mulih menyang omah.'",
+      "skor": 10,
+      "tulisKembali": false,
+      "jumlahGaris": 4,
+      "kunci": "Bapak tindak dhateng Sidoarjo nitih sepur, dene kula wangsul dhateng griya.",
+      "pedoman": "Skor 10 jika tindak, nitih, wangsul, lan griya tepat (tidak tertukar)."
+    },
+    {
+      "id": "bj-8-1-u05",
+      "indikator": "Menjelaskan struktur pementasan ludruk",
+      "soal": "Tulis kembali 4 urutan baku pagelaran Ludruk khas Jawa Timur!",
+      "skor": 10,
+      "tulisKembali": true,
+      "jumlahGaris": 5,
+      "kunci": "1) Tari Remo (Ngremo), 2) Bedhayan / Kidungan Jula-Juli (parikan), 3) Dagelan (lawakan), 4) Lakon (crita inti).",
+      "pedoman": "Skor 2,5 per bagian yang urut dan benar."
+    },
+    {
+      "id": "bj-8-1-u06",
+      "indikator": "Membedakan ludruk dan kethoprak",
+      "soal": "Tulis kembali 2 bedane kesenian Ludruk lan Kethoprak!",
+      "skor": 8,
+      "tulisKembali": true,
+      "jumlahGaris": 4,
+      "kunci": "1) Tema crita: Ludruk babagan panguripan rakyat saben dina/pahlawan lokal (kaya Sarip Tambak Oso), Kethoprak babagan sejarah kerajaan/babad. 2) Pambuka: Ludruk dibuka Tari Remo lan kidungan jula-juli khas Jawa Timur.",
+      "pedoman": "Skor 4 per perbedaan yang akurat."
+    },
+    {
+      "id": "bj-8-1-u07",
+      "indikator": "Menjelaskan aspek pementasan sandiwara",
+      "soal": "Tulis kembali 4 bab penting kang kudu digatekake nalika mentasake sandiwara ing ngarep kelas!",
+      "skor": 10,
+      "tulisKembali": true,
+      "jumlahGaris": 5,
+      "kunci": "1) Olah vokal/swara (lafal & intonasi cetha), 2) Ekspresi/mimik rai, 3) Solah bawa & bloking (obahing awak lan posisi panggung), 4) Penghayatan watak & unggah-ungguh basa.",
+      "pedoman": "Skor 2,5 per aspek."
+    },
+    {
+      "id": "bj-8-1-u08",
+      "indikator": "Membuat pacelathon singkat siswa dan guru",
+      "soal": "Gawea teks pacelathon cekak (minimal 4 baris dialog) antarane siswa lan guru basa Jawa nalika siswa arep njaluk ijin menyang perpustakaan!",
+      "skor": 12,
+      "tulisKembali": false,
+      "jumlahGaris": 7,
+      "kunci": "Siswa: 'Nyuwun sewu, Bu. Kula badhe nyuwun ijin.' Guru: 'Ana apa, Nak?' Siswa: 'Kula badhe kesah dhateng perpustakaan kanggo nyilih buku Kirtya Basa.' Guru: 'Iya, monggo, aja suwe-suwe ya.' Siswa: 'Inggih, Bu. Matur nuwun.'",
+      "pedoman": "Skor 6 ketepatan unggah-ungguh siswa (krama alus), skor 6 kewajaran dialog."
+    },
+    {
+      "id": "bj-8-1-u09",
+      "indikator": "Membuat satu parikan khas Jawa Timur",
+      "soal": "Gawea siji parikan (pantun basa Jawa 2 utawa 4 gatra) kang isine ajakan sregep sinau utawa njaga karesikan sekolah!",
+      "skor": 10,
+      "tulisKembali": false,
+      "jumlahGaris": 4,
+      "kunci": "Tuladha: 'Tuku bandeng ing Pasar Porong, aja lali tumbas terasi. Ayo kanca padha gotong royong, njaga sekolah supaya resik lan asri.'",
+      "pedoman": "Skor 5 kesesuaian rima/purwakanthi, skor 5 kesesuaian isi pesan."
+    },
+    {
+      "id": "bj-8-1-u10",
+      "indikator": "Menyebutkan contoh tata krama solah bawa",
+      "soal": "Tulis kembali 3 tuladha tata krama solah bawa (sikap awak) kang becik ing lingkungan sekolah lan omah!",
+      "skor": 10,
+      "tulisKembali": true,
+      "jumlahGaris": 5,
+      "kunci": "1) Mbungkuk sethithik lan ngucap 'nyuwun sewu' yen liwat ing ngarepe wong tuwa/guru. 2) Uluk salam lan salim marang wong tuwa sadurunge budhal sekolah. 3) Nggunakake tangan tengen nalika menehi utawa nampa barang.",
+      "pedoman": "Skor 10 jika 3 contoh konkret dan santun."
+    }
+  ],
+  "suaraPengantar": "Sugeng sinau Wulangan wolu! Ayo nguwasani unggah-ungguh basa Jawa ing pacelathon saben dina sarta ngenal kesenian sandiwara Ludruk kebanggaan Sidoarjo lan Jawa Timur!"
+}

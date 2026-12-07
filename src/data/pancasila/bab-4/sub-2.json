@@ -1,0 +1,531 @@
+{
+  "id": "pancasila-4-2",
+  "mapel": "pancasila",
+  "mapelNama": "Pendidikan Pancasila",
+  "babNo": 4,
+  "babJudul": "Melestarikan Budaya Bangsaku",
+  "subBabNo": 2,
+  "subBabJudul": "Budaya Nasional sebagai Identitas, Jati Diri, dan Pemersatu Bangsa",
+  "verifikasi": false,
+  "modulPorong": "Modul pendamping Porong: belum tersedia (mengacu Buku Siswa Pendidikan Pancasila SMP/MTs Kelas VIII SIBI Kemendikbudristek 2023)",
+  "cp": [
+    "Mengidentifikasi dan menghargai budaya nasional Indonesia sebagai puncak-puncak kebudayaan daerah yang menjadi identitas, jati diri, dan alat pemersatu bangsa.",
+    "Berpartisipasi aktif mempromosikan dan melindungi budaya nasional di tengah arus globalisasi."
+  ],
+  "atp": [
+    "Menjelaskan landasan konstitusional pelestarian budaya nasional (Pasal 32 ayat 1 dan 2 UUD NRI Tahun 1945).",
+    "Menganalisis fungsi budaya nasional sebagai identitas, jati diri, dan alat pemersatu bangsa.",
+    "Mengidentifikasi tantangan pelestarian budaya di era globalisasi dan menyusun langkah nyata bagi pelajar."
+  ],
+  "kataKunci": [
+    {
+      "istilah": "Budaya Nasional",
+      "arti": "Kebudayaan yang diakui sebagai identitas bersama seluruh bangsa Indonesia, berakar dari puncak-puncak kebudayaan daerah.",
+      "contohKalimat": "Batik, wayang, angklung, dan pencak silat merupakan budaya nasional yang mendunia."
+    },
+    {
+      "istilah": "Jati Diri Bangsa",
+      "arti": "Karakter, kepribadian, dan nilai khas yang membedakan bangsa Indonesia dari bangsa lain di dunia.",
+      "contohKalimat": "Gotong royong dan keramahan adalah bagian penting dari jati diri bangsa Indonesia."
+    },
+    {
+      "istilah": "Pasal 32 UUD 1945",
+      "arti": "Pasal dalam konstitusi yang menegaskan kewajiban negara memajukan kebudayaan nasional dan menghormati bahasa daerah.",
+      "contohKalimat": "Pelestarian Bahasa Jawa di sekolah Sidoarjo sejalan dengan Pasal 32 ayat (2) UUD 1945."
+    },
+    {
+      "istilah": "Akulturasi",
+      "arti": "Percampuran dua kebudayaan atau lebih yang melahirkan budaya baru tanpa menghilangkan ciri khas budaya asli.",
+      "contohKalimat": "Arsitektur Candi Pari di Porong memperlihatkan akulturasi budaya lokal Majapahit dengan pengaruh Campa."
+    },
+    {
+      "istilah": "Globalisasi",
+      "arti": "Proses mendunianya informasi, teknologi, ekonomi, dan budaya sehingga batas antarnegara terasa makin tipis.",
+      "contohKalimat": "Di era globalisasi, pelajar harus menyaring budaya asing dengan nilai Pancasila."
+    }
+  ],
+  "pemantik": [
+    "Saat orang luar negeri mendengar kata 'Indonesia', budaya apa saja yang langsung mereka ingat?",
+    "Bagaimana cara Batik Jetis Sidoarjo dan kesenian daerah Porong tetap dikenal oleh generasi muda yang gemar media sosial?",
+    "Apakah menerima budaya asing selalu buruk? Bagaimana cara menyaringnya dengan bijak?"
+  ],
+  "pengertian": {
+    "istilah": "Budaya Nasional sebagai Identitas dan Jati Diri Bangsa",
+    "definisi": "Menurut Ki Hajar Dewantara dan penjelasan UUD 1945, kebudayaan nasional adalah puncak-puncak kebudayaan di daerah-daerah di seluruh Indonesia yang bernilai luhur, diterima secara luas, dan menjadi ciri khas, identitas, jati diri, serta alat pemersatu bangsa Indonesia di pergaulan dunia.",
+    "contoh": [
+      "Batik Indonesia (termasuk Batik Jetis khas Sidoarjo) yang dipakai pada Hari Batik Nasional setiap 2 Oktober.",
+      "Bahasa Indonesia sebagai bahasa persatuan yang menjembatani ratusan bahasa daerah, berdampingan dengan pelestarian Bahasa Jawa di Kecamatan Porong.",
+      "Tradisi gotong royong, kerja bakti kampung, dan musyawarah mufakat yang mencerminkan kepribadian Pancasila."
+    ],
+    "penerapan": "Pelajar dapat mengenakan batik dengan bangga, menggunakan Bahasa Indonesia baku sekaligus merawat bahasa daerah, mempelajari seni lokal (tari Remo, karawitan), serta membuat konten digital positif bertema budaya Sidoarjo.",
+    "kaitanKonsep": "Melanjutkan Sub-bab 4.1 tentang tradisi dan kearifan lokal, serta menguatkan materi nasionalisme pada IPS Tema 3."
+  },
+  "materi": [
+    {
+      "tipe": "subjudul",
+      "judul": "1. Landasan Hukum Pemajuan Kebudayaan Nasional"
+    },
+    {
+      "tipe": "daftar",
+      "judul": "Dasar Hukum Utama di Indonesia",
+      "items": [
+        "Pasal 32 ayat (1) UUD NRI Tahun 1945: Negara memajukan kebudayaan nasional Indonesia di tengah peradaban dunia dengan menjamin kebebasan masyarakat dalam memelihara dan mengembangkan nilai-nilai budayanya.",
+        "Pasal 32 ayat (2) UUD NRI Tahun 1945: Negara menghormati dan memelihara bahasa daerah sebagai kekayaan budaya nasional.",
+        "UU Nomor 5 Tahun 2017 tentang Pemajuan Kebudayaan: mengatur 10 objek pemajuan kebudayaan (tradisi lisan, manuskrip, adat istiadat, ritus, pengetahuan tradisional, teknologi tradisional, seni, bahasa, permainan rakyat, dan olahraga tradisional)."
+      ]
+    },
+    {
+      "tipe": "subjudul",
+      "judul": "2. Tiga Peran Utama Budaya Nasional"
+    },
+    {
+      "tipe": "tabel",
+      "judul": "Fungsi Budaya Nasional bagi Bangsa Indonesia",
+      "header": ["Peran", "Penjelasan", "Contoh Nyata"],
+      "rows": [
+        ["Identitas Bangsa", "Menjadi tanda pengenal Indonesia di mata dunia internasional.", "Batik, wayang, gamelan, angklung, pencak silat, rendang."],
+        ["Jati Diri & Kepribadian", "Mencerminkan watak dan nilai luhur Pancasila dalam perilaku.", "Gotong royong, ramah tamah, musyawarah, tepa salira."],
+        ["Alat Pemersatu Bangsa", "Menyatukan beragam suku, agama, dan daerah dalam kebanggaan bersama.", "Bahasa Indonesia, lagu kebangsaan Indonesia Raya, festival budaya Nusantara."]
+      ]
+    },
+    {
+      "tipe": "subjudul",
+      "judul": "3. Pengakuan UNESCO terhadap Budaya Indonesia"
+    },
+    {
+      "tipe": "tabel",
+      "judul": "Contoh Warisan Budaya Takbenda Dunia asal Indonesia",
+      "header": ["Karya Budaya", "Tahun Diakui UNESCO", "Keterangan"],
+      "rows": [
+        ["Wayang", "2003", "Seni pertunjukan boneka tradisional sarat nilai moral."],
+        ["Keris", "2005", "Senjata tradisional bernilai seni tempa dan filosofi tinggi."],
+        ["Batik", "2009", "Kain bermotif malam/lilin; 2 Oktober diperingati Hari Batik Nasional."],
+        ["Angklung", "2010", "Alat musik bambu dari Jawa Barat yang dimainkan secara gotong royong."],
+        ["Tari Saman", "2011", "Tari kompak dan dinamis dari Aceh."],
+        ["Pencak Silat", "2019", "Seni bela diri tradisional Nusantara yang menjunjung sportivitas."],
+        ["Gamelan", "2021", "Ansambel musik tradisional yang hidup kuat termasuk di Jawa Timur."]
+      ]
+    },
+    {
+      "tipe": "kotakFakta",
+      "judul": "Menyaring Budaya Asing dengan Filter Pancasila",
+      "isi": "Globalisasi membawa hal positif (kemajuan IPTEK, disiplin waktu, etos kerja) dan tantangan (konsumerisme, individualisme, pudarnya bahasa daerah, klaim budaya oleh pihak lain). Sikap terbaik adalah terbuka sekaligus selektif: ambil yang positif dan sesuai Pancasila, tolak yang bertentangan dengan norma agama dan kepribadian bangsa."
+    }
+  ],
+  "hafalkan": [
+    "Pasal 32 ayat (1) UUD 1945: negara memajukan kebudayaan nasional. Pasal 32 ayat (2): negara menghormati dan memelihara bahasa daerah.",
+    "UU No. 5 Tahun 2017 tentang Pemajuan Kebudayaan menetapkan 10 objek pemajuan kebudayaan.",
+    "Pengakuan UNESCO: Wayang (2003), Keris (2005), Batik (2009), Angklung (2010), Saman (2011), Pencak Silat (2019), Gamelan (2021).",
+    "Sikap menghadapi budaya asing: terbuka tetapi selektif dengan Pancasila sebagai penyaring (filter)."
+  ],
+  "tahukahKamu": "Kampung Batik Jetis di Sidoarjo sudah berdiri sejak abad ke-17! Motif khasnya antara lain Beras Wutah, Kembang Tebu, dan Udang-Bandeng yang mencerminkan alam Kota Delta Sidoarjo.",
+  "rangkuman": [
+    "Budaya nasional Indonesia bersumber dari puncak-puncak kebudayaan daerah yang bernilai luhur dan mempersatukan bangsa.",
+    "Pelestarian budaya dan bahasa daerah dijamin oleh Pasal 32 UUD NRI Tahun 1945 dan UU No. 5 Tahun 2017.",
+    "Di era globalisasi, pelajar berperan menjaga budaya nasional melalui pemakaian, pembelajaran, promosi digital, serta sikap selektif berlandaskan Pancasila."
+  ],
+  "sumber": [
+    {
+      "jenis": "buku",
+      "judul": "Pendidikan Pancasila untuk SMP/MTs Kelas VIII",
+      "penulis": "Muhammad Sapei, Trezadigjaya, dan Prayogo",
+      "penerbit": "Pusat Perbukuan, BSKAP, Kemendikbudristek",
+      "tahun": 2023,
+      "halaman": "108–122 (estimasi Bab 4 bagian B–C)",
+      "url": "https://buku.kemdikbud.go.id"
+    },
+    {
+      "jenis": "regulasi",
+      "judul": "UUD NRI Tahun 1945 Pasal 32 dan UU No. 5 Tahun 2017 tentang Pemajuan Kebudayaan",
+      "penerbit": "Sekretariat Negara RI",
+      "tahun": 2017,
+      "halaman": "Pasal 5 (10 Objek Pemajuan Kebudayaan)"
+    }
+  ],
+  "gambar": [],
+  "pilgan": [
+    {
+      "id": "pnc-4-2-pg01",
+      "indikator": "Memahami definisi budaya nasional menurut Ki Hajar Dewantara",
+      "soal": "Menurut Ki Hajar Dewantara, kebudayaan nasional Indonesia adalah ....",
+      "pilihan": {
+        "A": "puncak-puncak kebudayaan di daerah-daerah di seluruh Indonesia",
+        "B": "tiruan budaya modern dari negara-negara maju",
+        "C": "budaya satu suku mayoritas yang menggantikan budaya lain",
+        "D": "kebiasaan baru yang muncul hanya di media sosial"
+      },
+      "kunci": "A",
+      "pembahasan": "Ki Hajar Dewantara merumuskan bahwa kebudayaan nasional bersumber dari puncak-puncak kebudayaan daerah yang bernilai luhur.",
+      "level": "mudah"
+    },
+    {
+      "id": "pnc-4-2-pg02",
+      "indikator": "Mengidentifikasi landasan hukum bahasa daerah",
+      "soal": "Kewajiban negara menghormati dan memelihara bahasa daerah sebagai kekayaan budaya nasional diatur dalam UUD NRI Tahun 1945 ....",
+      "pilihan": {
+        "A": "Pasal 27 ayat (1)",
+        "B": "Pasal 32 ayat (2)",
+        "C": "Pasal 33 ayat (3)",
+        "D": "Pasal 36A"
+      },
+      "kunci": "B",
+      "pembahasan": "Pasal 32 ayat (2) UUD NRI 1945 menyatakan negara menghormati dan memelihara bahasa daerah sebagai kekayaan budaya nasional.",
+      "level": "sedang"
+    },
+    {
+      "id": "pnc-4-2-pg03",
+      "indikator": "Mengidentifikasi UU Pemajuan Kebudayaan",
+      "soal": "Undang-undang yang secara khusus mengatur tentang Pemajuan Kebudayaan beserta 10 objeknya adalah ....",
+      "pilihan": {
+        "A": "UU Nomor 20 Tahun 2003",
+        "B": "UU Nomor 39 Tahun 1999",
+        "C": "UU Nomor 5 Tahun 2017",
+        "D": "UU Nomor 24 Tahun 2009"
+      },
+      "kunci": "C",
+      "pembahasan": "UU No. 5 Tahun 2017 mengatur Pemajuan Kebudayaan dengan 10 objek pemajuan kebudayaan.",
+      "level": "sedang"
+    },
+    {
+      "id": "pnc-4-2-pg04",
+      "indikator": "Menentukan tanggal Hari Batik Nasional",
+      "soal": "Setelah diakui UNESCO pada tahun 2009, Hari Batik Nasional diperingati setiap tanggal ....",
+      "pilihan": {
+        "A": "17 Agustus",
+        "B": "28 Oktober",
+        "C": "10 November",
+        "D": "2 Oktober"
+      },
+      "kunci": "D",
+      "pembahasan": "UNESCO mengukuhkan Batik Indonesia pada 2 Oktober 2009 sehingga diperingati sebagai Hari Batik Nasional.",
+      "level": "mudah"
+    },
+    {
+      "id": "pnc-4-2-pg05",
+      "indikator": "Memahami konsep akulturasi budaya",
+      "soal": "Percampuran dua kebudayaan atau lebih yang menghasilkan bentuk budaya baru tanpa menghilangkan ciri khas budaya asli disebut ....",
+      "pilihan": {
+        "A": "etnosentrisme",
+        "B": "akulturasi",
+        "C": "westernisasi",
+        "D": "primordialisme"
+      },
+      "kunci": "B",
+      "pembahasan": "Akulturasi memadukan unsur budaya baru dengan budaya lokal tanpa menghilangkan kepribadian budaya asli.",
+      "level": "sedang"
+    },
+    {
+      "id": "pnc-4-2-pg06",
+      "indikator": "Mengidentifikasi contoh budaya nasional sebagai pemersatu",
+      "soal": "Unsur budaya nasional yang paling nyata menjadi alat komunikasi dan pemersatu antarwarga berbeda suku di Indonesia adalah ....",
+      "pilihan": {
+        "A": "Bahasa Indonesia",
+        "B": "pakaian musim dingin",
+        "C": "makanan cepat saji asing",
+        "D": "gaya hidup individualis"
+      },
+      "kunci": "A",
+      "pembahasan": "Bahasa Indonesia menjadi bahasa persatuan yang menyatukan ratusan suku dan bahasa daerah.",
+      "level": "mudah"
+    },
+    {
+      "id": "pnc-4-2-pg07",
+      "indikator": "Mengenali warisan budaya lokal Sidoarjo",
+      "soal": "Motif batik khas Kampung Batik Jetis Sidoarjo yang menggambarkan kekayaan alam daerah setempat adalah ....",
+      "pilihan": {
+        "A": "Mega Mendung",
+        "B": "Parang Barong",
+        "C": "Cendrawasih",
+        "D": "Udang-Bandeng dan Kembang Tebu"
+      },
+      "kunci": "D",
+      "pembahasan": "Batik Jetis Sidoarjo terkenal dengan motif Beras Wutah, Kembang Tebu, serta Udang dan Bandeng.",
+      "level": "mudah"
+    },
+    {
+      "id": "pnc-4-2-pg08",
+      "indikator": "Mengidentifikasi tahun pengakuan UNESCO untuk gamelan",
+      "soal": "Seni musik tradisional Gamelan diakui UNESCO sebagai Warisan Budaya Takbenda Dunia pada tahun ....",
+      "pilihan": {
+        "A": "2003",
+        "B": "2009",
+        "C": "2021",
+        "D": "2010"
+      },
+      "kunci": "C",
+      "pembahasan": "Gamelan resmi masuk daftar Warisan Budaya Takbenda UNESCO pada Desember 2021.",
+      "level": "sedang"
+    },
+    {
+      "id": "pnc-4-2-pg09",
+      "indikator": "Menganalisis sikap selektif terhadap budaya asing",
+      "soal": "Sikap yang paling tepat bagi pelajar SMP di Porong dalam menghadapi masuknya budaya asing melalui internet adalah ....",
+      "pilihan": {
+        "A": "menutup diri total dari semua informasi luar negeri",
+        "B": "meniru semua gaya hidup asing tanpa berpikir panjang",
+        "C": "terbuka terhadap ilmu pengetahuan baru sambil menyaringnya dengan nilai Pancasila",
+        "D": "meninggalkan bahasa daerah karena dianggap kuno"
+      },
+      "kunci": "C",
+      "pembahasan": "Pancasila berfungsi sebagai filter: kita mengambil hal positif (IPTEK, disiplin) dan menolak hal negatif.",
+      "level": "mudah"
+    },
+    {
+      "id": "pnc-4-2-pg10",
+      "indikator": "Mengidentifikasi dampak negatif etnosentrisme",
+      "soal": "Sikap menganggap budaya sukunya sendiri paling tinggi dan merendahkan budaya suku lain disebut ....",
+      "pilihan": {
+        "A": "nasionalisme",
+        "B": "patriotisme",
+        "C": "toleransi",
+        "D": "etnosentrisme"
+      },
+      "kunci": "D",
+      "pembahasan": "Etnosentrisme adalah sikap merasa budaya sendiri paling unggul dan merendahkan budaya lain, yang dapat memicu perpecahan.",
+      "level": "sedang"
+    },
+    {
+      "id": "pnc-4-2-pg11",
+      "indikator": "Menentukan objek pemajuan kebudayaan",
+      "soal": "Permainan gobak sodor, egrang, dan dakon dalam UU No. 5 Tahun 2017 termasuk objek pemajuan kebudayaan berupa ....",
+      "pilihan": {
+        "A": "permainan rakyat",
+        "B": "manuskrip",
+        "C": "ritus",
+        "D": "teknologi tradisional"
+      },
+      "kunci": "A",
+      "pembahasan": "Gobak sodor, egrang, dan dakon termasuk kategori permainan rakyat yang melatih kebersamaan.",
+      "level": "mudah"
+    },
+    {
+      "id": "pnc-4-2-pg12",
+      "indikator": "Membedakan pelestarian aktif (culture experience)",
+      "soal": "Bentuk pelestarian budaya dengan cara langsung terjun mempelajari dan mempraktikkannya (culture experience) adalah ....",
+      "pilihan": {
+        "A": "hanya membeli suvenir buatan luar negeri",
+        "B": "mengikuti ekstrakurikuler tari Remo, pencak silat, atau karawitan di sekolah",
+        "C": "menghapus pelajaran muatan lokal",
+        "D": "menyimpan alat musik tradisional di gudang agar tidak tersentuh"
+      },
+      "kunci": "B",
+      "pembahasan": "Culture experience dilakukan dengan mengalami dan mempraktikkan langsung unsur budaya tersebut.",
+      "level": "sedang"
+    },
+    {
+      "id": "pnc-4-2-pg13",
+      "indikator": "Memahami pelestarian informasi (culture knowledge)",
+      "soal": "Raka dan timnya membuat video edukasi singkat tentang sejarah Candi Pari di Porong lalu mengunggahnya di kanal sekolah. Tindakan ini merupakan contoh ....",
+      "pilihan": {
+        "A": "westernisasi",
+        "B": "vandalisme budaya",
+        "C": "asimilasi paksa",
+        "D": "culture knowledge (pusat informasi & promosi budaya)"
+      },
+      "kunci": "D",
+      "pembahasan": "Membuat konten dokumentasi dan edukasi budaya adalah bentuk culture knowledge agar masyarakat luas mengenal budaya lokal.",
+      "level": "sedang"
+    },
+    {
+      "id": "pnc-4-2-pg14",
+      "indikator": "Mengidentifikasi nilai jati diri bangsa",
+      "soal": "Kerja bakti membersihkan saluran air menjelang musim hujan di desa-desa Kecamatan Porong mencerminkan jati diri bangsa berupa ....",
+      "pilihan": {
+        "A": "individualisme",
+        "B": "materialisme",
+        "C": "gotong royong",
+        "D": "egoisme kelompok"
+      },
+      "kunci": "C",
+      "pembahasan": "Gotong royong adalah kepribadian dan jati diri luhur bangsa Indonesia yang mempererat solidaritas warga.",
+      "level": "mudah"
+    },
+    {
+      "id": "pnc-4-2-pg15",
+      "indikator": "Mengidentifikasi pengaruh positif globalisasi",
+      "soal": "Manfaat positif globalisasi bagi pelestarian budaya nasional Indonesia adalah ....",
+      "pilihan": {
+        "A": "semakin sedikit remaja yang mengenal tembang daerah",
+        "B": "memudahkan promosi seni dan produk UMKM budaya (seperti batik) ke pasar dunia",
+        "C": "hilangnya sopan santun terhadap orang tua",
+        "D": "meningkatnya sikap konsumtif membeli barang impor"
+      },
+      "kunci": "B",
+      "pembahasan": "Internet dan media digital global membantu mengenalkan batik, kuliner, dan seni Nusantara hingga ke mancanegara.",
+      "level": "mudah"
+    },
+    {
+      "id": "pnc-4-2-pg16",
+      "indikator": "Memahami isi Pasal 32 ayat (1) UUD 1945",
+      "soal": "Pasal 32 ayat (1) UUD NRI Tahun 1945 menjamin bahwa dalam memajukan kebudayaan nasional, masyarakat memiliki kebebasan untuk ....",
+      "pilihan": {
+        "A": "memelihara dan mengembangkan nilai-nilai budayanya",
+        "B": "merusak situs cagar budaya demi keuntungan pribadi",
+        "C": "melarang daerah lain menampilkan keseniannya",
+        "D": "menghilangkan bahasa Indonesia di sekolah"
+      },
+      "kunci": "A",
+      "pembahasan": "Pasal 32 ayat (1) menjamin kebebasan masyarakat memelihara dan mengembangkan nilai-nilai budayanya.",
+      "level": "sedang"
+    },
+    {
+      "id": "pnc-4-2-pg17",
+      "indikator": "Mencegah klaim budaya oleh negara lain",
+      "soal": "Langkah penting pemerintah bersama masyarakat agar warisan budaya Indonesia tidak diklaim oleh pihak lain adalah ....",
+      "pilihan": {
+        "A": "mendata, mematenkan, mempraktikkan, dan mendaftarkannya ke UNESCO",
+        "B": "merahasiakan kesenian daerah agar tidak pernah ditonton",
+        "C": "melarang seniman muda berkarya",
+        "D": "menunggu sampai budaya tersebut punah dahulu"
+      },
+      "kunci": "A",
+      "pembahasan": "Inventarisasi, dokumentasi, pendaftaran hak kekayaan intelektual/UNESCO, dan pewarisan aktif mencegah klaim budaya.",
+      "level": "sulit"
+    },
+    {
+      "id": "pnc-4-2-pg18",
+      "indikator": "Mengidentifikasi sikap bangga produk budaya lokal",
+      "soal": "Ketika berkunjung ke pusat kerajinan kulit Tanggulangin atau Batik Jetis Sidoarjo, tindakan yang mendukung budaya nasional adalah ....",
+      "pilihan": {
+        "A": "meremehkan kualitas pengrajin lokal",
+        "B": "membeli dan mempromosikan produk karya pengrajin lokal dengan bangga",
+        "C": "mencoret-coret fasilitas umum sekitar lokasi",
+        "D": "memaksa penjual memberi barang secara gratis"
+      },
+      "kunci": "B",
+      "pembahasan": "Menggunakan dan mempromosikan karya lokal membantu kesejahteraan pengrajin sekaligus melestarikan budaya.",
+      "level": "mudah"
+    },
+    {
+      "id": "pnc-4-2-pg19",
+      "indikator": "Membedakan pencak silat sebagai warisan UNESCO",
+      "soal": "Seni bela diri tradisional Indonesia yang diakui UNESCO pada tahun 2019 dan memadukan aspek olahraga, seni, mental-spiritual, serta bela diri adalah ....",
+      "pilihan": {
+        "A": "karate",
+        "B": "taekwondo",
+        "C": "pencak silat",
+        "D": "judo"
+      },
+      "kunci": "C",
+      "pembahasan": "Pencak silat adalah seni bela diri asli Nusantara yang ditetapkan UNESCO pada 12 Desember 2019.",
+      "level": "mudah"
+    },
+    {
+      "id": "pnc-4-2-pg20",
+      "indikator": "Menyimpulkan hubungan budaya daerah dan nasional",
+      "soal": "Pernyataan yang paling tepat mengenai hubungan budaya daerah dan budaya nasional adalah ....",
+      "pilihan": {
+        "A": "budaya nasional harus menghapus seluruh budaya daerah",
+        "B": "budaya daerah tidak ada kaitannya dengan jati diri bangsa",
+        "C": "budaya daerah hanya penting bagi orang lanjut usia",
+        "D": "budaya daerah merupakan akar dan penyumbang utama kekayaan budaya nasional"
+      },
+      "kunci": "D",
+      "pembahasan": "Budaya daerah adalah akar penyusun budaya nasional; semakin lestari budaya daerah, semakin kuat budaya nasional.",
+      "level": "sulit"
+    }
+  ],
+  "uraian": [
+    {
+      "id": "pnc-4-2-u01",
+      "indikator": "Menjelaskan pengertian budaya nasional",
+      "soal": "Tulis kembali dengan kata-katamu sendiri, apa yang dimaksud dengan budaya nasional Indonesia menurut Ki Hajar Dewantara?",
+      "skor": 10,
+      "tulisKembali": true,
+      "jumlahGaris": 4,
+      "kunci": "Budaya nasional adalah puncak-puncak kebudayaan dari berbagai daerah di seluruh Indonesia yang bernilai luhur, diterima bersama, dan menjadi identitas serta pemersatu bangsa.",
+      "pedoman": "Skor 10 jika memuat unsur puncak budaya daerah, bernilai luhur, dan identitas bersama."
+    },
+    {
+      "id": "pnc-4-2-u02",
+      "indikator": "Menuliskan isi Pasal 32 ayat 1 dan 2 UUD 1945",
+      "soal": "Tulis kembali isi pokok Pasal 32 ayat (1) dan ayat (2) UUD NRI Tahun 1945!",
+      "skor": 10,
+      "tulisKembali": true,
+      "jumlahGaris": 5,
+      "kunci": "Ayat (1): Negara memajukan kebudayaan nasional di tengah peradaban dunia dengan menjamin kebebasan masyarakat memelihara dan mengembangkan budayanya. Ayat (2): Negara menghormati dan memelihara bahasa daerah sebagai kekayaan budaya nasional.",
+      "pedoman": "Skor 5 per ayat yang akurat."
+    },
+    {
+      "id": "pnc-4-2-u03",
+      "indikator": "Menjelaskan 3 peran budaya nasional",
+      "soal": "Tulis kembali 3 peran utama budaya nasional bagi bangsa Indonesia beserta masing-masing 1 contohnya!",
+      "skor": 12,
+      "tulisKembali": true,
+      "jumlahGaris": 6,
+      "kunci": "1) Identitas bangsa (batik/wayang/gamelan), 2) Jati diri & kepribadian bangsa (gotong royong/musyawarah), 3) Alat pemersatu bangsa (Bahasa Indonesia/lagu nasional).",
+      "pedoman": "Skor 4 per peran + contoh."
+    },
+    {
+      "id": "pnc-4-2-u04",
+      "indikator": "Menyebutkan 5 budaya Indonesia yang diakui UNESCO",
+      "soal": "Tulis kembali 5 karya budaya Indonesia yang telah diakui UNESCO sebagai Warisan Budaya Takbenda Dunia!",
+      "skor": 10,
+      "tulisKembali": true,
+      "jumlahGaris": 4,
+      "kunci": "Wayang (2003), Keris (2005), Batik (2009), Angklung (2010), Tari Saman (2011), Pencak Silat (2019), Gamelan (2021) — sebutkan minimal 5.",
+      "pedoman": "Skor 2 per karya budaya yang benar."
+    },
+    {
+      "id": "pnc-4-2-u05",
+      "indikator": "Menjelaskan makna akulturasi dan contohnya",
+      "soal": "Tulis kembali pengertian akulturasi budaya dan berikan 1 contoh yang ada di sekitar Sidoarjo atau Nusantara!",
+      "skor": 8,
+      "tulisKembali": true,
+      "jumlahGaris": 4,
+      "kunci": "Akulturasi adalah percampuran dua budaya atau lebih yang menghasilkan budaya baru tanpa menghilangkan ciri budaya asli. Contoh: Candi Pari di Porong (Majapahit & Campa) atau Masjid Menara Kudus (Islam & Hindu-Jawa).",
+      "pedoman": "Skor 4 definisi, skor 4 contoh tepat."
+    },
+    {
+      "id": "pnc-4-2-u06",
+      "indikator": "Menyebutkan objek pemajuan kebudayaan",
+      "soal": "Tulis kembali minimal 5 dari 10 objek pemajuan kebudayaan menurut UU Nomor 5 Tahun 2017!",
+      "skor": 10,
+      "tulisKembali": true,
+      "jumlahGaris": 5,
+      "kunci": "Tradisi lisan, manuskrip, adat istiadat, ritus, pengetahuan tradisional, teknologi tradisional, seni, bahasa, permainan rakyat, dan olahraga tradisional (minimal 5).",
+      "pedoman": "Skor 2 per objek yang benar."
+    },
+    {
+      "id": "pnc-4-2-u07",
+      "indikator": "Membedakan culture experience dan culture knowledge",
+      "soal": "Tulis kembali perbedaan cara pelestarian budaya 'culture experience' dan 'culture knowledge' beserta contohnya!",
+      "skor": 10,
+      "tulisKembali": true,
+      "jumlahGaris": 5,
+      "kunci": "Culture experience adalah pelestarian dengan mempraktikkan langsung (ikut tari Remo/karawitan). Culture knowledge adalah pelestarian dengan membuat pusat informasi/edukasi (membuat artikel/video sejarah Candi Pari).",
+      "pedoman": "Skor 5 per konsep + contoh."
+    },
+    {
+      "id": "pnc-4-2-u08",
+      "indikator": "Menganalisis sikap terhadap globalisasi",
+      "soal": "Jelaskan bagaimana Pancasila berperan sebagai penyaring (filter) budaya asing di era globalisasi! Berikan 2 contoh budaya asing yang boleh ditiru dan 2 yang harus ditolak!",
+      "skor": 10,
+      "tulisKembali": false,
+      "jumlahGaris": 6,
+      "kunci": "Pancasila menjadi ukuran baik-buruk budaya asing. Boleh ditiru: disiplin waktu, etos kerja, kemajuan teknologi, kebiasaan membaca. Harus ditolak: pergaulan bebas, individualisme, ujaran kebencian, gaya hidup konsumtif berlebihan.",
+      "pedoman": "Skor 4 penjelasan filter, skor 6 contoh tepat."
+    },
+    {
+      "id": "pnc-4-2-u09",
+      "indikator": "Menjelaskan bahaya etnosentrisme",
+      "soal": "Mengapa sikap etnosentrisme (merasa budaya sendiri paling unggul) berbahaya bagi persatuan bangsa Indonesia?",
+      "skor": 10,
+      "tulisKembali": false,
+      "jumlahGaris": 4,
+      "kunci": "Karena menimbulkan rasa saling merendahkan, prasangka, diskriminasi, dan konflik antarsuku sehingga merusak semboyan Bhinneka Tunggal Ika.",
+      "pedoman": "Skor 10 jika analisis dampak sosial dan persatuan jelas."
+    },
+    {
+      "id": "pnc-4-2-u10",
+      "indikator": "Merancang aksi nyata pelajar melestarikan budaya",
+      "soal": "Buatlah 3 rencana aksi nyata yang bisa kamu lakukan bersama teman sekelas di SMP Kecamatan Porong untuk mempromosikan budaya lokal Sidoarjo!",
+      "skor": 10,
+      "tulisKembali": false,
+      "jumlahGaris": 5,
+      "kunci": "Contoh: 1) Menggelar hari berbahasa Jawa dan memakai Batik Jetis, 2) Membuat video pendek tentang Candi Pari/kuliner lontong kupang/bandeng asap, 3) Mengadakan lomba permainan rakyat (gobak sodor/egrang) saat class meeting.",
+      "pedoman": "Skor 10 jika 3 rencana konkret, realistis, dan kreatif."
+    }
+  ],
+  "suaraPengantar": "Halo! Di sub bab kedua Bab 4 Pendidikan Pancasila ini, kita akan membahas mengapa budaya nasional menjadi identitas, jati diri, dan alat pemersatu bangsa Indonesia di dunia!"
+}

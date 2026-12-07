@@ -1,0 +1,168 @@
+{
+  "id": "bing-3-1",
+  "mapel": "bing",
+  "mapelNama": "Bahasa Inggris (English for Nusantara)",
+  "babNo": 3,
+  "babJudul": "Chapter 3: Love Our World",
+  "subBabNo": 1,
+  "subBabJudul": "Saving Water, Imperative Sentences, Procedure Text, and Environmental Posters",
+  "verifikasi": false,
+  "modulPorong": "Modul pendamping Porong: belum tersedia (mengacu English for Nusantara VIII 2022 + contoh lokal Sidoarjo/Porong)",
+  "cp": [
+    "Memahami dan menggunakan kalimat perintah (imperative), ungkapan saran/ajakan, teks prosedur sederhana, dan poster untuk menjaga lingkungan sekitar."
+  ],
+  "atp": [
+    "Mengidentifikasi dan membuat kalimat imperative positif dan negatif (Don't...) terkait hemat air & kebersihan.",
+    "Memahami struktur dan unsur kebahasaan teks prosedur (Goal, Materials, Steps) serta sequence words.",
+    "Mengungkapkan opini/saran sederhana menggunakan should / shouldn't dan Let's...",
+    "Merancang teks poster kampanye cinta lingkungan sekolah yang singkat dan persuasif."
+  ],
+  "kataKunci": [
+    { "istilah": "Save / Turn off", "arti": "Menghemat / Mematikan (keran air atau lampu).", "contohKalimat": "Turn off the faucet while brushing your teeth!" },
+    { "istilah": "Throw / Litter", "arti": "Membuang / Membuang sampah sembarangan.", "contohKalimat": "Don't litter in the school yard!" },
+    { "istilah": "Sort / Separate", "arti": "Memilah / Memisahkan (sampah organik dan anorganik).", "contohKalimat": "Separate organic waste from plastic bottles." },
+    { "istilah": "Reusable", "arti": "Dapat digunakan kembali berulang kali.", "contohKalimat": "Bring a reusable water bottle to school." }
+  ],
+  "pemantik": [
+    "How can we save water when washing our hands at school?",
+    "What short English slogan can you put on a poster near the school sink?"
+  ],
+  "pengertian": {
+    "istilah": "Imperative Sentences & Procedure Text (Love Our World)",
+    "definisi": "Kalimat imperative adalah kalimat perintah, petunjuk, atau larangan yang diawali kata kerja dasar (Verb 1) atau 'Don't + Verb 1'. Teks prosedur (Procedure Text) adalah teks yang menjelaskan langkah-langkah melakukan sesuatu secara berurutan.",
+    "contoh": [
+      "Poster di dekat tempat wudu/wastafel SMP di Porong: 'Turn off the tap after use!' (Matikan keran setelah dipakai!).",
+      "Label tempat sampah sekolah: 'Put plastic bottles here!' dan 'Don't throw trash into Porong River!'.",
+      "Petunjuk mencuci tangan dengan benar (How to Wash Hands Properly): First, wet your hands; Next, apply soap; Then, scrub for 20 seconds; Finally, rinse and dry.",
+      "Ajakan membawa tumbler di kelas: 'Let's bring reusable bottles every day!'"
+    ],
+    "penerapan": "Memahami rambu/poster berbahasa Inggris di tempat umum, menulis panduan hemat energi/air, dan mengajak teman peduli lingkungan secara sopan.",
+    "kaitanKonsep": "Mendahului Chapter 4 (No Littering — Simple Past Tense) dan berkaitan dengan materi teks pidato lingkungan di Bahasa Indonesia."
+  },
+  "materi": [
+    {
+      "tipe": "subjudul",
+      "judul": "A. Imperative Sentences (Kalimat Perintah & Larangan)"
+    },
+    {
+      "tipe": "rumus",
+      "judul": "Pola Imperative",
+      "simbol": "(+) Verb 1 + Object!    |    (−) Don't + Verb 1 + Object!",
+      "keterangan": "Tambahkan 'Please' di awal atau akhir agar lebih sopan. Jangan memakai subjek 'You' atau imbuhan -s/-ing/-ed pada kata kerja!"
+    },
+    {
+      "tipe": "tabel",
+      "header": ["Tipe", "Contoh Kalimat", "Arti Bahasa Indonesia"],
+      "rows": [
+        ["Positif (+)", "Turn off the lights before leaving.", "Matikan lampu sebelum pergi."],
+        ["Positif Sopan", "Please save water when washing hands.", "Tolong hemat air saat mencuci tangan."],
+        ["Negatif / Larangan (−)", "Don't waste clean water!", "Jangan membuang-buang air bersih!"],
+        ["Ajakan (Let's)", "Let's plant trees around our school!", "Ayo menanam pohon di sekitar sekolah kita!"]
+      ]
+    },
+    {
+      "tipe": "subjudul",
+      "judul": "B. Procedure Text: How to Wash Your Hands & Save Water"
+    },
+    {
+      "tipe": "daftar",
+      "judul": "Struktur Teks Prosedur",
+      "items": [
+        "Goal (Tujuan): judul yang menyatakan apa yang akan dilakukan (misalnya: How to Save Water While Washing Hands).",
+        "Materials / Tools (Alat & Bahan): daftar benda yang dibutuhkan (water, soap, clean towel).",
+        "Steps (Langkah-langkah): instruksi berurutan menggunakan imperative (Verb 1) dan kata penghubung urutan (sequence words): First, Second, Next, Then, After that, Finally."
+      ]
+    },
+    {
+      "tipe": "dialog",
+      "judul": "Contoh Dialog (Unit 1: Look Around You)",
+      "items": [
+        "Galang: Look at the sink! Someone forgot to turn off the faucet.",
+        "Monita: Oh no! Clean water is running everywhere. Let's turn it off right away.",
+        "Galang: Good idea. We should also put a small poster above the mirror.",
+        "Monita: Yes! Let's write: 'Save Water, Save Life — Turn Off the Tap!'"
+      ]
+    },
+    {
+      "tipe": "subjudul",
+      "judul": "C. Unsur Poster Lingkungan yang Efektif (Unit 3: Act Now)"
+    },
+    {
+      "tipe": "daftar",
+      "items": [
+        "Title / Slogan: singkat, padat, mudah diingat (contoh: 'Go Green, Keep Porong Clean!').",
+        "Clear Visual: gambar mendukung pesan, tidak terlalu penuh tulisan.",
+        "Actionable Tips: 2–3 perintah singkat (Verb 1) yang mudah dilakukan siswa.",
+        "Target Audience: jelas ditujukan kepada siapa (pelajar, warga sekolah)."
+      ]
+    }
+  ],
+  "hafalkan": [
+    "Imperative positif selalu memakai Verb 1 (bukan V-ing / V2): 'Save water!', 'Turn off the tap!'.",
+    "Imperative negatif (larangan) memakai 'Don't + Verb 1': 'Don't litter!'.",
+    "Struktur Procedure Text: (1) Goal, (2) Materials/Tools, (3) Steps.",
+    "Sequence words (kata urutan): First, Second, Next, Then, After that, Finally.",
+    "Gunakan 'should' untuk saran positif dan 'shouldn't' untuk saran larangan."
+  ],
+  "tahukahKamu": "Menurut panduan WHO, mematikan keran saat menyabuni tangan selama 20 detik dapat menghemat hingga 4–6 liter air bersih setiap kali mencuci tangan!",
+  "rangkuman": [
+    "Chapter 3: Love Our World melatih kepedulian lingkungan melalui hemat air, pilah sampah, dan poster aksi nyata.",
+    "Kalimat imperative memakai Verb 1 (positif) atau Don't + Verb 1 (negatif).",
+    "Teks prosedur terdiri atas Goal, Materials, dan Steps yang disusun runtut dengan sequence words.",
+    "Poster lingkungan efektif jika memuat slogan singkat, visual jelas, dan ajakan nyata."
+  ],
+  "sumber": [
+    {
+      "jenis": "buku",
+      "judul": "English for Nusantara untuk SMP/MTs Kelas VIII",
+      "penulis": "Ika Lestari Damayanti, Iyen Nurlaelawati, dkk.",
+      "penerbit": "Pusat Perbukuan, BSKAP, Kemendikbudristek",
+      "tahun": 2022,
+      "halaman": "Chapter 3, hlm. 129–182 (estimasi)",
+      "url": "https://buku.kemdikbud.go.id"
+    },
+    {
+      "jenis": "regulasi",
+      "judul": "Keputusan Kepala BSKAP No. 046/H/KR/2025 tentang Capaian Pembelajaran Fase D",
+      "penerbit": "Kemendikdasmen RI",
+      "tahun": 2025,
+      "halaman": "Bahasa Inggris Fase D"
+    }
+  ],
+  "gambar": [],
+  "pilgan": [
+    { "id": "en-3-1-pg1", "indikator": "Memahami arti kata 'faucet / tap'", "soal": "The word 'faucet' or 'tap' in 'Turn off the faucet' means ....", "pilihan": { "A": "keran air", "B": "sabun cuci", "C": "handuk bersih", "D": "tempat sampah" }, "kunci": "A", "pembahasan": "Faucet (American English) dan tap (British English) berarti keran air.", "level": "mudah" },
+    { "id": "en-3-1-pg2", "indikator": "Melengkapi imperative positif", "soal": "___ the trash into the right bin!", "pilihan": { "A": "Throwing", "B": "Throw", "C": "Threw", "D": "Throws" }, "kunci": "B", "pembahasan": "Kalimat imperative positif selalu diawali Verb 1 (Throw).", "level": "mudah" },
+    { "id": "en-3-1-pg3", "indikator": "Melengkapi imperative negatif", "soal": "___ waste clean water while brushing your teeth!", "pilihan": { "A": "Doesn't", "B": "Didn't", "C": "Don't", "D": "Not" }, "kunci": "C", "pembahasan": "Kalimat larangan (negative imperative) menggunakan pola Don't + Verb 1.", "level": "mudah" },
+    { "id": "en-3-1-pg4", "indikator": "Mengenali arti 'Don't litter'", "soal": "You see a sign 'NO LITTERING' at Sidoarjo city park. What does it mean?", "pilihan": { "A": "Dilarang duduk di bangku", "B": "Dilarang berfoto", "C": "Dilarang minum air", "D": "Dilarang membuang sampah sembarangan" }, "kunci": "D", "pembahasan": "Litter = membuang sampah sembarangan.", "level": "mudah" },
+    { "id": "en-3-1-pg5", "indikator": "Menentukan struktur Procedure Text", "soal": "The correct generic structure of a Procedure Text is ....", "pilihan": { "A": "Goal – Materials – Steps", "B": "Orientation – Events – Reorientation", "C": "Identification – Description", "D": "Title – Complication – Resolution" }, "kunci": "A", "pembahasan": "Teks prosedur terdiri atas Goal (tujuan), Materials (alat/bahan), dan Steps (langkah).", "level": "mudah" },
+    { "id": "en-3-1-pg6", "indikator": "Mengenal kata urutan (sequence word)", "soal": "Which word is usually used to show the LAST step in a procedure text?", "pilihan": { "A": "First", "B": "Finally", "C": "Second", "D": "Next" }, "kunci": "B", "pembahasan": "Finally berarti 'akhirnya / terakhir'.", "level": "mudah" },
+    { "id": "en-3-1-pg7", "indikator": "Menggunakan kata 'reusable'", "soal": "To reduce plastic waste, students should bring a ___ bottle to school.", "pilihan": { "A": "broken", "B": "dirty", "C": "reusable", "D": "heavy" }, "kunci": "C", "pembahasan": "Reusable = dapat dipakai berulang kali (seperti tumbler).", "level": "mudah" },
+    { "id": "en-3-1-pg8", "indikator": "Membuat imperative lebih sopan", "soal": "To make the command 'Close the door!' sound more polite, we can add ....", "pilihan": { "A": "Never", "B": "Fast", "C": "Now", "D": "Please" }, "kunci": "D", "pembahasan": "Menambahkan 'Please' (Please close the door / Close the door, please) membuat perintah sopan.", "level": "mudah" },
+    { "id": "en-3-1-pg9", "indikator": "Memilih kata kerja 'turn off' vs 'turn on'", "soal": "The classroom is empty and sunny. We should ___ the lights and the fan.", "pilihan": { "A": "turn off", "B": "turn on", "C": "break down", "D": "look for" }, "kunci": "A", "pembahasan": "Turn off = mematikan (untuk menghemat listrik).", "level": "sedang" },
+    { "id": "en-3-1-pg10", "indikator": "Menggunakan should / shouldn't", "soal": "We ___ separate organic and inorganic waste at home.", "pilihan": { "A": "shouldn't", "B": "should", "C": "don't", "D": "aren't" }, "kunci": "B", "pembahasan": "Should = sebaiknya (saran positif).", "level": "sedang" },
+    { "id": "en-3-1-pg11", "indikator": "Mengurutkan langkah cuci tangan", "soal": "1. Apply soap and rub for 20 seconds. 2. Turn off the tap and dry your hands. 3. Wet your hands with clean water. 4. Rinse your hands well. The best order is ....", "pilihan": { "A": "1 – 2 – 3 – 4", "B": "3 – 4 – 1 – 2", "C": "3 – 1 – 4 – 2", "D": "4 – 3 – 2 – 1" }, "kunci": "C", "pembahasan": "Basahi (3) → beri sabun & gosok (1) → bilas (4) → matikan keran & keringkan (2).", "level": "sedang" },
+    { "id": "en-3-1-pg12", "indikator": "Memahami arti '3R'", "soal": "The 3R principle for waste management stands for ....", "pilihan": { "A": "Read, Run, Rest", "B": "Rain, River, Road", "C": "Ride, Race, Return", "D": "Reduce, Reuse, Recycle" }, "kunci": "D", "pembahasan": "Reduce (kurangi), Reuse (pakai ulang), Recycle (daur ulang).", "level": "sedang" },
+    { "id": "en-3-1-pg13", "indikator": "Melengkapi ajakan Let's", "soal": "___ clean our classroom before the teacher arrives!", "pilihan": { "A": "Let's", "B": "Don't let", "C": "Are we", "D": "Does" }, "kunci": "A", "pembahasan": "Let's + Verb 1 digunakan untuk mengajak (Ayo kita...).", "level": "sedang" },
+    { "id": "en-3-1-pg14", "indikator": "Mengidentifikasi jenis sampah organik", "soal": "Which of the following belongs to ORGANIC waste?", "pilihan": { "A": "Plastic straw and glass bottle", "B": "Dry leaves and fruit peels", "C": "Aluminum can and styrofoam", "D": "Used battery and broken wire" }, "kunci": "B", "pembahasan": "Daun kering dan kulit buah berasal dari bahan alami yang mudah terurai.", "level": "sedang" },
+    { "id": "en-3-1-pg15", "indikator": "Memahami isi poster lingkungan (HOTS)", "soal": "Poster text: 'Every Drop Counts! Turn off the tap while soaping your hands. Fix leaking pipes immediately.' What is the main purpose of the poster?", "pilihan": { "A": "To sell new soap products", "B": "To teach how to swim", "C": "To persuade readers to save clean water", "D": "To advertise a plumbing shop" }, "kunci": "C", "pembahasan": "'Every Drop Counts' (setiap tetes berharga) mengajak pembaca menghemat air bersih.", "level": "sulit" },
+    { "id": "en-3-1-pg16", "indikator": "Menyunting kesalahan grammar imperative (HOTS)", "soal": "Which imperative sentence about caring for the environment is grammatically CORRECT?", "pilihan": { "A": "Don't throwing plastic into the river!", "B": "Washing your hands before eating!", "C": "Doesn't forget to bring a tumbler!", "D": "Please turn off the faucet after washing your hands." }, "kunci": "D", "pembahasan": "Imperative wajib memakai Verb 1 (turn off), bukan V-ing atau doesn't.", "level": "sulit" },
+    { "id": "en-3-1-pg17", "indikator": "Memahami dialog kontekstual (HOTS)", "soal": "Galang: 'Look! The water faucet is still running.' Monita: 'Let's turn it off right away.' The phrase 'right away' is closest in meaning to ....", "pilihan": { "A": "immediately (segera)", "B": "tomorrow", "C": "slowly", "D": "never" }, "kunci": "A", "pembahasan": "Right away = segera / sekarang juga (immediately).", "level": "sulit" },
+    { "id": "en-3-1-pg18", "indikator": "Memilih slogan poster yang tepat (HOTS)", "soal": "Which slogan is BEST for a poster about bringing shopping bags made of cloth?", "pilihan": { "A": "Buy More Plastic Bags Today!", "B": "Say No to Single-Use Plastic — Bring Your Tote Bag!", "C": "Throw Your Bag in the Park!", "D": "Keep the Lights On All Day!" }, "kunci": "B", "pembahasan": "Singkat, jelas, dan langsung mengajak membawa tas kain (tote bag) sebagai ganti plastik sekali pakai.", "level": "sulit" },
+    { "id": "en-3-1-pg19", "indikator": "Membedakan Reduce dan Recycle (HOTS)", "soal": "Dina turns old plastic bottles into flower pots for her school garden. This activity is an example of ....", "pilihan": { "A": "wasting", "B": "littering", "C": "reusing / recycling", "D": "polluting" }, "kunci": "C", "pembahasan": "Memanfaatkan kembali botol bekas menjadi pot bunga termasuk reuse/upcycle.", "level": "sulit" },
+    { "id": "en-3-1-pg20", "indikator": "Menentukan pembaca sasaran poster (HOTS)", "soal": "A poster near a junior high school canteen reads: 'Students! Bring your own lunch box and get a clean school!' Who is the target audience?", "pilihan": { "A": "Doctors and nurses", "B": "Bus drivers", "C": "Foreign tourists", "D": "Junior high school students" }, "kunci": "D", "pembahasan": "Sapaan 'Students!' dan lokasi di kantin SMP jelas menargetkan siswa SMP.", "level": "sulit" }
+  ],
+  "uraian": [
+    { "id": "en-3-1-u1", "indikator": "Menuliskan pola kalimat imperative", "soal": "Tuliskan kembali rumus (pola) kalimat imperative positif dan negatif dalam Bahasa Inggris beserta masing-masing 1 contohnya!", "skor": 12, "tulisKembali": true, "jumlahGaris": 3, "kunci": "Positif (+): Verb 1 + Object! Contoh: Save water! / Turn off the tap! Negatif (−): Don't + Verb 1 + Object! Contoh: Don't litter!", "pedoman": "Pola (+) & contoh (6) + pola (−) & contoh (6)." },
+    { "id": "en-3-1-u2", "indikator": "Menuliskan struktur Procedure Text", "soal": "Tuliskan kembali 3 bagian struktur Procedure Text beserta artinya!", "skor": 9, "tulisKembali": true, "jumlahGaris": 3, "kunci": "1. Goal (Tujuan), 2. Materials/Tools (Alat dan Bahan), 3. Steps (Langkah-langkah).", "pedoman": "Masing-masing 3 poin." },
+    { "id": "en-3-1-u3", "indikator": "Menuliskan sequence words", "soal": "Tuliskan kembali 5 kata penghubung urutan (sequence words) dalam Procedure Text beserta artinya!", "skor": 10, "tulisKembali": true, "jumlahGaris": 3, "kunci": "First (pertama), Second (kedua), Next (berikutnya), Then (lalu), After that (setelah itu), Finally (terakhir) — pilih 5.", "pedoman": "5 × 2 poin = 10." },
+    { "id": "en-3-1-u4", "indikator": "Menuliskan kepanjangan 3R", "soal": "Tuliskan kembali kepanjangan 3R dalam Bahasa Inggris beserta arti Bahasa Indonesianya!", "skor": 9, "tulisKembali": true, "jumlahGaris": 3, "kunci": "1. Reduce (mengurangi); 2. Reuse (menggunakan kembali); 3. Recycle (mendaur ulang).", "pedoman": "Masing-masing 3 poin." },
+    { "id": "en-3-1-u5", "indikator": "Menerjemahkan kosakata lingkungan", "soal": "Tuliskan kembali arti Bahasa Indonesia dari 4 kata berikut: faucet, litter, reusable, separate!", "skor": 8, "tulisKembali": true, "jumlahGaris": 2, "kunci": "faucet = keran air; litter = membuang sampah sembarangan; reusable = dapat dipakai ulang; separate = memisahkan/memilah.", "pedoman": "Masing-masing 2 poin." },
+    { "id": "en-3-1-u6", "indikator": "Menyebutkan unsur poster efektif", "soal": "Tuliskan kembali 3 unsur penting agar poster lingkungan mudah dipahami!", "skor": 9, "tulisKembali": true, "jumlahGaris": 3, "kunci": "1. Judul/slogan singkat & menarik; 2. Gambar/visual yang jelas; 3. Tips/ajakan aksi nyata yang mudah dilakukan.", "pedoman": "Masing-masing 3 poin." },
+    { "id": "en-3-1-u7", "indikator": "Mengubah kalimat jadi imperative negatif", "soal": "Ubahlah perintah berikut menjadi kalimat larangan (Don't...) dalam Bahasa Inggris: (a) Jangan buang sampah ke sungai! (b) Jangan lupa matikan lampu!", "skor": 10, "tulisKembali": false, "jumlahGaris": 3, "kunci": "(a) Don't throw trash into the river! (b) Don't forget to turn off the lights!", "pedoman": "Masing-masing 5 poin." },
+    { "id": "en-3-1-u8", "indikator": "Membuat kalimat saran should/shouldn't", "soal": "Buatlah 1 kalimat memakai 'should' dan 1 kalimat memakai 'shouldn't' bertema menjaga kebersihan kelas!", "skor": 10, "tulisKembali": false, "jumlahGaris": 3, "kunci": "Contoh: We should sweep the floor every day. We shouldn't eat snacks during the lesson / drop wrappers on the floor.", "pedoman": "Masing-masing 5 poin." },
+    { "id": "en-3-1-u9", "indikator": "Memperbaiki kesalahan grammar", "soal": "Perbaikilah kesalahan grammar pada kalimat berikut: 'Don't wasting water and turning off the tap!'", "skor": 10, "tulisKembali": false, "jumlahGaris": 2, "kunci": "Don't waste water and turn off the tap!", "pedoman": "Memperbaiki waste (5) + turn off (5)." },
+    { "id": "en-3-1-u10", "indikator": "Membuat teks poster singkat", "soal": "Tulislah teks poster lingkungan singkat dalam Bahasa Inggris (1 slogan + 2 tips imperative) untuk dipasang di sekolahmu!", "skor": 13, "tulisKembali": false, "jumlahGaris": 4, "kunci": "Contoh: Slogan: 'Love Our School, Save Our Earth!' Tips: (1) Bring your own reusable bottle! (2) Put your trash in the right bin!", "pedoman": "Slogan (5) + 2 imperative benar (8)." }
+  ],
+  "suaraPengantar": "Hello students! In Chapter 3 Love Our World, kita belajar kalimat perintah atau imperative, teks prosedur hemat air, serta membuat poster cinta lingkungan dalam Bahasa Inggris!"
+}

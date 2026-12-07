@@ -1,0 +1,520 @@
+{
+  "id": "matematika-6-2",
+  "mapel": "matematika",
+  "mapelNama": "Matematika",
+  "babNo": 6,
+  "babJudul": "Statistika",
+  "subBabNo": 2,
+  "subBabJudul": "Ukuran Penyebaran Data: Kuartil, Jangkauan Interkuartil, dan Simpangan Kuartil",
+  "verifikasi": false,
+  "modulPorong": "Modul pendamping Porong: belum tersedia (mengacu Buku Siswa Matematika SMP/MTs Kelas VIII SIBI Kemendikbudristek 2022)",
+  "cp": [
+    "Menentukan dan menafsirkan ukuran penyebaran data (jangkauan, kuartil Q1, Q2, Q3, jangkauan interkuartil, dan simpangan kuartil) untuk membandingkan suatu data terhadap kelompoknya.",
+    "Menggunakan ukuran penyebaran data untuk mengambil keputusan sederhana secara logis dari masalah sehari-hari."
+  ],
+  "atp": [
+    "Mengurutkan data tunggal dari terkecil ke terbesar sebelum menentukan kuartil bawah (Q1), median (Q2), dan kuartil atas (Q3).",
+    "Menghitung jangkauan (range), jangkauan interkuartil (QR / hamparan), dan simpangan kuartil (Qd).",
+    "Membandingkan konsistensi atau sebaran dua kelompok data menggunakan jangkauan dan simpangan kuartil."
+  ],
+  "kataKunci": [
+    {
+      "istilah": "Kuartil (Q1, Q2, Q3)",
+      "arti": "Tiga nilai yang membagi sekumpulan data terurut menjadi empat bagian yang sama banyak (masing-masing 25%).",
+      "contohKalimat": "Kuartil tengah (Q2) selalu sama nilainya dengan median data."
+    },
+    {
+      "istilah": "Kuartil Bawah (Q1)",
+      "arti": "Nilai tengah dari separuh bagian bawah data yang telah diurutkan (batas 25% data pertama).",
+      "contohKalimat": "Jika nilai Q1 ulangan Matematika kelas VIII adalah 70, artinya 25% siswa bernilai 70 ke bawah."
+    },
+    {
+      "istilah": "Kuartil Atas (Q3)",
+      "arti": "Nilai tengah dari separuh bagian atas data yang telah diurutkan (batas 75% data pertama).",
+      "contohKalimat": "Siswa yang nilainya di atas Q3 termasuk 25% peraih nilai tertinggi."
+    },
+    {
+      "istilah": "Jangkauan Interkuartil (IQR / H)",
+      "arti": "Selisih antara kuartil atas dan kuartil bawah: H = Q3 − Q1.",
+      "contohKalimat": "Semakin kecil jangkauan interkuartil, semakin merata (homogen) data di bagian tengah."
+    },
+    {
+      "istilah": "Simpangan Kuartil (Qd)",
+      "arti": "Setengah dari jangkauan interkuartil: Qd = ½ × (Q3 − Q1).",
+      "contohKalimat": "Jika Q3 = 86 dan Q1 = 70, maka simpangan kuartilnya adalah ½(16) = 8."
+    }
+  ],
+  "pemantik": [
+    "Dua kelas sama-sama memiliki rata-rata nilai Matematika 80, tetapi di kelas A nilainya berkisar 75–85 sedangkan kelas B berkisar 45–100. Kelas mana yang lebih merata?",
+    "Mengapa kita wajib mengurutkan data dari terkecil ke terbesar sebelum mencari kuartil?",
+    "Bagaimana cara membagi hasil panen ikan bandeng petambak Sidoarjo menjadi 4 kelompok ukuran sama banyak?"
+  ],
+  "pengertian": {
+    "istilah": "Ukuran Penyebaran Data",
+    "definisi": "Ukuran penyebaran data (dispersi) adalah nilai statistika yang menggambarkan seberapa jauh atau seberapa rapat data tersebar dari pusatnya. Meliputi jangkauan (R = Xmaks − Xmin), kuartil (Q1, Q2, Q3), jangkauan interkuartil/hamparan (H = Q3 − Q1), dan simpangan kuartil (Qd = ½ × (Q3 − Q1)).",
+    "contoh": [
+      "Membandingkan kestabilan nilai ulangan harian siswa kelas VIII-A dan VIII-B di SMP Kecamatan Porong.",
+      "Menganalisis sebaran suhu harian atau curah hujan di Kabupaten Sidoarjo selama sebulan.",
+      "Memantau konsistensi berat kemasan kerupuk udang UMKM (misal Q1 = 248 g, Q2 = 250 g, Q3 = 252 g)."
+    ],
+    "penerapan": "Ukuran penyebaran data membantu guru mengetahui pemerataan pemahaman kelas, membantu pengusaha menjaga mutu produk tetap seragam, dan membantu pembaca tidak tertipu oleh nilai rata-rata yang terpengaruh data ekstrem (pencilan).",
+    "kaitanKonsep": "Melengkapi ukuran pemusatan data (mean, median, modus) pada Matematika Sub-bab 6.1 serta pengolahan data spreadsheet di Informatika Bab 6."
+  },
+  "materi": [
+    {
+      "tipe": "subjudul",
+      "judul": "1. Rumus Utama Ukuran Penyebaran Data"
+    },
+    {
+      "tipe": "rumus",
+      "judul": "Ringkasan Rumus Penyebaran Data Tunggal",
+      "simbol": "R = Xmaks − Xmin   |   H (IQR) = Q3 − Q1   |   Qd = ½ (Q3 − Q1)",
+      "keterangan": "R = Jangkauan (Range), H / IQR = Jangkauan Interkuartil (Hamparan), Qd = Simpangan Kuartil (Jangkauan Semi Interkuartil)."
+    },
+    {
+      "tipe": "subjudul",
+      "judul": "2. Cara Menentukan Kuartil Q1, Q2, dan Q3"
+    },
+    {
+      "tipe": "daftar",
+      "judul": "Langkah Jitu Menentukan Kuartil Data Tunggal",
+      "items": [
+        "Langkah 1 (WAJIB): Urutkan seluruh data dari yang TERKECIL hingga TERBESAR.",
+        "Langkah 2: Tentukan Q2 (Median), yaitu nilai yang tepat berada di tengah seluruh data.",
+        "Langkah 3: Bagi data menjadi dua bagian sama banyak (bagian bawah di kiri Q2 dan bagian atas di kanan Q2). Catatan: jika banyak data n ganjil, nilai Q2 tidak diikutkan lagi saat membelah kiri dan kanan.",
+        "Langkah 4: Q1 adalah nilai tengah dari bagian bawah; Q3 adalah nilai tengah dari bagian atas."
+      ]
+    },
+    {
+      "tipe": "tabel",
+      "judul": "Contoh Perhitungan Kuartil (n Ganjil dan n Genap)",
+      "header": ["Banyak Data", "Data Terurut", "Q1 (Bawah)", "Q2 (Median)", "Q3 (Atas)", "H = Q3−Q1", "Qd = ½H"],
+      "rows": [
+        ["n = 7 (ganjil)", "4, 5, 6, [7], 8, 9, 10", "5", "7", "9", "4", "2"],
+        ["n = 8 (genap)", "2, 4, 6, 8 | 10, 12, 14, 16", "(4+6)/2 = 5", "(8+10)/2 = 9", "(12+14)/2 = 13", "8", "4"],
+        ["n = 9 (ganjil)", "10, 12, 14, 16, [18], 20, 22, 24, 26", "(12+14)/2 = 13", "18", "(22+24)/2 = 23", "10", "5"]
+      ]
+    },
+    {
+      "tipe": "kotakFakta",
+      "judul": "Mengapa Jangkauan Interkuartil Lebih Stabil daripada Jangkauan Biasa?",
+      "isi": "Jangkauan biasa (Xmaks − Xmin) sangat sensitif terhadap data ekstrem (pencilan/outlier). Misalnya dalam 9 nilai ulangan: 70, 72, 74, 75, 76, 78, 80, 82, 20. Jangkauan biasa melonjak jadi 82 − 20 = 62 hanya karena satu nilai 20! Sedangkan jangkauan interkuartil (H = Q3 − Q1 = 79 − 71 = 8) tetap menggambarkan sebaran 50% data tengah secara akurat."
+    }
+  ],
+  "hafalkan": [
+    "Sebelum mencari kuartil, WAJIB urutkan data dari terkecil ke terbesar!",
+    "Kuartil membagi data terurut menjadi 4 bagian sama banyak: 25% | 25% | 25% | 25% (dengan 3 batas: Q1, Q2, Q3).",
+    "Q2 = Median; H (Jangkauan Interkuartil) = Q3 − Q1; Qd (Simpangan Kuartil) = ½ × (Q3 − Q1).",
+    "Semakin KECIL nilai jangkauan atau simpangan kuartil, data semakin MERATA (homogen/konsisten)."
+  ],
+  "tahukahKamu": "Pada diagram kotak-garis (boxplot) yang sering dipakai ilmuwan data dan laporan ekonomi, tiga garis di dalam kotak adalah tepat Q1, Q2, dan Q3, sedangkan panjang kotaknya adalah jangkauan interkuartil (Q3 − Q1)!",
+  "rangkuman": [
+    "Kuartil (Q1, Q2, Q3) membagi data terurut menjadi 4 bagian sama banyak (masing-masing 25%).",
+    "Jangkauan interkuartil (hamparan) dihitung dengan H = Q3 − Q1, sedangkan simpangan kuartil dengan Qd = ½(Q3 − Q1).",
+    "Ukuran penyebaran yang kecil menandakan data lebih konsisten dan merata, serta H lebih tahan terhadap pencilan dibanding jangkauan biasa."
+  ],
+  "sumber": [
+    {
+      "jenis": "buku",
+      "judul": "Matematika untuk SMP/MTs Kelas VIII",
+      "penulis": "Mohammad Tohir, Abdur Rahman As'ari, Ahmad Choirul Anam, dan Ibnu Taufiq",
+      "penerbit": "Pusat Perbukuan, BSKAP, Kemendikbudristek",
+      "tahun": 2022,
+      "halaman": "262–282 (estimasi Bab 6 bagian B)",
+      "url": "https://buku.kemdikbud.go.id"
+    },
+    {
+      "jenis": "modul-lokal",
+      "judul": "Modul Pendamping Siswa Matematika Kelas VIII Kecamatan Porong",
+      "penerbit": "MGMP Kecamatan Porong, Kabupaten Sidoarjo",
+      "tahun": "-",
+      "halaman": "Belum tersedia (perlu verifikasi guru)"
+    }
+  ],
+  "gambar": [],
+  "pilgan": [
+    {
+      "id": "mtk-6-2-pg01",
+      "indikator": "Memahami definisi kuartil",
+      "soal": "Kuartil (Q1, Q2, Q3) adalah tiga nilai yang membagi data terurut menjadi ....",
+      "pilihan": {
+        "A": "empat bagian yang sama banyak",
+        "B": "dua bagian yang sama banyak",
+        "C": "tiga bagian yang sama banyak",
+        "D": "sepuluh bagian yang sama banyak"
+      },
+      "kunci": "A",
+      "pembahasan": "Kuartil (dari kata 'quarter' = seperempat) membagi data terurut menjadi 4 bagian sama banyak (masing-masing 25%).",
+      "level": "mudah"
+    },
+    {
+      "id": "mtk-6-2-pg02",
+      "indikator": "Mengenali kesamaan Q2 dan median",
+      "soal": "Kuartil kedua (Q2) dari suatu kumpulan data selalu sama nilainya dengan ....",
+      "pilihan": {
+        "A": "modus",
+        "B": "median",
+        "C": "jangkauan",
+        "D": "data terbesar"
+      },
+      "kunci": "B",
+      "pembahasan": "Q2 membagi data tepat di tengah (50% kiri, 50% kanan), sehingga Q2 selalu sama dengan median.",
+      "level": "mudah"
+    },
+    {
+      "id": "mtk-6-2-pg03",
+      "indikator": "Mengetahui langkah pertama mencari kuartil",
+      "soal": "Langkah pertama yang WAJIB dilakukan sebelum menentukan Q1, Q2, dan Q3 dari data tunggal acak adalah ....",
+      "pilihan": {
+        "A": "menjumlahkan seluruh data lalu dibagi banyak data",
+        "B": "mencari data yang paling sering muncul",
+        "C": "mengurutkan data dari terkecil hingga terbesar",
+        "D": "menghapus data yang paling kecil"
+      },
+      "kunci": "C",
+      "pembahasan": "Kuartil merupakan ukuran letak sehingga data wajib diurutkan dari terkecil ke terbesar terlebih dahulu.",
+      "level": "mudah"
+    },
+    {
+      "id": "mtk-6-2-pg04",
+      "indikator": "Menghitung Q1 data ganjil (n=7)",
+      "soal": "Diketahui data terurut: 4, 6, 7, 9, 11, 13, 15. Nilai kuartil bawah (Q1) adalah ....",
+      "pilihan": {
+        "A": "4",
+        "B": "7",
+        "C": "9",
+        "D": "6"
+      },
+      "kunci": "D",
+      "pembahasan": "Q2 = 9. Bagian bawah: {4, 6, 7}, nilai tengahnya adalah Q1 = 6.",
+      "level": "mudah"
+    },
+    {
+      "id": "mtk-6-2-pg05",
+      "indikator": "Menghitung Q3 data ganjil (n=7)",
+      "soal": "Dari data terurut 4, 6, 7, 9, 11, 13, 15, nilai kuartil atas (Q3) adalah ....",
+      "pilihan": {
+        "A": "11",
+        "B": "13",
+        "C": "15",
+        "D": "9"
+      },
+      "kunci": "B",
+      "pembahasan": "Q2 = 9. Bagian atas: {11, 13, 15}, nilai tengahnya adalah Q3 = 13.",
+      "level": "mudah"
+    },
+    {
+      "id": "mtk-6-2-pg06",
+      "indikator": "Menghitung jangkauan interkuartil dari Q1 dan Q3",
+      "soal": "Jika diketahui Q1 = 68, Q2 = 76, dan Q3 = 84, maka jangkauan interkuartil (hamparan) data tersebut adalah ....",
+      "pilihan": {
+        "A": "16",
+        "B": "8",
+        "C": "32",
+        "D": "12"
+      },
+      "kunci": "A",
+      "pembahasan": "H = Q3 − Q1 = 84 − 68 = 16.",
+      "level": "mudah"
+    },
+    {
+      "id": "mtk-6-2-pg07",
+      "indikator": "Menghitung simpangan kuartil dari Q1 dan Q3",
+      "soal": "Diketahui Q1 = 52 dan Q3 = 76. Nilai simpangan kuartil (Qd) adalah ....",
+      "pilihan": {
+        "A": "24",
+        "B": "48",
+        "C": "64",
+        "D": "12"
+      },
+      "kunci": "D",
+      "pembahasan": "Qd = ½ × (Q3 − Q1) = ½ × (76 − 52) = ½ × 24 = 12.",
+      "level": "mudah"
+    },
+    {
+      "id": "mtk-6-2-pg08",
+      "indikator": "Menentukan Q1 dan Q3 dari data belum terurut",
+      "soal": "Diberikan data nilai 7 siswa: 8, 5, 9, 6, 10, 7, 6. Nilai jangkauan interkuartilnya adalah ....",
+      "pilihan": {
+        "A": "5",
+        "B": "4",
+        "C": "3",
+        "D": "2"
+      },
+      "kunci": "C",
+      "pembahasan": "Urutkan: 5, 6, 6, [7], 8, 9, 10. Q1 = 6, Q3 = 9. H = Q3 − Q1 = 9 − 6 = 3.",
+      "level": "sedang"
+    },
+    {
+      "id": "mtk-6-2-pg09",
+      "indikator": "Menentukan simpangan kuartil data genap (n=8)",
+      "soal": "Data terurut: 2, 4, 6, 8, 10, 12, 14, 16. Nilai simpangan kuartil (Qd) adalah ....",
+      "pilihan": {
+        "A": "8",
+        "B": "6",
+        "C": "4",
+        "D": "2"
+      },
+      "kunci": "C",
+      "pembahasan": "Bagian bawah: {2,4,6,8} → Q1=(4+6)/2=5. Bagian atas: {10,12,14,16} → Q3=(12+14)/2=13. Qd = ½(13−5) = 4.",
+      "level": "sedang"
+    },
+    {
+      "id": "mtk-6-2-pg10",
+      "indikator": "Menghitung jangkauan biasa (range)",
+      "soal": "Berat 6 ikan bandeng (dalam gram) dari tambak Sidoarjo adalah: 420, 380, 510, 450, 390, 480. Jangkauan (range) data tersebut adalah ....",
+      "pilihan": {
+        "A": "90 gram",
+        "B": "100 gram",
+        "C": "120 gram",
+        "D": "130 gram"
+      },
+      "kunci": "D",
+      "pembahasan": "Xmaks = 510, Xmin = 380. R = 510 − 380 = 130 gram.",
+      "level": "mudah"
+    },
+    {
+      "id": "mtk-6-2-pg11",
+      "indikator": "Menghitung Q1, Q2, Q3 untuk n=9",
+      "soal": "Data terurut: 10, 12, 14, 16, 18, 20, 22, 24, 26. Nilai Q1 dan Q3 berturut-turut adalah ....",
+      "pilihan": {
+        "A": "13 dan 23",
+        "B": "12 dan 24",
+        "C": "14 dan 22",
+        "D": "13 dan 22"
+      },
+      "kunci": "A",
+      "pembahasan": "Q2 = 18. Bawah: {10,12,14,16} → Q1 = (12+14)/2 = 13. Atas: {20,22,24,26} → Q3 = (22+24)/2 = 23.",
+      "level": "sedang"
+    },
+    {
+      "id": "mtk-6-2-pg12",
+      "indikator": "Menafsirkan persentase data di antara Q1 dan Q3",
+      "soal": "Berapa persen data yang berada di antara kuartil bawah (Q1) dan kuartil atas (Q3)?",
+      "pilihan": {
+        "A": "25%",
+        "B": "50%",
+        "C": "75%",
+        "D": "100%"
+      },
+      "kunci": "B",
+      "pembahasan": "Antara Q1 (25%) dan Q3 (75%) terdapat 75% − 25% = 50% data bagian tengah.",
+      "level": "mudah"
+    },
+    {
+      "id": "mtk-6-2-pg13",
+      "indikator": "Menghitung Q3 jika Q1 dan Qd diketahui",
+      "soal": "Jika kuartil bawah suatu data adalah Q1 = 45 dan simpangan kuartilnya Qd = 7, maka nilai kuartil atas (Q3) adalah ....",
+      "pilihan": {
+        "A": "52",
+        "B": "38",
+        "C": "66",
+        "D": "59"
+      },
+      "kunci": "D",
+      "pembahasan": "Qd = ½(Q3 − Q1) → 7 = ½(Q3 − 45) → Q3 − 45 = 14 → Q3 = 59.",
+      "level": "sulit"
+    },
+    {
+      "id": "mtk-6-2-pg14",
+      "indikator": "Membandingkan konsistensi dua kelompok data",
+      "soal": "Dua kelas memiliki rata-rata nilai IPA sama-sama 78. Simpangan kuartil kelas VIII-A adalah 3,5 dan kelas VIII-B adalah 9,5. Kesimpulan yang tepat adalah ....",
+      "pilihan": {
+        "A": "nilai kelas VIII-B lebih merata daripada VIII-A",
+        "B": "semua siswa kelas VIII-A pasti mendapat nilai 100",
+        "C": "nilai kelas VIII-A lebih merata (konsisten) daripada VIII-B",
+        "D": "kedua kelas memiliki sebaran nilai yang identik"
+      },
+      "kunci": "C",
+      "pembahasan": "Semakin kecil simpangan kuartil, semakin rapat dan merata (homogen) sebaran nilainya.",
+      "level": "sedang"
+    },
+    {
+      "id": "mtk-6-2-pg15",
+      "indikator": "Memahami pengaruh penambahan konstanta pada penyebaran",
+      "soal": "Jika setiap nilai dalam suatu data ditambah 5 (karena bonus poin), maka nilai jangkauan interkuartil (Q3 − Q1) akan ....",
+      "pilihan": {
+        "A": "bertambah 5",
+        "B": "tetap sama (tidak berubah)",
+        "C": "berkurang 5",
+        "D": "menjadi 5 kali lipat"
+      },
+      "kunci": "B",
+      "pembahasan": "(Q3 + 5) − (Q1 + 5) = Q3 − Q1. Penambahan/pengurangan konstanta tidak mengubah ukuran penyebaran.",
+      "level": "sulit"
+    },
+    {
+      "id": "mtk-6-2-pg16",
+      "indikator": "Memahami pengaruh pencilan (outlier)",
+      "soal": "Pada data: 70, 72, 74, 75, 76, 78, 80, lalu masuk satu data ekstrem bernilai 10. Ukuran yang PALING drastis berubah adalah ....",
+      "pilihan": {
+        "A": "jangkauan biasa (range)",
+        "B": "median (Q2)",
+        "C": "kuartil atas (Q3)",
+        "D": "jangkauan interkuartil (H)"
+      },
+      "kunci": "A",
+      "pembahasan": "Jangkauan biasa melonjak dari 80−70=10 menjadi 80−10=70 karena sangat peka terhadap data ekstrem (pencilan).",
+      "level": "sedang"
+    },
+    {
+      "id": "mtk-6-2-pg17",
+      "indikator": "Menentukan kuartil dari n=11 data",
+      "soal": "Terdapat 11 data terurut: 3, 4, 4, 5, 6, 7, 7, 8, 9, 9, 10. Nilai simpangan kuartilnya adalah ....",
+      "pilihan": {
+        "A": "2,5",
+        "B": "5",
+        "C": "3,5",
+        "D": "2"
+      },
+      "kunci": "A",
+      "pembahasan": "Q2 = data ke-6 = 7. Bawah (5 data): {3,4,4,5,6} → Q1 = 4. Atas (5 data): {7,8,9,9,10} → Q3 = 9. Qd = ½(9−4) = 2,5.",
+      "level": "sedang"
+    },
+    {
+      "id": "mtk-6-2-pg18",
+      "indikator": "Menafsirkan Q3 dalam konteks kelulusan lomba",
+      "soal": "Dalam seleksi olimpiade IPA di Porong, panitia hanya meloloskan 25% peserta dengan nilai tertinggi. Batas minimal nilai yang sesuai dengan kriteria tersebut adalah ....",
+      "pilihan": {
+        "A": "Q1 (kuartil bawah)",
+        "B": "Q3 (kuartil atas)",
+        "C": "Q2 (median)",
+        "D": "Xmin (nilai terendah)"
+      },
+      "kunci": "B",
+      "pembahasan": "Di atas Q3 terdapat tepat 25% data tertinggi.",
+      "level": "sedang"
+    },
+    {
+      "id": "mtk-6-2-pg19",
+      "indikator": "Menentukan Q1 dari tabel frekuensi sederhana",
+      "soal": "Nilai kuis 10 siswa (sudah terurut): 6, 6, 7, 7, 7, 8, 8, 8, 9, 10. Nilai Q1, Q2, dan Q3 berturut-turut adalah ....",
+      "pilihan": {
+        "A": "6, 7, 8",
+        "B": "7, 7, 9",
+        "C": "7, 7,5, 8",
+        "D": "6,5, 7,5, 8,5"
+      },
+      "kunci": "C",
+      "pembahasan": "Bawah (5 data): {6,6,7,7,7} → Q1=7. Tengah: (7+8)/2 = 7,5. Atas (5 data): {8,8,8,9,10} → Q3=8.",
+      "level": "sulit"
+    },
+    {
+      "id": "mtk-6-2-pg20",
+      "indikator": "Mengidentifikasi rumus yang bukan ukuran penyebaran",
+      "soal": "Berikut ini yang BUKAN merupakan ukuran penyebaran data adalah ....",
+      "pilihan": {
+        "A": "jangkauan (range)",
+        "B": "jangkauan interkuartil",
+        "C": "simpangan kuartil",
+        "D": "modus"
+      },
+      "kunci": "D",
+      "pembahasan": "Modus adalah ukuran pemusatan data (bersama mean dan median), bukan ukuran penyebaran.",
+      "level": "mudah"
+    }
+  ],
+  "uraian": [
+    {
+      "id": "mtk-6-2-u01",
+      "indikator": "Menjelaskan pengertian ukuran penyebaran data",
+      "soal": "Tulis kembali dengan kata-katamu sendiri apa yang dimaksud dengan ukuran penyebaran data dan sebutkan 3 jenisnya!",
+      "skor": 8,
+      "tulisKembali": true,
+      "jumlahGaris": 4,
+      "kunci": "Ukuran penyebaran data adalah nilai yang menunjukkan seberapa jauh atau rapat data tersebar dari pusatnya. Contohnya: jangkauan (range), jangkauan interkuartil (hamparan), dan simpangan kuartil.",
+      "pedoman": "Skor 4 definisi, skor 4 untuk 3 jenis yang benar."
+    },
+    {
+      "id": "mtk-6-2-u02",
+      "indikator": "Menjelaskan pengertian Q1, Q2, dan Q3",
+      "soal": "Tulis kembali arti dari kuartil bawah (Q1), kuartil tengah (Q2), dan kuartil atas (Q3)!",
+      "skor": 10,
+      "tulisKembali": true,
+      "jumlahGaris": 5,
+      "kunci": "Q1 adalah nilai tengah dari separuh data bagian bawah (batas 25% pertama); Q2 adalah median/nilai tengah seluruh data (batas 50%); Q3 adalah nilai tengah dari separuh data bagian atas (batas 75%).",
+      "pedoman": "Skor 10 jika ketiga kuartil dijelaskan benar."
+    },
+    {
+      "id": "mtk-6-2-u03",
+      "indikator": "Menuliskan 3 rumus ukuran penyebaran",
+      "soal": "Tulis kembali rumus: (a) Jangkauan (R), (b) Jangkauan interkuartil (H), dan (c) Simpangan kuartil (Qd)!",
+      "skor": 9,
+      "tulisKembali": true,
+      "jumlahGaris": 4,
+      "kunci": "(a) R = Xmaks − Xmin, (b) H = Q3 − Q1, (c) Qd = ½ × (Q3 − Q1).",
+      "pedoman": "Skor 3 per rumus tepat."
+    },
+    {
+      "id": "mtk-6-2-u04",
+      "indikator": "Menjelaskan langkah mencari kuartil",
+      "soal": "Tulis kembali 4 langkah runtut menentukan Q1, Q2, dan Q3 dari sekumpulan data tunggal yang masih acak!",
+      "skor": 10,
+      "tulisKembali": true,
+      "jumlahGaris": 5,
+      "kunci": "1) Urutkan data dari terkecil ke terbesar. 2) Cari Q2 (median). 3) Pisahkan bagian bawah (kiri Q2) dan bagian atas (kanan Q2). 4) Tentukan nilai tengah bagian bawah (Q1) dan bagian atas (Q3).",
+      "pedoman": "Skor 2,5 per langkah runtut."
+    },
+    {
+      "id": "mtk-6-2-u05",
+      "indikator": "Menjelaskan kelebihan H dibanding R",
+      "soal": "Tulis kembali mengapa jangkauan interkuartil (H) lebih stabil daripada jangkauan biasa (R) ketika terdapat data pencilan (outlier)?",
+      "skor": 8,
+      "tulisKembali": true,
+      "jumlahGaris": 4,
+      "kunci": "Karena jangkauan biasa hanya memakai nilai terkecil dan terbesar sehingga mudah melonjak bila ada data ekstrem, sedangkan jangkauan interkuartil mengukur 50% data di bagian tengah (Q3 − Q1).",
+      "pedoman": "Skor 8 jika alasan pengaruh nilai ekstrem jelas."
+    },
+    {
+      "id": "mtk-6-2-u06",
+      "indikator": "Menghitung kuartil dan simpangan kuartil data ganjil",
+      "soal": "Tentukan Q1, Q2, Q3, jangkauan (R), jangkauan interkuartil (H), dan simpangan kuartil (Qd) dari data: 12, 8, 15, 10, 18, 9, 14!",
+      "skor": 12,
+      "tulisKembali": false,
+      "jumlahGaris": 6,
+      "kunci": "Urutkan: 8, 9, 10, [12], 14, 15, 18. Q1 = 9, Q2 = 12, Q3 = 15. R = 18−8 = 10. H = 15−9 = 6. Qd = ½(6) = 3.",
+      "pedoman": "Skor 2 per nilai yang benar (urutan benar wajib)."
+    },
+    {
+      "id": "mtk-6-2-u07",
+      "indikator": "Menghitung kuartil data genap (n=8)",
+      "soal": "Nilai ulangan Matematika 8 siswa adalah: 65, 80, 70, 90, 75, 85, 60, 95. Urutkan data lalu hitung Q1, Q2, Q3, dan simpangan kuartilnya!",
+      "skor": 12,
+      "tulisKembali": false,
+      "jumlahGaris": 6,
+      "kunci": "Urut: 60, 65, 70, 75 | 80, 85, 90, 95. Q1 = (65+70)/2 = 67,5. Q2 = (75+80)/2 = 77,5. Q3 = (85+90)/2 = 87,5. Qd = ½(87,5 − 67,5) = ½(20) = 10.",
+      "pedoman": "Skor 3 per nilai (Q1, Q2, Q3, Qd)."
+    },
+    {
+      "id": "mtk-6-2-u08",
+      "indikator": "Menentukan arti simpangan kuartil kecil vs besar",
+      "soal": "Tulis kembali apa artinya jika simpangan kuartil nilai ulangan suatu kelas bernilai kecil dibandingkan kelas lain yang besar!",
+      "skor": 9,
+      "tulisKembali": true,
+      "jumlahGaris": 4,
+      "kunci": "Simpangan kuartil kecil berarti nilai siswa-siswanya rapat, merata, dan konsisten (homogen). Simpangan kuartil besar berarti nilai siswa beragam lebar/senjang (heterogen).",
+      "pedoman": "Skor 9 jika kedua kondisi dijelaskan tepat."
+    },
+    {
+      "id": "mtk-6-2-u09",
+      "indikator": "Mencari Q1 dari Q3 dan Qd",
+      "soal": "Suatu kumpulan data memiliki kuartil atas Q3 = 88 dan simpangan kuartil Qd = 9. Tentukan nilai jangkauan interkuartil (H) dan kuartil bawah (Q1)!",
+      "skor": 10,
+      "tulisKembali": false,
+      "jumlahGaris": 5,
+      "kunci": "H = 2 × Qd = 2 × 9 = 18. Karena H = Q3 − Q1 → 18 = 88 − Q1 → Q1 = 88 − 18 = 70.",
+      "pedoman": "Skor 5 untuk H=18, skor 5 untuk Q1=70."
+    },
+    {
+      "id": "mtk-6-2-u10",
+      "indikator": "Menafsirkan data UMKM lokal Sidoarjo",
+      "soal": "Tulis kembali kesimpulanmu: Berat kemasan kerupuk udang pabrik A memiliki rata-rata 250 g dengan Qd = 1,5 g, sedangkan pabrik B rata-rata 250 g dengan Qd = 8 g. Pabrik mana yang lebih konsisten mutunya? Jelaskan!",
+      "skor": 12,
+      "tulisKembali": true,
+      "jumlahGaris": 5,
+      "kunci": "Pabrik A lebih konsisten mutunya karena walaupun rata-rata sama (250 g), simpangan kuartil pabrik A jauh lebih kecil (1,5 g < 8 g) sehingga berat tiap bungkusnya lebih seragam mendekati 250 g.",
+      "pedoman": "Skor 4 pilihan benar (Pabrik A), skor 8 alasan matematis jelas."
+    }
+  ],
+  "suaraPengantar": "Ayo lanjut jadi detektif data di sub bab kedua Statistika! Kita akan belajar menentukan kuartil Q1, Q2, Q3, jangkauan interkuartil, dan simpangan kuartil supaya bisa menilai seberapa merata suatu data."
+}

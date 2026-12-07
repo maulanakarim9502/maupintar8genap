@@ -1,0 +1,126 @@
+{
+  "id": "matematika-6-1",
+  "mapel": "matematika",
+  "mapelNama": "Matematika",
+  "babNo": 6,
+  "babJudul": "Statistika",
+  "subBabNo": 1,
+  "subBabJudul": "Pemusatan Data (Mean, Median, Modus) dan Jangkauan",
+  "verifikasi": false,
+  "modulPorong": "Modul pendamping Porong: belum tersedia",
+  "cp": [
+    "Menentukan dan menafsirkan rerata (mean), median, modus, dan jangkauan (range) dari data untuk menyelesaikan masalah dalam kehidupan sehari-hari."
+  ],
+  "atp": [
+    "Menghitung mean (rata-rata), median (nilai tengah), dan modus (nilai paling sering muncul) pada data tunggal maupun tabel frekuensi.",
+    "Menghitung jangkauan (range) serta kuartil sederhana (Q1, Q2, Q3).",
+    "Menafsirkan ukuran pemusatan data untuk mengambil keputusan yang tepat."
+  ],
+  "kataKunci": [
+    { "istilah": "Statistika", "arti": "Ilmu yang mempelajari cara mengumpulkan, mengolah, menyajikan, dan menganalisis data.", "contohKalimat": "Guru memakai statistika untuk melihat rata-rata nilai ulangan kelas VIII." },
+    { "istilah": "Mean (Rata-rata)", "arti": "Jumlah seluruh nilai data dibagi banyaknya data.", "contohKalimat": "Mean nilai Matematika Rani adalah 84." },
+    { "istilah": "Median (Me / Q2)", "arti": "Nilai tengah dari sekumpulan data setelah diurutkan dari terkecil ke terbesar.", "contohKalimat": "Jangan lupa mengurutkan data sebelum mencari median." },
+    { "istilah": "Modus (Mo)", "arti": "Nilai data yang paling sering muncul (memiliki frekuensi terbesar).", "contohKalimat": "Ukuran sepatu 39 adalah modus di kelas VIII-A." },
+    { "istilah": "Jangkauan (Range)", "arti": "Selisih antara data terbesar dan data terkecil (Xmaks − Xmin).", "contohKalimat": "Jangkauan kecil berarti data relatif seragam." }
+  ],
+  "pemantik": [
+    "Jika hasil panen bandeng di 5 tambak Sidoarjo adalah 40, 45, 50, 50, dan 65 kg, nilai mana yang paling mewakili?",
+    "Mengapa kita WAJIB mengurutkan data terlebih dahulu sebelum mencari median?"
+  ],
+  "pengertian": {
+    "istilah": "Ukuran Pemusatan dan Penyebaran Data",
+    "definisi": "Ukuran pemusatan data (mean, median, modus) adalah nilai tunggal yang mewakili pusat sekumpulan data, sedangkan ukuran penyebaran data (seperti jangkauan dan kuartil) menunjukkan seberapa jauh data tersebar.",
+    "contoh": [
+      "Menghitung rata-rata (mean) nilai ulangan harian siswa kelas VIII di Porong.",
+      "Menentukan ukuran baju seragam olahraga yang paling banyak dipesan (modus).",
+      "Melihat selisih harga tertinggi dan terendah kerupuk udang di Pasar Porong (jangkauan)."
+    ],
+    "penerapan": "Statistika membantu toko menentukan stok barang terlaris, petani/petambak memantau hasil panen, dan sekolah mengevaluasi kemajuan belajar.",
+    "kaitanKonsep": "Mean sangat sensitif terhadap data ekstrem (pencilan), sedangkan median lebih stabil jika ada satu nilai yang terlalu jauh berbeda."
+  },
+  "materi": [
+    { "tipe": "subjudul", "isi": "1. Ringkasan Rumus Statistika Kelas VIII" },
+    {
+      "tipe": "tabel",
+      "header": ["Ukuran", "Rumus / Cara Mencari", "Catatan Penting"],
+      "rows": [
+        ["Mean (x̄)", "x̄ = (Jumlah seluruh data) / (Banyak data)", "Untuk tabel frekuensi: x̄ = Σ(f · x) / Σf"],
+        ["Median (n ganjil)", "Data ke-(n + 1) / 2", "WAJIB diurutkan dari kecil ke besar dulu!"],
+        ["Median (n genap)", "Rata-rata data ke-(n/2) dan ke-(n/2 + 1)", "WAJIB diurutkan dari kecil ke besar dulu!"],
+        ["Modus (Mo)", "Data dengan frekuensi paling besar", "Bisa punya 1 modus, 2 modus (bimodal), atau tidak ada."],
+        ["Jangkauan (R)", "R = Xmaks − Xmin", "Selisih nilai tertinggi dan terendah."]
+      ]
+    },
+    { "tipe": "subjudul", "isi": "2. Contoh Soal Bertahap" },
+    {
+      "tipe": "rumus",
+      "judul": "Contoh 1: Data Tunggal",
+      "simbol": "Data berat panen udang (kg): 8, 6, 9, 6, 7, 10, 10 (n = 7).",
+      "keterangan": "Urutkan: 6, 6, 7, 8, 9, 10, 10. Mean = (6+6+7+8+9+10+10)/7 = 56/7 = 8 kg. Median = data ke-4 = 8 kg. Modus = 6 dan 10 (muncul 2 kali). Jangkauan = 10 − 6 = 4 kg."
+    },
+    {
+      "tipe": "rumus",
+      "judul": "Contoh 2: Tabel Frekuensi",
+      "simbol": "Nilai 70 (f=2), 80 (f=5), 90 (f=3). Hitung mean!",
+      "keterangan": "Σ(f·x) = (2×70) + (5×80) + (3×90) = 140 + 400 + 270 = 810. Σf = 2+5+3 = 10. Mean = 810 / 10 = 81."
+    }
+  ],
+  "hafalkan": [
+    "Mean (rata-rata) = Jumlah seluruh nilai data : Banyak data.",
+    "Mean tabel frekuensi = Σ(f × x) : Σf.",
+    "Median = nilai tengah setelah data DIURUTKAN dari terkecil ke terbesar.",
+    "Jika n ganjil, median = data ke-(n+1)/2. Jika n genap, median = rata-rata dua data tengah.",
+    "Modus = data yang paling sering muncul (frekuensi tertinggi).",
+    "Jangkauan (range) = data terbesar (Xmaks) − data terkecil (Xmin).",
+    "Jika ada nilai ekstrem (pencilan), median lebih baik mewakili data dibanding mean."
+  ],
+  "tahukahKamu": "Badan Pusat Statistik (BPS) Kabupaten Sidoarjo setiap tahun mengumpulkan dan mengolah data kependudukan, pertanian, perikanan tambak, dan pendidikan menggunakan prinsip statistika yang sama!",
+  "rangkuman": [
+    "Ukuran pemusatan terdiri dari mean, median, dan modus; ukuran penyebaran dasar meliputi jangkauan dan kuartil.",
+    "Sebelum menghitung median dan kuartil, data harus selalu diurutkan dari terkecil ke terbesar.",
+    "Statistika membantu kita membaca informasi secara objektif dan membuat keputusan berbasis data."
+  ],
+  "sumber": [
+    { "jenis": "buku", "judul": "Matematika untuk SMP/MTs Kelas VIII", "penulis": "Mohammad Tohir, Abdur Rahman As'ari, Ahmad Choirul Anam, dan Ibnu Taufiq", "penerbit": "Pusat Perbukuan, BSKAP, Kemendikbudristek", "tahun": 2022, "halaman": "237–282 (estimasi)", "url": "https://buku.kemdikbud.go.id" },
+    { "jenis": "regulasi", "judul": "Capaian Pembelajaran Fase D — Keputusan Kepala BSKAP No. 046/H/KR/2025", "penerbit": "Kemendikdasmen", "tahun": 2025, "halaman": "Lampiran Matematika" },
+    { "jenis": "modul-lokal", "judul": "Modul pendamping Porong: belum tersedia", "penerbit": "Belum diunggah", "tahun": "-", "halaman": "-" }
+  ],
+  "gambar": [
+    { "file": "", "caption": "Tabel frekuensi dan perhitungan statistika disajikan dalam format tabel HTML agar akurasi angka terjamin (Bagian 6.3).", "alt": "Catatan visual tabel statistika", "prompt": "N/A - visual statistika menggunakan tabel HTML presisi sesuai Bagian 6.3", "model": "html-table-formula", "dibuatAI": false, "statusCek": "ok", "tersedia": false }
+  ],
+  "pilgan": [
+    { "id": "mat-6-1-pg1", "indikator": "Memahami arti modus", "soal": "Nilai data yang paling sering muncul atau memiliki frekuensi tertinggi disebut ....", "pilihan": { "A": "mean", "B": "median", "C": "modus", "D": "jangkauan" }, "kunci": "C", "pembahasan": "Modus adalah nilai dengan frekuensi kemunculan terbanyak.", "level": "mudah" },
+    { "id": "mat-6-1-pg2", "indikator": "Memahami syarat mencari median", "soal": "Langkah pertama yang WAJIB dilakukan sebelum menentukan median dari data acak adalah ....", "pilihan": { "A": "menjumlahkan semua data", "B": "mencari selisih data terbesar dan terkecil", "C": "menghapus data yang sama", "D": "mengurutkan data dari terkecil ke terbesar" }, "kunci": "D", "pembahasan": "Median adalah nilai tengah dari data yang sudah terurut.", "level": "mudah" },
+    { "id": "mat-6-1-pg3", "indikator": "Menghitung jangkauan", "soal": "Jangkauan dari data: 12, 18, 9, 25, 14, 21 adalah ....", "pilihan": { "A": "16", "B": "13", "C": "9", "D": "25" }, "kunci": "A", "pembahasan": "Xmaks = 25, Xmin = 9 → Jangkauan = 25 − 9 = 16.", "level": "mudah" },
+    { "id": "mat-6-1-pg4", "indikator": "Menentukan modus data tunggal", "soal": "Modus dari data: 7, 8, 6, 8, 9, 7, 8, 10 adalah ....", "pilihan": { "A": "7", "B": "8", "C": "9", "D": "10" }, "kunci": "B", "pembahasan": "Angka 8 muncul 3 kali (paling banyak).", "level": "mudah" },
+    { "id": "mat-6-1-pg5", "indikator": "Menghitung mean sederhana", "soal": "Mean (rata-rata) dari data 6, 8, 10, 12, 14 adalah ....", "pilihan": { "A": "8", "B": "9", "C": "10", "D": "11" }, "kunci": "C", "pembahasan": "Jumlah = 50, n = 5 → Mean = 50 / 5 = 10.", "level": "mudah" },
+    { "id": "mat-6-1-pg6", "indikator": "Menentukan median data ganjil", "soal": "Median dari data: 75, 60, 85, 70, 90, 80, 65 adalah ....", "pilihan": { "A": "70", "B": "80", "C": "65", "D": "75" }, "kunci": "D", "pembahasan": "Urut: 60, 65, 70, 75, 80, 85, 90. Data ke-4 adalah 75.", "level": "sedang" },
+    { "id": "mat-6-1-pg7", "indikator": "Menentukan median data genap", "soal": "Median dari data: 4, 8, 6, 10, 7, 9 adalah ....", "pilihan": { "A": "7,5", "B": "7", "C": "8", "D": "8,5" }, "kunci": "A", "pembahasan": "Urut: 4, 6, 7, 8, 9, 10. Dua data tengah: 7 dan 8 → (7+8)/2 = 7,5.", "level": "sedang" },
+    { "id": "mat-6-1-pg8", "indikator": "Menghitung mean ulangan", "soal": "Nilai ulangan IPA Dimas adalah 78, 82, 86, dan 90. Rata-rata nilai Dimas adalah ....", "pilihan": { "A": "83", "B": "84", "C": "85", "D": "86" }, "kunci": "B", "pembahasan": "(78+82+86+90)/4 = 336/4 = 84.", "level": "sedang" },
+    { "id": "mat-6-1-pg9", "indikator": "Menghitung mean tabel frekuensi", "soal": "Data nilai: 6 (f=3), 7 (f=4), 8 (f=2), 9 (f=1). Mean data tersebut adalah ....", "pilihan": { "A": "6,8", "B": "7,0", "C": "7,1", "D": "7,5" }, "kunci": "C", "pembahasan": "Σ(f·x) = 18+28+16+9 = 71. Σf = 10. Mean = 71/10 = 7,1.", "level": "sedang" },
+    { "id": "mat-6-1-pg10", "indikator": "Menentukan banyak siswa di atas rata-rata", "soal": "Diketahui nilai 6 siswa: 60, 70, 80, 80, 90, 100 (mean = 80). Banyak siswa yang nilainya DI ATAS rata-rata adalah ....", "pilihan": { "A": "4 siswa", "B": "3 siswa", "C": "1 siswa", "D": "2 siswa" }, "kunci": "D", "pembahasan": "Nilai di atas 80 adalah 90 dan 100 → ada 2 siswa.", "level": "sedang" },
+    { "id": "mat-6-1-pg11", "indikator": "Menentukan modus dari kasus toko", "soal": "Seorang penjual sepatu di Tanggulangin ingin menambah stok ukuran paling laris. Ukuran statistika yang paling tepat digunakan adalah ....", "pilihan": { "A": "modus", "B": "mean", "C": "jangkauan", "D": "median" }, "kunci": "A", "pembahasan": "Modus menunjukkan ukuran sepatu yang paling sering dibeli pelanggan.", "level": "sedang" },
+    { "id": "mat-6-1-pg12", "indikator": "Menentukan median dari tabel frekuensi", "soal": "Frekuensi nilai: 5 (f=2), 6 (f=3), 7 (f=4), 8 (f=2). Total data = 11. Median terletak pada nilai ....", "pilihan": { "A": "6", "B": "7", "C": "5", "D": "8" }, "kunci": "B", "pembahasan": "Data ke-(11+1)/2 = data ke-6. Frekuensi kumulatif: nilai 5 (1–2), nilai 6 (3–5), nilai 7 (6–9). Jadi median = 7.", "level": "sedang" },
+    { "id": "mat-6-1-pg13", "indikator": "Menghitung total data dari mean", "soal": "Rata-rata berat 8 ekor ikan bandeng adalah 450 gram. Berat seluruh ikan bandeng tersebut adalah ....", "pilihan": { "A": "3.200 gram", "B": "3.400 gram", "C": "3.600 gram", "D": "4.000 gram" }, "kunci": "C", "pembahasan": "Total = mean × n = 450 × 8 = 3.600 gram.", "level": "sedang" },
+    { "id": "mat-6-1-pg14", "indikator": "Mengenal data bimodal", "soal": "Data: 5, 5, 6, 7, 8, 8, 9 memiliki modus ....", "pilihan": { "A": "hanya 5", "B": "hanya 8", "C": "7", "D": "5 dan 8 (bimodal)" }, "kunci": "D", "pembahasan": "Baik 5 maupun 8 sama-sama muncul 2 kali (terbanyak), disebut bimodal.", "level": "sedang" },
+    { "id": "mat-6-1-pg15", "indikator": "Menentukan satu nilai yang hilang dari mean (HOTS)", "soal": "Rata-rata dari 5 bilangan adalah 16. Empat bilangannya adalah 12, 15, 18, dan 20. Bilangan kelima adalah ....", "pilihan": { "A": "15", "B": "14", "C": "16", "D": "17" }, "kunci": "A", "pembahasan": "Total 5 bilangan = 5 × 16 = 80. Jumlah 4 bilangan = 12+15+18+20 = 65. Bilangan ke-5 = 80 − 65 = 15.", "level": "sulit" },
+    { "id": "mat-6-1-pg16", "indikator": "Menghitung mean baru setelah penambahan siswa (HOTS)", "soal": "Rata-rata nilai 9 siswa adalah 80. Setelah 1 siswa susulan bergabung, rata-ratanya menjadi 81. Nilai siswa susulan tersebut adalah ....", "pilihan": { "A": "85", "B": "90", "C": "88", "D": "92" }, "kunci": "B", "pembahasan": "Total awal = 9×80 = 720. Total baru = 10×81 = 810. Nilai susulan = 810 − 720 = 90.", "level": "sulit" },
+    { "id": "mat-6-1-pg17", "indikator": "Menghitung rata-rata gabungan (HOTS)", "soal": "Kelas VIII-A (20 siswa) memiliki rata-rata nilai 75, sedangkan kelas VIII-B (30 siswa) memiliki rata-rata 85. Rata-rata gabungan kedua kelas adalah ....", "pilihan": { "A": "79", "B": "80", "C": "81", "D": "82" }, "kunci": "C", "pembahasan": "Total = (20×75) + (30×85) = 1.500 + 2.550 = 4.050. Total siswa = 50. Mean = 4.050 / 50 = 81.", "level": "sulit" },
+    { "id": "mat-6-1-pg18", "indikator": "Memilih ukuran pemusatan saat ada pencilan (HOTS)", "soal": "Uang saku harian 5 anak (dalam ribuan): 10, 10, 12, 13, 55. Ukuran pemusatan yang paling tepat menggambarkan uang saku wajar mereka adalah ....", "pilihan": { "A": "jangkauan karena selisihnya besar", "B": "mean karena tidak terpengaruh angka 55", "C": "jumlah total uang saku", "D": "median (12) karena mean tertarik naik oleh nilai ekstrem 55" }, "kunci": "D", "pembahasan": "Mean = 100/5 = 20 (terlalu tinggi akibat 55), sedangkan median = 12 lebih mencerminkan kondisi mayoritas.", "level": "sulit" },
+    { "id": "mat-6-1-pg19", "indikator": "Menentukan kuartil bawah dan atas (HOTS)", "soal": "Data terurut: 3, 4, 5, 6, 8, 9, 10. Selisih kuartil atas (Q3) dan kuartil bawah (Q1) adalah ....", "pilihan": { "A": "5", "B": "4", "C": "6", "D": "3" }, "kunci": "A", "pembahasan": "Q2 = 6. Sisi kiri {3,4,5} → Q1 = 4. Sisi kanan {8,9,10} → Q3 = 9. Jadi Q3 − Q1 = 9 − 4 = 5.", "level": "sulit" },
+    { "id": "mat-6-1-pg20", "indikator": "Menentukan nilai ulangan target (HOTS)", "soal": "Dari 3 ulangan, nilai Sari adalah 76, 80, dan 84. Agar rata-rata 4 ulangannya menjadi 83, nilai ulangan keempat Sari harus ....", "pilihan": { "A": "90", "B": "92", "C": "88", "D": "94" }, "kunci": "B", "pembahasan": "Target total = 4 × 83 = 332. Jumlah 3 ulangan = 240. Nilai ke-4 = 332 − 240 = 92.", "level": "sulit" }
+  ],
+  "uraian": [
+    { "id": "mat-6-1-u1", "indikator": "Menuliskan pengertian mean, median, modus", "soal": "Tuliskan kembali pengertian mean, median, dan modus beserta contoh penerapannya masing-masing!", "skor": 12, "tulisKembali": true, "jumlahGaris": 5, "kunci": "Mean = rata-rata (jumlah data : banyak data), contoh rata-rata nilai ulangan. Median = nilai tengah data terurut, contoh uang saku saat ada pencilan. Modus = data paling sering muncul, contoh ukuran sepatu terlaris.", "pedoman": "Setiap istilah (arti 2 + contoh 2) = 4 poin." },
+    { "id": "mat-6-1-u2", "indikator": "Menuliskan rumus mean data tunggal & tabel", "soal": "Tuliskan kembali rumus mean untuk data tunggal dan rumus mean untuk tabel frekuensi!", "skor": 8, "tulisKembali": true, "jumlahGaris": 3, "kunci": "Data tunggal: x̄ = (jumlah seluruh data) / n. Tabel frekuensi: x̄ = Σ(f × x) / Σf.", "pedoman": "Masing-masing 4 poin." },
+    { "id": "mat-6-1-u3", "indikator": "Menuliskan cara mencari median ganjil & genap", "soal": "Tuliskan kembali cara menentukan median untuk banyak data (n) ganjil dan banyak data (n) genap!", "skor": 10, "tulisKembali": true, "jumlahGaris": 4, "kunci": "Pertama, urutkan data dari terkecil ke terbesar. Jika n ganjil: data ke-(n+1)/2. Jika n genap: rata-rata data ke-(n/2) dan ke-(n/2 + 1).", "pedoman": "Syarat urut (2), n ganjil (4), n genap (4)." },
+    { "id": "mat-6-1-u4", "indikator": "Menuliskan pengertian jangkauan", "soal": "Tuliskan kembali pengertian dan rumus jangkauan (range), serta arti jika nilai jangkauannya kecil!", "skor": 8, "tulisKembali": true, "jumlahGaris": 3, "kunci": "Jangkauan adalah selisih data terbesar dan terkecil (R = Xmaks − Xmin). Jangkauan kecil berarti data relatif seragam/dekat satu sama lain.", "pedoman": "Pengertian & rumus (5), arti jangkauan kecil (3)." },
+    { "id": "mat-6-1-u5", "indikator": "Menuliskan pengertian statistika", "soal": "Tuliskan kembali pengertian ilmu statistika dan 3 kegiatan utamanya!", "skor": 8, "tulisKembali": true, "jumlahGaris": 3, "kunci": "Statistika adalah ilmu yang mempelajari cara mengumpulkan, mengolah, menyajikan, dan menganalisis data untuk mengambil kesimpulan.", "pedoman": "Pengertian & 3 kegiatan utama tepat = 8 poin." },
+    { "id": "mat-6-1-u6", "indikator": "Menjelaskan pengaruh data ekstrem", "soal": "Tuliskan kembali mengapa median lebih tepat daripada mean jika terdapat satu nilai ekstrem (pencilan) pada data!", "skor": 8, "tulisKembali": true, "jumlahGaris": 3, "kunci": "Karena mean menghitung jumlah seluruh data sehingga mudah tertarik naik atau turun oleh nilai ekstrem, sedangkan median hanya bergantung pada posisi tengah data terurut.", "pedoman": "Penjelasan tepat = 8 poin." },
+    { "id": "mat-6-1-u7", "indikator": "Menghitung mean, median, modus, jangkauan", "soal": "Data penjualan kerupuk udang (bungkus) selama 7 hari di Porong: 12, 15, 10, 15, 18, 14, 21. Hitunglah mean, median, modus, dan jangkauannya!", "skor": 12, "tulisKembali": false, "jumlahGaris": 5, "kunci": "Urut: 10, 12, 14, 15, 15, 18, 21. Total = 105. Mean = 105/7 = 15. Median = data ke-4 = 15. Modus = 15. Jangkauan = 21 − 10 = 11.", "pedoman": "Masing-masing 3 poin (4 × 3 = 12)." },
+    { "id": "mat-6-1-u8", "indikator": "Menghitung mean dari tabel frekuensi", "soal": "Diketahui nilai ulangan: 70 (f=3), 80 (f=5), 90 (f=2). Hitunglah rata-rata (mean) dan banyak siswa yang nilainya di bawah rata-rata!", "skor": 12, "tulisKembali": false, "jumlahGaris": 4, "kunci": "Σ(f·x) = 210 + 400 + 180 = 790. Σf = 10. Mean = 79. Siswa di bawah 79 (nilai 70) = 3 siswa.", "pedoman": "Σ(f·x) (4), mean=79 (4), jumlah siswa=3 (4)." },
+    { "id": "mat-6-1-u9", "indikator": "Menghitung nilai siswa susulan", "soal": "Rata-rata nilai 7 siswa adalah 78. Ketika Bima mengikuti ulangan susulan, rata-rata 8 siswa menjadi 80. Berapa nilai Bima?", "skor": 11, "tulisKembali": false, "jumlahGaris": 4, "kunci": "Total 7 siswa = 7×78 = 546. Total 8 siswa = 8×80 = 640. Nilai Bima = 640 − 546 = 94.", "pedoman": "Total awal (4), total baru (4), hasil 94 (3)." },
+    { "id": "mat-6-1-u10", "indikator": "Menghitung rata-rata gabungan", "soal": "Kelompok A (12 siswa) rata-rata tingginya 150 cm, dan Kelompok B (8 siswa) rata-rata tingginya 160 cm. Hitung rata-rata tinggi gabungan!", "skor": 11, "tulisKembali": false, "jumlahGaris": 4, "kunci": "Total = (12×150) + (8×160) = 1.800 + 1.280 = 3.080 cm. Total siswa = 20. Mean = 3.080 / 20 = 154 cm.", "pedoman": "Total (4), pembagian 20 (3), hasil 154 cm (4)." }
+  ],
+  "suaraPengantar": "Ayo jadi detektif data! Di bab Statistika ini kita akan menghitung mean, median, modus, dan jangkauan dari data nyata di sekitar kita di Sidoarjo dan Porong."
+}

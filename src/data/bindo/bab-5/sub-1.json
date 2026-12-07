@@ -1,0 +1,139 @@
+{
+  "id": "bindo-5-1",
+  "mapel": "bindo",
+  "mapelNama": "Bahasa Indonesia",
+  "babNo": 5,
+  "babJudul": "Menciptakan Puisi",
+  "subBabNo": 1,
+  "subBabJudul": "Unsur Puisi, Puisi Diafan–Prismatis, dan Majas",
+  "verifikasi": false,
+  "modulPorong": "Modul pendamping Porong: belum tersedia",
+  "cp": [
+    "Mengapresiasi pesan dan unsur pembangun puisi serta menciptakan puisi dengan pilihan diksi, imaji, rima, dan majas yang tepat."
+  ],
+  "atp": [
+    "Membedakan puisi diafan (polos) dan puisi prismatis (penuh kiasan/lambang).",
+    "Mengidentifikasi majas metafora, simile, personifikasi, dan repetisi dalam larik puisi.",
+    "Menjelaskan langkah-langkah menulis dan mendeklamasikan puisi."
+  ],
+  "kataKunci": [
+    { "istilah": "Puisi Diafan", "arti": "Puisi yang bahasanya polos, lugas, dan maknanya langsung mudah dipahami pembaca.", "contohKalimat": "Puisi anak-anak tentang pagi hari di sekolah umumnya berbentuk puisi diafan." },
+    { "istilah": "Puisi Prismatis", "arti": "Puisi yang kaya majas, simbol, dan kata konotatif sehingga maknanya perlu ditafsirkan lebih dalam.", "contohKalimat": "Puisi prismatis mengajak pembaca merenungkan setiap kiasan dalam lariknya." },
+    { "istilah": "Diksi", "arti": "Pilihan kata yang cermat dan puitis untuk memperkuat rasa dan makna puisi.", "contohKalimat": "Pemilihan diksi yang tepat membuat puisi terasa hidup." },
+    { "istilah": "Imaji (Citraan)", "arti": "Gambaran indrawi dalam puisi (penglihatan, pendengaran, perabaan, penciuman, pengecapan).", "contohKalimat": "Larik 'gemericik air sungai' memunculkan imaji pendengaran." },
+    { "istilah": "Rima", "arti": "Persamaan atau pengulangan bunyi pada kata-kata dalam larik puisi.", "contohKalimat": "Rima yang harmonis membuat puisi merdu saat dibacakan." }
+  ],
+  "pemantik": [
+    "Mengapa ada puisi yang sekali baca langsung kita pahami, tetapi ada juga puisi yang harus dibaca berulang kali?",
+    "Bagaimana caramu menggambarkan suasana pagi di Kecamatan Porong hanya dalam empat baris puisi?"
+  ],
+  "pengertian": {
+    "istilah": "Puisi",
+    "definisi": "Puisi adalah karya sastra yang mengungkapkan pikiran, perasaan, dan pengalaman penulis secara padat, indah, dan imajinatif melalui pilihan kata (diksi), irama, rima, imaji, serta majas.",
+    "contoh": [
+      "Puisi tentang ketenangan pagi di tepi Sungai Porong dan semangat pelajar berangkat sekolah.",
+      "Puisi tentang ketekunan petambak bandeng di pesisir Sidoarjo.",
+      "Puisi penghormatan kepada guru dan orang tua saat peringatan Hari Guru di sekolah."
+    ],
+    "penerapan": "Menulis puisi melatih kepekaan rasa, memperkaya kosakata, dan membantu mengekspresikan gagasan secara positif dan kreatif.",
+    "kaitanKonsep": "Puisi modern melanjutkan pemahaman diksi denotasi–konotasi dari Bab 4 dan berhubungan dengan tembang macapat pada Bahasa Jawa."
+  },
+  "materi": [
+    { "tipe": "subjudul", "isi": "1. Puisi Diafan vs Puisi Prismatis" },
+    {
+      "tipe": "tabel",
+      "header": ["Aspek", "Puisi Diafan (Polos)", "Puisi Prismatis (Simbolis)"],
+      "rows": [
+        ["Bahasa", "Lugas, sehari-hari, dominan makna denotasi.", "Kaya majas, lambang, dominan makna konotasi."],
+        ["Keterbacaan", "Mudah dipahami sejak pembacaan pertama.", "Perlu perenungan dan penafsiran lebih mendalam."],
+        ["Contoh Larik", "'Ibu bangun pagi menyiapkan sarapan hangat.'", "'Di dapur kecil, embun pagi berubah doa yang menyala.'"]
+      ]
+    },
+    { "tipe": "subjudul", "isi": "2. Majas yang Sering Dipakai dalam Puisi Kelas VIII" },
+    {
+      "tipe": "tabel",
+      "header": ["Jenis Majas", "Pengertian Singkat", "Contoh Larik"],
+      "rows": [
+        ["Simile (Perumpamaan)", "Membandingkan dua hal memakai kata hubung (bagaikan, seperti, laksana, bak).", "Semangatnya menyala bagaikan obor di malam gulita."],
+        ["Metafora", "Membandingkan dua hal secara langsung tanpa kata hubung pembanding.", "Buku adalah jendela dunia."],
+        ["Personifikasi", "Mengumpamakan benda mati seolah memiliki sifat atau perilaku manusia.", "Angin Sungai Porong berbisik lembut menyapa dedaunan."],
+        ["Repetisi", "Mengulang kata, frasa, atau larik tertentu untuk menegaskan makna.", "Belajar demi masa depan, belajar demi orang tua, belajar demi bangsa."]
+      ]
+    },
+    { "tipe": "subjudul", "isi": "3. Contoh Puisi Pendek: 'Pagi di Kota Delta'" },
+    {
+      "tipe": "dialog",
+      "judul": "Pagi di Kota Delta",
+      "isi": "Mentari menyapa genting bata merah,\nRoda sepeda berputar membelah embun,\nAir Sungai Porong mengalir tenang,\nBagai janji tekun para pelajar.\n\nMelangkah pasti menuju gerbang ilmu,\nMembawa mimpi setinggi awan biru,\nTak gentar letih, tak lelah bertanya,\nDemi Sidoarjo dan Indonesia jaya."
+    },
+    { "tipe": "subjudul", "isi": "4. Langkah Menciptakan & Mendeklamasikan Puisi" },
+    {
+      "tipe": "daftar",
+      "items": [
+        "Menentukan tema dan suasana (misalnya syukur, semangat, cinta lingkungan, rindu).",
+        "Mengamati objek nyata dan mencatat kata-kata kunci yang kuat (diksi & imaji).",
+        "Merangkai larik dengan memadukan rima serta majas (simile, metafora, personifikasi, repetisi).",
+        "Menyunting kembali agar padat, tidak bertele-tele, dan judulnya menarik.",
+        "Saat mendeklamasikan puisi, perhatikan 4 aspek: pelafalan (artikulasi), intonasi, jeda/tempo, dan ekspresi (mimik & gestur)."
+      ]
+    }
+  ],
+  "hafalkan": [
+    "Puisi adalah karya sastra padat dan indah yang memadukan diksi, rima, irama, imaji, dan majas.",
+    "Puisi diafan = polos, lugas, dominan denotasi, langsung dipahami.",
+    "Puisi prismatis = kaya simbol/majas, dominan konotasi, perlu ditafsirkan.",
+    "Majas Simile memakai kata pembanding (seperti, bagai, laksana); Metafora membandingkan langsung tanpa kata pembanding.",
+    "Majas Personifikasi menghidupkan benda mati seperti manusia; Repetisi mengulang kata/frasa untuk penegasan.",
+    "Imaji (citraan): penglihatan (visual), pendengaran (auditif), perabaan (taktil), penciuman, pengecapan.",
+    "Empat aspek membaca/deklamasi puisi: artikulasi (lafal), intonasi, jeda, dan ekspresi."
+  ],
+  "tahukahKamu": "Dalam buku Bahasa Indonesia Kemendikbud kelas VIII, istilah 'puisi diafan' dan 'puisi prismatis' membantu siswa memahami bahwa puisi yang sederhana dan polos pun tetap indah bila ditulis dengan jujur dan diksi yang tepat!",
+  "rangkuman": [
+    "Puisi terbagi menjadi puisi diafan (polos/lugas) dan puisi prismatis (penuh kiasan/lambang).",
+    "Keindahan puisi ditunjang oleh diksi, imaji, rima, irama, serta majas (simile, metafora, personifikasi, repetisi).",
+    "Pembacaan puisi yang baik memperhatikan lafal, intonasi, jeda, dan ekspresi yang sesuai suasana puisi."
+  ],
+  "sumber": [
+    { "jenis": "buku", "judul": "Bahasa Indonesia untuk SMP Kelas VIII", "penulis": "Maya Lestari Gusfitri dan Elly Delfia", "penerbit": "Pusat Perbukuan, BSKAP, Kemendikbudristek", "tahun": 2021, "halaman": "135–166 (estimasi)", "url": "https://buku.kemdikbud.go.id" },
+    { "jenis": "regulasi", "judul": "Capaian Pembelajaran Fase D — Keputusan Kepala BSKAP No. 046/H/KR/2025", "penerbit": "Kemendikdasmen", "tahun": 2025, "halaman": "Lampiran Bahasa Indonesia" },
+    { "jenis": "modul-lokal", "judul": "Modul pendamping Porong: belum tersedia", "penerbit": "Belum diunggah", "tahun": "-", "halaman": "-" }
+  ],
+  "gambar": [
+    { "file": "", "caption": "Ilustrasi buku catatan puisi, pena, dan pemandangan pagi di tepi sungai sebagai sumber inspirasi.", "alt": "Rencana ilustrasi menulis puisi di tepi taman pagi", "prompt": "Clean semi-realistic educational illustration of a notebook and fountain pen on a wooden park bench overlooking a calm morning river with green trees and soft golden sunlight, pure white margin, flat vector style, no text, no logos.", "model": "gemini-3.1-flash-lite-image", "dibuatAI": true, "statusCek": "belum-dibuat", "tersedia": false }
+  ],
+  "pilgan": [
+    { "id": "bi-5-1-pg1", "indikator": "Memahami arti puisi diafan", "soal": "Puisi yang menggunakan bahasa polos, lugas, dan maknanya langsung mudah dipahami pembaca disebut puisi ....", "pilihan": { "A": "diafan", "B": "prismatis", "C": "epik", "D": "balada" }, "kunci": "A", "pembahasan": "Puisi diafan bersifat polos, lugas, dan didominasi makna denotasi.", "level": "mudah" },
+    { "id": "bi-5-1-pg2", "indikator": "Memahami arti diksi", "soal": "Pilihan kata yang cermat dan tepat oleh penyair untuk membangun keindahan puisi disebut ....", "pilihan": { "A": "alur", "B": "diksi", "C": "sinopsis", "D": "epilog" }, "kunci": "B", "pembahasan": "Diksi adalah pemilihan kata yang sesuai rasa, bunyi, dan makna puisi.", "level": "mudah" },
+    { "id": "bi-5-1-pg3", "indikator": "Memahami arti rima", "soal": "Persamaan atau pengulangan bunyi pada akhir atau tengah larik puisi disebut ....", "pilihan": { "A": "tema", "B": "amanat", "C": "rima", "D": "latar" }, "kunci": "C", "pembahasan": "Rima merupakan pengulangan bunyi yang memberi kemerduan irama puisi.", "level": "mudah" },
+    { "id": "bi-5-1-pg4", "indikator": "Mengenali ciri puisi prismatis", "soal": "Puisi prismatis ditandai oleh penggunaan ....", "pilihan": { "A": "angka dan tabel laporan keuangan", "B": "kalimat perintah prosedur memasak", "C": "daftar definisi kamus tanpa kiasan", "D": "majas, simbol, dan kata bermakna konotasi yang perlu ditafsirkan" }, "kunci": "D", "pembahasan": "Puisi prismatis kaya lambang dan kiasan sehingga memancarkan beragam makna.", "level": "mudah" },
+    { "id": "bi-5-1-pg5", "indikator": "Mengenal kata pembanding majas simile", "soal": "Berikut ini yang merupakan kata hubung khas pada majas simile adalah ....", "pilihan": { "A": "bagai, seperti, laksana", "B": "karena, sebab, akibat", "C": "tetapi, namun, melainkan", "D": "atau, dan, serta" }, "kunci": "A", "pembahasan": "Simile membandingkan secara eksplisit memakai bagai, seperti, laksana, bak, atau ibarat.", "level": "mudah" },
+    { "id": "bi-5-1-pg6", "indikator": "Mengidentifikasi majas personifikasi", "soal": "Larik 'Angin Sungai Porong berbisik lembut menyapa dedaunan' menggunakan majas ....", "pilihan": { "A": "repetisi", "B": "personifikasi", "C": "simile", "D": "ironi" }, "kunci": "B", "pembahasan": "Angin (benda tak hidup) digambarkan bisa 'berbisik' dan 'menyapa' seperti manusia (personifikasi).", "level": "sedang" },
+    { "id": "bi-5-1-pg7", "indikator": "Mengidentifikasi majas metafora", "soal": "Larik berikut yang mengandung majas metafora adalah ....", "pilihan": { "A": "Wajahnya cerah seperti bulan purnama.", "B": "Ombak berlari mengejar tepi pantai.", "C": "Perpustakaan adalah gudang ilmu bagi pelajar.", "D": "Maju terus, maju terus, pantang mundur." }, "kunci": "C", "pembahasan": "Metafora membandingkan langsung ('perpustakaan adalah gudang ilmu') tanpa kata 'seperti/bagai'.", "level": "sedang" },
+    { "id": "bi-5-1-pg8", "indikator": "Mengidentifikasi majas repetisi", "soal": "Larik 'Bangkitlah ragaku, bangkitlah jiwaku, bangkitlah semangatku' menonjolkan majas ....", "pilihan": { "A": "metafora", "B": "simile", "C": "personifikasi", "D": "repetisi" }, "kunci": "D", "pembahasan": "Pengulangan kata 'bangkitlah' secara sengaja di awal frasa adalah majas repetisi.", "level": "sedang" },
+    { "id": "bi-5-1-pg9", "indikator": "Mengidentifikasi imaji pendengaran", "soal": "Larik 'Gemericik air di pematang tambak memecah sunyi fajar' mengandung imaji ....", "pilihan": { "A": "pendengaran (auditif)", "B": "penciuman (olfaktori)", "C": "pengecapan (gustatif)", "D": "perabaan (taktil)" }, "kunci": "A", "pembahasan": "Kata 'gemericik' dan 'memecah sunyi' berkaitan dengan indra pendengaran.", "level": "sedang" },
+    { "id": "bi-5-1-pg10", "indikator": "Mengidentifikasi imaji penglihatan", "soal": "Larik 'Genting bata merah berkilau diterpa cahaya emas mentari' menghadirkan imaji ....", "pilihan": { "A": "pendengaran", "B": "penglihatan (visual)", "C": "pengecapan", "D": "penciuman" }, "kunci": "B", "pembahasan": "Warna bata merah dan kilau cahaya emas ditangkap oleh indra penglihatan.", "level": "sedang" },
+    { "id": "bi-5-1-pg11", "indikator": "Memahami aspek deklamasi puisi", "soal": "Kejelasan pengucapan bunyi huruf dan kata saat membacakan puisi disebut ....", "pilihan": { "A": "mimik", "B": "gestur", "C": "artikulasi (pelafalan)", "D": "kostum" }, "kunci": "C", "pembahasan": "Artikulasi/pelafalan adalah ketepatan dan kejelasan ucapan kata saat berdeklamasi.", "level": "sedang" },
+    { "id": "bi-5-1-pg12", "indikator": "Mengidentifikasi arti jeda", "soal": "Berhenti sejenak di tengah atau akhir larik saat membaca puisi agar makna tersampaikan dengan tepat disebut ....", "pilihan": { "A": "rima", "B": "diksi", "C": "bait", "D": "jeda" }, "kunci": "D", "pembahasan": "Jeda adalah perhentian sementara saat membaca puisi untuk mengatur napas dan penekanan makna.", "level": "sedang" },
+    { "id": "bi-5-1-pg13", "indikator": "Mengidentifikasi pola rima bait puisi", "soal": "Perhatikan bait kedua 'Pagi di Kota Delta' yang ujung lariknya berbunyi: ilmu – biru – bertanya – jaya. Pola rimanya adalah ....", "pilihan": { "A": "a–a–b–b", "B": "a–b–a–b", "C": "a–b–b–a", "D": "a–a–a–a" }, "kunci": "A", "pembahasan": "Baris 1–2 berakhiran bunyi 'u' (a–a), baris 3–4 berakhiran bunyi 'ya' (b–b).", "level": "sedang" },
+    { "id": "bi-5-1-pg14", "indikator": "Mengidentifikasi imaji perabaan", "soal": "Larik 'Angin malam terasa dingin menusuk kulit' menimbulkan imaji ....", "pilihan": { "A": "penglihatan", "B": "perabaan (taktil)", "C": "pendengaran", "D": "pengecapan" }, "kunci": "B", "pembahasan": "Sensasi dingin menusuk kulit dirasakan oleh indra peraba.", "level": "sedang" },
+    { "id": "bi-5-1-pg15", "indikator": "Membandingkan simile dan metafora (HOTS)", "soal": "Perbedaan paling mendasar antara majas simile dan metafora adalah ....", "pilihan": { "A": "simile hanya dipakai pada prosa, metafora pada drama", "B": "simile tidak membandingkan dua hal", "C": "simile memakai kata hubung pembanding (seperti/bagai), sedangkan metafora membandingkan secara langsung", "D": "metafora selalu mengulang kata yang sama tiga kali" }, "kunci": "C", "pembahasan": "Simile eksplisit memakai kata pembanding; metafora implisit/langsung tanpa kata pembanding.", "level": "sulit" },
+    { "id": "bi-5-1-pg16", "indikator": "Menafsirkan suasana puisi (HOTS)", "soal": "Bacalah: 'Tak gentar letih, tak lelah bertanya / Demi Sidoarjo dan Indonesia jaya.' Suasana yang tergambar pada dua larik tersebut adalah ....", "pilihan": { "A": "sedih dan putus asa", "B": "takut dan gelisah", "C": "marah dan kecewa", "D": "penuh semangat dan optimis" }, "kunci": "D", "pembahasan": "Frasa 'tak gentar', 'tak lelah', dan 'jaya' membangun suasana optimis dan bersemangat.", "level": "sulit" },
+    { "id": "bi-5-1-pg17", "indikator": "Menafsirkan makna kias puisi prismatis (HOTS)", "soal": "Larik 'Di dapur kecil, embun pagi berubah doa yang menyala' dapat dimaknai sebagai ....", "pilihan": { "A": "kasih sayang dan doa tulus ibu yang sudah bekerja sejak subuh demi keluarganya", "B": "air embun terbakar api kompor yang bocor", "C": "dapur yang rusak karena kehujanan", "D": "lampu dapur yang dibiarkan menyala sampai siang" }, "kunci": "A", "pembahasan": "Dalam puisi prismatis, embun pagi melambangkan waktu subuh dan doa yang menyala melambangkan harapan tulus penuh cinta.", "level": "sulit" },
+    { "id": "bi-5-1-pg18", "indikator": "Mengklasifikasikan larik diafan (HOTS)", "soal": "Di antara larik berikut, manakah yang paling kuat menunjukkan ciri puisi diafan?", "pilihan": { "A": "Luka waktu menari di atas puing sunyi.", "B": "Pagi ini aku berangkat ke sekolah naik sepeda bersama adik.", "C": "Cakrawala menelan sisa kenangan kelabu.", "D": "Jiwaku karam di samudra rindu tak bertepi." }, "kunci": "B", "pembahasan": "Larik B menggunakan kata lugas (denotasi) dan langsung dimengerti tanpa penafsiran simbol rumit.", "level": "sulit" },
+    { "id": "bi-5-1-pg19", "indikator": "Menyunting diksi puisi (HOTS)", "soal": "Kalimat 'Pohon-pohon bergerak ditiup angin' akan lebih puitis dengan majas personifikasi jika diubah menjadi ....", "pilihan": { "A": "Pohon itu tingginya sekitar empat meter.", "B": "Ada lima pohon di pinggir jalan.", "C": "Pepohonan menari-nari riang dipeluk angin pagi.", "D": "Angin bergerak dari tekanan tinggi ke rendah." }, "kunci": "C", "pembahasan": "'Menari-nari riang' dan 'dipeluk' memberikan sifat manusia pada pohon dan angin (personifikasi).", "level": "sulit" },
+    { "id": "bi-5-1-pg20", "indikator": "Menentukan intonasi deklamasi (HOTS)", "soal": "Jika sebuah bait puisi bertema perjuangan dan harapan masa depan, maka intonasi dan ekspresi yang tepat saat mendeklamasikannya adalah ....", "pilihan": { "A": "berbisik datar sambil menunduk sepanjang waktu", "B": "tertawa terbahak-bahak di setiap akhir baris", "C": "membaca secepat mungkin tanpa berhenti", "D": "suara lantang mantap, tegas pada kata kunci, pandangan yakin ke depan" }, "kunci": "D", "pembahasan": "Intonasi dan ekspresi harus selaras dengan tema dan suasana puisi (tegas dan penuh keyakinan).", "level": "sulit" }
+  ],
+  "uraian": [
+    { "id": "bi-5-1-u1", "indikator": "Menuliskan pengertian puisi", "soal": "Tuliskan kembali pengertian puisi beserta 3 contoh tema puisi yang dekat dengan kehidupanmu di Sidoarjo/Porong!", "skor": 10, "tulisKembali": true, "jumlahGaris": 4, "kunci": "Puisi adalah karya sastra yang mengungkapkan pikiran, perasaan, dan pengalaman penulis secara padat, indah, dan imajinatif melalui diksi, irama, rima, imaji, dan majas. Contoh tema: pagi di Sungai Porong, perjuangan petambak bandeng, terima kasih kepada guru.", "pedoman": "Pengertian lengkap (7 poin) + 3 contoh tema (3 poin)." },
+    { "id": "bi-5-1-u2", "indikator": "Membedakan puisi diafan dan prismatis", "soal": "Tuliskan kembali perbedaan antara puisi diafan dan puisi prismatis!", "skor": 10, "tulisKembali": true, "jumlahGaris": 4, "kunci": "Puisi diafan bahasanya polos, lugas, dominan denotasi, dan mudah langsung dipahami. Puisi prismatis kaya majas, simbol, dominan konotasi, dan maknanya perlu ditafsirkan lebih dalam.", "pedoman": "Diafan (5 poin) + prismatis (5 poin)." },
+    { "id": "bi-5-1-u3", "indikator": "Menjelaskan 4 majas puisi", "soal": "Tuliskan kembali pengertian singkat dari majas simile, metafora, personifikasi, dan repetisi!", "skor": 12, "tulisKembali": true, "jumlahGaris": 5, "kunci": "Simile: perbandingan memakai kata hubung (bagai/seperti). Metafora: perbandingan langsung tanpa kata hubung. Personifikasi: benda mati seolah berperilaku seperti manusia. Repetisi: pengulangan kata/frasa untuk penegasan.", "pedoman": "Setiap majas benar = 3 poin (4 x 3 = 12 poin)." },
+    { "id": "bi-5-1-u4", "indikator": "Menjelaskan arti diksi, imaji, dan rima", "soal": "Tuliskan kembali arti dari diksi, imaji (citraan), dan rima dalam puisi!", "skor": 9, "tulisKembali": true, "jumlahGaris": 4, "kunci": "Diksi = pilihan kata yang tepat dan puitis. Imaji = gambaran indrawi (penglihatan, pendengaran, perabaan, dll.). Rima = persamaan/pengulangan bunyi dalam larik puisi.", "pedoman": "Masing-masing 3 poin (3 x 3 = 9 poin)." },
+    { "id": "bi-5-1-u5", "indikator": "Menyebutkan 4 aspek deklamasi", "soal": "Tuliskan kembali 4 aspek penting yang harus diperhatikan saat membaca atau mendeklamasikan puisi!", "skor": 8, "tulisKembali": true, "jumlahGaris": 3, "kunci": "Artikulasi (pelafalan), intonasi (tinggi-rendah nada), jeda/tempo, dan ekspresi (mimik wajah & gestur).", "pedoman": "Setiap aspek benar = 2 poin." },
+    { "id": "bi-5-1-u6", "indikator": "Menyebutkan langkah menulis puisi", "soal": "Tuliskan kembali 4 langkah utama dalam menciptakan puisi!", "skor": 8, "tulisKembali": true, "jumlahGaris": 4, "kunci": "(1) Menentukan tema & suasana; (2) Mengamati objek & mengumpulkan kata kunci; (3) Merangkai larik dengan rima dan majas; (4) Menyunting kembali dan memberi judul menarik.", "pedoman": "Setiap langkah tepat = 2 poin." },
+    { "id": "bi-5-1-u7", "indikator": "Membuat larik bermajas", "soal": "Buatlah masing-masing 1 larik puisi yang menggunakan majas simile dan majas personifikasi!", "skor": 10, "tulisKembali": false, "jumlahGaris": 3, "kunci": "Contoh simile: 'Ilmu itu bagaikan lentera di jalan gelap.' Contoh personifikasi: 'Mentari pagi tersenyum di atas atap sekolah.'", "pedoman": "Simile tepat (5 poin) + personifikasi tepat (5 poin)." },
+    { "id": "bi-5-1-u8", "indikator": "Mengidentifikasi imaji dalam larik", "soal": "Tentukan jenis imaji pada: (a) 'Aroma harum bunga melati memenuhi halaman' dan (b) 'Suara bel sekolah berdering nyaring'!", "skor": 8, "tulisKembali": false, "jumlahGaris": 3, "kunci": "(a) Imaji penciuman (olfaktori); (b) Imaji pendengaran (auditif).", "pedoman": "Masing-masing 4 poin." },
+    { "id": "bi-5-1-u9", "indikator": "Menafsirkan pesan puisi", "soal": "Dari puisi 'Pagi di Kota Delta', apa pesan utama (amanat) yang ingin disampaikan kepada siswa kelas VIII?", "skor": 10, "tulisKembali": false, "jumlahGaris": 3, "kunci": "Pelajar harus tekun, bersemangat berangkat belajar, tidak mudah lelah bertanya, dan bercita-cita tinggi demi memajukan daerah dan bangsa.", "pedoman": "Kesesuaian amanat dengan isi puisi = 10 poin." },
+    { "id": "bi-5-1-u10", "indikator": "Menciptakan 1 bait puisi orisinal", "soal": "Ciptakan 1 bait puisi (4 larik) bertema 'Semangat Belajar' atau 'Lingkungan Sekolahku' dengan minimal 1 majas!", "skor": 15, "tulisKembali": false, "jumlahGaris": 5, "kunci": "Puisi 4 larik sesuai tema, diksi baik, terdapat minimal 1 majas yang tepat, serta ada keselarasan bunyi/rima.", "pedoman": "Kesesuaian tema (4), 4 larik rapi (3), penggunaan majas tepat (4), keindahan diksi/rima (4)." }
+  ],
+  "suaraPengantar": "Wah, saatnya merangkai kata indah! Di sub bab ini kita belajar membedakan puisi diafan dan prismatis, mengenal empat majas utama, serta cara menulis dan membacakan puisi."
+}

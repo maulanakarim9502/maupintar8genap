@@ -1,0 +1,152 @@
+{
+  "id": "pai-10-1",
+  "mapel": "pai",
+  "mapelNama": "Pendidikan Agama Islam dan Budi Pekerti",
+  "babNo": 10,
+  "babJudul": "Meneladani Inspirasi dan Kontribusi Ilmuwan Muslim pada Masa Bani Abbasiyah",
+  "subBabNo": 1,
+  "subBabJudul": "Kejayaan Peradaban, Bait al-Hikmah, dan Ilmuwan Muslim Masa Bani Abbasiyah",
+  "verifikasi": false,
+  "modulPorong": "Modul pendamping Porong: belum tersedia (mengacu SIBI Kemendikbudristek 2021 + contoh lokal Sidoarjo/Porong)",
+  "cp": [
+    "Menganalisis sejarah pertumbuhan ilmu pengetahuan pada masa Daulah Abbasiyah dan meneladani semangat literasi serta inovasi para ilmuwan muslim."
+  ],
+  "atp": [
+    "Menjelaskan sejarah singkat berdirinya dan masa keemasan Daulah Bani Abbasiyah (750–1258 M).",
+    "Menjelaskan peran Bait al-Hikmah di Baghdad sebagai pusat penerjemahan dan riset dunia.",
+    "Mengidentifikasi kontribusi tokoh ilmuwan muslim di bidang sains, kedokteran, matematika, dan ilmu agama.",
+    "Meneladani semangat membaca, meneliti, dan berkarya di era modern."
+  ],
+  "kataKunci": [
+    { "istilah": "Bani Abbasiyah", "arti": "Dinasti Islam yang berkuasa tahun 750–1258 M dengan pusat pemerintahan di Baghdad (Irak).", "contohKalimat": "Masa Bani Abbasiyah dikenal sebagai Zaman Keemasan Islam (Golden Age)." },
+    { "istilah": "Bait al-Hikmah", "arti": "Perpustakaan, pusat penerjemahan, observatorium, dan lembaga penelitian besar di Baghdad.", "contohKalimat": "Khalifah al-Ma'mun membesarkan Bait al-Hikmah sebagai pusat ilmu dunia." },
+    { "istilah": "Aljabar", "arti": "Cabang matematika yang dikembangkan oleh Muhammad bin Musa al-Khawarizmi.", "contohKalimat": "Kata 'algoritma' di pelajaran Informatika berasal dari nama al-Khawarizmi." },
+    { "istilah": "Kutubus Sittah", "arti": "Enam kitab kumpulan hadis sahih utama yang dibukukan pada masa Abbasiyah.", "contohKalimat": "Imam Bukhari dan Imam Muslim adalah penyusun kitab hadis terkenal." }
+  ],
+  "pemantik": [
+    "Tahukah kamu bahwa kata 'algoritma' yang kita pelajari di Informatika berasal dari nama seorang ilmuwan muslim?",
+    "Mengapa kota Baghdad pada masa Bani Abbasiyah dapat menjadi pusat ilmu pengetahuan dunia?"
+  ],
+  "pengertian": {
+    "istilah": "Masa Keemasan Bani Abbasiyah (The Golden Age of Islam)",
+    "definisi": "Periode kemajuan pesat peradaban, ilmu pengetahuan, teknologi, seni, ekonomi, dan kebudayaan Islam di bawah pemerintahan Daulah Bani Abbasiyah (750–1258 M), terutama pada masa Khalifah Harun ar-Rasyid dan al-Ma'mun di Baghdad.",
+    "contoh": [
+      "Rumus aljabar dan konsep algoritma yang dipelajari siswa SMP di Porong berasal dari karya al-Khawarizmi.",
+      "Budaya membaca di perpustakaan sekolah dan Perpustakaan Daerah Sidoarjo meneladani semangat Bait al-Hikmah.",
+      "Siswa mengikuti klub karya ilmiah remaja (KIR), olimpiade IPA/Matematika, dan literasi menulis buku.",
+      "Menggunakan prinsip optik dan kamera yang dirintis oleh Ibnu al-Haitsam dalam fotografi sehari-hari."
+    ],
+    "penerapan": "Menumbuhkan budaya literasi (rajin membaca dan menulis), sikap terbuka mempelajari ilmu bermanfaat, serta disiplin dalam meneliti.",
+    "kaitanKonsep": "Berhubungan langsung dengan Aljabar & Fungsi di Matematika, Cahaya & Optik di IPA (Bab 4), serta Algoritma di Informatika (Bab 7)."
+  },
+  "materi": [
+    {
+      "tipe": "subjudul",
+      "judul": "A. Sejarah Singkat Daulah Bani Abbasiyah"
+    },
+    {
+      "tipe": "paragraf",
+      "isi": "Daulah Bani Abbasiyah didirikan oleh Abu al-Abbas as-Saffah pada tahun 750 M (132 H) menggantikan Bani Umayyah, dan bertahan lebih dari 5 abad hingga 1258 M. Nama Abbasiyah diambil dari paman Nabi Muhammad saw., yaitu Abbas bin Abdul Muthalib. Khalifah kedua, Abu Ja'far al-Mansur, memindahkan ibu kota ke Baghdad yang kemudian berkembang menjadi kota paling makmur dan beradab di dunia."
+    },
+    {
+      "tipe": "subjudul",
+      "judul": "B. Peran Bait al-Hikmah dan Gerakan Penerjemahan"
+    },
+    {
+      "tipe": "paragraf",
+      "isi": "Puncak kejayaan Abbasiyah terjadi pada masa Khalifah Harun ar-Rasyid (786–809 M) dan putranya Khalifah al-Ma'mun (813–833 M). Mereka membangun Bait al-Hikmah di Baghdad yang berfungsi sebagai perpustakaan umum, akademi riset, observatorium astronomi, dan pusat penerjemahan buku-buku ilmu dari bahasa Yunani, Persia, dan India ke dalam bahasa Arab."
+    },
+    {
+      "tipe": "subjudul",
+      "judul": "C. Tokoh Ilmuwan Muslim Masa Bani Abbasiyah"
+    },
+    {
+      "tipe": "tabel",
+      "judul": "Ilmuwan Muslim Terkemuka & Karyanya",
+      "header": ["Tokoh", "Bidang Ilmu", "Karya / Kontribusi Utama"],
+      "rows": [
+        ["Al-Khawarizmi", "Matematika & Astronomi", "Kitab al-Jabr (Bapak Aljabar), konsep angka nol, asal kata algoritma"],
+        ["Ibnu Sina (Avicenna)", "Kedokteran & Filsafat", "Al-Qanun fi ath-Thibb (Canon of Medicine), rujukan kedokteran Eropa berabad-abad"],
+        ["Al-Razi (Rhazes)", "Kedokteran & Kimia", "Peneliti penyakit cacar dan campak, perintis rumah sakit modern"],
+        ["Ibnu al-Haitsam (Alhazen)", "Fisika & Optik", "Kitab al-Manazir (dasar kerja mata, pembiasan cahaya, dan kamera obscura)"],
+        ["Al-Kindi & Al-Farabi", "Filsafat & Musik", "Menyelaraskan filsafat dengan ajaran Islam"],
+        ["Jabir bin Hayyan", "Kimia", "Bapak Kimia modern; teknik distilasi, kristalisasi, dan filtrasi"],
+        ["Imam Bukhari & Muslim", "Ilmu Hadis", "Sahih Bukhari & Sahih Muslim (bagian Kutubus Sittah)"],
+        ["Imam Syafi'i, Hanafi, Maliki, Hanbali", "Ilmu Fikih", "Empat imam mazhab fikih besar dalam Islam"]
+      ]
+    },
+    {
+      "tipe": "kotakFakta",
+      "judul": "Faktor Pendukung Kemajuan Ilmu",
+      "isi": "1) Semangat ayat Al-Qur'an (Iqra' / bacalah), 2) Dukungan penuh pemerintah dan penghargaan tinggi terhadap ilmuwan, 3) Sikap terbuka terhadap ilmu lintas budaya, 4) Stabilitas politik & kemakmuran ekonomi, serta 5) Kemajuan industri kertas yang membuat buku mudah diperbanyak."
+    }
+  ],
+  "hafalkan": [
+    "Daulah Bani Abbasiyah berdiri tahun 750–1258 M; pendirinya Abu al-Abbas as-Saffah; ibu kota Baghdad.",
+    "Puncak kejayaan pada masa Khalifah Harun ar-Rasyid dan al-Ma'mun.",
+    "Bait al-Hikmah adalah pusat perpustakaan, penelitian, dan penerjemahan di Baghdad.",
+    "Al-Khawarizmi (Aljabar/Algoritma), Ibnu Sina (Al-Qanun fi ath-Thibb), Ibnu al-Haitsam (Optik), Jabir bin Hayyan (Kimia).",
+    "Imam Bukhari & Imam Muslim adalah tokoh besar ilmu hadis; 4 imam mazhab berkembang pesat pada masa ini."
+  ],
+  "tahukahKamu": "Pada masa Khalifah al-Ma'mun, para penerjemah di Bait al-Hikmah dihargai sangat tinggi—bahkan dikisahkan karya terjemahan berkualitas diberi imbalan emas seberat buku yang diterjemahkan!",
+  "rangkuman": [
+    "Bani Abbasiyah membawa dunia Islam menuju Zaman Keemasan ilmu pengetahuan selama berabad-abad.",
+    "Bait al-Hikmah menyatukan ilmuwan dari berbagai latar belakang untuk menerjemahkan dan mengembangkan sains.",
+    "Karya ilmuwan muslim seperti al-Khawarizmi, Ibnu Sina, dan Ibnu al-Haitsam menjadi fondasi sains modern.",
+    "Pelajar saat ini meneladani masa Abbasiyah dengan rajin membaca, berpikir kritis, dan berkarya positif."
+  ],
+  "sumber": [
+    {
+      "jenis": "buku",
+      "judul": "Pendidikan Agama Islam dan Budi Pekerti untuk SMP Kelas VIII",
+      "penulis": "Tatik Pudjiani dan Bagus Mustakim",
+      "penerbit": "Pusat Perbukuan, BSKAP, Kemendikbudristek",
+      "tahun": 2021,
+      "halaman": "Bab 10, hlm. 227–254 (estimasi)",
+      "url": "https://buku.kemdikbud.go.id"
+    },
+    {
+      "jenis": "regulasi",
+      "judul": "Keputusan Kepala BSKAP No. 046/H/KR/2025 tentang Capaian Pembelajaran Fase D",
+      "penerbit": "Kemendikdasmen RI",
+      "tahun": 2025,
+      "halaman": "Elemen Sejarah Peradaban Islam"
+    }
+  ],
+  "gambar": [],
+  "pilgan": [
+    { "id": "pai-10-1-pg1", "indikator": "Menyebutkan pendiri Bani Abbasiyah", "soal": "Pendiri Daulah Bani Abbasiyah pada tahun 750 M adalah ....", "pilihan": { "A": "Abu al-Abbas as-Saffah", "B": "Muawiyah bin Abi Sufyan", "C": "Salahuddin al-Ayyubi", "D": "Tariq bin Ziyad" }, "kunci": "A", "pembahasan": "Abu al-Abbas as-Saffah mendirikan Daulah Bani Abbasiyah tahun 750 M (132 H).", "level": "mudah" },
+    { "id": "pai-10-1-pg2", "indikator": "Menyebutkan ibu kota Bani Abbasiyah", "soal": "Kota yang menjadi pusat pemerintahan dan pusat ilmu pengetahuan Bani Abbasiyah adalah ....", "pilihan": { "A": "Damaskus", "B": "Baghdad", "C": "Kairo", "D": "Cordoba" }, "kunci": "B", "pembahasan": "Baghdad (Irak) dibangun dan dijadikan ibu kota sejak Khalifah Abu Ja'far al-Mansur.", "level": "mudah" },
+    { "id": "pai-10-1-pg3", "indikator": "Mengenal Bait al-Hikmah", "soal": "Lembaga perpustakaan, riset, dan pusat penerjemahan terkenal di Baghdad pada masa Bani Abbasiyah disebut ....", "pilihan": { "A": "Darul Arqam", "B": "Masjid Quba", "C": "Bait al-Hikmah", "D": "Al-Hambra" }, "kunci": "C", "pembahasan": "Bait al-Hikmah (Rumah Kebijaksanaan) menjadi pusat riset dan penerjemahan dunia.", "level": "mudah" },
+    { "id": "pai-10-1-pg4", "indikator": "Mengenal asal nama Abbasiyah", "soal": "Nama 'Abbasiyah' dinisbatkan kepada paman Nabi Muhammad saw. yang bernama ....", "pilihan": { "A": "Hamzah bin Abdul Muthalib", "B": "Abu Thalib", "C": "Abu Bakar ash-Shiddiq", "D": "Abbas bin Abdul Muthalib" }, "kunci": "D", "pembahasan": "Para khalifah Abbasiyah adalah keturunan Abbas bin Abdul Muthalib.", "level": "mudah" },
+    { "id": "pai-10-1-pg5", "indikator": "Mengenal tokoh al-Khawarizmi", "soal": "Ilmuwan muslim yang dikenal sebagai Bapak Aljabar dan asal-usul istilah 'algoritma' adalah ....", "pilihan": { "A": "Al-Khawarizmi", "B": "Ibnu Sina", "C": "Al-Razi", "D": "Imam Bukhari" }, "kunci": "A", "pembahasan": "Muhammad bin Musa al-Khawarizmi menulis kitab al-Jabr wa al-Muqabalah.", "level": "mudah" },
+    { "id": "pai-10-1-pg6", "indikator": "Mengenal karya Ibnu Sina", "soal": "Kitab kedokteran terkenal 'Al-Qanun fi ath-Thibb' (The Canon of Medicine) merupakan karya ....", "pilihan": { "A": "Al-Kindi", "B": "Ibnu Sina", "C": "Jabir bin Hayyan", "D": "Al-Farabi" }, "kunci": "B", "pembahasan": "Ibnu Sina (Avicenna) menulis Al-Qanun fi ath-Thibb yang menjadi rujukan kedokteran dunia.", "level": "mudah" },
+    { "id": "pai-10-1-pg7", "indikator": "Mengenal Bapak Kimia modern", "soal": "Ilmuwan muslim masa Abbasiyah yang dijuluki Bapak Kimia karena merintis teknik distilasi dan filtrasi adalah ....", "pilihan": { "A": "Al-Khawarizmi", "B": "Ibnu al-Haitsam", "C": "Jabir bin Hayyan", "D": "Imam Muslim" }, "kunci": "C", "pembahasan": "Jabir bin Hayyan (Geber) merintis eksperimen kimia laboratorium seperti penyulingan (distilasi).", "level": "mudah" },
+    { "id": "pai-10-1-pg8", "indikator": "Mengenal tokoh ilmu hadis", "soal": "Berikut ini yang merupakan tokoh ulama penyusun kitab hadis sahih (Kutubus Sittah) adalah ....", "pilihan": { "A": "Ibnu Sina dan Al-Razi", "B": "Al-Kindi dan Al-Farabi", "C": "Al-Khawarizmi dan Al-Biruni", "D": "Imam Bukhari dan Imam Muslim" }, "kunci": "D", "pembahasan": "Imam Bukhari (Sahih Bukhari) dan Imam Muslim (Sahih Muslim) adalah ulama besar ilmu hadis.", "level": "mudah" },
+    { "id": "pai-10-1-pg9", "indikator": "Menentukan khalifah masa puncak", "soal": "Puncak kejayaan (Golden Age) Daulah Bani Abbasiyah terjadi pada masa kepemimpinan ....", "pilihan": { "A": "Harun ar-Rasyid dan al-Ma'mun", "B": "Muawiyah dan Yazid", "C": "Umar bin Abdul Aziz", "D": "Mustafa Kemal" }, "kunci": "A", "pembahasan": "Harun ar-Rasyid dan putranya al-Ma'mun sangat memajukan ilmu pengetahuan dan kesejahteraan rakyat.", "level": "sedang" },
+    { "id": "pai-10-1-pg10", "indikator": "Mengenal tokoh fisika optik", "soal": "Kitab al-Manazir yang menjelaskan cara kerja mata, pembiasan cahaya, dan prinsip kamera obscura ditulis oleh ....", "pilihan": { "A": "Jabir bin Hayyan", "B": "Ibnu al-Haitsam", "C": "Imam Syafi'i", "D": "Abu Ja'far al-Mansur" }, "kunci": "B", "pembahasan": "Ibnu al-Haitsam (Alhazen) membuktikan bahwa mata melihat karena cahaya memantul dari benda ke mata.", "level": "sedang" },
+    { "id": "pai-10-1-pg11", "indikator": "Mengenal lama kekuasaan Abbasiyah", "soal": "Daulah Bani Abbasiyah berkuasa selama lebih dari lima abad, yakni pada rentang tahun ....", "pilihan": { "A": "661–750 M", "B": "1453–1924 M", "C": "750–1258 M", "D": "1908–1945 M" }, "kunci": "C", "pembahasan": "Abbasiyah berdiri tahun 750 M dan runtuh di Baghdad tahun 1258 M akibat serangan Mongol (Hulagu Khan).", "level": "sedang" },
+    { "id": "pai-10-1-pg12", "indikator": "Mengenal jasa Al-Razi", "soal": "Ilmuwan kedokteran Abu Bakar ar-Razi (Rhazes) berjasa besar dalam meneliti dan membedakan penyakit ....", "pilihan": { "A": "karies gigi dan rabun jauh", "B": "patah tulang dan keseleo", "C": "asma dan alergi debu", "D": "cacar (smallpox) dan campak (measles)" }, "kunci": "D", "pembahasan": "Al-Razi menulis risalah ilmiah pertama yang membedakan secara klinis cacar dan campak.", "level": "sedang" },
+    { "id": "pai-10-1-pg13", "indikator": "Menyebutkan 4 imam mazhab", "soal": "Keempat imam mazhab fikih yang berkembang luas sejak masa Abbasiyah adalah Imam Hanafi, Maliki, Syafi'i, dan ....", "pilihan": { "A": "Hanbali (Ahmad bin Hanbal)", "B": "Al-Khawarizmi", "C": "Ibnu Sina", "D": "Al-Farabi" }, "kunci": "A", "pembahasan": "Empat mazhab besar fikih: Hanafi, Maliki, Syafi'i, dan Hanbali.", "level": "sedang" },
+    { "id": "pai-10-1-pg14", "indikator": "Mengenal peran kertas", "soal": "Salah satu teknologi penting yang mempercepat penyebaran buku dan ilmu pada masa Bani Abbasiyah adalah ....", "pilihan": { "A": "jaringan internet satelit", "B": "industri pembuatan kertas", "C": "mesin fotokopi laser", "D": "televisi berwarna" }, "kunci": "B", "pembahasan": "Pabrik kertas di Baghdad membuat penulisan dan penyalinan buku jauh lebih murah dan cepat dibanding perkamen.", "level": "sedang" },
+    { "id": "pai-10-1-pg15", "indikator": "Menganalisis faktor kemajuan ilmu (HOTS)", "soal": "Sikap Khalifah al-Ma'mun yang menerjemahkan buku sains Yunani, Persia, dan India ke bahasa Arab menunjukkan bahwa kemajuan peradaban membutuhkan ....", "pilihan": { "A": "sikap menutup diri dari bangsa lain", "B": "penghancuran buku-buku lama", "C": "sikap terbuka, kritis, dan mau belajar ilmu bermanfaat dari berbagai sumber", "D": "larangan mempelajari bahasa asing" }, "kunci": "C", "pembahasan": "Ilmu pengetahuan berkembang pesat ketika umat terbuka mempelajari hal bermanfaat lalu mengembangkannya.", "level": "sulit" },
+    { "id": "pai-10-1-pg16", "indikator": "Menghubungkan ilmuwan dengan mapel SMP (HOTS)", "soal": "Saat belajar pemisahan campuran dengan distilasi (IPA Bab 5) dan prinsip cahaya (IPA Bab 4), dua ilmuwan Abbasiyah yang merintis bidang tersebut adalah ....", "pilihan": { "A": "Imam Bukhari dan Imam Muslim", "B": "Imam Syafi'i dan Imam Maliki", "C": "Al-Farabi dan Al-Kindi", "D": "Jabir bin Hayyan dan Ibnu al-Haitsam" }, "kunci": "D", "pembahasan": "Jabir bin Hayyan merintis distilasi (kimia), sedangkan Ibnu al-Haitsam merintis ilmu optik/cahaya (fisika).", "level": "sulit" },
+    { "id": "pai-10-1-pg17", "indikator": "Menerapkan keteladanan di sekolah (HOTS)", "soal": "Cara paling nyata bagi siswa SMP kelas VIII di Porong untuk meneladani semangat Bait al-Hikmah adalah ....", "pilihan": { "A": "membiasakan membaca buku, aktif berdiskusi ilmiah, dan menulis rangkuman dengan jujur", "B": "hanya bermain gim sepanjang hari tanpa membaca", "C": "menyalin tugas teman tanpa memahami isinya", "D": "membiarkan perpustakaan sekolah kosong" }, "kunci": "A", "pembahasan": "Semangat Bait al-Hikmah adalah literasi, riset, diskusi, dan karya tulis yang bermanfaat.", "level": "sulit" },
+    { "id": "pai-10-1-pg18", "indikator": "Menganalisis keseimbangan ilmu (HOTS)", "soal": "Pada masa Bani Abbasiyah, ilmu agama (hadis, fikih, tafsir) dan ilmu umum (matematika, kedokteran, fisika) berkembang beriringan. Pelajaran pentingnya adalah ....", "pilihan": { "A": "ilmu umum tidak penting bagi umat Islam", "B": "Islam tidak memisahkan ilmu agama dan sains; keduanya saling melengkapi untuk kemaslahatan", "C": "siswa cukup belajar satu mata pelajaran saja", "D": "ilmu agama menghambat penemuan sains" }, "kunci": "B", "pembahasan": "Banyak ilmuwan Abbasiyah (seperti Ibnu Sina & al-Khawarizmi) menguasai ilmu agama sekaligus sains.", "level": "sulit" },
+    { "id": "pai-10-1-pg19", "indikator": "Mengetahui penyebab runtuhnya Baghdad", "soal": "Pusat pemerintahan Bani Abbasiyah di Baghdad berakhir pada tahun 1258 M akibat serangan pasukan ....", "pilihan": { "A": "Romawi Timur", "B": "Portugis", "C": "Mongol pimpinan Hulagu Khan", "D": "Belanda (VOC)" }, "kunci": "C", "pembahasan": "Pasukan Mongol pimpinan Hulagu Khan menghancurkan Baghdad dan perpustakaan Bait al-Hikmah pada 1258 M.", "level": "sulit" },
+    { "id": "pai-10-1-pg20", "indikator": "Mengambil hikmah sejarah Abbasiyah", "soal": "Pelajaran utama agar suatu bangsa tidak mengalami kemunduran seperti akhir masa Abbasiyah adalah ....", "pilihan": { "A": "berhenti mendanai pendidikan", "B": "memperbanyak perpecahan antarkelompok", "C": "bermalas-malasan karena bangga pada masa lalu", "D": "menjaga persatuan, integritas pemimpin, dan terus berinovasi dalam ilmu pengetahuan" }, "kunci": "D", "pembahasan": "Persatuan, kepemimpinan amanah, dan budaya inovasi adalah kunci kemajuan peradaban.", "level": "sulit" }
+  ],
+  "uraian": [
+    { "id": "pai-10-1-u1", "indikator": "Menuliskan sejarah singkat Bani Abbasiyah", "soal": "Tuliskan kembali tahun berkuasa, pendiri, dan ibu kota Daulah Bani Abbasiyah!", "skor": 12, "tulisKembali": true, "jumlahGaris": 3, "kunci": "Berkuasa tahun 750–1258 M; pendirinya Abu al-Abbas as-Saffah; ibu kotanya Baghdad (Irak).", "pedoman": "Tahun (4) + pendiri (4) + ibu kota (4)." },
+    { "id": "pai-10-1-u2", "indikator": "Menyebutkan khalifah puncak kejayaan", "soal": "Tuliskan kembali dua khalifah terkenal pada puncak keemasan Bani Abbasiyah!", "skor": 8, "tulisKembali": true, "jumlahGaris": 2, "kunci": "Khalifah Harun ar-Rasyid dan putranya Khalifah al-Ma'mun.", "pedoman": "Masing-masing 4 poin." },
+    { "id": "pai-10-1-u3", "indikator": "Menjelaskan peran Bait al-Hikmah", "soal": "Tuliskan kembali pengertian dan 3 fungsi Bait al-Hikmah di Baghdad!", "skor": 12, "tulisKembali": true, "jumlahGaris": 3, "kunci": "Bait al-Hikmah adalah lembaga ilmu besar di Baghdad yang berfungsi sebagai: (1) perpustakaan umum, (2) pusat penerjemahan buku, (3) akademi penelitian & observatorium astronomi.", "pedoman": "Pengertian (3) + 3 fungsi (9)." },
+    { "id": "pai-10-1-u4", "indikator": "Menyebutkan 4 ilmuwan sains & bidangnya", "soal": "Tuliskan kembali 4 tokoh ilmuwan muslim masa Abbasiyah beserta bidang ilmunya!", "skor": 12, "tulisKembali": true, "jumlahGaris": 4, "kunci": "1. Al-Khawarizmi (Matematika/Astronomi); 2. Ibnu Sina (Kedokteran); 3. Ibnu al-Haitsam (Fisika/Optik); 4. Jabir bin Hayyan (Kimia).", "pedoman": "Masing-masing 3 poin." },
+    { "id": "pai-10-1-u5", "indikator": "Menyebutkan 4 imam mazhab", "soal": "Tuliskan kembali nama 4 imam mazhab fikih dan 2 tokoh ilmu hadis pada masa Bani Abbasiyah!", "skor": 12, "tulisKembali": true, "jumlahGaris": 3, "kunci": "4 Imam Mazhab: Hanafi, Maliki, Syafi'i, Hanbali. 2 Tokoh Hadis: Imam Bukhari dan Imam Muslim.", "pedoman": "6 nama × 2 poin = 12." },
+    { "id": "pai-10-1-u6", "indikator": "Menyebutkan karya terkenal", "soal": "Tuliskan kembali nama karya monumental dari Ibnu Sina, al-Khawarizmi, dan Ibnu al-Haitsam!", "skor": 9, "tulisKembali": true, "jumlahGaris": 3, "kunci": "Ibnu Sina: Al-Qanun fi ath-Thibb; Al-Khawarizmi: Kitab al-Jabr; Ibnu al-Haitsam: Kitab al-Manazir.", "pedoman": "Masing-masing 3 poin." },
+    { "id": "pai-10-1-u7", "indikator": "Menjelaskan faktor kemajuan ilmu", "soal": "Sebutkan 3 faktor yang mendorong pesatnya perkembangan ilmu pengetahuan pada masa Bani Abbasiyah!", "skor": 9, "tulisKembali": false, "jumlahGaris": 3, "kunci": "1. Semangat ajaran Al-Qur'an untuk menuntut ilmu; 2. Dukungan dan penghargaan pemerintah terhadap ilmuwan; 3. Gerakan penerjemahan & kemajuan industri kertas.", "pedoman": "Masing-masing 3 poin." },
+    { "id": "pai-10-1-u8", "indikator": "Menghubungkan al-Khawarizmi dengan era modern", "soal": "Mengapa kontribusi al-Khawarizmi sangat penting bagi teknologi komputer dan pelajaran sekolah saat ini?", "skor": 8, "tulisKembali": false, "jumlahGaris": 3, "kunci": "Karena ia merintis aljabar dan konsep algoritma (langkah logis pemecahan masalah) yang menjadi dasar matematika dan pemrograman komputer modern.", "pedoman": "Penjelasan tepat (8)." },
+    { "id": "pai-10-1-u9", "indikator": "Menjelaskan keseimbangan iman dan ilmu", "soal": "Mengapa pelajar muslim perlu mempelajari ilmu agama sekaligus ilmu pengetahuan umum (sains & teknologi)?", "skor": 9, "tulisKembali": false, "jumlahGaris": 3, "kunci": "Karena ilmu agama membimbing akhlak dan tujuan hidup, sedangkan sains membantu memajukan kesejahteraan manusia dan memecahkan masalah zaman.", "pedoman": "Penjelasan runtut (9)." },
+    { "id": "pai-10-1-u10", "indikator": "Memberi contoh keteladanan siswa", "soal": "Tuliskan 3 kebiasaan baik yang akan kamu lakukan di sekolah untuk meneladani para ilmuwan muslim masa Abbasiyah!", "skor": 9, "tulisKembali": false, "jumlahGaris": 3, "kunci": "1. Rutin membaca buku minimal 15 menit sehari; 2. Mencatat dan merangkum pelajaran dengan rapi; 3. Aktif bertanya, berdiskusi, dan memanfaatkan internet untuk belajar.", "pedoman": "Masing-masing 3 poin." }
+  ],
+  "suaraPengantar": "Selamat datang di Bab 10 PAI! Mari menelusuri Zaman Keemasan Bani Abbasiyah di Baghdad, mengenal perpustakaan Bait al-Hikmah, dan meneladani ilmuwan muslim hebat seperti al-Khawarizmi dan Ibnu Sina."
+}

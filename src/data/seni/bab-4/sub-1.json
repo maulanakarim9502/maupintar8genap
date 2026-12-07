@@ -1,0 +1,139 @@
+{
+  "id": "seni-4-1",
+  "mapel": "seni",
+  "mapelNama": "Seni Budaya (Seni Rupa)",
+  "babNo": 4,
+  "babJudul": "Menggambar Perspektif dan Skala",
+  "subBabNo": 1,
+  "subBabJudul": "Perspektif Satu Titik Hilang dan Garis Horizon",
+  "verifikasi": false,
+  "modulPorong": "Modul pendamping Porong: belum tersedia",
+  "cp": [
+    "Menciptakan karya gambar ruang dua dimensi yang menampilkan ilusi kedalaman tiga dimensi menggunakan kaidah perspektif satu titik hilang, proporsi, dan komposisi."
+  ],
+  "atp": [
+    "Menjelaskan pengertian gambar perspektif serta tiga unsur utamanya (garis horizon, titik hilang, garis proyeksi).",
+    "Membedakan tiga sudut pandang mata: normal, mata burung, dan mata cacing/katak.",
+    "Mengurutkan langkah menggambar perspektif satu titik hilang pada objek jalan atau ruangan."
+  ],
+  "kataKunci": [
+    { "istilah": "Perspektif", "arti": "Teknik menggambar objek di bidang datar agar tampak memiliki kesan ruang, jarak, dan kedalaman seperti pandangan mata manusia.", "contohKalimat": "Dengan perspektif, deretan pohon tampak makin kecil saat menjauh." },
+    { "istilah": "Garis Horizon", "arti": "Garis mendatar khayal setinggi pandangan mata pengamat yang memisahkan bagian langit dan tanah.", "contohKalimat": "Titik hilang selalu diletakkan di sepanjang garis horizon." },
+    { "istilah": "Titik Hilang (Vanishing Point)", "arti": "Titik pada garis horizon tempat semua garis sejajar yang menjauh tampak bertemu.", "contohKalimat": "Gambar koridor kelas memakai satu titik hilang di tengah." },
+    { "istilah": "Garis Proyeksi", "arti": "Garis bantu tipis yang ditarik dari objek menuju titik hilang untuk menjaga proporsi.", "contohKalimat": "Gunakan pensil tipis (2H/HB) untuk membuat garis proyeksi agar mudah dihapus." },
+    { "istilah": "Proporsi", "arti": "Perbandingan ukuran antarbagian objek agar terlihat wajar dan harmonis.", "contohKalimat": "Proporsi pintu dan jendela harus sesuai tinggi orang." }
+  ],
+  "pemantik": [
+    "Saat kamu berdiri melihat rel kereta api lurus di Porong atau jalan raya panjang, mengapa kedua sisinya tampak menyempit dan bertemu di kejauhan?",
+    "Bagaimana cara membuat gambar ruang kelas di kertas datar terlihat 'dalam' seperti asli?"
+  ],
+  "pengertian": {
+    "istilah": "Gambar Perspektif Satu Titik Hilang",
+    "definisi": "Gambar perspektif satu titik hilang adalah teknik menggambar tiga dimensi di atas kertas dua dimensi di mana seluruh garis sejajar yang mengarah menjauh dari pengamat ditarik bertemu di satu titik hilang (vanishing point) pada garis horizon.",
+    "contoh": [
+      "Menggambar jalan lurus berpohon di sekitar sekolah atau Jalan Raya Porong.",
+      "Menggambar lorong/koridor ruang kelas SMP kelas VIII atau interior perpustakaan.",
+      "Menggambar jalur rel kereta api lurus atau tepian saluran sungai yang memanjang ke kejauhan."
+    ],
+    "penerapan": "Teknik perspektif dipakai oleh arsitek, desainer interior, ilustrator komik, perancang latar game, dan seniman lukis.",
+    "kaitanKonsep": "Prinsip skala dan garis lurus dalam perspektif berhubungan dengan geometri dan garis lurus di Matematika."
+  },
+  "materi": [
+    { "tipe": "gambarRef", "gambarIndex": 0 },
+    { "tipe": "subjudul", "isi": "1. Tiga Sudut Pandang (Eye Level) dalam Perspektif" },
+    {
+      "tipe": "tabel",
+      "header": ["Sudut Pandang", "Letak Garis Horizon", "Kesan Visual yang Muncul"],
+      "rows": [
+        ["Mata Normal (Normal Eye)", "Di tengah bidang gambar", "Wajar seperti pandangan orang berdiri biasa; cocok untuk jalan/ruang kelas."],
+        ["Mata Burung (Bird's Eye)", "Tinggi (di atas bidang gambar)", "Seolah melihat dari atas gedung/drone; bagian atap & tanah tampak luas."],
+        ["Mata Cacing / Katak (Worm's Eye)", "Rendah (di bawah bidang gambar)", "Seolah melihat dari bawah ke atas; bangunan/candi tampak megah dan menjulang."]
+      ]
+    },
+    { "tipe": "subjudul", "isi": "2. Langkah Menggambar Perspektif Satu Titik Hilang" },
+    {
+      "tipe": "daftar",
+      "items": [
+        "Siapkan kertas gambar, penggaris, pensil tipis (HB/2H), pensil tebal (2B) untuk finishing, dan penghapus.",
+        "Buat garis horizon mendatar secara tipis sesuai sudut pandang yang dipilih.",
+        "Tentukan satu titik hilang (VP) di atas garis horizon.",
+        "Tarik garis-garis proyeksi (bantu) tipis dari titik hilang ke tepi kertas untuk batas jalan, trotoar, tinggi atap, dan deretan pohon.",
+        "Gambar garis vertikal (tiang, sisi pintu, batang pohon) tetap tegak lurus (90°), dan garis horizontal tetap sejajar garis horizon.",
+        "Tebalkan garis objek utama, hapus garis bantu, lalu tambahkan arsiran gelap-terang atau warna cat air agar kesan ruang makin kuat."
+      ]
+    },
+    {
+      "tipe": "kotakFakta",
+      "judul": "Hukum Utama Pandangan Perspektif",
+      "isi": "Makin dekat benda ke mata pengamat → tampak makin BESAR, jelas, dan warnanya lebih pekat. Makin jauh benda mendekati titik hilang → tampak makin KECIL, rapat, dan warnanya lebih memudar."
+    }
+  ],
+  "hafalkan": [
+    "Perspektif adalah teknik menggambar agar objek pada bidang datar tampak memiliki kesan ruang dan kedalaman 3D.",
+    "Hukum perspektif: benda makin dekat tampak makin besar & jelas; makin jauh tampak makin kecil & memudar.",
+    "Tiga unsur utama perspektif: (1) garis horizon, (2) titik hilang (vanishing point), (3) garis proyeksi (bantu).",
+    "Titik hilang selalu berada tepat di atas garis horizon.",
+    "Tiga sudut pandang: Mata Normal (horizon di tengah), Mata Burung (horizon tinggi/atas), Mata Cacing/Katak (horizon rendah/bawah).",
+    "Pada perspektif 1 titik hilang, garis vertikal tetap tegak lurus dan garis horizontal tetap mendatar sejajar horizon.",
+    "Alat dasar: kertas, penggaris, pensil tipis (HB/2H) untuk garis bantu, pensil 2B untuk penebalan, dan penghapus."
+  ],
+  "tahukahKamu": "Prinsip perspektif linear secara matematis pertama kali dirumuskan pada masa Renaisans di Italia abad ke-15 oleh arsitek Filippo Brunelleschi!",
+  "rangkuman": [
+    "Perspektif satu titik hilang menyatukan garis-garis sejajar yang menjauh ke satu titik pada garis horizon.",
+    "Posisi garis horizon menentukan sudut pandang: normal, mata burung, atau mata cacing.",
+    "Garis bantu tipis, ketepatan proporsi, dan gelap-terang membuat gambar terasa nyata."
+  ],
+  "sumber": [
+    { "jenis": "buku", "judul": "Buku Panduan Guru Seni Rupa untuk SMP Kelas VIII", "penulis": "Ardhana Riswarie dan Ratih Ayu Apsari", "penerbit": "Pusat Perbukuan, BSKAP, Kemendikbudristek", "tahun": 2021, "halaman": "Semester Genap (estimasi)", "url": "https://buku.kemdikbud.go.id" },
+    { "jenis": "regulasi", "judul": "Capaian Pembelajaran Fase D — Keputusan Kepala BSKAP No. 046/H/KR/2025", "penerbit": "Kemendikdasmen", "tahun": 2025, "halaman": "Lampiran Seni Rupa" },
+    { "jenis": "modul-lokal", "judul": "Modul pendamping Porong: belum tersedia", "penerbit": "Belum diunggah", "tahun": "-", "halaman": "-" }
+  ],
+  "gambar": [
+    {
+      "file": "/src/assets/images/seni_rupa_perspektif_1796569067726.jpg",
+      "caption": "Ilustrasi meja gambar siswa dengan buku sketsa perspektif satu titik hilang (pemandangan jalan berpohon), penggaris, pensil, penghapus, dan cat air. Catatan: penanda kecil 'VP' di tengah adalah Vanishing Point (titik hilang).",
+      "alt": "Ilustrasi meja gambar berisi sketsa perspektif jalan satu titik hilang dan alat lukis",
+      "prompt": "Clean semi-realistic educational illustration showing an Indonesian junior high school art desk with a sketchbook displaying a neat one-point perspective drawing of a tree-lined street, wooden pencil, ruler, eraser, and watercolor palette on a pure white background, clear outlines, balanced colors, no text, no labels, no logos.",
+      "model": "gemini-3.1-flash-lite-image",
+      "dibuatAI": true,
+      "statusCek": "perlu-cek-guru",
+      "catatanCek": "Gambar perspektif sangat rapi dan tepat secara kaidah, namun terdapat penanda kecil 'VP' (Vanishing Point / titik hilang) di pusat horizon. Sudah dijelaskan di caption.",
+      "tersedia": true
+    }
+  ],
+  "pilgan": [
+    { "id": "sr-4-1-pg1", "indikator": "Memahami pengertian perspektif", "soal": "Teknik menggambar di bidang datar agar objek tampak memiliki kesan ruang, jarak, dan kedalaman seperti pandangan mata disebut ....", "pilihan": { "A": "perspektif", "B": "kolase", "C": "montase", "D": "mozaik" }, "kunci": "A", "pembahasan": "Perspektif menciptakan ilusi kedalaman tiga dimensi di atas kertas dua dimensi.", "level": "mudah" },
+    { "id": "sr-4-1-pg2", "indikator": "Memahami arti garis horizon", "soal": "Garis mendatar khayal setinggi pandangan mata pengamat yang memisahkan langit dan tanah disebut ....", "pilihan": { "A": "garis arsir", "B": "garis horizon", "C": "garis putus", "D": "garis lengkung" }, "kunci": "B", "pembahasan": "Garis horizon (cakrawala) menentukan tinggi sudut pandang mata pengamat.", "level": "mudah" },
+    { "id": "sr-4-1-pg3", "indikator": "Mengenal letak titik hilang", "soal": "Pada gambar perspektif satu titik hilang, posisi titik hilang (vanishing point) selalu diletakkan di ....", "pilihan": { "A": "di luar kertas gambar", "B": "di pojok bawah paling kiri selalu", "C": "di sepanjang garis horizon", "D": "di belakang kertas" }, "kunci": "C", "pembahasan": "Titik hilang berada tepat pada garis horizon.", "level": "mudah" },
+    { "id": "sr-4-1-pg4", "indikator": "Memahami hukum ukuran perspektif", "soal": "Menurut hukum perspektif, deretan tiang listrik yang letaknya makin jauh dari mata pengamat akan digambar makin ....", "pilihan": { "A": "besar dan tebal", "B": "lebar dan mencolok", "C": "panjang keluar kertas", "D": "kecil dan jaraknya tampak makin rapat" }, "kunci": "D", "pembahasan": "Semakin jauh menuju titik hilang, benda terlihat semakin kecil dan rapat.", "level": "mudah" },
+    { "id": "sr-4-1-pg5", "indikator": "Mengenal alat bantu garis lurus", "soal": "Alat utama yang wajib digunakan agar garis proyeksi perspektif lurus dan rapi adalah ....", "pilihan": { "A": "penggaris", "B": "kuas besar", "C": "gunting", "D": "lem kertas" }, "kunci": "A", "pembahasan": "Penggaris memastikan semua garis proyeksi mengarah tepat ke titik hilang.", "level": "mudah" },
+    { "id": "sr-4-1-pg6", "indikator": "Mengidentifikasi sudut pandang mata burung", "soal": "Gambar perspektif yang dibuat seolah-olah pengamat melihat dari atas gedung tinggi atau drone menggunakan sudut pandang ....", "pilihan": { "A": "mata normal", "B": "mata burung (bird's eye view)", "C": "mata cacing", "D": "tampak samping datar" }, "kunci": "B", "pembahasan": "Bird's eye view menempatkan garis horizon tinggi sehingga bagian atap dan permukaan tanah tampak luas.", "level": "sedang" },
+    { "id": "sr-4-1-pg7", "indikator": "Mengidentifikasi sudut pandang mata cacing", "soal": "Untuk membuat bangunan Candi Pari di Porong tampak sangat megah dan menjulang tinggi, sudut pandang yang paling cocok adalah ....", "pilihan": { "A": "mata burung", "B": "tampak atas peta", "C": "mata cacing / katak (horizon rendah)", "D": "tampak belakang" }, "kunci": "C", "pembahasan": "Horizon rendah (mata cacing) memandang dari bawah ke atas sehingga memberi kesan megah dan tinggi.", "level": "sedang" },
+    { "id": "sr-4-1-pg8", "indikator": "Mengidentifikasi sudut pandang mata normal", "soal": "Jika garis horizon diletakkan di bagian tengah kertas, sudut pandang yang dihasilkan adalah ....", "pilihan": { "A": "mata burung", "B": "mata elang", "C": "mata cacing", "D": "mata normal (normal eye level)" }, "kunci": "D", "pembahasan": "Horizon di tengah menghasilkan pandangan wajar seperti orang berdiri.", "level": "sedang" },
+    { "id": "sr-4-1-pg9", "indikator": "Memahami fungsi garis proyeksi", "soal": "Garis bantu tipis yang ditarik dari titik hilang menuju batas objek dalam gambar perspektif disebut ....", "pilihan": { "A": "garis proyeksi", "B": "garis kontur peta", "C": "garis khatulistiwa", "D": "garis bujur" }, "kunci": "A", "pembahasan": "Garis proyeksi memandu ukuran dan arah objek yang menjauh ke titik hilang.", "level": "sedang" },
+    { "id": "sr-4-1-pg10", "indikator": "Memilih jenis pensil untuk garis bantu", "soal": "Garis bantu/proyeksi sebaiknya dibuat menggunakan pensil berujung keras/tipis (seperti 2H atau HB) dengan tekanan ringan agar ....", "pilihan": { "A": "kertas cepat sobek", "B": "mudah dihapus tanpa meninggalkan bekas kotor saat finishing", "C": "tidak perlu memakai penggaris", "D": "gambar menjadi gelap seluruhnya" }, "kunci": "B", "pembahasan": "Pensil tipis 2H/HB mudah dihapus sehingga hasil akhir gambar tetap bersih.", "level": "sedang" },
+    { "id": "sr-4-1-pg11", "indikator": "Memahami arah garis vertikal pada 1 titik hilang", "soal": "Pada gambar perspektif satu titik hilang, garis sisi tiang lampu, tepi pintu, dan batang pohon digambar ....", "pilihan": { "A": "miring acak", "B": "melingkar", "C": "tetap vertikal (tegak lurus 90° terhadap garis horizon)", "D": "sejajar dengan garis proyeksi" }, "kunci": "C", "pembahasan": "Pada perspektif 1 titik hilang, hanya garis kedalaman yang menuju VP; vertikal tetap tegak lurus.", "level": "sedang" },
+    { "id": "sr-4-1-pg12", "indikator": "Memahami pengertian proporsi", "soal": "Perbandingan ukuran antarbagian benda (misalnya tinggi pintu dibanding tinggi manusia di sebelahnya) agar tampak wajar disebut ....", "pilihan": { "A": "rima", "B": "tekstur", "C": "gradasi", "D": "proporsi" }, "kunci": "D", "pembahasan": "Proporsi menjaga keserasian ukuran antarobjek dalam sebuah gambar.", "level": "sedang" },
+    { "id": "sr-4-1-pg13", "indikator": "Mengidentifikasi objek cocok untuk 1 titik hilang", "soal": "Objek berikut yang PALING cocok dijadikan latihan awal perspektif satu titik hilang adalah ....", "pilihan": { "A": "koridor kelas lurus atau jalan raya dengan deretan pohon", "B": "pola titik-titik acak", "C": "lingkaran tunggal tanpa latar", "D": "tanda tangan bebas" }, "kunci": "A", "pembahasan": "Lorong kelas, rel kereta, dan jalan lurus memperlihatkan efek menyempit ke 1 titik hilang dengan sangat jelas.", "level": "sedang" },
+    { "id": "sr-4-1-pg14", "indikator": "Mengenal manfaat arsiran gelap-terang", "soal": "Setelah garis utama ditebalkan, menambahkan arsiran gelap-terang (bayangan) berfungsi untuk ....", "pilihan": { "A": "menghilangkan titik hilang", "B": "memperkuat kesan volume tiga dimensi dan arah cahaya", "C": "mengubah kertas menjadi dua kali lebih besar", "D": "menghapus garis horizon secara keliru" }, "kunci": "B", "pembahasan": "Nilai gelap-terang (value) menghidupkan kesan bentuk 3D dan pencahayaan.", "level": "sedang" },
+    { "id": "sr-4-1-pg15", "indikator": "Menganalisis kesalahan gambar perspektif (HOTS)", "soal": "Rafi menggambar jalan lurus menuju 1 titik hilang. Namun, mobil yang jauh digambar sama besarnya dengan mobil yang dekat. Akibat kesalahan tersebut adalah ....", "pilihan": { "A": "gambar terlihat semakin realistis", "B": "jalan tampak lebih panjang", "C": "kesan jarak dan kedalaman ruang rusak sehingga gambar tampak janggal/datar", "D": "garis horizon berpindah ke samping" }, "kunci": "C", "pembahasan": "Melanggar hukum perspektif ukuran membuat mata kehilangan petunjuk jarak.", "level": "sulit" },
+    { "id": "sr-4-1-pg16", "indikator": "Memilih warna perspektif udara (HOTS)", "soal": "Saat mewarnai deretan pepohonan dari dekat hingga jauh di sepanjang tanggul Sungai Porong dengan cat air, teknik warna yang tepat adalah ....", "pilihan": { "A": "pohon terjauh diberi warna hitam paling pekat", "B": "semua pohon diwarnai sama tebal tanpa gradasi", "C": "pohon terdekat dibiarkan polos putih", "D": "pohon terdekat berwarna lebih cerah/pekat dan detail, makin jauh makin pudar/lembut" }, "kunci": "D", "pembahasan": "Perspektif atmosfer/udara membuat objek jauh tampak lebih pudar dan kurang detail.", "level": "sulit" },
+    { "id": "sr-4-1-pg17", "indikator": "Menganalisis profesi pengguna perspektif (HOTS)", "soal": "Profesi berikut yang paling erat memanfaatkan teknik menggambar perspektif ruang dalam pekerjaannya adalah ....", "pilihan": { "A": "arsitek, desainer interior, dan ilustrator latar komik/game", "B": "kasir minimarket", "C": "wasit pertandingan lari", "D": "penyiar radio" }, "kunci": "A", "pembahasan": "Arsitek, desainer interior, dan ilustrator menggunakan perspektif untuk memvisualisasikan ruang nyata sebelum dibangun/diproduksi.", "level": "sulit" },
+    { "id": "sr-4-1-pg18", "indikator": "Membedakan posisi VP di tengah vs geser (HOTS)", "soal": "Jika titik hilang digeser agak ke kiri pada garis horizon saat menggambar lorong sekolah, maka bagian dinding mana yang akan tampak lebih luas?", "pilihan": { "A": "dinding kiri tampak lebih luas", "B": "dinding kanan tampak lebih luas karena dilihat lebih miring/terbuka", "C": "kedua dinding hilang", "D": "lantai menghilang ke atas" }, "kunci": "B", "pembahasan": "Menggeser VP ke kiri membuka sudut pandang lebih lebar ke sisi kanan.", "level": "sulit" },
+    { "id": "sr-4-1-pg19", "indikator": "Mengurutkan langkah kerja perspektif (HOTS)", "soal": "Urutan paling benar dalam membuat sketsa perspektif satu titik hilang adalah ....", "pilihan": { "A": "mewarnai → membuat horizon → menebalkan garis", "B": "menghapus garis bantu → menentukan VP → membuat horizon", "C": "membuat horizon → menentukan 1 titik hilang → menarik garis proyeksi → membentuk objek → menebalkan & mewarnai", "D": "menggambar detail daun dulu → baru menentukan jalan dan horizon" }, "kunci": "C", "pembahasan": "Struktur dasar (horizon, VP, proyeksi) harus dibuat sebelum detail dan pewarnaan.", "level": "sulit" },
+    { "id": "sr-4-1-pg20", "indikator": "Menghubungkan sudut pandang dengan peta kawasan (HOTS)", "soal": "Guru meminta siswa menggambar suasana kompleks sekolah agar lapangan, taman, dan atap kelas terlihat jelas sekaligus. Letak garis horizon sebaiknya diletakkan di ....", "pilihan": { "A": "paling bawah kertas (mata cacing)", "B": "di luar bawah meja", "C": "miring diagonal 45°", "D": "bagian atas kertas (sudut pandang mata burung)" }, "kunci": "D", "pembahasan": "Garis horizon tinggi (mata burung) menampilkan atap, taman, dan tata letak lapangan secara menyeluruh.", "level": "sulit" }
+  ],
+  "uraian": [
+    { "id": "sr-4-1-u1", "indikator": "Menuliskan pengertian perspektif 1 titik hilang", "soal": "Tuliskan kembali pengertian gambar perspektif satu titik hilang beserta 3 contoh objeknya!", "skor": 10, "tulisKembali": true, "jumlahGaris": 4, "kunci": "Perspektif 1 titik hilang adalah teknik menggambar 3D di bidang datar di mana semua garis sejajar yang menjauh bertemu di satu titik hilang pada garis horizon. Contoh: jalan lurus berpohon, koridor kelas, rel kereta api.", "pedoman": "Pengertian (7) + 3 contoh (3)." },
+    { "id": "sr-4-1-u2", "indikator": "Menjelaskan 3 unsur utama perspektif", "soal": "Tuliskan kembali pengertian dari garis horizon, titik hilang (vanishing point), dan garis proyeksi!", "skor": 12, "tulisKembali": true, "jumlahGaris": 4, "kunci": "Garis horizon: garis mendatar khayal setinggi mata pengamat. Titik hilang: titik pada horizon tempat garis sejajar menjauh bertemu. Garis proyeksi: garis bantu tipis dari objek ke titik hilang.", "pedoman": "Masing-masing 4 poin." },
+    { "id": "sr-4-1-u3", "indikator": "Menuliskan hukum utama perspektif", "soal": "Tuliskan kembali hukum utama pandangan perspektif mengenai ukuran, jarak, dan warna benda dekat vs jauh!", "skor": 10, "tulisKembali": true, "jumlahGaris": 3, "kunci": "Benda makin dekat tampak makin besar, detail, dan warna lebih pekat. Benda makin jauh (mendekati titik hilang) tampak makin kecil, rapat, dan warnanya lebih memudar.", "pedoman": "Dekat (5) + jauh (5)." },
+    { "id": "sr-4-1-u4", "indikator": "Membedakan 3 sudut pandang", "soal": "Tuliskan kembali 3 sudut pandang (mata normal, mata burung, mata cacing) beserta letak garis horizonnya!", "skor": 12, "tulisKembali": true, "jumlahGaris": 4, "kunci": "Mata normal: horizon di tengah. Mata burung: horizon tinggi (di atas). Mata cacing/katak: horizon rendah (di bawah).", "pedoman": "Masing-masing 4 poin." },
+    { "id": "sr-4-1-u5", "indikator": "Menyebutkan alat menggambar perspektif", "soal": "Tuliskan kembali 5 alat dasar yang diperlukan untuk menggambar perspektif satu titik hilang!", "skor": 8, "tulisKembali": true, "jumlahGaris": 3, "kunci": "Kertas gambar, penggaris, pensil tipis (HB/2H), pensil tebal (2B), penghapus (dan alat warna bila diwarnai).", "pedoman": "Minimal 5 alat tepat = 8 poin." },
+    { "id": "sr-4-1-u6", "indikator": "Menuliskan urutan langkah menggambar", "soal": "Tuliskan kembali 5 langkah berurutan menggambar perspektif satu titik hilang!", "skor": 10, "tulisKembali": true, "jumlahGaris": 5, "kunci": "(1) Buat garis horizon tipis; (2) Tentukan 1 titik hilang di horizon; (3) Tarik garis proyeksi tipis; (4) Gambar objek (vertikal tetap tegak); (5) Tebalkan garis utama, hapus garis bantu, lalu arsir/warnai.", "pedoman": "Masing-masing 2 poin." },
+    { "id": "sr-4-1-u7", "indikator": "Menjelaskan alasan garis bantu tipis", "soal": "Mengapa garis proyeksi sebaiknya digambar tipis menggunakan pensil HB/2H terlebih dahulu?", "skor": 9, "tulisKembali": false, "jumlahGaris": 3, "kunci": "Agar mudah dihapus tanpa meninggalkan bekas kotor atau merusak kertas ketika gambar objek utama sudah selesai ditebalkan.", "pedoman": "Alasan tepat & jelas = 9 poin." },
+    { "id": "sr-4-1-u8", "indikator": "Memilih sudut pandang untuk Candi Pari", "soal": "Jika kamu ingin menggambar Candi Pari di Porong agar tampak megah dan gagah, sudut pandang apa yang kamu pilih? Jelaskan alasannya!", "skor": 9, "tulisKembali": false, "jumlahGaris": 3, "kunci": "Sudut pandang mata cacing/katak (horizon rendah), karena melihat dari bawah ke atas membuat bangunan tampak tinggi, besar, dan megah.", "pedoman": "Pilihan tepat (4) + alasan logis (5)." },
+    { "id": "sr-4-1-u9", "indikator": "Menyebutkan 3 profesi pengguna perspektif", "soal": "Sebutkan 3 profesi kreatif/teknik yang membutuhkan keterampilan menggambar perspektif beserta contoh karyanya!", "skor": 9, "tulisKembali": false, "jumlahGaris": 3, "kunci": "Arsitek (desain rumah/gedung), desainer interior (tata ruang kamar/kafe), ilustrator komik/game (latar jalan/kota).", "pedoman": "Masing-masing 3 poin." },
+    { "id": "sr-4-1-u10", "indikator": "Menjelaskan peran gelap-terang", "soal": "Apa perbedaan hasil gambar perspektif yang hanya berupa garis polos dengan gambar yang sudah diberi arsiran gelap-terang?", "skor": 11, "tulisKembali": false, "jumlahGaris": 3, "kunci": "Gambar dengan arsiran gelap-terang tampak lebih hidup, bervolume (3D), memiliki arah cahaya jelas, dan membedakan bagian depan–belakang lebih kuat dibanding garis polos.", "pedoman": "Minimal 2 poin perbedaan tepat = 11 poin." }
+  ],
+  "suaraPengantar": "Supaya gambar jalan atau lorong sekolah terlihat nyata dan punya ruang, kita pakai perspektif satu titik hilang! Ayo kuasai garis horizon, titik hilang, dan tiga sudut pandang."
+}

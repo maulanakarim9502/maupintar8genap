@@ -1,0 +1,158 @@
+{
+  "id": "pai-8-1",
+  "mapel": "pai",
+  "mapelNama": "Pendidikan Agama Islam dan Budi Pekerti",
+  "babNo": 8,
+  "babJudul": "Menjadi Generasi Toleran Membangun Harmoni Intern dan Antar Umat Beragama",
+  "subBabNo": 1,
+  "subBabJudul": "Konsep Toleransi (Tasamuh) dan Harmoni Kehidupan Beragama",
+  "verifikasi": false,
+  "modulPorong": "Modul pendamping Porong: belum tersedia (mengacu SIBI Kemendikbudristek 2021 + contoh lokal Sidoarjo/Porong)",
+  "cp": [
+    "Memahami konsep toleransi (tasamuh) dalam ajaran Islam serta mengamalkannya untuk membangun harmoni intern dan antarumat beragama."
+  ],
+  "atp": [
+    "Menjelaskan pengertian toleransi (tasamuh) dan batasannya dalam akidah serta muamalah.",
+    "Memahami Q.S. al-Kafirun/109:1–6 dan Q.S. al-Hujurat/49:13 sebagai landasan toleransi.",
+    "Membedakan contoh toleransi intern umat beragama dan antarumat beragama.",
+    "Menghindari sikap fanatisme sempit, ujaran kebencian, dan perundungan berbasis perbedaan."
+  ],
+  "kataKunci": [
+    { "istilah": "Tasamuh", "arti": "Sikap lapang dada, tenggang rasa, dan menghargai perbedaan pendapat maupun keyakinan orang lain.", "contohKalimat": "Tasamuh menjaga kerukunan warga yang beragam di Sidoarjo." },
+    { "istilah": "Sunnatullah", "arti": "Ketetapan atau hukum Allah Swt. yang berlaku di alam semesta, termasuk keberagaman manusia.", "contohKalimat": "Perbedaan suku, bahasa, dan budaya adalah sunnatullah yang harus disyukuri." },
+    { "istilah": "Ukhuwah", "arti": "Persaudaraan; meliputi ukhuwah Islamiyah (sesama muslim), wathaniyah (sebangsa), dan basyariyah (sesama manusia).", "contohKalimat": "Kerja bakti membersihkan selokan kampung mempererat ukhuwah wathaniyah." },
+    { "istilah": "Muamalah", "arti": "Hubungan sosial dan kemasyarakatan antarmanusia (jual beli, bertetangga, kerja bakti).", "contohKalimat": "Toleransi antarumat beragama diwujudkan dalam bidang muamalah dan kemanusiaan." }
+  ],
+  "pemantik": [
+    "Bagaimana sikap kita jika ada perbedaan cara ibadah sunnah atau perbedaan tanggal hari raya di lingkungan sekitar?",
+    "Di mana batas toleransi dalam Islam antara urusan akidah/ibadah dan urusan sosial (muamalah)?"
+  ],
+  "pengertian": {
+    "istilah": "Toleransi (Tasamuh)",
+    "definisi": "Sikap saling menghormati, menghargai, dan memberi kebebasan kepada orang lain untuk menjalankan keyakinan atau pendapatnya selama tidak melanggar aturan dan hak orang lain, tanpa mencampuradukkan ajaran akidah/ibadah.",
+    "contoh": [
+      "Menghormati perbedaan organisasi keagamaan (seperti NU, Muhammadiyah, dll.) di Kecamatan Porong tanpa saling mengejek (toleransi intern).",
+      "Bekerja sama dalam kerja bakti, siskamling, dan donor darah dengan tetangga berbeda agama di Kabupaten Sidoarjo (toleransi antarumat).",
+      "Menjaga ketenangan saat umat agama lain sedang melaksanakan ibadah di rumah ibadahnya.",
+      "Menjenguk teman sekolah yang sakit tanpa membeda-bedakan suku atau agamanya."
+    ],
+    "penerapan": "Menerapkan tiga persaudaraan (ukhuwah Islamiyah, wathaniyah, dan basyariyah) serta menghindari ujaran kebencian baik di kelas maupun di media sosial.",
+    "kaitanKonsep": "Sejalan dengan Q.S. al-Baqarah/2:143 tentang moderasi beragama (Bab 6) dan nilai Bhinneka Tunggal Ika pada Pendidikan Pancasila."
+  },
+  "materi": [
+    {
+      "tipe": "subjudul",
+      "judul": "A. Landasan Al-Qur'an tentang Toleransi"
+    },
+    {
+      "tipe": "daftar",
+      "judul": "Ayat Utama tentang Keberagaman & Toleransi",
+      "items": [
+        "Q.S. al-Hujurat/49:13: Manusia diciptakan bersuku-suku dan berbangsa-bangsa agar saling mengenal (lita'arafu), dan yang paling mulia adalah yang paling bertakwa.",
+        "Q.S. al-Kafirun/109:6: 'Lakum dinukum waliya din' — untukmu agamamu, dan untukku agamaku (tegas dalam akidah, damai dalam sosial).",
+        "Q.S. al-Baqarah/2:256: Tidak ada paksaan dalam memeluk agama."
+      ]
+    },
+    {
+      "tipe": "subjudul",
+      "judul": "B. Toleransi Intern dan Antarumat Beragama"
+    },
+    {
+      "tipe": "tabel",
+      "judul": "Perbandingan Ruang Lingkup Toleransi",
+      "header": ["Jenis Toleransi", "Pengertian", "Contoh Nyata di Lingkungan Siswa"],
+      "rows": [
+        ["Intern Umat Beragama", "Saling menghargai perbedaan pemahaman cabang (furu'iyah) di dalam sesama umat Islam", "Menghormati perbedaan jumlah rakaat tarawih, bacaan qunut, atau metode penentuan awal Ramadan"],
+        ["Antarumat Beragama", "Saling menghormati antar pemeluk agama yang berbeda dalam kehidupan bermasyarakat", "Gotong royong membersihkan lingkungan, tolong-menolong saat bencana, menjaga keamanan tempat ibadah"]
+      ]
+    },
+    {
+      "tipe": "subjudul",
+      "judul": "C. Batasan Toleransi dalam Islam"
+    },
+    {
+      "tipe": "paragraf",
+      "isi": "Islam mengajarkan toleransi yang jelas dan berprinsip. Dalam bidang sosial kemasyarakatan (muamalah), seperti bertetangga, belajar bersama, jual beli, dan bakti sosial, kita dianjurkan bekerja sama dengan siapa pun. Namun, dalam bidang akidah (keimanan) dan ibadah ritual khusus, setiap pemeluk agama menjalankan ajarannya masing-masing tanpa mencampuradukkannya."
+    },
+    {
+      "tipe": "subjudul",
+      "judul": "D. Tiga Dimensi Persaudaraan (Tri Ukhuwah)"
+    },
+    {
+      "tipe": "daftar",
+      "items": [
+        "Ukhuwah Islamiyah: persaudaraan sesama umat Islam.",
+        "Ukhuwah Wathaniyah: persaudaraan sesama warga negara Indonesia.",
+        "Ukhuwah Basyariyah (Insaniyah): persaudaraan sesama umat manusia."
+      ]
+    }
+  ],
+  "hafalkan": [
+    "Tasamuh berarti sikap tenggang rasa, lapang dada, dan menghargai perbedaan.",
+    "Q.S. al-Kafirun/109:6 ('Lakum dinukum waliya din'): untukmu agamamu, untukku agamaku.",
+    "Q.S. al-Hujurat/49:13 menegaskan manusia diciptakan beragam agar saling mengenal (lita'arafu).",
+    "Toleransi berlaku luas dalam bidang sosial/muamalah, tidak mencampuradukkan akidah dan ibadah khusus.",
+    "Tri Ukhuwah: Islamiyah (seiman), Wathaniyah (sebangsa), dan Basyariyah (sesama manusia)."
+  ],
+  "tahukahKamu": "Pada masa Rasulullah saw., Piagam Madinah menjadi contoh konstitusi tertulis pertama yang menjamin kebebasan beragama serta kerja sama sosial antara umat Islam, Yahudi, dan penduduk Madinah lainnya.",
+  "rangkuman": [
+    "Keberagaman adalah sunnatullah yang harus disikapi dengan saling mengenal dan menghormati.",
+    "Toleransi terbagi menjadi toleransi intern umat beragama dan antarumat beragama.",
+    "Batas toleransi: kerja sama penuh dalam muamalah, tetap teguh menjaga akidah dan ibadah masing-masing.",
+    "Menghindari ujaran kebencian dan fanatisme sempit menjaga keutuhan masyarakat."
+  ],
+  "sumber": [
+    {
+      "jenis": "buku",
+      "judul": "Pendidikan Agama Islam dan Budi Pekerti untuk SMP Kelas VIII",
+      "penulis": "Tatik Pudjiani dan Bagus Mustakim",
+      "penerbit": "Pusat Perbukuan, BSKAP, Kemendikbudristek",
+      "tahun": 2021,
+      "halaman": "Bab 8, hlm. 175–200 (estimasi)",
+      "url": "https://buku.kemdikbud.go.id"
+    },
+    {
+      "jenis": "regulasi",
+      "judul": "Keputusan Kepala BSKAP No. 046/H/KR/2025 tentang Capaian Pembelajaran Fase D",
+      "penerbit": "Kemendikdasmen RI",
+      "tahun": 2025,
+      "halaman": "Elemen Akhlak"
+    }
+  ],
+  "gambar": [],
+  "pilgan": [
+    { "id": "pai-8-1-pg1", "indikator": "Mengenal istilah tasamuh", "soal": "Istilah bahasa Arab untuk sikap toleransi atau tenggang rasa adalah ....", "pilihan": { "A": "tasamuh", "B": "ta'assub", "C": "takabur", "D": "tawaduk" }, "kunci": "A", "pembahasan": "Tasamuh artinya lapang dada/toleransi. Ta'assub = fanatik sempit, takabur = sombong, tawaduk = rendah hati.", "level": "mudah" },
+    { "id": "pai-8-1-pg2", "indikator": "Memahami arti lita'arafu", "soal": "Dalam Q.S. al-Hujurat/49:13, Allah menciptakan manusia bersuku-suku dan berbangsa-bangsa dengan tujuan 'lita'arafu' yang artinya ....", "pilihan": { "A": "saling bersaing", "B": "saling mengenal", "C": "saling menjauhi", "D": "saling menguasai" }, "kunci": "B", "pembahasan": "Lita'arafu berasal dari kata 'arafa yang berarti saling mengenal dan memahami.", "level": "mudah" },
+    { "id": "pai-8-1-pg3", "indikator": "Menentukan ukuran kemuliaan manusia", "soal": "Menurut Q.S. al-Hujurat/49:13, orang yang paling mulia di sisi Allah Swt. adalah orang yang paling ....", "pilihan": { "A": "kaya raya", "B": "tinggi jabatannya", "C": "bertakwa", "D": "banyak pengikutnya" }, "kunci": "C", "pembahasan": "Inna akramakum 'indallahi atqakum — sesungguhnya yang paling mulia di sisi Allah ialah yang paling bertakwa.", "level": "mudah" },
+    { "id": "pai-8-1-pg4", "indikator": "Mengenal arti sunnatullah", "soal": "Keberagaman suku, bahasa, dan warna kulit merupakan ketetapan Allah yang tidak dapat diubah, disebut ....", "pilihan": { "A": "ijtihad", "B": "qiyas", "C": "ijma", "D": "sunnatullah" }, "kunci": "D", "pembahasan": "Sunnatullah adalah hukum atau ketetapan Allah Swt. yang berlaku bagi makhluk-Nya.", "level": "mudah" },
+    { "id": "pai-8-1-pg5", "indikator": "Memahami Q.S. al-Kafirun:6", "soal": "Arti ayat 'Lakum dinukum waliya din' (Q.S. al-Kafirun/109:6) adalah ....", "pilihan": { "A": "untukmu agamamu, dan untukku agamaku", "B": "semua agama tata cara ibadahnya sama", "C": "tidak ada paksaan dalam belajar", "D": "berlomba-lombalah dalam kebaikan" }, "kunci": "A", "pembahasan": "Ayat tersebut menegaskan kebebasan menjalankan agama masing-masing tanpa mencampuradukkan akidah.", "level": "mudah" },
+    { "id": "pai-8-1-pg6", "indikator": "Mengenal ukhuwah Islamiyah", "soal": "Persaudaraan antarsesama umat Islam disebut ....", "pilihan": { "A": "ukhuwah wathaniyah", "B": "ukhuwah Islamiyah", "C": "ukhuwah basyariyah", "D": "ukhuwah siyasiyah" }, "kunci": "B", "pembahasan": "Islamiyah = sesama muslim; wathaniyah = sebangsa; basyariyah = sesama manusia.", "level": "mudah" },
+    { "id": "pai-8-1-pg7", "indikator": "Mengenal ukhuwah wathaniyah", "soal": "Persaudaraan antarsesama warga negara Indonesia meskipun berbeda agama dan suku disebut ....", "pilihan": { "A": "ukhuwah Islamiyah", "B": "ukhuwah nasabiyah", "C": "ukhuwah wathaniyah", "D": "ukhuwah tijariyah" }, "kunci": "C", "pembahasan": "Wathan berarti tanah air; ukhuwah wathaniyah = persaudaraan sebangsa setanah air.", "level": "mudah" },
+    { "id": "pai-8-1-pg8", "indikator": "Mengenal ukhuwah basyariyah", "soal": "Membantu korban gempa di negara lain atas dasar kemanusiaan merupakan wujud ....", "pilihan": { "A": "fanatisme sempit", "B": "individualisme", "C": "chauvinisme", "D": "ukhuwah basyariyah" }, "kunci": "D", "pembahasan": "Ukhuwah basyariyah (insaniyah) adalah persaudaraan sesama umat manusia tanpa batas negara.", "level": "mudah" },
+    { "id": "pai-8-1-pg9", "indikator": "Membedakan toleransi intern", "soal": "Contoh toleransi intern umat beragama Islam adalah ....", "pilihan": { "A": "menghormati perbedaan jumlah rakaat salat tarawih antara 8 dan 20 rakaat", "B": "mengikuti ritual ibadah agama lain", "C": "memaksa tetangga pindah agama", "D": "mengejek logat bahasa daerah lain" }, "kunci": "A", "pembahasan": "Toleransi intern terjadi di dalam satu agama, khususnya pada perbedaan cabang (furu'iyah).", "level": "sedang" },
+    { "id": "pai-8-1-pg10", "indikator": "Menentukan batasan toleransi", "soal": "Kerja sama antarumat beragama dalam Islam diperbolehkan dan dianjurkan pada bidang ....", "pilihan": { "A": "akidah dan ibadah ritual khusus", "B": "sosial, ekonomi, dan kemanusiaan (muamalah)", "C": "mengubah rukun iman", "D": "mencampur tata cara salat" }, "kunci": "B", "pembahasan": "Toleransi berlaku luas pada muamalah/sosial, sedangkan akidah dan ibadah tetap sesuai ajaran masing-masing.", "level": "sedang" },
+    { "id": "pai-8-1-pg11", "indikator": "Mengenal Q.S. al-Baqarah:256", "soal": "Prinsip 'tidak ada paksaan dalam memeluk agama' tercantum dalam Al-Qur'an surah ....", "pilihan": { "A": "al-Fatihah ayat 1", "B": "al-Ikhlas ayat 4", "C": "al-Baqarah ayat 256", "D": "an-Nas ayat 3" }, "kunci": "C", "pembahasan": "Q.S. al-Baqarah/2:256 menyatakan 'La ikraha fid-din' (tidak ada paksaan dalam agama).", "level": "sedang" },
+    { "id": "pai-8-1-pg12", "indikator": "Mengenal Piagam Madinah", "soal": "Perjanjian bersejarah pada masa Rasulullah saw. yang menjamin kerukunan antarumat beragama di Madinah dikenal sebagai ....", "pilihan": { "A": "Piagam Jakarta", "B": "Perjanjian Linggarjati", "C": "Deklarasi Bandung", "D": "Piagam Madinah" }, "kunci": "D", "pembahasan": "Piagam Madinah (Shahifah Madinah) mengatur hidup berdampingan secara damai antarpenduduk Madinah.", "level": "sedang" },
+    { "id": "pai-8-1-pg13", "indikator": "Mengenali penghambat toleransi", "soal": "Sikap merasa kelompoknya paling benar sendiri dan merendahkan kelompok lain (fanatisme sempit) disebut ....", "pilihan": { "A": "ta'assub", "B": "tasamuh", "C": "ta'awun", "D": "tabayyun" }, "kunci": "A", "pembahasan": "Ta'assub adalah fanatisme buta/sempit yang dapat memicu perpecahan.", "level": "sedang" },
+    { "id": "pai-8-1-pg14", "indikator": "Mengidentifikasi manfaat toleransi", "soal": "Salah satu manfaat utama menerapkan sikap toleransi di lingkungan sekolah adalah ....", "pilihan": { "A": "memunculkan persaingan tidak sehat", "B": "terciptanya suasana belajar yang aman, damai, dan saling mendukung", "C": "menghilangkan identitas agama masing-masing", "D": "membuat siswa acuh tak acuh terhadap aturan" }, "kunci": "B", "pembahasan": "Toleransi melahirkan rasa aman, saling menghormati, dan semangat gotong royong.", "level": "sedang" },
+    { "id": "pai-8-1-pg15", "indikator": "Menerapkan toleransi intern (HOTS)", "soal": "Di desa sebelah, sebagian warga memulai puasa Ramadan satu hari lebih awal dari masjid kampungmu karena perbedaan metode hisab dan rukyat. Sikap yang paling bijak adalah ....", "pilihan": { "A": "menyindir mereka di status WhatsApp", "B": "memutus pertemanan dengan siswa dari desa sebelah", "C": "tetap menghormati perbedaan dan fokus meningkatkan kualitas ibadah masing-masing", "D": "memaksa mereka membatalkan puasanya" }, "kunci": "C", "pembahasan": "Perbedaan penentuan awal Ramadan merupakan ranah ijtihad/furu'iyah yang wajib disikapi dengan tasamuh.", "level": "sulit" },
+    { "id": "pai-8-1-pg16", "indikator": "Menerapkan toleransi antarumat (HOTS)", "soal": "Saat kerja kelompok di rumah Andi yang beragama Kristen, waktu salat Asar tiba. Sikap saling menghargai yang tepat antara Andi dan teman-teman muslimnya adalah ....", "pilihan": { "A": "teman muslim meninggalkan salat agar tidak sungkan", "B": "Andi melarang temannya berhenti belajar", "C": "teman muslim langsung pulang tanpa pamit", "D": "Andi mempersilakan temannya salat di ruang bersih, lalu kerja kelompok dilanjutkan bersama" }, "kunci": "D", "pembahasan": "Memberi kesempatan beribadah sesuai agama masing-masing adalah wujud nyata toleransi.", "level": "sulit" },
+    { "id": "pai-8-1-pg17", "indikator": "Menyikapi ujaran kebencian digital (HOTS)", "soal": "Jika di kolom komentar media sosial ada akun yang menghina agama tertentu, tindakan pelajar yang mencerminkan harmoni beragama adalah ....", "pilihan": { "A": "tidak ikut membalas dengan hinaan, melaporkan konten (report), dan menjaga kesejukan", "B": "membalas menghina agama akun tersebut", "C": "menyebarkan tangkapan layar ke semua grup agar warga marah", "D": "mengajak teman membuat akun palsu untuk merundung" }, "kunci": "A", "pembahasan": "Membalas kebencian dengan kebencian memperluas konflik; laporkan secara bijak dan jaga kedamaian.", "level": "sulit" },
+    { "id": "pai-8-1-pg18", "indikator": "Membedakan toleransi dan sinkretisme (HOTS)", "soal": "Mengikuti ritual peribadatan agama lain secara bergantian dengan alasan agar dianggap paling toleran tidak dibenarkan dalam Islam karena ....", "pilihan": { "A": "toleransi melarang berteman dengan pemeluk agama lain", "B": "toleransi tidak boleh mencampuradukkan urusan akidah dan ibadah khusus", "C": "umat Islam dilarang bekerja sama dalam bakti sosial", "D": "semua bentuk kerja bakti hukumnya haram" }, "kunci": "B", "pembahasan": "Mencampuradukkan akidah/ibadah (sinkretisme) bertentangan dengan Q.S. al-Kafirun/109:1–6.", "level": "sulit" },
+    { "id": "pai-8-1-pg19", "indikator": "Meneladani ta'awun lintas agama (HOTS)", "soal": "Ketika banjir menggenangi jalan di Porong, warga muslim dan nonmuslim bersama-sama mendirikan dapur umum. Kegiatan ini merupakan wujud nyata ....", "pilihan": { "A": "ta'assub dan egoisme", "B": "pencampuradukan akidah", "C": "ukhuwah wathaniyah dan ta'awun dalam kebaikan", "D": "persaingan antarwarga" }, "kunci": "C", "pembahasan": "Ta'awun (tolong-menolong) saat bencana adalah ibadah sosial yang mempererat persaudaraan sebangsa.", "level": "sulit" },
+    { "id": "pai-8-1-pg20", "indikator": "Menganalisis makna keberagaman", "soal": "Pernyataan yang paling tepat mengenai hubungan antara keimanan yang kuat dan sikap toleran adalah ....", "pilihan": { "A": "semakin kuat iman seseorang, semakin keras ia memusuhi yang berbeda", "B": "orang toleran pasti lemah imannya", "C": "keimanan tidak ada hubungannya dengan akhlak bertetangga", "D": "orang yang mantap imannya justru mampu bersikap tenang, adil, dan santun kepada sesama" }, "kunci": "D", "pembahasan": "Iman yang matang melahirkan akhlak rahmatan lil 'alamin: tegas pada prinsip diri, lembut pada sesama.", "level": "sulit" }
+  ],
+  "uraian": [
+    { "id": "pai-8-1-u1", "indikator": "Menuliskan pengertian tasamuh", "soal": "Tuliskan kembali pengertian toleransi (tasamuh) dalam Islam!", "skor": 12, "tulisKembali": true, "jumlahGaris": 3, "kunci": "Tasamuh adalah sikap saling menghormati, lapang dada, dan memberi kebebasan kepada orang lain untuk menjalankan keyakinan/pendapatnya selama tidak melanggar hak orang lain, tanpa mencampuradukkan akidah dan ibadah.", "pedoman": "Memuat menghargai perbedaan + tanpa campur aduk akidah (12)." },
+    { "id": "pai-8-1-u2", "indikator": "Menuliskan isi Q.S. al-Kafirun:6", "soal": "Tuliskan kembali bunyi latin dan arti Q.S. al-Kafirun/109 ayat 6!", "skor": 10, "tulisKembali": true, "jumlahGaris": 3, "kunci": "Latin: 'Lakum dinukum waliya din.' Artinya: 'Untukmu agamamu, dan untukku agamaku.'", "pedoman": "Latin (5) + arti (5)." },
+    { "id": "pai-8-1-u3", "indikator": "Menjelaskan kandungan Q.S. al-Hujurat:13", "soal": "Tuliskan kembali dua pesan pokok dalam Q.S. al-Hujurat/49:13!", "skor": 10, "tulisKembali": true, "jumlahGaris": 3, "kunci": "1. Manusia diciptakan bersuku-suku dan berbangsa-bangsa agar saling mengenal (lita'arafu). 2. Ukuran kemuliaan di sisi Allah adalah ketakwaan, bukan suku atau harta.", "pedoman": "Masing-masing 5 poin." },
+    { "id": "pai-8-1-u4", "indikator": "Menyebutkan Tri Ukhuwah", "soal": "Tuliskan kembali tiga jenis ukhuwah (persaudaraan) beserta artinya!", "skor": 12, "tulisKembali": true, "jumlahGaris": 4, "kunci": "1. Ukhuwah Islamiyah: persaudaraan sesama umat Islam. 2. Ukhuwah Wathaniyah: persaudaraan sebangsa setanah air. 3. Ukhuwah Basyariyah: persaudaraan sesama manusia.", "pedoman": "Masing-masing 4 poin." },
+    { "id": "pai-8-1-u5", "indikator": "Menjelaskan batasan toleransi", "soal": "Tuliskan kembali batasan toleransi dalam ajaran Islam (bidang muamalah vs bidang akidah/ibadah)!", "skor": 10, "tulisKembali": true, "jumlahGaris": 3, "kunci": "Dalam bidang sosial/muamalah (bertetangga, ekonomi, gotong royong) sangat dianjurkan bekerja sama. Dalam bidang akidah dan ibadah ritual khusus, tidak boleh mencampuradukkan ajaran agama.", "pedoman": "Muamalah (5) + akidah/ibadah (5)." },
+    { "id": "pai-8-1-u6", "indikator": "Menyebutkan arti sunnatullah & ta'assub", "soal": "Tuliskan kembali arti istilah sunnatullah dan ta'assub!", "skor": 8, "tulisKembali": true, "jumlahGaris": 2, "kunci": "Sunnatullah = ketetapan/hukum Allah yang berlaku di alam. Ta'assub = fanatisme sempit yang merasa paling benar sendiri.", "pedoman": "Masing-masing 4 poin." },
+    { "id": "pai-8-1-u7", "indikator": "Memberi contoh toleransi intern", "soal": "Berikan 2 contoh nyata toleransi intern umat beragama Islam di lingkungan sekolah atau kampungmu!", "skor": 10, "tulisKembali": false, "jumlahGaris": 3, "kunci": "1. Menghormati perbedaan jumlah rakaat salat tarawih (8 atau 20). 2. Menghargai perbedaan bacaan doa qunut atau perbedaan organisasi Islam tanpa saling mengejek.", "pedoman": "Masing-masing 5 poin." },
+    { "id": "pai-8-1-u8", "indikator": "Memberi contoh toleransi antarumat", "soal": "Berikan 2 contoh nyata toleransi antarumat beragama yang sesuai dengan ajaran Islam!", "skor": 10, "tulisKembali": false, "jumlahGaris": 3, "kunci": "1. Gotong royong membersihkan lingkungan kampung bersama tetangga berbeda agama. 2. Menjenguk teman beda agama yang sakit atau membantu korban bencana bersama.", "pedoman": "Masing-masing 5 poin." },
+    { "id": "pai-8-1-u9", "indikator": "Menjelaskan bahaya ujaran kebencian", "soal": "Apa bahaya ujaran kebencian bernuansa SARA di media sosial bagi persatuan bangsa?", "skor": 9, "tulisKembali": false, "jumlahGaris": 3, "kunci": "Menimbulkan rasa saling curiga, menyakiti perasaan kelompok lain, memicu pertengkaran/konflik sosial, dan mengancam keutuhan NKRI.", "pedoman": "Menyebutkan minimal 3 dampak (9)." },
+    { "id": "pai-8-1-u10", "indikator": "Menjelaskan pelajaran Piagam Madinah", "soal": "Mengapa Piagam Madinah penting dijadikan inspirasi kehidupan beragama di Indonesia?", "skor": 9, "tulisKembali": false, "jumlahGaris": 3, "kunci": "Karena Piagam Madinah membuktikan bahwa masyarakat yang beragam agama dan suku dapat hidup damai, saling melindungi, dan bekerja sama dalam satu pemerintahan yang adil.", "pedoman": "Penjelasan tepat & runtut (9)." }
+  ],
+  "suaraPengantar": "Halo teman-teman! Pada Bab 8 PAI ini, kita belajar menjadi generasi toleran atau tasamuh, memahami batas toleransi yang benar, dan merawat harmoni intern maupun antarumat beragama."
+}

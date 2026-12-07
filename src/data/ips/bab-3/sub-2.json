@@ -1,0 +1,540 @@
+{
+  "id": "ips-3-2",
+  "mapel": "ips",
+  "mapelNama": "Ilmu Pengetahuan Sosial (IPS)",
+  "babNo": 3,
+  "babJudul": "Tema 3: Nasionalisme dan Jati Diri Bangsa",
+  "subBabNo": 2,
+  "subBabJudul": "Konflik Sosial, Integrasi Sosial, dan Pemerataan Pembangunan",
+  "verifikasi": false,
+  "modulPorong": "Modul pendamping Porong: belum tersedia (mengacu Buku Siswa IPS SMP Kelas VIII SIBI Kemendikbudristek 2021)",
+  "cp": [
+    "Menganalisis penyebab dan dampak konflik sosial serta merumuskan upaya pencegahan dan penyelesaian konflik secara damai.",
+    "Memahami proses integrasi sosial dan pentingnya pemerataan pembangunan untuk memperkuat persatuan bangsa Indonesia."
+  ],
+  "atp": [
+    "Mengidentifikasi faktor penyebab konflik sosial dan membedakan dampak positif maupun negatifnya.",
+    "Menjelaskan berbagai cara penanganan konflik (menghindar, memaksakan, menyesuaikan, tawar-menawar/kompromi, kolaborasi, mediasi, arbitrase).",
+    "Menjelaskan syarat, faktor pendorong, dan bentuk integrasi sosial serta strategi pemerataan pembangunan di Indonesia."
+  ],
+  "kataKunci": [
+    {
+      "istilah": "Konflik Sosial",
+      "arti": "Proses sosial ketika individu atau kelompok berusaha mencapai tujuan dengan menantang pihak lawan karena perbedaan kepentingan, nilai, atau pandangan.",
+      "contohKalimat": "Perbedaan pendapat dalam rapat OSIS harus diselesaikan dengan musyawarah agar tidak menjadi konflik sosial."
+    },
+    {
+      "istilah": "Mediasi",
+      "arti": "Penyelesaian konflik melalui pihak ketiga yang netral (mediator) yang hanya memberi saran, tanpa memaksa keputusan.",
+      "contohKalimat": "Guru BK bertindak sebagai mediator untuk mendamaikan dua siswa yang berselisih."
+    },
+    {
+      "istilah": "Arbitrase",
+      "arti": "Penyelesaian konflik melalui pihak ketiga yang berwenang mengambil keputusan yang mengikat kedua belah pihak.",
+      "contohKalimat": "Sengketa yang tidak selesai lewat musyawarah dapat dibawa ke lembaga arbitrase atau pengadilan."
+    },
+    {
+      "istilah": "Integrasi Sosial",
+      "arti": "Proses penyesuaian unsur-unsur yang berbeda dalam masyarakat sehingga menghasilkan pola kehidupan yang serasi dan harmonis.",
+      "contohKalimat": "Gotong royong warga pendatang dan warga asli di Kecamatan Porong memperkuat integrasi sosial."
+    },
+    {
+      "istilah": "Pemerataan Pembangunan",
+      "arti": "Upaya memastikan hasil pembangunan (pendidikan, kesehatan, infrastruktur, ekonomi) dinikmati secara adil oleh seluruh wilayah Indonesia.",
+      "contohKalimat": "Pembangunan jalan tol, sekolah, dan puskesmas membantu pemerataan pembangunan daerah."
+    }
+  ],
+  "pemantik": [
+    "Pernahkah kamu dan teman sekelompok berbeda pendapat saat mengerjakan tugas? Bagaimana cara kalian menyelesaikannya agar tetap akrab?",
+    "Apakah konflik selalu berdampak buruk, atau bisa juga memunculkan perbaikan jika dikelola dengan baik?",
+    "Mengapa pembangunan yang hanya terpusat di satu pulau bisa memicu kecemburuan sosial?"
+  ],
+  "pengertian": {
+    "istilah": "Konflik dan Integrasi Sosial",
+    "definisi": "Konflik sosial adalah pertentangan antarindividu atau antarkelompok akibat perbedaan kepentingan, nilai, budaya, atau perubahan sosial yang cepat. Integrasi sosial adalah proses penyatuan dan penyesuaian unsur-unsur masyarakat yang beragam menjadi satu kesatuan yang serasi dan harmonis.",
+    "contoh": [
+      "Penyelesaian sengketa batas lahan atau saluran irigasi antartetangga di desa Porong melalui musyawarah RT/RW (mediasi).",
+      "Kerukunan warga lintas suku dan agama saat kerja bakti lingkungan perumahan di Sidoarjo (integrasi sosial).",
+      "Program pemerataan pembangunan seperti bantuan KIP/BOS untuk siswa, BPJS Kesehatan, Dana Desa, dan infrastruktur transportasi."
+    ],
+    "penerapan": "Memahami cara mengelola konflik secara damai (kolaborasi, kompromi, mediasi) membantu siswa mencegah perundungan dan tawuran, serta membangun kelas dan masyarakat yang rukun dan inklusif.",
+    "kaitanKonsep": "Berhubungan erat dengan materi Wawasan Nusantara dan menjaga keutuhan NKRI pada Pendidikan Pancasila Bab 5."
+  },
+  "materi": [
+    {
+      "tipe": "subjudul",
+      "judul": "1. Faktor Penyebab dan Dampak Konflik Sosial"
+    },
+    {
+      "tipe": "daftar",
+      "judul": "Empat Faktor Utama Penyebab Konflik",
+      "items": [
+        "Perbedaan individu: perbedaan pendirian, perasaan, cara berpikir, dan temperamen antarorang.",
+        "Perbedaan latar belakang kebudayaan: adat istiadat dan pola kebiasaan yang berbeda jika tidak disertai sikap toleran.",
+        "Perbedaan kepentingan: persaingan ekonomi, politik, sumber daya, atau kekuasaan.",
+        "Perubahan nilai yang cepat: pergeseran kebiasaan akibat teknologi/modernisasi yang belum siap diterima semua kalangan."
+      ]
+    },
+    {
+      "tipe": "tabel",
+      "judul": "Dampak Negatif dan Positif Konflik Sosial",
+      "header": ["Dampak Negatif (Destruktif)", "Dampak Positif (Konstruktif — jika dikelola baik)"],
+      "rows": [
+        ["Retaknya hubungan antarindividu/kelompok.", "Memperkuat solidaritas di dalam kelompok."],
+        ["Kerusakan harta benda dan jatuhnya korban.", "Mendorong evaluasi dan perbaikan aturan/kebijakan."],
+        ["Munculnya trauma, dendam, dan perubahan kepribadian.", "Menumbuhkan kompromi dan saling memahami sudut pandang lain."]
+      ]
+    },
+    {
+      "tipe": "subjudul",
+      "judul": "2. Cara Menangani Konflik (Akomodasi)"
+    },
+    {
+      "tipe": "tabel",
+      "judul": "Bentuk-Bentuk Penyelesaian Konflik Damai",
+      "header": ["Cara", "Pengertian Singkat", "Contoh"],
+      "rows": [
+        ["Kompromi (Tawar-menawar)", "Kedua pihak saling mengurangi tuntutan agar tercapai kesepakatan.", "Membagi jadwal pemakaian lapangan futsal sekolah secara bergiliran."],
+        ["Kolaborasi", "Bekerja sama mencari solusi terbaik yang menguntungkan semua pihak (win-win).", "Menggabungkan ide dua kelompok untuk dekorasi kelas."],
+        ["Mediasi", "Dibantu pihak ketiga netral yang hanya memberi nasihat/menengahi.", "Wali kelas atau Pak RT memediasi dua pihak yang berselisih."],
+        ["Arbitrase", "Pihak ketiga berwenang memberi keputusan yang wajib dipatuhi.", "Wasit pertandingan olahraga atau lembaga pengadilan/arbitrase."],
+        ["Konsiliasi", "Mempertemukan keinginan pihak berselisih melalui lembaga tertentu.", "Forum mediasi serikat pekerja dan perusahaan di Disnaker."],
+        ["Ajudikasi", "Penyelesaian perkara secara resmi melalui jalur pengadilan.", "Sidang sengketa perdata di Pengadilan Negeri Sidoarjo."]
+      ]
+    },
+    {
+      "tipe": "subjudul",
+      "judul": "3. Integrasi Sosial dan Pemerataan Pembangunan"
+    },
+    {
+      "tipe": "daftar",
+      "judul": "Syarat Terjadinya Integrasi Sosial (William F. Ogburn & Meyer Nimkoff)",
+      "items": [
+        "Anggota masyarakat merasa berhasil saling mengisi kebutuhan satu sama lain.",
+        "Masyarakat berhasil menciptakan kesepakatan (konsensus) bersama mengenai nilai dan norma sosial.",
+        "Nilai dan norma tersebut berlaku cukup lama, konsisten, dan dijalankan secara bersama-sama."
+      ]
+    },
+    {
+      "tipe": "kotakFakta",
+      "judul": "Bentuk Integrasi Sosial & Pemerataan Pembangunan",
+      "isi": "Ada 3 bentuk integrasi sosial: (1) Integrasi normatif (karena norma/semboyan Bhinneka Tunggal Ika), (2) Integrasi fungsional (karena saling membutuhkan fungsi/profesi, misal petambak bandeng, pengolah petis, dan pedagang pasar), (3) Integrasi koersif (karena kekuasaan/aturan tegas aparat). Sementara pemerataan pembangunan dilakukan lewat lembaga keuangan, dana desa, pembangunan infrastruktur merata, akses pendidikan (BOS/KIP), dan layanan kesehatan (BPJS) agar tidak terjadi kesenjangan sosial."
+    }
+  ],
+  "hafalkan": [
+    "4 penyebab konflik: perbedaan individu, perbedaan kebudayaan, perbedaan kepentingan, dan perubahan nilai yang cepat.",
+    "Mediasi = pihak ketiga netral (hanya penasihat); Arbitrase = pihak ketiga punya wewenang memutus; Ajudikasi = lewat pengadilan.",
+    "3 bentuk integrasi sosial: Normatif (norma), Fungsional (saling butuh fungsi/profesi), Koersif (kekuasaan/aturan tegas).",
+    "Faktor yang mempercepat integrasi: homogenitas, ukuran kelompok kecil, mobilitas geografis rendah, dan komunikasi efektif."
+  ],
+  "tahukahKamu": "Pada peristiwa luapan lumpur di Sidoarjo sejak 2006, solidaritas warga Kecamatan Porong dan sekitarnya menjadi contoh nyata bagaimana komunikasi, empati, dan pemerataan bantuan sosial sangat penting untuk menjaga integrasi masyarakat!",
+  "rangkuman": [
+    "Konflik sosial muncul karena perbedaan individu, budaya, kepentingan, atau perubahan nilai yang cepat; konflik perlu dikelola agar tidak merusak.",
+    "Penyelesaian konflik damai meliputi kompromi, kolaborasi, mediasi, arbitrase, konsiliasi, dan ajudikasi.",
+    "Integrasi sosial dan pemerataan pembangunan merupakan kunci terciptanya keadilan, kesejahteraan, dan persatuan nasional."
+  ],
+  "sumber": [
+    {
+      "jenis": "buku",
+      "judul": "Ilmu Pengetahuan Sosial untuk SMP Kelas VIII",
+      "penulis": "Supardi, Mohammad Rizky Satria, Sari Oktafiana, dan M. Nursa'ban",
+      "penerbit": "Pusat Perbukuan, BSKAP, Kemendikbudristek",
+      "tahun": 2021,
+      "halaman": "178–204 (estimasi Tema 3 bagian B–C)",
+      "url": "https://buku.kemdikbud.go.id"
+    },
+    {
+      "jenis": "modul-lokal",
+      "judul": "Modul Pendamping Siswa IPS Kelas VIII Kecamatan Porong",
+      "penerbit": "MGMP Kecamatan Porong, Kabupaten Sidoarjo",
+      "tahun": "-",
+      "halaman": "Belum tersedia (perlu verifikasi guru)"
+    }
+  ],
+  "gambar": [],
+  "pilgan": [
+    {
+      "id": "ips-3-2-pg01",
+      "indikator": "Mengidentifikasi faktor penyebab konflik",
+      "soal": "Berikut ini yang merupakan faktor penyebab terjadinya konflik sosial adalah ....",
+      "pilihan": {
+        "A": "perbedaan kepentingan, budaya, individu, dan perubahan nilai yang cepat",
+        "B": "kesamaan tujuan dan sikap saling toleransi",
+        "C": "komunikasi yang lancar dan terbuka antarwarga",
+        "D": "pemerataan fasilitas pendidikan dan kesehatan"
+      },
+      "kunci": "A",
+      "pembahasan": "Konflik dipicu oleh perbedaan individu, latar belakang budaya, kepentingan, dan perubahan sosial yang cepat.",
+      "level": "mudah"
+    },
+    {
+      "id": "ips-3-2-pg02",
+      "indikator": "Membedakan mediasi dengan arbitrase",
+      "soal": "Guru BK membantu mendamaikan dua siswa yang berselisih dengan cara mendengarkan kedua pihak dan memberi saran tanpa memaksa keputusan. Cara ini disebut ....",
+      "pilihan": {
+        "A": "ajudikasi",
+        "B": "mediasi",
+        "C": "koersi",
+        "D": "eliminasi"
+      },
+      "kunci": "B",
+      "pembahasan": "Mediasi melibatkan pihak ketiga netral (mediator) yang hanya memberi saran/menengahi, bukan memutus secara memaksa.",
+      "level": "mudah"
+    },
+    {
+      "id": "ips-3-2-pg03",
+      "indikator": "Mengidentifikasi arbitrase",
+      "soal": "Dalam pertandingan sepak bola antarkelas, terjadi perdebatan pelanggaran dan wasit mengambil keputusan tegas yang wajib dipatuhi kedua tim. Hal ini merupakan contoh ....",
+      "pilihan": {
+        "A": "mediasi",
+        "B": "kompromi",
+        "C": "arbitrase",
+        "D": "menghindar"
+      },
+      "kunci": "C",
+      "pembahasan": "Arbitrase melibatkan pihak ketiga yang berwenang memberikan keputusan yang mengikat kedua belah pihak.",
+      "level": "sedang"
+    },
+    {
+      "id": "ips-3-2-pg04",
+      "indikator": "Mengidentifikasi ajudikasi",
+      "soal": "Penyelesaian sengketa secara resmi melalui jalur pengadilan (seperti Pengadilan Negeri Sidoarjo) disebut ....",
+      "pilihan": {
+        "A": "toleransi",
+        "B": "konsiliasi",
+        "C": "kolaborasi",
+        "D": "ajudikasi"
+      },
+      "kunci": "D",
+      "pembahasan": "Ajudikasi adalah penyelesaian konflik melalui proses hukum resmi di pengadilan.",
+      "level": "mudah"
+    },
+    {
+      "id": "ips-3-2-pg05",
+      "indikator": "Mengidentifikasi kompromi",
+      "soal": "Dua kelas sama-sama ingin memakai lapangan basket pada jam istirahat. Akhirnya keduanya sepakat berbagi waktu: 10 menit pertama kelas VIII-A, 10 menit berikutnya VIII-B. Cara ini disebut ....",
+      "pilihan": {
+        "A": "memaksakan kehendak",
+        "B": "kompromi (tawar-menawar)",
+        "C": "koersi",
+        "D": "disintegrasi"
+      },
+      "kunci": "B",
+      "pembahasan": "Kompromi terjadi ketika pihak-pihak yang berselisih saling mengurangi tuntutan untuk mencapai kesepakatan.",
+      "level": "mudah"
+    },
+    {
+      "id": "ips-3-2-pg06",
+      "indikator": "Mengidentifikasi dampak positif konflik",
+      "soal": "Salah satu dampak POSITIF konflik jika dikelola secara sehat dan demokratis adalah ....",
+      "pilihan": {
+        "A": "mendorong perbaikan aturan dan mempererat solidaritas kelompok",
+        "B": "menimbulkan kerusakan fasilitas umum",
+        "C": "menumbuhkan rasa dendam berkepanjangan",
+        "D": "memutus tali persaudaraan antartetangga"
+      },
+      "kunci": "A",
+      "pembahasan": "Konflik yang dikelola baik dapat membuka dialog, memperbaiki kebijakan, dan memperkuat solidaritas.",
+      "level": "sedang"
+    },
+    {
+      "id": "ips-3-2-pg07",
+      "indikator": "Memahami pengertian integrasi sosial",
+      "soal": "Proses penyesuaian unsur-unsur yang berbeda dalam masyarakat sehingga tercipta pola kehidupan yang serasi dan harmonis disebut ....",
+      "pilihan": {
+        "A": "konflik sosial",
+        "B": "mobilitas sosial",
+        "C": "stratifikasi sosial",
+        "D": "integrasi sosial"
+      },
+      "kunci": "D",
+      "pembahasan": "Integrasi sosial adalah proses penyatuan berbagai unsur berbeda menjadi kesatuan yang harmonis.",
+      "level": "mudah"
+    },
+    {
+      "id": "ips-3-2-pg08",
+      "indikator": "Mengidentifikasi integrasi fungsional",
+      "soal": "Petambak bandeng, pengolah kerupuk udang, pengrajin kemasan, dan pedagang di Pasar Porong saling membutuhkan dalam kegiatan ekonomi. Hal ini mewujudkan ....",
+      "pilihan": {
+        "A": "integrasi koersif",
+        "B": "integrasi normatif",
+        "C": "integrasi fungsional",
+        "D": "disintegrasi sosial"
+      },
+      "kunci": "C",
+      "pembahasan": "Integrasi fungsional terbentuk karena adanya fungsi-fungsi berbeda dalam masyarakat yang saling bergantung dan melengkapi.",
+      "level": "sedang"
+    },
+    {
+      "id": "ips-3-2-pg09",
+      "indikator": "Mengidentifikasi integrasi normatif",
+      "soal": "Persatuan bangsa Indonesia yang diikat oleh semboyan 'Bhinneka Tunggal Ika' dan nilai-nilai Pancasila merupakan contoh ....",
+      "pilihan": {
+        "A": "integrasi koersif",
+        "B": "integrasi fungsional",
+        "C": "integrasi normatif",
+        "D": "konflik horizontal"
+      },
+      "kunci": "C",
+      "pembahasan": "Integrasi normatif terjadi akibat adanya norma, nilai, atau semboyan yang disepakati bersama.",
+      "level": "sedang"
+    },
+    {
+      "id": "ips-3-2-pg10",
+      "indikator": "Mengidentifikasi integrasi koersif",
+      "soal": "Penertiban kericuhan demonstrasi oleh aparat keamanan agar situasi kembali terkendali termasuk bentuk ....",
+      "pilihan": {
+        "A": "integrasi fungsional",
+        "B": "integrasi normatif",
+        "C": "akulturasi",
+        "D": "integrasi koersif"
+      },
+      "kunci": "D",
+      "pembahasan": "Integrasi koersif terbentuk berdasarkan kekuasaan atau kewenangan tegas yang dimiliki penguasa/aparat.",
+      "level": "sedang"
+    },
+    {
+      "id": "ips-3-2-pg11",
+      "indikator": "Mengidentifikasi syarat integrasi sosial",
+      "soal": "Salah satu syarat tercapainya integrasi sosial menurut William F. Ogburn dan Meyer Nimkoff adalah ....",
+      "pilihan": {
+        "A": "anggota masyarakat berhasil saling mengisi kebutuhan satu sama lain",
+        "B": "seluruh warga harus memiliki pekerjaan yang persis sama",
+        "C": "menghapus semua tradisi daerah yang berbeda",
+        "D": "membatasi komunikasi antarwarga berbeda kampung"
+      },
+      "kunci": "A",
+      "pembahasan": "Syarat integrasi: saling mengisi kebutuhan, adanya konsensus nilai/norma, dan norma dijalankan konsisten cukup lama.",
+      "level": "sedang"
+    },
+    {
+      "id": "ips-3-2-pg12",
+      "indikator": "Menentukan faktor penghambat integrasi sosial",
+      "soal": "Sikap yang dapat MENGHAMBAT terwujudnya integrasi sosial di lingkungan sekolah adalah ....",
+      "pilihan": {
+        "A": "terbuka berteman dengan siapa saja",
+        "B": "sikap intoleran, etnosentrisme, dan suka menyebar gosip",
+        "C": "bekerja sama saat kerja bakti sekolah",
+        "D": "menghormati teman yang sedang beribadah"
+      },
+      "kunci": "B",
+      "pembahasan": "Intoleransi, etnosentrisme, dan prasangka/gosip memperlebar jarak sosial dan menghambat integrasi.",
+      "level": "mudah"
+    },
+    {
+      "id": "ips-3-2-pg13",
+      "indikator": "Memahami perbedaan asimilasi dan akulturasi",
+      "soal": "Berbaurnya dua kebudayaan hingga melahirkan budaya baru dan perlahan menghilangkan sifat khas budaya asli disebut ....",
+      "pilihan": {
+        "A": "akulturasi",
+        "B": "mediasi",
+        "C": "konsiliasi",
+        "D": "asimilasi"
+      },
+      "kunci": "D",
+      "pembahasan": "Akulturasi mempertahankan ciri asli, sedangkan asimilasi melebur hingga ciri khas budaya asli perlahan hilang.",
+      "level": "sulit"
+    },
+    {
+      "id": "ips-3-2-pg14",
+      "indikator": "Mengidentifikasi faktor kecepatan integrasi",
+      "soal": "Komunikasi yang lancar dan efektif di dalam suatu desa membuat proses integrasi sosial berjalan ....",
+      "pilihan": {
+        "A": "semakin lambat dan terhenti",
+        "B": "tidak mungkin terjadi",
+        "C": "semakin cepat dan mudah",
+        "D": "penuh kecurigaan"
+      },
+      "kunci": "C",
+      "pembahasan": "Efektivitas komunikasi memudahkan warga saling memahami dan menyepakati norma bersama sehingga integrasi lebih cepat.",
+      "level": "mudah"
+    },
+    {
+      "id": "ips-3-2-pg15",
+      "indikator": "Mengidentifikasi contoh program pemerataan pendidikan",
+      "soal": "Program pemerintah yang bertujuan membantu pemerataan akses pendidikan bagi siswa dari keluarga kurang mampu adalah ....",
+      "pilihan": {
+        "A": "pajak barang mewah",
+        "B": "Kartu Indonesia Pintar (KIP) / Program Indonesia Pintar (PIP) dan dana BOS",
+        "C": "kenaikan tarif ekspor",
+        "D": "penutupan sekolah di desa"
+      },
+      "kunci": "B",
+      "pembahasan": "KIP/PIP dan dana BOS membantu anak-anak di seluruh Indonesia tetap dapat bersekolah tanpa terkendala biaya.",
+      "level": "mudah"
+    },
+    {
+      "id": "ips-3-2-pg16",
+      "indikator": "Mengidentifikasi tujuan Dana Desa",
+      "soal": "Penyaluran Dana Desa oleh pemerintah pusat kepada desa-desa termasuk di Kecamatan Porong bertujuan utama untuk ....",
+      "pilihan": {
+        "A": "mempercepat pembangunan infrastruktur desa dan pemberdayaan ekonomi masyarakat",
+        "B": "membangun gedung pencakar langit di luar negeri",
+        "C": "menghentikan kegiatan UMKM lokal",
+        "D": "memindahkan seluruh penduduk desa ke kota besar"
+      },
+      "kunci": "A",
+      "pembahasan": "Dana Desa difokuskan pada pembangunan sarana dasar desa, pelayanan publik, dan pemberdayaan ekonomi warga.",
+      "level": "mudah"
+    },
+    {
+      "id": "ips-3-2-pg17",
+      "indikator": "Mengidentifikasi konflik akibat perubahan nilai cepat",
+      "soal": "Perbedaan pandangan antara orang tua dan remaja tentang batas waktu penggunaan gawai/media sosial mencerminkan konflik akibat ....",
+      "pilihan": {
+        "A": "perubahan nilai dan teknologi yang cepat",
+        "B": "perbedaan batas wilayah negara",
+        "C": "persaingan perdagangan internasional",
+        "D": "perbedaan iklim daerah"
+      },
+      "kunci": "A",
+      "pembahasan": "Perkembangan teknologi digital yang sangat cepat sering menimbulkan kesenjangan kebiasaan antargenerasi.",
+      "level": "sedang"
+    },
+    {
+      "id": "ips-3-2-pg18",
+      "indikator": "Memahami strategi penyelesaian kolaborasi",
+      "soal": "Keunggulan utama penanganan konflik dengan cara kolaborasi dibanding memaksakan kehendak adalah ....",
+      "pilihan": {
+        "A": "hanya satu pihak yang merasa menang",
+        "B": "menghasilkan solusi terbaik yang memuaskan semua pihak (win-win solution)",
+        "C": "masalah dibiarkan tanpa penyelesaian",
+        "D": "memperbesar permusuhan di masa depan"
+      },
+      "kunci": "B",
+      "pembahasan": "Kolaborasi menggabungkan kepentingan semua pihak untuk mencari solusi kreatif yang saling menguntungkan.",
+      "level": "sedang"
+    },
+    {
+      "id": "ips-3-2-pg19",
+      "indikator": "Menganalisis dampak ketimpangan pembangunan",
+      "soal": "Jika pembangunan hanya terpusat di kota-kota besar dan mengabaikan daerah pedesaan/perbatasan, dampak sosial yang rawan muncul adalah ....",
+      "pilihan": {
+        "A": "meningkatnya kesejahteraan secara merata",
+        "B": "berkurangnya angka urbanisasi",
+        "C": "kesenjangan ekonomi, kecemburuan sosial, dan urbanisasi berlebih",
+        "D": "hilangnya seluruh konflik sosial"
+      },
+      "kunci": "C",
+      "pembahasan": "Ketimpangan memicu kecemburuan sosial dan arus perpindahan penduduk besar-besaran ke kota (urbanisasi).",
+      "level": "sulit"
+    },
+    {
+      "id": "ips-3-2-pg20",
+      "indikator": "Memahami peran pajak dalam pemerataan",
+      "soal": "Salah satu cara negara melakukan redistribusi (pemerataan) pendapatan dari kelompok mampu ke kelompok membutuhkan adalah melalui ....",
+      "pilihan": {
+        "A": "menghapus seluruh subsidi pendidikan",
+        "B": "menolak kerja sama dengan koperasi",
+        "C": "membiarkan monopoli harga kebutuhan pokok",
+        "D": "pajak progresif dan penyaluran bantuan sosial/subsidi tepat sasaran"
+      },
+      "kunci": "D",
+      "pembahasan": "Pajak (fungsi distribusi) digunakan untuk membiayai fasilitas umum, subsidi, BOS/KIP, dan jaminan kesehatan.",
+      "level": "sulit"
+    }
+  ],
+  "uraian": [
+    {
+      "id": "ips-3-2-u01",
+      "indikator": "Menjelaskan pengertian konflik sosial dan integrasi sosial",
+      "soal": "Tulis kembali dengan kata-katamu sendiri perbedaan antara konflik sosial dan integrasi sosial!",
+      "skor": 10,
+      "tulisKembali": true,
+      "jumlahGaris": 5,
+      "kunci": "Konflik sosial adalah pertentangan antarindividu/kelompok karena perbedaan kepentingan, nilai, atau budaya. Integrasi sosial adalah proses penyesuaian dan penyatuan unsur-unsur berbeda menjadi kehidupan masyarakat yang serasi dan harmonis.",
+      "pedoman": "Skor 5 per definisi yang jelas."
+    },
+    {
+      "id": "ips-3-2-u02",
+      "indikator": "Menyebutkan 4 faktor penyebab konflik",
+      "soal": "Tulis kembali 4 faktor penyebab terjadinya konflik sosial dalam masyarakat!",
+      "skor": 8,
+      "tulisKembali": true,
+      "jumlahGaris": 4,
+      "kunci": "1) Perbedaan individu, 2) Perbedaan latar belakang kebudayaan, 3) Perbedaan kepentingan, 4) Perubahan nilai/sosial yang cepat.",
+      "pedoman": "Skor 2 per faktor."
+    },
+    {
+      "id": "ips-3-2-u03",
+      "indikator": "Membedakan dampak positif dan negatif konflik",
+      "soal": "Tulis kembali masing-masing 2 contoh dampak negatif dan 2 contoh dampak positif dari konflik sosial!",
+      "skor": 10,
+      "tulisKembali": true,
+      "jumlahGaris": 5,
+      "kunci": "Negatif: retaknya hubungan sosial, kerusakan harta benda/korban jiwa, trauma. Positif: memperkuat solidaritas internal, mendorong perbaikan aturan/kebijakan, memunculkan kompromi baru.",
+      "pedoman": "Skor 2,5 per contoh yang tepat."
+    },
+    {
+      "id": "ips-3-2-u04",
+      "indikator": "Membedakan mediasi, arbitrase, dan ajudikasi",
+      "soal": "Tulis kembali perbedaan antara mediasi, arbitrase, dan ajudikasi dalam penyelesaian konflik!",
+      "skor": 12,
+      "tulisKembali": true,
+      "jumlahGaris": 6,
+      "kunci": "Mediasi: pihak ketiga netral hanya memberi saran/menengahi. Arbitrase: pihak ketiga punya wewenang memberi keputusan yang mengikat. Ajudikasi: penyelesaian sengketa resmi melalui jalur pengadilan.",
+      "pedoman": "Skor 4 per istilah yang tepat."
+    },
+    {
+      "id": "ips-3-2-u05",
+      "indikator": "Menyebutkan 3 syarat integrasi sosial",
+      "soal": "Tulis kembali 3 syarat terjadinya integrasi sosial menurut William F. Ogburn dan Meyer Nimkoff!",
+      "skor": 10,
+      "tulisKembali": true,
+      "jumlahGaris": 5,
+      "kunci": "1) Warga merasa berhasil saling mengisi kebutuhan. 2) Tercipta kesepakatan (konsensus) tentang nilai dan norma sosial. 3) Nilai dan norma berlaku cukup lama dan dijalankan konsisten.",
+      "pedoman": "Skor 10 jika 3 syarat lengkap."
+    },
+    {
+      "id": "ips-3-2-u06",
+      "indikator": "Menjelaskan 3 bentuk integrasi sosial",
+      "soal": "Tulis kembali 3 bentuk integrasi sosial (normatif, fungsional, koersif) beserta masing-masing 1 contohnya!",
+      "skor": 12,
+      "tulisKembali": true,
+      "jumlahGaris": 6,
+      "kunci": "Normatif: persatuan karena norma/semboyan Bhinneka Tunggal Ika. Fungsional: saling butuh profesi (petambak, pengolah, pedagang di Sidoarjo). Koersif: ketertiban karena aturan tegas/aparat keamanan.",
+      "pedoman": "Skor 4 per bentuk + contoh."
+    },
+    {
+      "id": "ips-3-2-u07",
+      "indikator": "Menyebutkan 4 faktor kecepatan integrasi",
+      "soal": "Tulis kembali 4 faktor yang memengaruhi cepat atau lambatnya integrasi sosial!",
+      "skor": 8,
+      "tulisKembali": true,
+      "jumlahGaris": 4,
+      "kunci": "1) Homogenitas kelompok, 2) Besar kecilnya kelompok, 3) Mobilitas geografis (perpindahan penduduk), 4) Efektivitas komunikasi.",
+      "pedoman": "Skor 2 per faktor."
+    },
+    {
+      "id": "ips-3-2-u08",
+      "indikator": "Menganalisis contoh kasus konflik di kelas",
+      "soal": "Dua anggota kelompokmu bertengkar karena berbeda pilihan desain poster presentasi IPS. Jika kamu ketua kelompok, cara penanganan konflik apa yang akan kamu pilih (kompromi atau kolaborasi)? Jelaskan langkahmu!",
+      "skor": 10,
+      "tulisKembali": false,
+      "jumlahGaris": 5,
+      "kunci": "Kolaborasi (win-win) atau kompromi: dengarkan ide keduanya dengan tenang, ambil kelebihan dari masing-masing desain lalu gabungkan menjadi satu poster yang disepakati bersama.",
+      "pedoman": "Skor 4 pilihan tepat, skor 6 langkah musyawarah logis."
+    },
+    {
+      "id": "ips-3-2-u09",
+      "indikator": "Menyebutkan upaya pemerataan pembangunan",
+      "soal": "Sebutkan 3 program nyata pemerintah dalam mewujudkan pemerataan pembangunan dan keadilan sosial di Indonesia!",
+      "skor": 10,
+      "tulisKembali": false,
+      "jumlahGaris": 4,
+      "kunci": "1) Program pendidikan (BOS, KIP/PIP), 2) Jaminan kesehatan (BPJS/KIS), 3) Dana Desa, 4) Pembangunan infrastruktur merata (jalan, listrik, internet di daerah 3T), 5) Kredit Usaha Rakyat (KUR) untuk UMKM.",
+      "pedoman": "Skor 10 jika 3 program benar."
+    },
+    {
+      "id": "ips-3-2-u10",
+      "indikator": "Menghubungkan pemerataan pembangunan dengan persatuan",
+      "soal": "Jelaskan mengapa pemerataan pembangunan ekonomi dan pendidikan antarwilayah dapat mencegah terjadinya konflik sosial di Indonesia!",
+      "skor": 10,
+      "tulisKembali": false,
+      "jumlahGaris": 5,
+      "kunci": "Karena pemerataan mengurangi kesenjangan dan kecemburuan sosial, meningkatkan kesejahteraan serta akses peluang yang adil, sehingga seluruh daerah merasa dihargai sebagai bagian dari NKRI.",
+      "pedoman": "Skor 10 jika alur sebab-akibat jelas dan runtut."
+    }
+  ],
+  "suaraPengantar": "Halo! Di sub bab kedua Tema 3 IPS ini, kita akan belajar memahami konflik sosial, cara menyelesaikannya secara damai, membangun integrasi sosial, dan pentingnya pemerataan pembangunan!"
+}

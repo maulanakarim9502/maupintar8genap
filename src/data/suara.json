@@ -1,0 +1,230 @@
+{
+  "namaPemandu": "MauPintar",
+  "karakterSuara": {
+    "deskripsi": "Suara anak laki-laki usia sekitar 10 tahun yang ekspresif, ceria, antusias, namun tetap tenang dan jelas saat membacakan materi kelas 8 SMP.",
+    "modelTTS": "gemini-3.8-flash-lite-tts",
+    "voiceName": "Puck",
+    "stylePrompt": "Bacakan dalam Bahasa Indonesia dengan suara anak laki-laki sekitar 10 tahun, ekspresif, ceria, nada naik-turun alami, jeda wajar sebelum kata kunci, tempo sedang dan jelas."
+  },
+  "sambutan": [
+    {
+      "id": "sambutan-1",
+      "emosi": "ceria",
+      "jedaMs": 350,
+      "teks": "Halo, teman-teman kelas delapan di Porong dan Sidoarjo! Aku MauPintar, pemandu belajarmu di Dunia Belajar Kotak.",
+      "audioFile": "/audio/umum/sambutan-1.wav"
+    },
+    {
+      "id": "sambutan-2",
+      "emosi": "semangat",
+      "jedaMs": 300,
+      "teks": "Wah, siap menjelajah dua belas dunia mata pelajaran semester genap? Pilih tombol Mulai Belajar untuk memilih mapel, atau dengarkan dulu Cara Belajar supaya hafalanmu makin mantap!",
+      "audioFile": "/audio/umum/sambutan-2.wav"
+    }
+  ],
+  "caraBelajar": [
+    {
+      "id": "cara-1",
+      "emosi": "tenang",
+      "jedaMs": 300,
+      "teks": "Ini dia enam langkah belajar jitu ala MauPintar. Langkah pertama: baca materi pelan-pelan dan dengarkan penjelasannya dengan saksama.",
+      "audioFile": "/audio/umum/cara-1.wav"
+    },
+    {
+      "id": "cara-2",
+      "emosi": "tenang",
+      "jedaMs": 300,
+      "teks": "Langkah kedua: hafalkan poin-poin inti di kotak Hafalkan sedikit demi sedikit. Jangan terburu-buru, pahami dulu artinya.",
+      "audioFile": "/audio/umum/cara-2.wav"
+    },
+    {
+      "id": "cara-3",
+      "emosi": "penasaran",
+      "jedaMs": 300,
+      "teks": "Langkah ketiga: tutup materinya, lalu tulis ulang dengan kata-katamu sendiri pada soal uraian! Kamu bisa mencetak Paket Belajar Hafalan kalau lebih suka menulis di kertas.",
+      "audioFile": "/audio/umum/cara-3.wav"
+    },
+    {
+      "id": "cara-4",
+      "emosi": "tenang",
+      "jedaMs": 250,
+      "teks": "Langkah keempat: cocokkan tulisanmu dengan materi, lalu perbaiki bagian yang masih lupa.",
+      "audioFile": "/audio/umum/cara-4.wav"
+    },
+    {
+      "id": "cara-5",
+      "emosi": "tegas",
+      "jedaMs": 300,
+      "teks": "Langkah kelima: kerjakan dua puluh soal pilihan ganda dalam Mode Ujian Aman dengan jujur, tanpa bantuan AI atau membuka buku.",
+      "audioFile": "/audio/umum/cara-5.wav"
+    },
+    {
+      "id": "cara-6",
+      "emosi": "semangat",
+      "jedaMs": 250,
+      "teks": "Langkah keenam: ulangi sampai kamu percaya diri meraih tiga bintang. Semangat, pasti bisa!",
+      "audioFile": "/audio/umum/cara-6.wav"
+    }
+  ],
+  "layar": {
+    "home": [
+      {
+        "id": "layar-home",
+        "emosi": "ceria",
+        "teks": "Selamat datang di layar utama! Kamu bisa langsung Mulai Belajar, melihat progres di Dunia Saya, atau mencetak Paket Belajar Hafalan A4.",
+        "audioFile": "/audio/layar/home.wav"
+      }
+    ],
+    "mapel": [
+      {
+        "id": "layar-mapel",
+        "emosi": "penasaran",
+        "teks": "Pilih dunia mata pelajaran yang ingin kamu pelajari hari ini! Perhatikan bar XP untuk melihat seberapa jauh progresmu.",
+        "audioFile": "/audio/layar/mapel.wav"
+      }
+    ],
+    "bab": [
+      {
+        "id": "layar-bab",
+        "emosi": "ceria",
+        "teks": "Ini peta bab semester genap. Pilih satu bab untuk membuka materi lengkap, soal uraian, dan ujian pilihan ganda.",
+        "audioFile": "/audio/layar/bab.wav"
+      }
+    ],
+    "materi": [
+      {
+        "id": "layar-materi",
+        "emosi": "tenang",
+        "teks": "Gunakan tab di atas untuk berpindah antara Materi, Latihan Pilihan Ganda, Soal Uraian, dan Cetak. Tekan tombol Bacakan Materi bila ingin aku menemani membaca.",
+        "audioFile": "/audio/layar/materi.wav"
+      }
+    ],
+    "progres": [
+      {
+        "id": "layar-progres",
+        "emosi": "semangat",
+        "teks": "Wah, lihat koleksi bintang dan XP belajarmu di sini! Terus tambah bintang dengan menyelesaikan ujian secara jujur.",
+        "audioFile": "/audio/layar/progres.wav"
+      }
+    ],
+    "cetak": [
+      {
+        "id": "layar-cetak",
+        "emosi": "tenang",
+        "teks": "Di Pusat Cetak ini, semua dokumen otomatis rapi berukuran kertas A4 dengan huruf Times New Roman sebelas poin, hemat tinta dan siap ditulis tangan.",
+        "audioFile": "/audio/layar/cetak.wav"
+      }
+    ]
+  },
+  "ujian": {
+    "aturan": [
+      {
+        "id": "ujian-aturan-1",
+        "emosi": "tegas",
+        "teks": "Perhatian sebelum mulai ujian! Ujian ini berjalan dalam Mode Ujian Aman dengan layar penuh. Selama ujian, aku tidak akan membacakan soal atau pilihan jawaban agar tetap adil.",
+        "audioFile": "/audio/ujian/aturan-1.wav"
+      },
+      {
+        "id": "ujian-aturan-2",
+        "emosi": "lembut",
+        "teks": "Jangan keluar dari layar penuh, jangan pindah tab, dan jangan menyalin teks, ya. Kerjakan dengan jujur sesuai hafalanmu. Kalau sudah siap, isi namamu lalu tekan Saya Siap!",
+        "audioFile": "/audio/ujian/aturan-2.wav"
+      }
+    ],
+    "pelanggaran1": [
+      {
+        "id": "ujian-pelanggaran-1",
+        "emosi": "lembut",
+        "teks": "Hei, pelanggaran pertama tercatat. Ayo kembali ke layar penuh dan fokus ke ujianmu, ya!",
+        "audioFile": "/audio/ujian/pelanggaran-1.wav"
+      }
+    ],
+    "pelanggaran2": [
+      {
+        "id": "ujian-pelanggaran-2",
+        "emosi": "tegas",
+        "teks": "Peringatan terakhir! Jika terjadi satu pelanggaran lagi, ujian akan otomatis dikunci dan dikumpulkan.",
+        "audioFile": "/audio/ujian/pelanggaran-2.wav"
+      }
+    ],
+    "terkunci": [
+      {
+        "id": "ujian-terkunci",
+        "emosi": "lembut",
+        "teks": "Ujian dihentikan otomatis karena melewati batas pelanggaran. Hubungi gurumu jika ini terjadi tidak sengaja, ya.",
+        "audioFile": "/audio/ujian/terkunci.wav"
+      }
+    ],
+    "hasilTinggi": [
+      {
+        "id": "ujian-hasil-tinggi",
+        "emosi": "semangat",
+        "teks": "Hebat sekali! Kamu meraih tiga bintang! Hafalan dan pemahamanmu sudah sangat mantap. Pertahankan semangat belajarmu, ya!",
+        "audioFile": "/audio/ujian/hasil-tinggi.wav"
+      }
+    ],
+    "hasilSedang": [
+      {
+        "id": "ujian-hasil-sedang",
+        "emosi": "ceria",
+        "teks": "Bagus, usaha yang keren! Cek pembahasan soal yang masih keliru, lalu hafalkan lagi kotak Hafalkan supaya nilai berikutnya tembus tiga bintang.",
+        "audioFile": "/audio/ujian/hasil-sedang.wav"
+      }
+    ],
+    "hasilRendah": [
+      {
+        "id": "ujian-hasil-rendah",
+        "emosi": "lembut",
+        "teks": "Tidak apa-apa, belajar itu memang butuh latihan! Ayo baca ulang Pengertian dan kotak Hafalkan, tulis ulang di soal uraian, lalu coba ujian lagi dengan percaya diri.",
+        "audioFile": "/audio/ujian/hasil-rendah.wav"
+      }
+    ]
+  },
+  "subBabPengantar": {
+    "pai-6-1": "Halo! Di sub bab ini kita akan belajar indahnya beragama secara moderat dari Surah al-Baqarah ayat 143, plus latihan hukum bacaan nun sukun dan mim sukun.",
+    "pai-7-1": "Assalamualaikum! Di Bab 7 PAI ini kita akan mengenal iman kepada nabi dan rasul Allah, sifat wajib dan mustahilnya, lima Rasul Ulul Azmi, serta cara menjadi generasi digital yang jujur dan cerdas.",
+    "pai-8-1": "Halo teman-teman! Pada Bab 8 PAI ini, kita belajar menjadi generasi toleran atau tasamuh, memahami batas toleransi yang benar, dan merawat harmoni intern maupun antarumat beragama.",
+    "pai-9-1": "Yuk belajar Bab 9 PAI! Kita akan memahami aturan jual beli yang jujur, adab hutang piutang sebagai bentuk tolong-menolong, serta bahaya dan macam-macam riba yang wajib kita hindari.",
+    "pai-10-1": "Selamat datang di Bab 10 PAI! Mari menelusuri Zaman Keemasan Bani Abbasiyah di Baghdad, mengenal perpustakaan Bait al-Hikmah, dan meneladani ilmuwan muslim hebat seperti al-Khawarizmi dan Ibnu Sina.",
+    "pancasila-4-1": "Yuk menjelajah kekayaan budaya bangsa! Mulai dari Candi Pari di Porong sampai tradisi Nusantara, semua adalah jati diri yang wajib kita rawat.",
+    "pancasila-4-2": "Halo! Di sub bab kedua Bab 4 Pendidikan Pancasila ini, kita akan membahas mengapa budaya nasional menjadi identitas, jati diri, dan alat pemersatu bangsa Indonesia di dunia!",
+    "pancasila-5-1": "Indonesia membentang dari Sabang sampai Merauke. Ayo pelajari Wawasan Nusantara dan cara nyata pelajar menjaga keutuhan NKRI!",
+    "pancasila-5-2": "Ayo lanjut ke sub bab kedua Bab 5 Pendidikan Pancasila! Kita akan mempelajari pelaksanaan Wawasan Nusantara di empat bidang, Deklarasi Djuanda, dan cara menghadapi tantangan keutuhan NKRI.",
+    "bindo-4-1": "Suka membaca cerpen atau novel? Sekarang kita belajar mengenali unsur intrinsik karya fiksi dan menyusun teks ulasan yang objektif dan santun.",
+    "bindo-5-1": "Wah, saatnya merangkai kata indah! Kita akan membedakan puisi diafan dan prismatis, mengenal majas, serta berlatih menciptakan puisi sendiri.",
+    "bindo-6-1": "Halo sobat literasi! Di Bab 6 Bahasa Indonesia, kita akan belajar menyusun dan menyampaikan teks pidato persuasif yang runtut, santun, dan meyakinkan dengan dukungan fakta dan data.",
+    "matematika-4-1": "Di bab Relasi dan Fungsi ini, kita belajar memasangkan dua himpunan, membedakan relasi biasa dengan fungsi, dan menghitung nilai fungsi langkah demi langkah.",
+    "matematika-4-2": "Siap menaklukkan lanjutan Relasi dan Fungsi? Di sub bab ini kita belajar korespondensi satu-satu dengan faktorial, mencari rumus fungsi f x sama dengan a x tambah b, dan menerapkannya pada soal cerita nyata!",
+    "matematika-5-1": "Pernah melihat kemiringan tangga atau tanggul Sungai Porong? Di Matematika, kemiringan itu disebut gradien! Ayo kuasai Persamaan Garis Lurus.",
+    "matematika-6-1": "Ayo jadi detektif data! Kita akan menghitung rata-rata, nilai tengah, modus, dan jangkauan dari data nyata di sekitar kita.",
+    "matematika-6-2": "Ayo lanjut jadi detektif data di sub bab kedua Statistika! Kita akan belajar menentukan kuartil Q1, Q2, Q3, jangkauan interkuartil, dan simpangan kuartil supaya bisa menilai seberapa merata suatu data.",
+    "ipa-4-1": "Dari senar gitar yang bergetar sampai pelangi dari prisma kaca, semua berkaitan dengan getaran, gelombang, bunyi, dan cahaya. Ayo pelajari bersama!",
+    "ipa-5-1": "Halo ilmuwan muda! Di Bab 5 IPA ini kita akan membongkar rahasia materi di sekitar kita: unsur, senyawa, campuran, serta cara memisahkan campuran seperti petani garam di pesisir Sidoarjo!",
+    "ipa-6-1": "Apa saja isi di bawah tanah yang kita pijak? Yuk mengenal lapisan Bumi, pergerakan lempeng tektonik, dan cara bijak menghadapi bencana alam.",
+    "ips-3-1": "Mari menelusuri sejarah lahirnya nasionalisme Indonesia, dari perlawanan daerah hingga Sumpah Pemuda yang menyatukan bangsa.",
+    "ips-3-2": "Halo! Di sub bab kedua Tema 3 IPS ini, kita akan belajar memahami konflik sosial, cara menyelesaikannya secara damai, membangun integrasi sosial, dan pentingnya pemerataan pembangunan!",
+    "ips-4-1": "Tahukah kamu bandeng dan kerupuk udang Sidoarjo bisa dipasarkan hingga luar daerah bahkan luar negeri? Yuk belajar perekonomian nasional dan ekspor impor!",
+    "ips-4-2": "Yuk selesaikan Tema 4 IPS di sub bab kedua ini! Kita akan belajar tentang bank, OJK, koperasi, dinamika penduduk, piramida penduduk, dan cara menyambut bonus demografi Indonesia Emas 2045!",
+    "bing-3-1": "Hello students! In Chapter 3 Love Our World, kita belajar kalimat perintah atau imperative, teks prosedur hemat air, serta membuat poster cinta lingkungan dalam Bahasa Inggris!",
+    "bing-4-1": "Hello friends! Let's learn how to tell past stories about keeping our rivers clean using Simple Past Tense and Recount Text.",
+    "bing-5-1": "Welcome to Chapter 5 Embrace Yourself! Di bab ini kita belajar meminta dan memberi pendapat secara santun, memakai adverbs of manner, serta menghargai keunikan diri sendiri.",
+    "pjok-5-1": "Tubuh bugar bikin otak makin fokus belajar! Ayo pahami komponen kebugaran jasmani dan prinsip latihan FITT yang aman buat remaja.",
+    "pjok-6-1": "Semangat pagi! Di Bab 6 PJOK kita mempelajari teknik aman senam lantai seperti guling depan, sikap lilin, meroda, dan guling lenting, serta aktivitas senam berirama yang seru!",
+    "pjok-7-1": "Halo perenang hebat! Di Bab 7 PJOK kita mempelajari teknik dasar renang gaya dada—mulai dari streamline, kaki katak, ayunan lengan, pernapasan—serta aturan wajib keselamatan di air.",
+    "pjok-8-1": "Halo generasi hebat! Di Bab 8 PJOK kita belajar menjaga diri dari pergaulan bebas, bahaya rokok dan NAPZA, serta menjadi pelajar yang disiplin dan selamat di jalan raya.",
+    "informatika-5-1": "Bagaimana pesan bisa melesat dari HP ke seluruh dunia? Kita akan belajar jaringan lokal, internet, routing sederhana, dan cara aman dari phishing.",
+    "informatika-6-1": "Halo sobat digital! Di Bab 6 Informatika kita akan menguasai Analisis Data di spreadsheet: VLOOKUP, HLOOKUP, SUMIFS, COUNTIFS, Pivot Table, serta memilih grafik yang paling tepat!",
+    "informatika-7-1": "Asyik! Di Bab 7 Informatika kita masuk ke dunia Algoritma dan Pemrograman dengan Scratch dan Blockly—belajar variabel, percabangan if-else, perulangan, dan debugging!",
+    "informatika-8-1": "Halo warga digital cerdas! Di Bab 8 Informatika ini kita membahas Dampak Sosial Informatika: memanfaatkan media sosial secara positif, melawan hoaks, menjaga jejak digital, dan mencegah cyberbullying.",
+    "informatika-9-1": "Selamat datang di Bab 9 Informatika, Praktik Lintas Bidang! Di sini kamu menggabungkan semua ilmu informatika dalam proyek kolaboratif yang seru dan bermanfaat bagi sekolahmu.",
+    "seni-4-1": "Supaya gambar jalan atau gedung terlihat nyata dan punya ruang, kita pakai perspektif satu titik hilang! Ayo siapkan penggaris dan pensilmu.",
+    "seni-5-1": "Halo pecinta seni! Di Bab 5 Seni Rupa ini kita belajar cara mengapresiasi karya seni rupa Nusantara dan kebanggaan lokal Sidoarjo seperti Batik Jetis dan Candi Pari!",
+    "seni-6-1": "Yuk berkreasi di Bab 6 Seni Rupa! Kita akan memanfaatkan bahan alam seperti kunyit, daun suji, bunga telang, daun kering, dan barang daur ulang menjadi karya seni ramah lingkungan.",
+    "prakarya-4-1": "Sidoarjo terkenal sebagai Kota Delta penghasil ikan bandeng dan udang. Yuk pelajari cara mengolah dan mengemas hasil perikanan secara higienis!",
+    "prakarya-5-1": "Halo calon wirausahawan muda! Di Bab 5 Prakarya kita belajar mengolah hasil samping perikanan—seperti kepala udang menjadi petis dan tulang bandeng menjadi stik kaya kalsium!",
+    "bjawa-5-1": "Sugeng sinau Wulangan lima! Ing sub bab iki awake dhewe bakal sinau carane nulis layang pribadi basa Jawa kanthi struktur sing runtut lan unggah-ungguh sing sopan.",
+    "bjawa-6-1": "Sugeng sinau Basa Jawa! Ing wulangan iki awake dhewe bakal sinau paugeran tembang macapat lan piwulang luhur kanggo budi pekerti.",
+    "bjawa-7-1": "Sugeng rawuh ing Wulangan pitu! Ayo sinau watak kepahlawanan tokoh wayang Pandhawa lan Resi Jatayu, uga aturan nulis wolu aksara murda ing aksara Jawa.",
+    "bjawa-8-1": "Sugeng sinau Wulangan wolu! Ayo nguwasani unggah-ungguh basa Jawa ing pacelathon saben dina sarta ngenal kesenian sandiwara Ludruk kebanggaan Sidoarjo lan Jawa Timur!"
+  }
+}

@@ -1,0 +1,155 @@
+{
+  "id": "bing-5-1",
+  "mapel": "bing",
+  "mapelNama": "Bahasa Inggris (English for Nusantara)",
+  "babNo": 5,
+  "babJudul": "Chapter 5: Embrace Yourself",
+  "subBabNo": 1,
+  "subBabJudul": "Self-Confidence, Asking & Giving Opinion, and Adverbs of Manner",
+  "verifikasi": false,
+  "modulPorong": "Modul pendamping Porong: belum tersedia (mengacu English for Nusantara VIII 2022 + contoh lokal Sidoarjo/Porong)",
+  "cp": [
+    "Memahami dan menggunakan ungkapan meminta/memberi pendapat, kata keterangan cara (adverbs of manner), serta teks narasi/cerita pribadi tentang penerimaan diri dan kepercayaan diri."
+  ],
+  "atp": [
+    "Menggunakan ungkapan Asking for Opinion, Giving Opinion, Agreeing, dan Disagreeing secara santun.",
+    "Mengubah kata sifat (adjective) menjadi kata keterangan cara (adverb of manner) termasuk bentuk tidak beraturan.",
+    "Memahami pesan moral cerita pendek tentang self-confidence dan anti-body shaming."
+  ],
+  "kataKunci": [
+    { "istilah": "Embrace", "arti": "Merangkul / menerima diri sendiri dengan penuh rasa syukur.", "contohKalimat": "Embrace your uniqueness and be confident!" },
+    { "istilah": "Confident", "arti": "Percaya diri (adverb: confidently = dengan percaya diri).", "contohKalimat": "She spoke confidently in front of the class." },
+    { "istilah": "Opinion", "arti": "Pendapat atau pandangan pribadi tentang suatu hal.", "contohKalimat": "In my opinion, inner beauty is more important." },
+    { "istilah": "Adverb of Manner", "arti": "Kata keterangan yang menjelaskan BAGAIMANA suatu tindakan dilakukan.", "contohKalimat": "He answered the question politely." }
+  ],
+  "pemantik": [
+    "What makes someone truly impressive: their looks or their kindness and confidence?",
+    "How do you politely disagree with a friend's opinion in English?"
+  ],
+  "pengertian": {
+    "istilah": "Asking/Giving Opinion & Adverbs of Manner",
+    "definisi": "Chapter 5 mengajarkan cara menghargai keunikan diri sendiri (embrace yourself), menyampaikan pendapat secara santun dalam diskusi, serta mendeskripsikan cara seseorang melakukan tindakan menggunakan Adverbs of Manner (umumnya Adjective + -ly).",
+    "contoh": [
+      "Berdiskusi dengan teman SMP di Porong tentang persiapan pentas seni: 'What do you think of our batik costume?' — 'I think it looks great!'",
+      "Menyemangati teman yang gugup saat lomba pidato: 'Don't worry, you can speak confidently!'",
+      "Menanggapi perbedaan pendapat secara sopan: 'I see your point, but I think we need more practice.'",
+      "Menolak ejekan fisik (body shaming) dengan saling menghargai kelebihan masing-masing."
+    ],
+    "penerapan": "Meningkatkan kepercayaan diri remaja, terampil berdiskusi dalam bahasa Inggris, dan membangun pertemanan yang suportif tanpa perundungan.",
+    "kaitanKonsep": "Melengkapi Chapter 3 & 4 English for Nusantara dan sejalan dengan materi etika komunikasi/anti-cyberbullying di Informatika Bab 8."
+  },
+  "materi": [
+    {
+      "tipe": "subjudul",
+      "judul": "A. Asking & Giving Opinion (Meminta & Memberi Pendapat)"
+    },
+    {
+      "tipe": "tabel",
+      "header": ["Fungsi", "Ungkapan Umum (Expressions)", "Arti"],
+      "rows": [
+        ["Asking for Opinion", "What do you think of / about ...? / How do you feel about ...?", "Bagaimana pendapatmu tentang ...?"],
+        ["Giving Opinion", "I think ... / In my opinion, ... / I believe that ...", "Menurut saya ..."],
+        ["Agreeing (Setuju)", "I agree with you. / That's a great idea! / Exactly!", "Saya setuju denganmu."],
+        ["Disagreeing Politely", "I'm afraid I disagree. / I don't think so. / I see your point, but...", "Maaf, saya kurang setuju..."]
+      ]
+    },
+    {
+      "tipe": "subjudul",
+      "judul": "B. Adverbs of Manner (Kata Keterangan Cara)"
+    },
+    {
+      "tipe": "rumus",
+      "judul": "Pembentukan Umum",
+      "simbol": "Adjective + -ly  →  Adverb of Manner",
+      "keterangan": "Adjective menjelaskan benda/orang (She is polite). Adverb of manner menjelaskan kata kerja/tindakan (She speaks politely)."
+    },
+    {
+      "tipe": "tabel",
+      "header": ["Adjective (Kata Sifat)", "Adverb of Manner", "Aturan / Keterangan"],
+      "rows": [
+        ["slow / quick / polite / confident", "slowly / quickly / politely / confidently", "Reguler (+ -ly)"],
+        ["happy / easy / angry", "happily / easily / angrily", "Akhiran -y ubah jadi -i + -ly"],
+        ["careful / beautiful", "carefully / beautifully", "Akhiran -l tetap + -ly (double l)"],
+        ["good", "well", "Irregular (TIDAK ada 'goodly'!)"],
+        ["fast / hard / late", "fast / hard / late", "Irregular (bentuk tetap, bukan fastly!)"]
+      ]
+    },
+    {
+      "tipe": "dialog",
+      "judul": "Contoh Dialog: Preparing for a School Show",
+      "items": [
+        "Mirza: What do you think about my singing? I feel so nervous.",
+        "Nadia: In my opinion, you sang beautifully! You just need to smile more.",
+        "Mirza: Really? I thought I sang too fast.",
+        "Nadia: I don't think so. Practice patiently, and you will perform well tomorrow!"
+      ]
+    }
+  ],
+  "hafalkan": [
+    "Asking opinion: 'What do you think about...?' | Giving opinion: 'I think...' / 'In my opinion...'.",
+    "Adjective menerangkan kata benda; Adverb of manner menerangkan kata kerja (bagaimana dilakukan).",
+    "Pola reguler: Adjective + -ly (slow → slowly, happy → happily, careful → carefully).",
+    "Bentuk irregular WAJIB hafal: good → well, fast → fast, hard → hard (bukan goodly/fastly!).",
+    "Setiap orang unik — hindari body shaming dan hargai kelebihan diri serta teman."
+  ],
+  "tahukahKamu": "Kata 'hardly' memang ada dalam Bahasa Inggris, tetapi artinya BUKAN 'dengan keras'! 'He works hard' = ia bekerja keras, sedangkan 'He hardly works' = ia hampir tidak pernah bekerja!",
+  "rangkuman": [
+    "Embrace Yourself mengajarkan rasa percaya diri, penerimaan diri, dan sikap saling menghargai.",
+    "Ungkapan pendapat meliputi asking, giving, agreeing, dan disagreeing secara santun.",
+    "Adverbs of manner menjawab pertanyaan 'How?' dan terdiri atas bentuk reguler (-ly) dan irregular (well, fast, hard)."
+  ],
+  "sumber": [
+    {
+      "jenis": "buku",
+      "judul": "English for Nusantara untuk SMP/MTs Kelas VIII",
+      "penulis": "Ika Lestari Damayanti, Iyen Nurlaelawati, dkk.",
+      "penerbit": "Pusat Perbukuan, BSKAP, Kemendikbudristek",
+      "tahun": 2022,
+      "halaman": "Chapter 5, hlm. 237–288 (estimasi)",
+      "url": "https://buku.kemdikbud.go.id"
+    },
+    {
+      "jenis": "regulasi",
+      "judul": "Keputusan Kepala BSKAP No. 046/H/KR/2025 tentang Capaian Pembelajaran Fase D",
+      "penerbit": "Kemendikdasmen RI",
+      "tahun": 2025,
+      "halaman": "Bahasa Inggris Fase D"
+    }
+  ],
+  "gambar": [],
+  "pilgan": [
+    { "id": "en-5-1-pg1", "indikator": "Mengenali ungkapan asking for opinion", "soal": "Which expression is used for ASKING for an opinion?", "pilihan": { "A": "What do you think about this drawing?", "B": "In my opinion, it is nice.", "C": "I agree with you.", "D": "Thank you very much." }, "kunci": "A", "pembahasan": "'What do you think about...?' digunakan untuk meminta pendapat.", "level": "mudah" },
+    { "id": "en-5-1-pg2", "indikator": "Mengenali ungkapan giving opinion", "soal": "Which sentence expresses GIVING an opinion?", "pilihan": { "A": "Do you have a pen?", "B": "In my opinion, kindness is more important than appearance.", "C": "Where do you live?", "D": "Turn off the lamp!" }, "kunci": "B", "pembahasan": "'In my opinion...' digunakan untuk menyampaikan pendapat.", "level": "mudah" },
+    { "id": "en-5-1-pg3", "indikator": "Mengenali ungkapan setuju (agreeing)", "soal": "Rani: 'I think we should support our friend in the speech contest.' Budi: '___ Let's cheer for him!'", "pilihan": { "A": "I disagree.", "B": "I don't think so.", "C": "I totally agree with you!", "D": "No way!" }, "kunci": "C", "pembahasan": "Kalimat lanjutan 'Let's cheer for him!' menunjukkan Budi setuju.", "level": "mudah" },
+    { "id": "en-5-1-pg4", "indikator": "Mengubah adjective reguler ke adverb", "soal": "The adverb of manner of the adjective 'polite' is ....", "pilihan": { "A": "politer", "B": "politest", "C": "politing", "D": "politely" }, "kunci": "D", "pembahasan": "Polite + -ly → politely (dengan sopan).", "level": "mudah" },
+    { "id": "en-5-1-pg5", "indikator": "Mengubah adjective berakhiran -y", "soal": "The children smiled ___ after winning the game.", "pilihan": { "A": "happily", "B": "happyly", "C": "happy", "D": "happier" }, "kunci": "A", "pembahasan": "Happy berakhiran -y → ubah y menjadi i lalu tambah -ly = happily.", "level": "mudah" },
+    { "id": "en-5-1-pg6", "indikator": "Mengenal irregular adverb 'good'", "soal": "Dita is a good singer. She sings very ....", "pilihan": { "A": "goodly", "B": "well", "C": "good", "D": "betterly" }, "kunci": "B", "pembahasan": "Bentuk adverb of manner dari 'good' adalah 'well' (irregular).", "level": "mudah" },
+    { "id": "en-5-1-pg7", "indikator": "Mengenal irregular adverb 'fast'", "soal": "Rafi is a fast runner. He always runs ....", "pilihan": { "A": "fastly", "B": "fasting", "C": "fast", "D": "fastily" }, "kunci": "C", "pembahasan": "'Fast' adalah irregular adverb; bentuknya tetap 'fast' (tidak ada kata 'fastly').", "level": "mudah" },
+    { "id": "en-5-1-pg8", "indikator": "Memahami arti 'confident'", "soal": "Don't be shy! Speak ___ in front of the class.", "pilihan": { "A": "sadly", "B": "angrily", "C": "lazily", "D": "confidently" }, "kunci": "D", "pembahasan": "Confidently = dengan percaya diri.", "level": "mudah" },
+    { "id": "en-5-1-pg9", "indikator": "Mengubah adjective berakhiran -l", "soal": "Please read the exam instructions ___ before answering.", "pilihan": { "A": "carefully", "B": "careful", "C": "carefuly", "D": "care" }, "kunci": "A", "pembahasan": "Careful + -ly → carefully (dua huruf l).", "level": "sedang" },
+    { "id": "en-5-1-pg10", "indikator": "Membedakan adjective dan adverb", "soal": "In the sentence 'The tortoise walks slowly', the word 'slowly' modifies the verb ....", "pilihan": { "A": "tortoise", "B": "walks", "C": "the", "D": "none" }, "kunci": "B", "pembahasan": "Adverb of manner menerangkan kata kerja (walks = berjalan dengan lambat).", "level": "sedang" },
+    { "id": "en-5-1-pg11", "indikator": "Memilih disagreement yang sopan", "soal": "How can you POLITELY disagree with your classmate's idea?", "pilihan": { "A": "Your idea is terrible!", "B": "Shut up, you are wrong!", "C": "I see your point, but I think we can try another way.", "D": "Never talk again." }, "kunci": "C", "pembahasan": "'I see your point, but...' menghargai pendapat teman sebelum menyampaikan pandangan berbeda.", "level": "sedang" },
+    { "id": "en-5-1-pg12", "indikator": "Memahami tema Embrace Yourself", "soal": "The phrase 'Embrace yourself' encourages teenagers to ....", "pilihan": { "A": "mock other people's appearance", "B": "copy everyone on social media", "C": "hide their talents from friends", "D": "accept, love, and be grateful for their own uniqueness" }, "kunci": "D", "pembahasan": "Embrace yourself = menerima dan menghargai diri sendiri dengan rasa syukur.", "level": "sedang" },
+    { "id": "en-5-1-pg13", "indikator": "Melengkapi irregular adverb 'hard'", "soal": "Sinta wants to get a high score, so she studies ___ every night.", "pilihan": { "A": "hard", "B": "hardly", "C": "harding", "D": "hardness" }, "kunci": "A", "pembahasan": "'Study hard' = belajar giat/keras. ('Hardly' berarti hampir tidak pernah!)", "level": "sedang" },
+    { "id": "en-5-1-pg14", "indikator": "Mengubah 'easy' ke adverb", "soal": "Because he practiced a lot, he solved the math problem ....", "pilihan": { "A": "easy", "B": "easily", "C": "easyly", "D": "easier" }, "kunci": "B", "pembahasan": "Easy → easily (dengan mudah).", "level": "sedang" },
+    { "id": "en-5-1-pg15", "indikator": "Membedakan hard vs hardly (HOTS)", "soal": "Read the sentence: 'It was so dark that I could hardly see the road.' What does 'hardly' mean here?", "pilihan": { "A": "dengan sangat jelas", "B": "dengan keras", "C": "hampir tidak bisa", "D": "dengan cepat" }, "kunci": "C", "pembahasan": "Hardly bermakna 'almost not' (hampir tidak).", "level": "sulit" },
+    { "id": "en-5-1-pg16", "indikator": "Menyimpulkan pesan cerita (HOTS)", "soal": "Short story: 'Andi used to feel insecure because he wore thick glasses. One day, he won the Sidoarjo robotics contest because of his sharp ideas.' What is the moral value?", "pilihan": { "A": "Glasses are not allowed in contests.", "B": "Only tall people can win.", "C": "We should hide when we feel nervous.", "D": "Your value comes from your character, effort, and talent, not just physical looks." }, "kunci": "D", "pembahasan": "Cerita menekankan bahwa kemampuan, usaha, dan karakter jauh lebih berharga daripada sekadar penampilan fisik.", "level": "sulit" },
+    { "id": "en-5-1-pg17", "indikator": "Memilih kata yang tepat (adjective setelah be) (HOTS)", "soal": "She looks very ___ today, and she plays the guitar ___.", "pilihan": { "A": "happy – beautifully", "B": "happily – beautiful", "C": "happily – beautifully", "D": "happy – beautiful" }, "kunci": "A", "pembahasan": "Setelah linking verb 'looks' gunakan adjective (happy); setelah action verb 'plays' gunakan adverb (beautifully).", "level": "sulit" },
+    { "id": "en-5-1-pg18", "indikator": "Merespons kasus body shaming (HOTS)", "soal": "If someone makes a mean comment about your friend's skin color online, the BEST supportive response is ....", "pilihan": { "A": "laugh at the comment", "B": "comfort your friend and remind them that everyone is valuable and unique", "C": "share the comment to other groups", "D": "tell your friend to stop going to school" }, "kunci": "B", "pembahasan": "Memberi dukungan emosional membantu melawan perundungan dan menumbuhkan percaya diri.", "level": "sulit" },
+    { "id": "en-5-1-pg19", "indikator": "Menyunting kesalahan adverb (HOTS)", "soal": "Which sentence is grammatically INCORRECT?", "pilihan": { "A": "The students listened quietly.", "B": "He played badminton well.", "C": "She finished the test fastly.", "D": "They worked hard together." }, "kunci": "C", "pembahasan": "Tidak ada kata 'fastly' dalam Bahasa Inggris; seharusnya 'fast'.", "level": "sulit" },
+    { "id": "en-5-1-pg20", "indikator": "Melengkapi dialog pendapat (HOTS)", "soal": "A: '___ the new school mural?' B: 'I believe it makes our school much brighter!'", "pilihan": { "A": "I think about", "B": "In my opinion", "C": "I agree with", "D": "How do you feel about" }, "kunci": "D", "pembahasan": "Jawaban B berisi pendapat, sehingga A bertanya menggunakan 'How do you feel about...?'", "level": "sulit" }
+  ],
+  "uraian": [
+    { "id": "en-5-1-u1", "indikator": "Menuliskan ungkapan asking & giving opinion", "soal": "Tuliskan kembali masing-masing 2 ungkapan Bahasa Inggris untuk Asking for Opinion dan Giving Opinion!", "skor": 12, "tulisKembali": true, "jumlahGaris": 4, "kunci": "Asking: What do you think about...? / How do you feel about...? Giving: I think... / In my opinion... / I believe that...", "pedoman": "4 ungkapan × 3 poin." },
+    { "id": "en-5-1-u2", "indikator": "Menuliskan ungkapan agreeing & disagreeing", "soal": "Tuliskan kembali masing-masing 2 ungkapan setuju (agreeing) dan tidak setuju secara sopan (disagreeing politely)!", "skor": 12, "tulisKembali": true, "jumlahGaris": 4, "kunci": "Agreeing: I agree with you. / That's a great idea! Disagreeing politely: I'm afraid I disagree. / I see your point, but... / I don't think so.", "pedoman": "4 ungkapan × 3 poin." },
+    { "id": "en-5-1-u3", "indikator": "Menjelaskan fungsi Adverb of Manner", "soal": "Tuliskan kembali pengertian Adverb of Manner dan perbedaannya dengan Adjective!", "skor": 10, "tulisKembali": true, "jumlahGaris": 3, "kunci": "Adjective menerangkan kata benda/orang (sifatnya), sedangkan Adverb of Manner menerangkan kata kerja (bagaimana suatu tindakan dilakukan).", "pedoman": "Adjective (5) + Adverb (5)." },
+    { "id": "en-5-1-u4", "indikator": "Mengubah 6 adjective ke adverb", "soal": "Tuliskan kembali bentuk Adverb of Manner dari: slow, polite, happy, careful, good, fast!", "skor": 12, "tulisKembali": true, "jumlahGaris": 3, "kunci": "slowly, politely, happily, carefully, well, fast.", "pedoman": "6 × 2 poin = 12." },
+    { "id": "en-5-1-u5", "indikator": "Menjelaskan arti 'hard' vs 'hardly'", "soal": "Tuliskan kembali perbedaan arti 'work hard' dan 'hardly work'!", "skor": 8, "tulisKembali": true, "jumlahGaris": 2, "kunci": "'work hard' berarti bekerja dengan giat/keras, sedangkan 'hardly work' berarti hampir tidak pernah bekerja.", "pedoman": "Masing-masing 4 poin." },
+    { "id": "en-5-1-u6", "indikator": "Menerjemahkan kosakata kunci", "soal": "Tuliskan kembali arti Bahasa Indonesia dari: embrace, confident, unique, opinion!", "skor": 8, "tulisKembali": true, "jumlahGaris": 2, "kunci": "embrace = merangkul/menerima; confident = percaya diri; unique = unik/khas; opinion = pendapat.", "pedoman": "Masing-masing 2 poin." },
+    { "id": "en-5-1-u7", "indikator": "Melengkapi kalimat dengan adverb tepat", "soal": "Lengkapilah dengan adverb of manner yang tepat: (a) She drew the picture ___ (beautiful). (b) The team played ___ (good).", "skor": 8, "tulisKembali": false, "jumlahGaris": 2, "kunci": "(a) beautifully, (b) well.", "pedoman": "Masing-masing 4 poin." },
+    { "id": "en-5-1-u8", "indikator": "Memperbaiki kesalahan adverb", "soal": "Perbaikilah kesalahan pada kalimat: 'He answered easyly and finished fastly.'", "skor": 8, "tulisKembali": false, "jumlahGaris": 2, "kunci": "He answered easily and finished fast.", "pedoman": "easily (4) + fast (4)." },
+    { "id": "en-5-1-u9", "indikator": "Menulis dialog pendapat singkat", "soal": "Buatlah dialog singkat (2 baris) dalam Bahasa Inggris berisi meminta dan memberi pendapat tentang seragam batik sekolah!", "skor": 10, "tulisKembali": false, "jumlahGaris": 3, "kunci": "Contoh: A: What do you think about our school batik uniform? B: In my opinion, it looks neat and proud!", "pedoman": "Asking (5) + Giving (5)." },
+    { "id": "en-5-1-u10", "indikator": "Menulis pesan penyemangat positif", "soal": "Tuliskan 2 kalimat positif dalam Bahasa Inggris untuk menyemangati teman yang kurang percaya diri sebelum tampil di depan kelas!", "skor": 12, "tulisKembali": false, "jumlahGaris": 3, "kunci": "Contoh: (1) Believe in yourself, you practiced hard and you can do it well! (2) Embrace your uniqueness and speak confidently!", "pedoman": "2 kalimat benar, santun & bermakna positif (12)." }
+  ],
+  "suaraPengantar": "Welcome to Chapter 5 Embrace Yourself! Di bab ini kita belajar meminta dan memberi pendapat secara santun, memakai adverbs of manner, serta menghargai keunikan diri sendiri."
+}

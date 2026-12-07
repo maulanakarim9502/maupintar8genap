@@ -1,0 +1,528 @@
+{
+  "id": "matematika-4-2",
+  "mapel": "matematika",
+  "mapelNama": "Matematika",
+  "babNo": 4,
+  "babJudul": "Relasi dan Fungsi",
+  "subBabNo": 2,
+  "subBabJudul": "Korespondensi Satu-Satu, Grafik Fungsi, dan Masalah Kontekstual",
+  "verifikasi": false,
+  "modulPorong": "Modul pendamping Porong: belum tersedia (mengacu Buku Siswa Matematika SMP/MTs Kelas VIII SIBI Kemendikbudristek 2022)",
+  "cp": [
+    "Memahami konsep korespondensi satu-satu serta menyajikan fungsi linear dalam bentuk tabel, rumus, himpunan pasangan berurutan, dan grafik Kartesius.",
+    "Menyelesaikan masalah kontekstual sehari-hari menggunakan rumus fungsi dan menentukan rumus fungsi f(x) = ax + b dari dua nilai yang diketahui."
+  ],
+  "atp": [
+    "Membedakan fungsi biasa dengan korespondensi satu-satu dan menghitung banyaknya korespondensi satu-satu dengan rumus n!.",
+    "Menggambar dan membaca grafik fungsi linear f(x) = ax + b pada bidang Kartesius.",
+    "Menentukan rumus fungsi f(x) = ax + b jika diketahui dua nilai fungsi serta menerapkannya pada soal cerita (tarif ojek, harga produk lokal)."
+  ],
+  "kataKunci": [
+    {
+      "istilah": "Korespondensi satu-satu",
+      "arti": "Fungsi khusus yang memasangkan setiap anggota himpunan A tepat satu dengan anggota himpunan B, dan setiap anggota B juga tepat satu dengan anggota A.",
+      "contohKalimat": "Relasi antara siswa kelas VIII dan Nomor Induk Siswa Nasional (NISN) adalah korespondensi satu-satu."
+    },
+    {
+      "istilah": "Faktorial (n!)",
+      "arti": "Hasil perkalian bilangan asli berurutan dari 1 sampai n, ditulis n! = n × (n−1) × ... × 2 × 1.",
+      "contohKalimat": "Nilai 4! adalah 4 × 3 × 2 × 1 = 24."
+    },
+    {
+      "istilah": "Banyak Pemetaan (Fungsi)",
+      "arti": "Jumlah semua kemungkinan fungsi dari himpunan A ke B, dihitung dengan rumus n(B)^n(A).",
+      "contohKalimat": "Jika n(A) = 2 dan n(B) = 3, banyak fungsi dari A ke B adalah 3² = 9."
+    },
+    {
+      "istilah": "Grafik Fungsi Linear",
+      "arti": "Representasi visual fungsi f(x) = ax + b pada bidang koordinat Kartesius yang membentuk garis lurus (bila domain bilangan real) atau titik-titik segaris (bila domain bilangan bulat).",
+      "contohKalimat": "Grafik f(x) = 2x + 1 melalui titik (0, 1) dan (2, 5)."
+    },
+    {
+      "istilah": "Bayangan (Peta)",
+      "arti": "Nilai keluaran f(x) hasil memasukkan nilai x (prapeta) ke dalam rumus fungsi.",
+      "contohKalimat": "Pada f(x) = 3x − 2, bayangan dari x = 4 adalah f(4) = 10."
+    }
+  ],
+  "pemantik": [
+    "Apakah dua orang siswa di Indonesia boleh memiliki NISN yang sama? Bagaimana dengan nomor bangku ujian?",
+    "Jika tarif ojek daring di Porong memiliki biaya awal Rp6.000 ditambah Rp2.500 per km, bagaimana rumus fungsi biayanya?",
+    "Jika kamu tahu harga 2 kg bandeng dan 5 kg bandeng setelah diskon biaya kemasan, bisakah kamu mencari rumus fungsinya?"
+  ],
+  "pengertian": {
+    "istilah": "Korespondensi Satu-Satu dan Fungsi Linear",
+    "definisi": "Korespondensi satu-satu adalah pemetaan timbal balik (bijektif) antara dua himpunan A dan B yang memiliki jumlah anggota sama, n(A) = n(B) = n, di mana setiap anggota berpasangan tepat satu tanpa sisa dan tanpa cabang. Grafik fungsi linear menggambarkan pasangan (x, f(x)) dari rumus f(x) = ax + b pada koordinat Kartesius.",
+    "contoh": [
+      "Pasangan setiap warga Indonesia dengan NIK (Nomor Induk Kependudukan) adalah korespondensi satu-satu.",
+      "Pasangan setiap siswa SMP di Porong dengan nomor absen di kelasnya adalah korespondensi satu-satu.",
+      "Perhitungan tarif parkir, tarif taksi/ojek daring dari Stasiun Porong ke Alun-Alun Sidoarjo, dan biaya cetak fotokopi memakai model fungsi linear f(x) = ax + b."
+    ],
+    "penerapan": "Digunakan dalam sistem basis data (ID unik siswa/penduduk), perhitungan tarif transportasi dan tagihan listrik/PDAM, serta pembacaan grafik pertumbuhan ekonomi dan sains.",
+    "kaitanKonsep": "Menjadi jembatan langsung menuju Bab 5 tentang Persamaan Garis Lurus (y = mx + c)."
+  },
+  "materi": [
+    {
+      "tipe": "subjudul",
+      "judul": "1. Syarat dan Rumus Banyak Korespondensi Satu-Satu"
+    },
+    {
+      "tipe": "daftar",
+      "judul": "Syarat Mutlak Korespondensi Satu-Satu",
+      "items": [
+        "Banyak anggota kedua himpunan HARUS SAMA: n(A) = n(B) = n.",
+        "Setiap anggota A berpasangan tepat satu dengan anggota B (tidak bercabang, tidak kosong).",
+        "Setiap anggota B juga berpasangan tepat satu dengan anggota A (tidak ada yang dipilih dua kali, tidak ada yang tersisa)."
+      ]
+    },
+    {
+      "tipe": "rumus",
+      "judul": "Perbandingan Rumus Banyak Fungsi vs Korespondensi Satu-Satu",
+      "simbol": "Fungsi A→B = n(B)^n(A)   |   Korespondensi 1-1 = n! = n × (n−1) × ... × 1",
+      "keterangan": "Contoh faktorial: 1! = 1, 2! = 2, 3! = 6, 4! = 24, 5! = 120, 6! = 720."
+    },
+    {
+      "tipe": "subjudul",
+      "judul": "2. Menentukan Rumus Fungsi f(x) = ax + b"
+    },
+    {
+      "tipe": "kotakFakta",
+      "judul": "Langkah Cepat Menemukan a dan b (Contoh Soal)",
+      "isi": "Diketahui fungsi linear f(x) = ax + b dengan f(2) = 7 dan f(5) = 16. Langkah 1: Cari a = (f(5) − f(2)) / (5 − 2) = (16 − 7) / 3 = 9 / 3 = 3. Langkah 2: Substitusi ke f(2) = 7 → 3(2) + b = 7 → 6 + b = 7 → b = 1. Jadi rumus fungsinya adalah f(x) = 3x + 1!"
+    },
+    {
+      "tipe": "subjudul",
+      "judul": "3. Menggambar Grafik Fungsi Linear & Tabel Nilai"
+    },
+    {
+      "tipe": "tabel",
+      "judul": "Contoh Tabel Nilai f(x) = 2x − 1 untuk x ∈ {0, 1, 2, 3}",
+      "header": ["x (Domain)", "Perhitungan 2x − 1", "f(x) = y (Range)", "Titik Koordinat (x, y)"],
+      "rows": [
+        ["0", "2(0) − 1", "-1", "(0, -1)"],
+        ["1", "2(1) − 1", "1", "(1, 1)"],
+        ["2", "2(2) − 1", "3", "(2, 3)"],
+        ["3", "2(3) − 1", "5", "(3, 5)"]
+      ]
+    },
+    {
+      "tipe": "paragraf",
+      "isi": "Catatan penting: jika daerah asal (domain) berupa himpunan bilangan bulat atau cacah terbatas, grafik berupa titik-titik terpisah (segaris). Jika domain adalah himpunan bilangan real (R), hubungkan titik-titik tersebut membentuk garis lurus!"
+    }
+  ],
+  "hafalkan": [
+    "Syarat korespondensi satu-satu: n(A) = n(B) = n, setiap anggota A dan B berpasangan tepat satu.",
+    "Banyak korespondensi satu-satu = n! (3! = 6, 4! = 24, 5! = 120, 6! = 720).",
+    "Banyak fungsi (pemetaan) dari A ke B = n(B)^n(A), sedangkan dari B ke A = n(A)^n(B).",
+    "Pada f(x) = ax + b, nilai a dapat dicari cepat dengan a = (f(x₂) − f(x₁)) / (x₂ − x₁)."
+  ],
+  "tahukahKamu": "Pada aplikasi ojek daring maupun taksi argo, konsep fungsi linear f(x) = ax + b bekerja di balik layar setiap detik: b adalah tarif buka pintu (biaya awal), a adalah tarif per kilometer, dan x adalah jarak tempuh!",
+  "rangkuman": [
+    "Korespondensi satu-satu hanya mungkin terjadi bila n(A) = n(B) = n, dengan banyak kemungkinan sebesar n!.",
+    "Rumus fungsi f(x) = ax + b dapat ditentukan bila minimal dua pasangan nilai (x, f(x)) diketahui.",
+    "Fungsi dapat direpresentasikan secara setara melalui rumus, tabel, himpunan pasangan berurutan, diagram panah, dan grafik Kartesius."
+  ],
+  "sumber": [
+    {
+      "jenis": "buku",
+      "judul": "Matematika untuk SMP/MTs Kelas VIII",
+      "penulis": "Mohammad Tohir, Abdur Rahman As'ari, Ahmad Choirul Anam, dan Ibnu Taufiq",
+      "penerbit": "Pusat Perbukuan, BSKAP, Kemendikbudristek",
+      "tahun": 2022,
+      "halaman": "172–194 (estimasi Bab 4 bagian C)",
+      "url": "https://buku.kemdikbud.go.id"
+    },
+    {
+      "jenis": "modul-lokal",
+      "judul": "Modul Pendamping Siswa Matematika Kelas VIII Kecamatan Porong",
+      "penerbit": "MGMP Kecamatan Porong, Kabupaten Sidoarjo",
+      "tahun": "-",
+      "halaman": "Belum tersedia (perlu verifikasi guru)"
+    }
+  ],
+  "gambar": [],
+  "pilgan": [
+    {
+      "id": "mtk-4-2-pg01",
+      "indikator": "Mengidentifikasi syarat korespondensi satu-satu",
+      "soal": "Syarat utama agar himpunan A dan himpunan B dapat membentuk korespondensi satu-satu adalah ....",
+      "pilihan": {
+        "A": "n(A) = n(B)",
+        "B": "n(A) > n(B)",
+        "C": "n(A) < n(B)",
+        "D": "n(A) + n(B) = 10"
+      },
+      "kunci": "A",
+      "pembahasan": "Korespondensi satu-satu hanya dapat dibentuk jika banyak anggota A sama dengan banyak anggota B, yaitu n(A) = n(B).",
+      "level": "mudah"
+    },
+    {
+      "id": "mtk-4-2-pg02",
+      "indikator": "Menghitung banyak korespondensi satu-satu (n=3)",
+      "soal": "Diketahui A = {a, b, c} dan B = {1, 2, 3}. Banyak korespondensi satu-satu yang mungkin dari A ke B adalah ....",
+      "pilihan": {
+        "A": "3",
+        "B": "6",
+        "C": "9",
+        "D": "27"
+      },
+      "kunci": "B",
+      "pembahasan": "n = 3, sehingga banyak korespondensi satu-satu = 3! = 3 × 2 × 1 = 6.",
+      "level": "mudah"
+    },
+    {
+      "id": "mtk-4-2-pg03",
+      "indikator": "Menghitung banyak korespondensi satu-satu (n=4)",
+      "soal": "Jika P = {huruf pembentuk kata 'KOTA'} dan Q = {bilangan prima kurang dari 10}, banyak korespondensi satu-satu dari P ke Q adalah ....",
+      "pilihan": {
+        "A": "12",
+        "B": "16",
+        "C": "24",
+        "D": "120"
+      },
+      "kunci": "C",
+      "pembahasan": "P = {K,O,T,A} → n(P)=4. Q = {2,3,5,7} → n(Q)=4. Banyak korespondensi satu-satu = 4! = 4×3×2×1 = 24.",
+      "level": "mudah"
+    },
+    {
+      "id": "mtk-4-2-pg04",
+      "indikator": "Menghitung banyak korespondensi satu-satu (n=5)",
+      "soal": "Diketahui n(A) = n(B) = 5. Banyak korespondensi satu-satu yang dapat dibuat dari A ke B adalah ....",
+      "pilihan": {
+        "A": "25",
+        "B": "60",
+        "C": "100",
+        "D": "120"
+      },
+      "kunci": "D",
+      "pembahasan": "5! = 5 × 4 × 3 × 2 × 1 = 120.",
+      "level": "mudah"
+    },
+    {
+      "id": "mtk-4-2-pg05",
+      "indikator": "Membedakan himpunan pasangan berurutan korespondensi satu-satu",
+      "soal": "Himpunan pasangan berurutan berikut yang merupakan korespondensi satu-satu adalah ....",
+      "pilihan": {
+        "A": "{(1, a), (2, a), (3, b)}",
+        "B": "{(1, b), (2, c), (3, a)}",
+        "C": "{(1, a), (1, b), (2, c)}",
+        "D": "{(1, a), (2, b), (3, b)}"
+      },
+      "kunci": "B",
+      "pembahasan": "Pada {(1,b), (2,c), (3,a)}, semua anggota pertama (1,2,3) berbeda dan semua anggota kedua (b,c,a) juga berbeda.",
+      "level": "mudah"
+    },
+    {
+      "id": "mtk-4-2-pg06",
+      "indikator": "Mengidentifikasi contoh korespondensi satu-satu sehari-hari",
+      "soal": "Relasi dalam kehidupan sehari-hari berikut yang PASTI merupakan korespondensi satu-satu adalah ....",
+      "pilihan": {
+        "A": "setiap siswa Indonesia dengan Nomor Induk Siswa Nasional (NISN)-nya",
+        "B": "setiap siswa dengan warna favoritnya",
+        "C": "setiap siswa dengan bulan kelahirannya",
+        "D": "setiap siswa dengan ukuran sepatunya"
+      },
+      "kunci": "A",
+      "pembahasan": "Setiap siswa memiliki tepat 1 NISN unik dan 1 NISN hanya dimiliki tepat 1 siswa.",
+      "level": "mudah"
+    },
+    {
+      "id": "mtk-4-2-pg07",
+      "indikator": "Menghitung banyak pemetaan (fungsi)",
+      "soal": "Diketahui n(A) = 3 dan n(B) = 2. Banyak semua fungsi (pemetaan) yang mungkin dari A ke B adalah ....",
+      "pilihan": {
+        "A": "5",
+        "B": "6",
+        "C": "9",
+        "D": "8"
+      },
+      "kunci": "D",
+      "pembahasan": "Banyak fungsi dari A ke B = n(B)^n(A) = 2³ = 8.",
+      "level": "sedang"
+    },
+    {
+      "id": "mtk-4-2-pg08",
+      "indikator": "Menentukan nilai n dari n! yang diketahui",
+      "soal": "Banyak korespondensi satu-satu dari himpunan K ke L adalah 720. Banyak anggota himpunan K adalah ....",
+      "pilihan": {
+        "A": "4",
+        "B": "5",
+        "C": "6",
+        "D": "7"
+      },
+      "kunci": "C",
+      "pembahasan": "6! = 6 × 5 × 4 × 3 × 2 × 1 = 720, sehingga n(K) = 6.",
+      "level": "sedang"
+    },
+    {
+      "id": "mtk-4-2-pg09",
+      "indikator": "Menentukan bayangan fungsi linear",
+      "soal": "Diketahui f(x) = 4x − 5. Nilai dari f(3) + f(-1) adalah ....",
+      "pilihan": {
+        "A": "16",
+        "B": "2",
+        "C": "-2",
+        "D": "-16"
+      },
+      "kunci": "C",
+      "pembahasan": "f(3) = 4(3)−5 = 7. f(-1) = 4(-1)−5 = -9. Jadi f(3) + f(-1) = 7 + (-9) = -2.",
+      "level": "sedang"
+    },
+    {
+      "id": "mtk-4-2-pg10",
+      "indikator": "Menentukan prapeta dari nilai fungsi",
+      "soal": "Diketahui fungsi g(x) = 3x + 7. Jika g(k) = 22, maka nilai k adalah ....",
+      "pilihan": {
+        "A": "3",
+        "B": "4",
+        "C": "6",
+        "D": "5"
+      },
+      "kunci": "D",
+      "pembahasan": "3k + 7 = 22 → 3k = 15 → k = 5.",
+      "level": "mudah"
+    },
+    {
+      "id": "mtk-4-2-pg11",
+      "indikator": "Menentukan rumus fungsi dari dua nilai yang diketahui",
+      "soal": "Fungsi linear f(x) = ax + b memenuhi f(2) = 7 dan f(5) = 16. Rumus fungsi f(x) adalah ....",
+      "pilihan": {
+        "A": "f(x) = 3x + 1",
+        "B": "f(x) = 3x - 1",
+        "C": "f(x) = 2x + 3",
+        "D": "f(x) = 4x - 1"
+      },
+      "kunci": "A",
+      "pembahasan": "a = (16 − 7)/(5 − 2) = 9/3 = 3. f(2)=7 → 3(2)+b=7 → b=1. Jadi f(x) = 3x + 1.",
+      "level": "sedang"
+    },
+    {
+      "id": "mtk-4-2-pg12",
+      "indikator": "Menentukan nilai fungsi baru dari dua nilai yang diketahui",
+      "soal": "Diketahui f(x) = ax + b dengan f(1) = 5 dan f(4) = 17. Nilai f(10) adalah ....",
+      "pilihan": {
+        "A": "39",
+        "B": "41",
+        "C": "43",
+        "D": "45"
+      },
+      "kunci": "B",
+      "pembahasan": "a = (17−5)/(4−1) = 12/3 = 4. b = 5 − 4(1) = 1. Jadi f(x) = 4x + 1 → f(10) = 4(10)+1 = 41.",
+      "level": "sulit"
+    },
+    {
+      "id": "mtk-4-2-pg13",
+      "indikator": "Menentukan titik yang dilalui grafik fungsi",
+      "soal": "Titik berikut yang TERLETAK pada grafik fungsi f(x) = 2x − 3 adalah ....",
+      "pilihan": {
+        "A": "(1, 1)",
+        "B": "(2, 3)",
+        "C": "(0, 3)",
+        "D": "(4, 5)"
+      },
+      "kunci": "D",
+      "pembahasan": "Uji x = 4: f(4) = 2(4) − 3 = 8 − 3 = 5. Jadi titik (4, 5) terletak pada grafik.",
+      "level": "mudah"
+    },
+    {
+      "id": "mtk-4-2-pg14",
+      "indikator": "Menentukan titik potong grafik dengan sumbu-Y",
+      "soal": "Grafik fungsi f(x) = -3x + 6 memotong sumbu-Y di titik ....",
+      "pilihan": {
+        "A": "(6, 0)",
+        "B": "(2, 0)",
+        "C": "(0, 6)",
+        "D": "(0, -3)"
+      },
+      "kunci": "C",
+      "pembahasan": "Memotong sumbu-Y saat x = 0 → f(0) = -3(0) + 6 = 6. Titiknya (0, 6).",
+      "level": "sedang"
+    },
+    {
+      "id": "mtk-4-2-pg15",
+      "indikator": "Menentukan titik potong grafik dengan sumbu-X",
+      "soal": "Grafik fungsi f(x) = 2x − 8 memotong sumbu-X di titik ....",
+      "pilihan": {
+        "A": "(0, -8)",
+        "B": "(4, 0)",
+        "C": "(-4, 0)",
+        "D": "(8, 0)"
+      },
+      "kunci": "B",
+      "pembahasan": "Memotong sumbu-X saat f(x) = 0 → 2x − 8 = 0 → 2x = 8 → x = 4. Titiknya (4, 0).",
+      "level": "sedang"
+    },
+    {
+      "id": "mtk-4-2-pg16",
+      "indikator": "Menyelesaikan masalah kontekstual tarif ojek daring",
+      "soal": "Tarif ojek daring di Porong memiliki biaya awal Rp6.000 dan tambahan Rp2.500 per kilometer. Jika jarak rumah ke sekolah 6 km, total tarifnya adalah ....",
+      "pilihan": {
+        "A": "Rp21.000",
+        "B": "Rp18.500",
+        "C": "Rp15.000",
+        "D": "Rp23.500"
+      },
+      "kunci": "A",
+      "pembahasan": "f(x) = 2.500x + 6.000 → f(6) = 2.500(6) + 6.000 = 15.000 + 6.000 = Rp21.000.",
+      "level": "mudah"
+    },
+    {
+      "id": "mtk-4-2-pg17",
+      "indikator": "Menentukan jarak dari total tarif",
+      "soal": "Dengan tarif f(x) = 3.000x + 5.000 (x dalam km), jika seorang penumpang membayar Rp32.000, jarak yang ditempuh adalah ....",
+      "pilihan": {
+        "A": "9 km",
+        "B": "8 km",
+        "C": "10 km",
+        "D": "11 km"
+      },
+      "kunci": "A",
+      "pembahasan": "3.000x + 5.000 = 32.000 → 3.000x = 27.000 → x = 9 km.",
+      "level": "sedang"
+    },
+    {
+      "id": "mtk-4-2-pg18",
+      "indikator": "Menentukan nilai a dan b saat nilai x negatif",
+      "soal": "Diketahui fungsi f(x) = ax + b dengan f(-2) = -11 dan f(3) = 9. Nilai a + b adalah ....",
+      "pilihan": {
+        "A": "7",
+        "B": "1",
+        "C": "-1",
+        "D": "4"
+      },
+      "kunci": "B",
+      "pembahasan": "a = (9 − (-11))/(3 − (-2)) = 20/5 = 4. f(3)=9 → 4(3)+b=9 → b=-3. Jadi a + b = 4 + (-3) = 1.",
+      "level": "sulit"
+    },
+    {
+      "id": "mtk-4-2-pg19",
+      "indikator": "Memahami daerah hasil (range) dari fungsi",
+      "soal": "Jika daerah asal (domain) fungsi f(x) = x² + 1 adalah {-1, 0, 1, 2}, maka daerah hasilnya (range) adalah ....",
+      "pilihan": {
+        "A": "{0, 1, 2, 5}",
+        "B": "{1, 2, 3, 5}",
+        "C": "{1, 2, 5}",
+        "D": "{-1, 0, 1, 4}"
+      },
+      "kunci": "C",
+      "pembahasan": "f(-1)=2, f(0)=1, f(1)=2, f(2)=5. Dalam himpunan, anggota yang sama ditulis sekali: {1, 2, 5}.",
+      "level": "sedang"
+    },
+    {
+      "id": "mtk-4-2-pg20",
+      "indikator": "Menyelesaikan soal kontekstual penjualan bandeng presto",
+      "soal": "Sebuah toko oleh-oleh di Sidoarjo menjual bandeng presto Rp35.000/kotak ditambah biaya kardus kemasan Rp5.000 per transaksi. Rumus fungsi total biaya B(x) untuk pembelian x kotak adalah ....",
+      "pilihan": {
+        "A": "B(x) = 5.000x + 35.000",
+        "B": "B(x) = 40.000x",
+        "C": "B(x) = 35.000x - 5.000",
+        "D": "B(x) = 35.000x + 5.000"
+      },
+      "kunci": "D",
+      "pembahasan": "Biaya variabel = 35.000 per kotak (35.000x), biaya tetap kardus = 5.000 → B(x) = 35.000x + 5.000.",
+      "level": "mudah"
+    }
+  ],
+  "uraian": [
+    {
+      "id": "mtk-4-2-u01",
+      "indikator": "Menjelaskan pengertian korespondensi satu-satu",
+      "soal": "Tulis kembali dengan kata-katamu sendiri pengertian korespondensi satu-satu dan sebutkan syarat utamanya!",
+      "skor": 8,
+      "tulisKembali": true,
+      "jumlahGaris": 4,
+      "kunci": "Korespondensi satu-satu adalah fungsi khusus yang memasangkan setiap anggota A tepat satu dengan anggota B dan setiap anggota B juga tepat satu dengan anggota A. Syarat utamanya n(A) = n(B).",
+      "pedoman": "Skor 4 definisi, skor 4 syarat n(A)=n(B)."
+    },
+    {
+      "id": "mtk-4-2-u02",
+      "indikator": "Menyebutkan 3 contoh korespondensi satu-satu",
+      "soal": "Tulis kembali 3 contoh korespondensi satu-satu yang ada di sekolah atau kehidupan sehari-hari!",
+      "skor": 8,
+      "tulisKembali": true,
+      "jumlahGaris": 4,
+      "kunci": "1) Siswa dengan NISN, 2) Warga negara dengan NIK KTP, 3) Negara dengan ibu kotanya (atau siswa sekelas dengan nomor absennya).",
+      "pedoman": "Skor 8 jika 3 contoh benar-benar bijektif (1-1)."
+    },
+    {
+      "id": "mtk-4-2-u03",
+      "indikator": "Menuliskan rumus banyak pemetaan vs korespondensi 1-1",
+      "soal": "Tulis kembali rumus banyak fungsi (pemetaan) dari A ke B, rumus dari B ke A, serta rumus banyak korespondensi satu-satu!",
+      "skor": 10,
+      "tulisKembali": true,
+      "jumlahGaris": 4,
+      "kunci": "Banyak fungsi A→B = n(B)^n(A); banyak fungsi B→A = n(A)^n(B); banyak korespondensi satu-satu = n! = n × (n−1) × ... × 2 × 1 (dengan n = n(A) = n(B)).",
+      "pedoman": "Skor 10 jika ketiga rumus tepat."
+    },
+    {
+      "id": "mtk-4-2-u04",
+      "indikator": "Menghitung faktorial dan korespondensi satu-satu",
+      "soal": "Diketahui A = {huruf vokal} dan B = {1, 2, 3, 4, 5}. Apakah A dan B dapat berkorespondensi satu-satu? Hitunglah banyaknya!",
+      "skor": 10,
+      "tulisKembali": false,
+      "jumlahGaris": 4,
+      "kunci": "A = {a, i, u, e, o} → n(A) = 5, n(B) = 5. Karena n(A) = n(B) = 5, dapat berkorespondensi satu-satu. Banyaknya = 5! = 5 × 4 × 3 × 2 × 1 = 120.",
+      "pedoman": "Skor 4 syarat terpenuhi, skor 6 hasil 120 lengkap langkah."
+    },
+    {
+      "id": "mtk-4-2-u05",
+      "indikator": "Membedakan grafik domain bilangan bulat dan bilangan real",
+      "soal": "Tulis kembali perbedaan bentuk grafik fungsi linear jika daerah asalnya bilangan bulat terbatas dibandingkan bilangan real (R)!",
+      "skor": 8,
+      "tulisKembali": true,
+      "jumlahGaris": 4,
+      "kunci": "Jika domain bilangan bulat terbatas, grafik berupa titik-titik terpisah yang terletak segaris. Jika domain bilangan real (R), titik-titik dihubungkan membentuk garis lurus penuh.",
+      "pedoman": "Skor 4 per kondisi."
+    },
+    {
+      "id": "mtk-4-2-u06",
+      "indikator": "Menuliskan tabel nilai fungsi linear",
+      "soal": "Tulis kembali tabel nilai dan himpunan pasangan berurutan untuk fungsi f(x) = 3x − 2 dengan domain x ∈ {-1, 0, 1, 2, 3}!",
+      "skor": 10,
+      "tulisKembali": true,
+      "jumlahGaris": 6,
+      "kunci": "f(-1)=-5, f(0)=-2, f(1)=1, f(2)=4, f(3)=7. Himpunan pasangan berurutan: {(-1,-5), (0,-2), (1,1), (2,4), (3,7)}.",
+      "pedoman": "Skor 2 per pasangan nilai yang benar."
+    },
+    {
+      "id": "mtk-4-2-u07",
+      "indikator": "Menuliskan langkah menentukan rumus f(x)=ax+b",
+      "soal": "Tulis kembali langkah-langkah menentukan rumus fungsi f(x) = ax + b jika diketahui dua nilai fungsi f(x₁) dan f(x₂)!",
+      "skor": 10,
+      "tulisKembali": true,
+      "jumlahGaris": 5,
+      "kunci": "1) Hitung nilai a = (f(x₂) − f(x₁)) / (x₂ − x₁) (atau gunakan eliminasi dua persamaan). 2) Substitusikan nilai a ke salah satu persamaan untuk mencari b. 3) Tulis rumus lengkap f(x) = ax + b.",
+      "pedoman": "Skor 10 jika ketiga langkah runtut dan benar."
+    },
+    {
+      "id": "mtk-4-2-u08",
+      "indikator": "Menentukan rumus fungsi dan nilai f(8)",
+      "soal": "Suatu fungsi linear f(x) = ax + b diketahui f(2) = 1 dan f(6) = 13. Tentukan: (a) nilai a dan b, (b) rumus fungsi f(x), dan (c) nilai f(8)!",
+      "skor": 12,
+      "tulisKembali": false,
+      "jumlahGaris": 6,
+      "kunci": "a = (13 − 1)/(6 − 2) = 12/4 = 3. f(2)=1 → 3(2)+b=1 → 6+b=1 → b = -5. Rumus: f(x) = 3x − 5. Nilai f(8) = 3(8) − 5 = 24 − 5 = 19.",
+      "pedoman": "Skor 4 (a dan b), skor 4 rumus, skor 4 f(8)=19."
+    },
+    {
+      "id": "mtk-4-2-u09",
+      "indikator": "Menentukan titik potong sumbu-X dan sumbu-Y",
+      "soal": "Tentukan titik potong grafik fungsi f(x) = -2x + 10 terhadap sumbu-X dan terhadap sumbu-Y!",
+      "skor": 10,
+      "tulisKembali": false,
+      "jumlahGaris": 5,
+      "kunci": "Potong sumbu-Y (x=0): f(0) = 10 → (0, 10). Potong sumbu-X (y=0): -2x + 10 = 0 → 2x = 10 → x = 5 → (5, 0).",
+      "pedoman": "Skor 5 per titik potong lengkap langkah."
+    },
+    {
+      "id": "mtk-4-2-u10",
+      "indikator": "Menyelesaikan masalah kontekstual tarif taksi",
+      "soal": "Tulis kembali model fungsi dan hitunglah: Tarif taksi dari Porong ke Bandara Juanda memiliki biaya buka pintu Rp10.000 dan tarif Rp4.000 per km. (a) Tulis rumus tarif T(x)! (b) Berapa tarif untuk jarak 22 km?",
+      "skor": 14,
+      "tulisKembali": true,
+      "jumlahGaris": 6,
+      "kunci": "(a) T(x) = 4.000x + 10.000. (b) T(22) = 4.000(22) + 10.000 = 88.000 + 10.000 = Rp98.000.",
+      "pedoman": "Skor 6 rumus benar, skor 8 perhitungan Rp98.000 benar."
+    }
+  ],
+  "suaraPengantar": "Siap menaklukkan lanjutan Relasi dan Fungsi? Di sub bab ini kita belajar korespondensi satu-satu dengan faktorial, mencari rumus fungsi f x sama dengan a x tambah b, dan menerapkannya pada soal cerita nyata!"
+}

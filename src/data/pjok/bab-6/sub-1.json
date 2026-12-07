@@ -1,0 +1,162 @@
+{
+  "id": "pjok-6-1",
+  "mapel": "pjok",
+  "mapelNama": "Pendidikan Jasmani, Olahraga, dan Kesehatan",
+  "babNo": 6,
+  "babJudul": "Aktivitas Senam Lantai dan Gerak Berirama",
+  "subBabNo": 1,
+  "subBabJudul": "Keterampilan Senam Lantai (Meroda, Guling Lenting) dan Senam Berirama",
+  "verifikasi": false,
+  "modulPorong": "Modul pendamping Porong: belum tersedia (mengacu Buku PJOK VIII Kemendikbudristek 2021 + contoh lokal Sidoarjo/Porong)",
+  "cp": [
+    "Memahami dan mempraktikkan variasi dan kombinasi gerak spesifik senam lantai serta aktivitas gerak berirama sesuai prosedur keselamatan."
+  ],
+  "atp": [
+    "Menjelaskan prinsip keselamatan, teknik dasar guling depan, guling belakang, meroda (cartwheel), dan guling lenting.",
+    "Mengidentifikasi unsur utama aktivitas gerak berirama (keluwesan, kesinambungan gerak, ketepatan irama).",
+    "Menjelaskan variasi langkah kaki dan ayunan lengan dalam senam berirama."
+  ],
+  "kataKunci": [
+    { "istilah": "Senam Lantai", "arti": "Cabang olahraga senam yang dilakukan di atas matras dengan gerakan mengguling, melenting, bertumpu, atau keseimbangan.", "contohKalimat": "Penggunaan matras tebal wajib dilakukan saat latihan senam lantai." },
+    { "istilah": "Meroda (Cartwheel)", "arti": "Gerakan memutar tubuh ke samping bertumpu pada kedua tangan dan kaki secara bergantian menyerupai roda berputar.", "contohKalimat": "Saat meroda, kedua lengan harus lurus dan kuat menopang tubuh." },
+    { "istilah": "Gerak Berirama", "arti": "Rangkaian gerakan senam yang dilakukan selaras dengan irama musik, ketukan, atau hitungan.", "contohKalimat": "Siswa SMP di Porong rutin mengikuti senam berirama setiap Jumat pagi." },
+    { "istilah": "Kontinuitas", "arti": "Kesinambungan rangkaian gerak yang mengalir halus tanpa terputus-putus.", "contohKalimat": "Penilaian senam irama menekankan kontinuitas dan ketepatan irama." }
+  ],
+  "pemantik": [
+    "Mengapa kita wajib melakukan pemanasan leher, bahu, dan pergelangan tangan sebelum latihan senam lantai?",
+    "Apa perbedaan gerakan langkah biasa (looppas) dan langkah rapat (bijtrekpas) pada senam irama?"
+  ],
+  "pengertian": {
+    "istilah": "Senam Lantai & Gerak Berirama",
+    "definisi": "Dua kelompok aktivitas gerak PJOK Semester Genap: senam lantai melatih kekuatan, kelenturan, keberanian, dan keseimbangan di atas matras; gerak berirama (ritmik) memadukan langkah kaki, ayunan lengan, dan ketukan musik untuk meningkatkan koordinasi serta kebugaran jantung.",
+    "contoh": [
+      "Senam Kesegaran Jasmani (SKJ) / senam pagi bersama di lapangan SMP Kecamatan Porong setiap Jumat.",
+      "Latihan guling depan, sikap lilin, dan meroda di atas matras aula sekolah dengan pengawasan guru PJOK.",
+      "Kreasi rangkaian gerak berirama kelompok menggunakan lagu daerah Jawa Timur / musik berirama 4/4.",
+      "Pemanasan dinamis dan pendinginan (peregangan statis) untuk mencegah cedera otot."
+    ],
+    "penerapan": "Menjaga postur tubuh, kelenturan sendi, keseimbangan, koordinasi gerak, serta kerja sama dan kekompakan dalam tim.",
+    "kaitanKonsep": "Melengkapi Bab 5 (Kebugaran Jasmani) dan melatih rasa ritme seperti pada Seni Budaya."
+  },
+  "materi": [
+    {
+      "tipe": "subjudul",
+      "judul": "A. Teknik Dasar Senam Lantai & Keselamatan"
+    },
+    {
+      "tipe": "tabel",
+      "header": ["Gerakan", "Tumpuan Utama", "Kunci Teknik Benar"],
+      "rows": [
+        ["Guling Depan (Forward Roll)", "Tangan lalu tengkuk/pundak (BUKAN ubun-ubun kepala!)", "Dagu menempel ke dada, punggung membulat, akhiri jongkok seimbang"],
+        ["Guling Belakang (Backward Roll)", "Kedua telapak tangan di samping telinga", "Panggul jatuh lembut, dagu ke dada, dorong kuat kedua tangan saat mengguling"],
+        ["Sikap Lilin", "Pundak/tengkuk, tangan menopang pinggang", "Kedua kaki rapat lurus vertikal ke atas, perut dikencangkan"],
+        ["Meroda (Cartwheel)", "Tangan-tangan-kaki-kaki bergantian menyamping", "Pandangan ke matras, lengan lurus, badan melewati garis vertikal"],
+        ["Guling Lenting (Neckspring)", "Tengkuk & tolakan kedua tangan", "Lentingkan pinggang dan lecutkan kedua kaki ke depan atas serentak"]
+      ]
+    },
+    {
+      "tipe": "kotakFakta",
+      "judul": "Aturan Wajib Keselamatan Senam Lantai",
+      "isi": "1) Selalu gunakan matras empuk & datar; 2) Lepas kacamata, jam tangan, peniti, atau benda keras; 3) Lakukan pemanasan leher, bahu, pergelangan, pinggang; 4) Lakukan di bawah pengawasan guru/bantuan teman (spotting)."
+    },
+    {
+      "tipe": "subjudul",
+      "judul": "B. Unsur & Gerak Dasar Senam Berirama"
+    },
+    {
+      "tipe": "daftar",
+      "judul": "Tiga Unsur Utama Penilaian Gerak Berirama",
+      "items": [
+        "Keluwesan (fleksibilitas): gerakan tidak kaku, sendi bergerak leluasa.",
+        "Kesinambungan gerak (kontinuitas): perpindahan antargerakan mengalir menyatu tanpa berhenti mendadak.",
+        "Ketepatan irama: setiap langkah dan ayunan sesuai ketukan/musik pengiring."
+      ]
+    },
+    {
+      "tipe": "daftar",
+      "judul": "Variasi Langkah Kaki Dasar",
+      "items": [
+        "Langkah biasa (looppas): melangkah wajar, tumit/ujung kaki mengeper.",
+        "Langkah rapat (bijtrekpas): kaki belakang melangkah dan merapat sejajar kaki depan.",
+        "Langkah keseimbangan (balanspas): melangkah bergantian tanpa berhenti saat merapatkan kaki, tumit diangkat.",
+        "Langkah depan (galoppas) & langkah samping (side step)."
+      ]
+    },
+    {
+      "tipe": "daftar",
+      "judul": "Tiga Fase Latihan Senam Berirama",
+      "items": [
+        "Pemanasan (warming up): 5–10 menit, tempo lambat–sedang untuk menaikkan suhu tubuh & denyut nadi.",
+        "Gerakan Inti: 15–25 menit, tempo sedang–cepat, melatih jantung-paru & koordinasi.",
+        "Pendinginan (cooling down): 5–10 menit, tempo lambat & peregangan statis agar denyut nadi turun bertahap."
+      ]
+    }
+  ],
+  "hafalkan": [
+    "Saat guling depan, bagian yang menyentuh matras pertama setelah tangan adalah TENGKUK/PUNDAK, bukan ubun-ubun kepala!",
+    "Dagu selalu ditempelkan ke dada saat mengguling agar tulang leher aman dan punggung membulat.",
+    "Urutan tumpuan meroda (cartwheel): tangan 1 → tangan 2 → kaki 1 → kaki 2 secara menyamping.",
+    "3 unsur utama gerak berirama: (1) keluwesan, (2) kesinambungan (kontinuitas), (3) ketepatan irama.",
+    "Induk organisasi senam di Indonesia adalah PERSANI (Persatuan Senam Indonesia)."
+  ],
+  "tahukahKamu": "Pada senam berirama, lutut selalu sedikit 'mengeper' (memantul halus) saat mendarat. Gerakan mengeper ini berfungsi sebagai peredam kejut alami agar sendi lutut dan pergelangan kaki tidak cedera!",
+  "rangkuman": [
+    "Senam lantai dilakukan di atas matras dengan mengutamakan keselamatan, pemanasan, dan teknik tumpuan yang benar.",
+    "Meroda dan guling lenting membutuhkan kekuatan lengan, kelenturan pinggang, dan koordinasi tubuh.",
+    "Gerak berirama memadukan langkah kaki, ayunan lengan, dan irama melalui 3 fase: pemanasan, inti, dan pendinginan."
+  ],
+  "sumber": [
+    {
+      "jenis": "buku",
+      "judul": "Buku Panduan Guru PJOK untuk SMP Kelas VIII",
+      "penulis": "Ebta Heri Susanto dan Muhajir",
+      "penerbit": "Pusat Perbukuan, BSKAP, Kemendikbudristek",
+      "tahun": 2021,
+      "halaman": "Unit 5 & 6 (Senam & Gerak Berirama, estimasi)",
+      "url": "https://buku.kemdikbud.go.id"
+    },
+    {
+      "jenis": "regulasi",
+      "judul": "Keputusan Kepala BSKAP No. 046/H/KR/2025 tentang Capaian Pembelajaran Fase D",
+      "penerbit": "Kemendikdasmen RI",
+      "tahun": 2025,
+      "halaman": "PJOK Fase D"
+    }
+  ],
+  "gambar": [],
+  "pilgan": [
+    { "id": "pjok-6-1-pg1", "indikator": "Menentukan alas senam lantai", "soal": "Perlengkapan wajib yang berfungsi melindungi tubuh dari benturan saat melakukan senam lantai adalah ....", "pilihan": { "A": "matras", "B": "raket", "C": "jaring net", "D": "helm sepeda" }, "kunci": "A", "pembahasan": "Matras empuk dan datar meredam benturan tubuh selama mengguling atau mendarat.", "level": "mudah" },
+    { "id": "pjok-6-1-pg2", "indikator": "Menentukan tumpuan guling depan", "soal": "Pada gerakan guling depan (forward roll), bagian tubuh yang menyentuh matras setelah kedua telapak tangan adalah ....", "pilihan": { "A": "dahi / ubun-ubun kepala", "B": "tengkuk / pundak bagian belakang", "C": "lutut terlebih dahulu", "D": "dagu" }, "kunci": "B", "pembahasan": "Menumpu dengan ubun-ubun berisiko mencederai leher; tumpuan benar adalah tengkuk/pundak dengan dagu rapat ke dada.", "level": "mudah" },
+    { "id": "pjok-6-1-pg3", "indikator": "Mengenal induk organisasi senam", "soal": "Induk organisasi cabang olahraga senam di Indonesia adalah ....", "pilihan": { "A": "PSSI", "B": "PBSI", "C": "PERSANI", "D": "PERBASI" }, "kunci": "C", "pembahasan": "PERSANI = Persatuan Senam Indonesia.", "level": "mudah" },
+    { "id": "pjok-6-1-pg4", "indikator": "Mengenal istilah meroda", "soal": "Gerakan senam lantai memutar badan ke samping bertumpu pada kedua tangan dan kaki secara bergantian disebut ....", "pilihan": { "A": "sikap lilin", "B": "kayang", "C": "guling belakang", "D": "meroda (cartwheel)" }, "kunci": "D", "pembahasan": "Meroda (cartwheel) menyerupai perputaran jari-jari roda menyamping.", "level": "mudah" },
+    { "id": "pjok-6-1-pg5", "indikator": "Menentukan posisi tangan sikap lilin", "soal": "Pada gerakan sikap lilin, kedua tangan berfungsi untuk ....", "pilihan": { "A": "menopang pinggang agar tubuh dan kaki tetap lurus ke atas", "B": "menutup mata", "C": "berpegangan pada lutut", "D": "direntangkan ke belakang kepala" }, "kunci": "A", "pembahasan": "Kedua siku menumpu matras dan telapak tangan menopang pinggang.", "level": "mudah" },
+    { "id": "pjok-6-1-pg6", "indikator": "Mengenal pengertian senam berirama", "soal": "Aktivitas gerak senam yang dilakukan mengikuti irama musik, ketukan, atau hitungan disebut ....", "pilihan": { "A": "atletik lari cepat", "B": "senam berirama (ritmik)", "C": "angkat besi", "D": "pencak silat" }, "kunci": "B", "pembahasan": "Ciri khas senam berirama adalah keselarasan gerak dengan irama pengiring.", "level": "mudah" },
+    { "id": "pjok-6-1-pg7", "indikator": "Mengenal istilah langkah biasa", "soal": "Dalam senam berirama, gerakan langkah biasa dikenal dengan istilah ....", "pilihan": { "A": "balanspas", "B": "bijtrekpas", "C": "looppas", "D": "galoppas" }, "kunci": "C", "pembahasan": "Looppas = langkah biasa; bijtrekpas = langkah rapat; balanspas = langkah keseimbangan.", "level": "mudah" },
+    { "id": "pjok-6-1-pg8", "indikator": "Menentukan urutan fase senam irama", "soal": "Urutan fase latihan senam berirama yang benar adalah ....", "pilihan": { "A": "inti – pemanasan – pendinginan", "B": "pendinginan – inti – pemanasan", "C": "inti – pendinginan – pemanasan", "D": "pemanasan – inti – pendinginan" }, "kunci": "D", "pembahasan": "Pemanasan menyiapkan tubuh, inti melatih kebugaran, pendinginan menurunkan denyut nadi bertahap.", "level": "mudah" },
+    { "id": "pjok-6-1-pg9", "indikator": "Mengidentifikasi 3 unsur senam irama", "soal": "Tiga unsur utama yang dinilai dalam aktivitas gerak berirama adalah ....", "pilihan": { "A": "keluwesan, kesinambungan gerak, dan ketepatan irama", "B": "kecepatan lari, berat badan, dan tinggi lompatan", "C": "kekuatan pukulan, tendangan, dan tangkisan", "D": "daya tahan menyelam dan lemparan jauh" }, "kunci": "A", "pembahasan": "Senam irama menekankan fleksibilitas (keluwesan), kontinuitas, dan ketepatan irama.", "level": "sedang" },
+    { "id": "pjok-6-1-pg10", "indikator": "Memahami arti kontinuitas", "soal": "Tekanan 'kontinuitas' dalam senam berirama berarti rangkaian gerak harus dilakukan secara ....", "pilihan": { "A": "terputus-putus dan berhenti lama tiap hitungan", "B": "berkesinambungan dan mengalir halus dari satu gerakan ke gerakan berikutnya", "C": "secepat mungkin tanpa peduli musik", "D": "dengan ekspresi tegang" }, "kunci": "B", "pembahasan": "Kontinuitas = kesinambungan antargerakan.", "level": "sedang" },
+    { "id": "pjok-6-1-pg11", "indikator": "Mengetahui posisi tangan guling belakang", "soal": "Saat bersiap melakukan guling belakang, posisi kedua telapak tangan yang benar adalah ....", "pilihan": { "A": "lurus di depan lutut", "B": "di belakang punggung", "C": "di samping telinga menghadap ke atas/matras siap mendorong", "D": "disilangkan di dada" }, "kunci": "C", "pembahasan": "Posisi tangan di samping telinga memungkinkan dorongan kuat untuk melewati kepala dengan aman.", "level": "sedang" },
+    { "id": "pjok-6-1-pg12", "indikator": "Mengenal istilah guling lenting", "soal": "Gerakan melentingkan tubuh ke depan atas dengan lecutan kedua kaki dan tolakan kedua tangan dari posisi tengkuk disebut ....", "pilihan": { "A": "handstand", "B": "kayang", "C": "headstand", "D": "guling lenting (neckspring)" }, "kunci": "D", "pembahasan": "Guling lenting (neckspring) memadukan lecutan pinggang/kaki dan tolakan tangan.", "level": "sedang" },
+    { "id": "pjok-6-1-pg13", "indikator": "Menjelaskan fungsi gerakan mengeper", "soal": "Mengapa lutut harus selalu sedikit mengeper saat mendarat pada senam berirama?", "pilihan": { "A": "untuk meredam benturan sehingga sendi lutut dan pergelangan kaki tidak cedera serta gerak tampak luwes", "B": "agar cepat merasa lelah", "C": "supaya suara langkah kaki sangat keras", "D": "untuk memperlambat lagu pengiring" }, "kunci": "A", "pembahasan": "Gerakan mengeper adalah peredam kejut alami (shock absorber) pada persendian kaki.", "level": "sedang" },
+    { "id": "pjok-6-1-pg14", "indikator": "Mengenal langkah rapat (bijtrekpas)", "soal": "Gerakan melangkahkan kaki kiri ke depan, lalu kaki kanan menyusul dan merapat tepat sejajar kaki kiri disebut ....", "pilihan": { "A": "lari sprint", "B": "langkah rapat (bijtrekpas)", "C": "lompat jauh", "D": "sikap kapal terbang" }, "kunci": "B", "pembahasan": "Bijtrekpas (langkah rapat) selalu merapatkan kedua kaki pada tiap perpindahan.", "level": "sedang" },
+    { "id": "pjok-6-1-pg15", "indikator": "Mendiagnosis kesalahan guling depan (HOTS)", "soal": "Ketika melakukan guling depan, badan Doni selalu jatuh miring ke samping dan tidak lurus ke depan. Penyebab paling mungkin adalah ....", "pilihan": { "A": "matras terlalu empuk", "B": "dagu terlalu rapat ke dada", "C": "tumpuan dan tolakan kedua tangan tidak sama kuat (salah satu lengan bengkok lebih dulu)", "D": "Doni memakai sepatu bersih" }, "kunci": "C", "pembahasan": "Ketidakseimbangan kekuatan tolakan tangan kiri dan kanan menyebabkan gulingan melenceng ke samping.", "level": "sulit" },
+    { "id": "pjok-6-1-pg16", "indikator": "Menganalisis penyebab cedera leher (HOTS)", "soal": "Seorang siswa mengeluh nyeri di kepala dan leher setelah guling depan. Kesalahan fatal yang kemungkinan ia lakukan adalah ....", "pilihan": { "A": "melakukan pemanasan 10 menit", "B": "mengakhiri gerakan dengan sikap jongkok", "C": "memakai matras standar", "D": "menumpukan berat badan pada ubun-ubun kepala dan tidak menempelkan dagu ke dada" }, "kunci": "D", "pembahasan": "Menempelkan dagu ke dada adalah kunci keamanan tulang leher agar berat jatuh pada tengkuk/pundak.", "level": "sulit" },
+    { "id": "pjok-6-1-pg17", "indikator": "Menganalisis keselamatan meroda (HOTS)", "soal": "Cara teman membantu (spotting) siswa yang baru belajar gerakan meroda agar aman adalah ....", "pilihan": { "A": "berdiri di belakang/samping pelaku dan memegang pinggangnya untuk menjaga keseimbangan saat badan tegak lurus", "B": "menarik pergelangan kaki dengan kencang", "C": "mendorong kepalanya ke lantai", "D": "berdiri tepat di jalur ayunan kaki pelaku" }, "kunci": "A", "pembahasan": "Penolong memegang pinggang pelaku dari sisi belakang agar badan melewati garis vertikal dengan aman.", "level": "sulit" },
+    { "id": "pjok-6-1-pg18", "indikator": "Menentukan fungsi pendinginan (HOTS)", "soal": "Setelah melakukan gerakan inti senam berirama bertempo cepat selama 20 menit, mengapa kita TIDAK boleh langsung duduk diam?", "pilihan": { "A": "agar suhu tubuh terus naik", "B": "perlu pendinginan agar denyut nadi dan aliran darah turun bertahap serta mengurangi rasa pegal/pusing", "C": "karena lagu belum selesai", "D": "supaya otot menjadi kaku" }, "kunci": "B", "pembahasan": "Pendinginan mencegah penumpukan darah di kaki (pusing) dan membantu pemulihan otot.", "level": "sulit" },
+    { "id": "pjok-6-1-pg19", "indikator": "Mengevaluasi tempo musik senam (HOTS)", "soal": "Jika kelompokmu merancang senam berirama 3 fase, pilihan tempo musik yang paling tepat adalah ....", "pilihan": { "A": "sangat cepat di pemanasan, lambat di inti, sangat cepat di pendinginan", "B": "lambat terus dari awal sampai akhir", "C": "sedang di pemanasan, cepat/energik di inti, lambat/tenang di pendinginan", "D": "tanpa irama dan hitungan" }, "kunci": "C", "pembahasan": "Tempo musik mengikuti kurva denyut nadi: naik bertahap → puncak zona latihan → turun tenang.", "level": "sulit" },
+    { "id": "pjok-6-1-pg20", "indikator": "Menerapkan prosedur persiapan alat (HOTS)", "soal": "Sebelum praktik senam lantai di aula sekolah, tindakan keselamatan pertama yang harus dicek adalah ....", "pilihan": { "A": "memakai jam tangan logam dan peniti besar", "B": "meletakkan tas di pinggir matras", "C": "langsung melompat tanpa peregangan", "D": "memastikan matras rapat tidak bergeser, area bebas benda keras, melepas aksesori tajam, dan pemanasan" }, "kunci": "D", "pembahasan": "Persiapan alat, lingkungan aman, bebas aksesori tajam, dan pemanasan mencegah sebagian besar cedera.", "level": "sulit" }
+  ],
+  "uraian": [
+    { "id": "pjok-6-1-u1", "indikator": "Menuliskan pengertian senam lantai & irama", "soal": "Tuliskan kembali pengertian senam lantai dan aktivitas gerak berirama!", "skor": 10, "tulisKembali": true, "jumlahGaris": 3, "kunci": "Senam lantai adalah cabang senam di atas matras (mengguling, melenting, bertumpu, keseimbangan). Gerak berirama adalah rangkaian gerak senam yang selaras dengan musik/ketukan/hitungan.", "pedoman": "Masing-masing 5 poin." },
+    { "id": "pjok-6-1-u2", "indikator": "Menuliskan 3 unsur gerak berirama", "soal": "Tuliskan kembali 3 unsur utama yang dinilai dalam aktivitas gerak berirama beserta artinya!", "skor": 12, "tulisKembali": true, "jumlahGaris": 4, "kunci": "1. Keluwesan (gerak tidak kaku/lentur); 2. Kesinambungan/kontinuitas (mengalir tanpa terputus); 3. Ketepatan irama (selaras dengan musik/ketukan).", "pedoman": "Masing-masing 4 poin." },
+    { "id": "pjok-6-1-u3", "indikator": "Menuliskan 3 fase senam berirama", "soal": "Tuliskan kembali 3 fase latihan senam berirama beserta tujuan masing-masing!", "skor": 12, "tulisKembali": true, "jumlahGaris": 4, "kunci": "1. Pemanasan (menaikkan suhu tubuh & nadi, siap bergerak); 2. Inti (melatih jantung-paru & koordinasi); 3. Pendinginan (menurunkan nadi bertahap & meregangkan otot).", "pedoman": "Masing-masing 4 poin." },
+    { "id": "pjok-6-1-u4", "indikator": "Menuliskan 4 aturan keselamatan senam lantai", "soal": "Tuliskan kembali 4 aturan wajib keselamatan saat latihan senam lantai!", "skor": 12, "tulisKembali": true, "jumlahGaris": 3, "kunci": "1. Memakai matras datar & empuk; 2. Melepas aksesori keras/tajam; 3. Melakukan pemanasan cukup (terutama leher, bahu, pergelangan); 4. Dalam pengawasan guru/bantuan teman.", "pedoman": "Masing-masing 3 poin." },
+    { "id": "pjok-6-1-u5", "indikator": "Menuliskan urutan tumpuan meroda", "soal": "Tuliskan kembali pengertian meroda (cartwheel) dan urutan tumpuan tangan-kakinya!", "skor": 8, "tulisKembali": true, "jumlahGaris": 2, "kunci": "Meroda adalah gerak memutar tubuh menyamping seperti roda. Urutan tumpuan: tangan 1 → tangan 2 → kaki 1 → kaki 2.", "pedoman": "Pengertian (4) + urutan (4)." },
+    { "id": "pjok-6-1-u6", "indikator": "Menuliskan 3 jenis langkah dasar", "soal": "Tuliskan kembali 3 jenis langkah kaki dasar senam berirama beserta istilahnya!", "skor": 9, "tulisKembali": true, "jumlahGaris": 3, "kunci": "1. Langkah biasa (looppas); 2. Langkah rapat (bijtrekpas); 3. Langkah keseimbangan (balanspas) / langkah depan (galoppas).", "pedoman": "Masing-masing 3 poin." },
+    { "id": "pjok-6-1-u7", "indikator": "Menjelaskan keamanan leher guling depan", "soal": "Mengapa pada guling depan dagu harus rapat ke dada dan tumpuan di tengkuk (bukan ubun-ubun kepala)?", "skor": 10, "tulisKembali": false, "jumlahGaris": 3, "kunci": "Agar tulang leher terlindungi dari cedera tekan dan bentuk punggung menjadi bulat sehingga tubuh mudah mengguling mulus ke depan.", "pedoman": "Penjelasan keselamatan & biomekanika tepat (10)." },
+    { "id": "pjok-6-1-u8", "indikator": "Menganalisis kesalahan guling miring", "soal": "Sebutkan 2 penyebab badan jatuh miring ke samping saat melakukan guling depan!", "skor": 8, "tulisKembali": false, "jumlahGaris": 2, "kunci": "1. Tolakan/kekuatan kedua tangan tidak seimbang; 2. Salah satu siku bengkok atau kepala menoleh ke samping saat mengguling.", "pedoman": "Masing-masing 4 poin." },
+    { "id": "pjok-6-1-u9", "indikator": "Menjelaskan cara melakukan sikap lilin", "soal": "Jelaskan secara singkat 3 langkah melakukan sikap lilin yang benar!", "skor": 9, "tulisKembali": false, "jumlahGaris": 3, "kunci": "1. Tidur telentang, kaki rapat; 2. Angkat kedua kaki dan pinggul lurus ke atas; 3. Topang pinggang dengan kedua tangan (siku di matras), tahan seimbang bertumpu pada pundak/tengkuk.", "pedoman": "3 langkah × 3 poin." },
+    { "id": "pjok-6-1-u10", "indikator": "Menjelaskan manfaat gerakan mengeper", "soal": "Mengapa gerakan lutut sedikit mengeper sangat penting pada senam berirama?", "skor": 10, "tulisKembali": false, "jumlahGaris": 2, "kunci": "Untuk meredam benturan berat badan saat mendarat sehingga melindungi sendi lutut & pergelangan kaki dari cedera, serta membuat gerakan terlihat luwes dan indah.", "pedoman": "Meredam benturan/cegah cedera (6) + keluwesan (4)." }
+  ],
+  "suaraPengantar": "Semangat pagi! Di Bab 6 PJOK kita mempelajari teknik aman senam lantai seperti guling depan, sikap lilin, meroda, dan guling lenting, serta aktivitas senam berirama yang seru!"
+}
